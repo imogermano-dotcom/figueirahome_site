@@ -22,8 +22,9 @@ export function ServicosContactForm() {
     const tipo = String(form.get("tipo") || "").trim();
     const mensagem = String(form.get("mensagem") || "").trim();
     const website = String(form.get("website") || "");
+    const privacyConsent = form.get("rgpd") === "on";
 
-    const nextErrors = { nome: name.length < 2, telefone: !validPhone(phone), email: !validEmail(email) };
+    const nextErrors = { nome: name.length < 2, telefone: !validPhone(phone), email: !validEmail(email), rgpd: !privacyConsent };
     setErrors(nextErrors);
     if (Object.values(nextErrors).some(Boolean)) return;
 
@@ -34,7 +35,7 @@ export function ServicosContactForm() {
 
     setState("sending");
     const response = await fetch("/api/leads", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
-      source: "form", name, email, phone, message, request_type: "servicos", privacy_consent: true
+      source: "form", name, email, phone, message, request_type: "servicos", privacy_consent: privacyConsent
     }) });
     setState(response.ok ? "success" : "error");
     if (response.ok) trackLead();
@@ -82,9 +83,10 @@ export function ServicosContactForm() {
       </div>
 
       <label className="form__consent" htmlFor="rgpd">
-        <input type="checkbox" id="rgpd" name="rgpd" required />
+        <input type="checkbox" id="rgpd" name="rgpd" required aria-invalid={!!errors.rgpd} aria-describedby={errors.rgpd ? "rgpd-error" : undefined} onChange={() => setErrors((e) => ({ ...e, rgpd: false }))} />
         <span>Autorizo o tratamento dos meus dados para efeitos de contacto pela Figueira Home, nos termos da <a href="/politica-privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
       </label>
+      {errors.rgpd && <p id="rgpd-error" role="alert">Confirme que autoriza o tratamento dos seus dados.</p>}
 
       <div className="form__hp" aria-hidden="true">
         <label htmlFor="website">Website</label>
