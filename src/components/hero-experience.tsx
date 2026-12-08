@@ -104,7 +104,7 @@ export function HeroExperience({ properties }: { properties: HeroProperty[] }) {
         <div className="hero-intro">
           <h1 className="hero-title mt-5 max-w-[650px] text-[clamp(2.6rem,5vw,4.8rem)] leading-[0.98] text-white">A sua imobiliária de referência na <span className="text-[var(--gold-l)]">Figueira da Foz.<span className="hero-title-rule" aria-hidden="true" style={{ display: "block", width: 62, height: 3, marginTop: 22, backgroundColor: "var(--gold-l)" }} /></span></h1>
           <p className="hero-sub mt-7 max-w-[570px] text-[1.05rem] leading-8 text-white/80">Compre, venda ou arrende o seu imóvel com uma equipa local especializada, presente na região desde 2009. Transparência e resultados em cada transação.</p>
-          <div className="hero-btns mt-8 flex flex-wrap gap-3"><Link className="btn btn-primary" href="/imoveis">Ver imóveis <MoveRight size={16} /></Link><Link className="btn btn-outline-light" href="/contacto?pedido=avaliacao">Avaliação gratuita</Link></div>
+          <div className="hero-btns mt-8 flex flex-wrap gap-3"><Link prefetch={false} className="btn btn-primary" href="/imoveis">Ver imóveis <MoveRight size={16} /></Link><Link prefetch={false} className="btn btn-outline-light" href="/contacto?pedido=avaliacao">Avaliação gratuita</Link></div>
           <div className="hero-proof-grid mt-12">
             <div><UserRound aria-hidden="true" /><strong>Experiência Local</strong><span>Conhecemos o mercado e a região como ninguém.</span></div>
             <div><BadgeCheck aria-hidden="true" /><strong>Marketing de Excelência</strong><span>Promovemos o seu imóvel com estratégias eficazes.</span></div>
@@ -128,7 +128,7 @@ export function HeroExperience({ properties }: { properties: HeroProperty[] }) {
                 </button>
               )}
               <div className="hero-showcase-gradient" />
-              <div className="hero-showcase-caption"><div className="hero-showcase-actions"><button type="button" onClick={() => setIsPlaying(true)} aria-label={`Reproduzir vídeo de ${activeItem.title}`}><Play size={17} fill="currentColor" aria-hidden="true" /></button><Link href={activeItem.href} aria-label={`Abrir página do imóvel ${activeItem.title}`}><ArrowUpRight size={18} aria-hidden="true" /></Link></div></div>
+              <div className="hero-showcase-caption"><div className="hero-showcase-actions"><button type="button" onClick={() => setIsPlaying(true)} aria-label={`Reproduzir vídeo de ${activeItem.title}`}><Play size={17} fill="currentColor" aria-hidden="true" /></button><Link prefetch={false} href={activeItem.href} aria-label={`Abrir página do imóvel ${activeItem.title}`}><ArrowUpRight size={18} aria-hidden="true" /></Link></div></div>
             </div>
             {items.length > 1 && <div className="hero-showcase-thumbs">{items.map((item, index) => (
               <div className="hero-showcase-thumb" key={item.id}>
@@ -139,7 +139,7 @@ export function HeroExperience({ properties }: { properties: HeroProperty[] }) {
                   </> : <span className="hero-thumb-fallback" />}
                   <span className="hero-thumb-play"><Play size={14} fill="currentColor" aria-hidden="true" /></span>
                 </button>
-                <Link href={item.href} aria-label={`Abrir página do imóvel ${item.title}`}><ArrowUpRight size={16} aria-hidden="true" /></Link>
+                <Link prefetch={false} href={item.href} aria-label={`Abrir página do imóvel ${item.title}`}><ArrowUpRight size={16} aria-hidden="true" /></Link>
               </div>
             ))}</div>}
           </div>
