@@ -70,8 +70,8 @@ export function VideoFooter({ variant = "default" }: { variant?: "default" | "re
         <h2 className="font-body-heading text-3xl font-extrabold md:text-5xl">{isRecruitment ? "Pronto para perceber se este caminho é para si?" : "Quer vender o seu imóvel ao melhor preço?"}</h2>
         <p className="mx-auto mt-5 max-w-2xl text-white/72">{isRecruitment ? "Comece pelo questionário de perfil. A candidatura demora poucos minutos e a nossa equipa analisa cada passo com atenção." : "Fazemos uma avaliação gratuita e sem compromisso. A nossa equipa coloca o seu imóvel à frente de compradores ativos na região."}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          {isRecruitment ? <a href="/recrutamento#quiz" onClick={(e) => jumpToAnchor(e, "/recrutamento#quiz")} className="btn btn-gold">Começar candidatura</a> : <Link href="/contacto?pedido=avaliacao" className="btn btn-gold">Pedir Avaliação Gratuita</Link>}
-          {isRecruitment ? <a href="/recrutamento#processo" onClick={(e) => jumpToAnchor(e, "/recrutamento#processo")} className="btn btn-outline-light">Ver o processo</a> : <Link href="/contacto" className="btn btn-outline-light">Falar com a Equipa</Link>}
+          {isRecruitment ? <a href="/recrutamento#quiz" onClick={(e) => jumpToAnchor(e, "/recrutamento#quiz")} className="btn btn-gold">Começar candidatura</a> : <Link prefetch={false} href="/contacto?pedido=avaliacao" className="btn btn-gold">Pedir Avaliação Gratuita</Link>}
+          {isRecruitment ? <a href="/recrutamento#processo" onClick={(e) => jumpToAnchor(e, "/recrutamento#processo")} className="btn btn-outline-light">Ver o processo</a> : <Link prefetch={false} href="/contacto" className="btn btn-outline-light">Falar com a Equipa</Link>}
         </div>
       </section>
       <footer className="container relative grid gap-8 border-t border-white/12 py-12 md:grid-cols-4">
@@ -108,10 +108,10 @@ export function VideoFooter({ variant = "default" }: { variant?: "default" | "re
         <div className="border-t border-white/12 pt-6 text-xs text-white/55 md:col-span-4 md:flex md:items-center md:justify-between">
           <span>{"\u00a9 2026 Figueira Home \u00b7 Ondaveloz Media\u00e7\u00e3o Imobili\u00e1ria Lda \u00b7 AMI 7968"}</span>
           <div className="mt-3 flex gap-4 md:mt-0">
-            <Link href="/politica-privacidade">{"Pol\u00edtica de Privacidade"}</Link>
-            <Link href="/politica-cookies">{"Pol\u00edtica de Cookies"}</Link>
+            <Link prefetch={false} href="/politica-privacidade">{"Pol\u00edtica de Privacidade"}</Link>
+            <Link prefetch={false} href="/politica-cookies">{"Pol\u00edtica de Cookies"}</Link>
             <CookiePreferencesLink />
-            <Link href="https://www.livroreclamacoes.pt/">{"Livro de Reclama\u00e7\u00f5es"}</Link>
+            <Link prefetch={false} href="https://www.livroreclamacoes.pt/">{"Livro de Reclama\u00e7\u00f5es"}</Link>
           </div>
         </div>
       </footer>
@@ -139,7 +139,7 @@ function FooterCol({ title, items }: { title: string; items: ReadonlyArray<{ hre
     <div>
       <h3 className="mb-4 font-extrabold">{title}</h3>
       <ul className="grid gap-2 text-sm text-white/65">
-        {items.map((item) => <li key={item.label}>{item.href.includes("#") ? <a href={item.href} onClick={(e) => jumpToAnchor(e, item.href)}>{item.label}</a> : <Link href={item.href}>{item.label}</Link>}</li>)}
+        {items.map((item) => <li key={item.label}>{item.href.includes("#") ? <a href={item.href} onClick={(e) => jumpToAnchor(e, item.href)}>{item.label}</a> : <Link prefetch={false} href={item.href}>{item.label}</Link>}</li>)}
       </ul>
     </div>
   );
