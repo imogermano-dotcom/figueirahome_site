@@ -1,5 +1,22 @@
 # Tradução da Figueira Home com Claude Haiku 5.5
 
+## Revisão de rumo (2026-12-09) — prevalece sobre o resto deste ficheiro
+
+Decidido pelo utilizador: **só inglês e francês** (sem espanhol); **dicionários próprios, sem `next-intl`/`react-i18next`** (menos dependências e CPU no Worker); revisão humana feita pelo utilizador e pelo Miguel; trabalho salvaguardado na branch `feat/i18n-wip` (commit `d756614`, no `origin`; contém o código-fonte do protótipo, sem `node_modules`/`.next`/`public`). O ledger `.translation-work/test-budget/` (39 MB, ignorado) só existe no disco: copiar para fora do repo.
+
+Pendente de decisão: plano Workers Paid da Cloudflare (Miguel). No plano Free o limite é 10 ms de CPU por pedido e a home já gasta 120–840 ms; rotas `/en`, `/fr` e a leitura de traduções de imóveis aumentam a CPU. **Não lançar imóveis traduzidos nem ativar idiomas em produção sem medir CPU (`wrangler tail --format json`, campo `cpuTime`) e sem decidir o plano.**
+
+Mudanças ao plano:
+
+1. **Acabar com o protótipo duplicado.** A segunda app `.tmp-i18n-prototype/` obriga a sincronizar cada alteração (a política de privacidade já partiu o prebuild uma vez). Integrar no site principal com segmento `[lang]` (guia do Next em `node_modules/next/dist/docs/01-app/02-guides/internationalization.md`), português sem prefixo por reescrita, dicionários por idioma carregados em lazy. Reutilizar do protótipo apenas conteúdo, dicionários e testes. Reduzir a um só extrator em vez de um por página.
+2. **Lançamento por fatias** (substitui «seletor só com cobertura completa»; a decisão 8 mantém-se): cada fatia só aparece em `/en` e `/fr` depois de revista por humano; `hreflang` e sitemap só para o que existe; o resto cai no português com aviso e `noindex`. Ordem: (a) estrutura partilhada — Header, Footer, banner/preferências de cookies e seletor de idioma (substitui o Google Translate, avariado); (b) contacto; (c) home; (d) serviços; (e) equipa e consultores; (f) imóveis (lista e ficha, depende do plano e da aprovação da migração); (g) blog, empreendimentos, textos legais; (h) recrutamento e quiz por último (público provável: consultores portugueses; confirmar com dados do GA4/Search Console antes de investir mais).
+3. **Teste de regressão das URLs portuguesas:** antes e depois de cada fatia, comparar status e `<link rel=canonical>` de todas as rotas do sitemap e confirmar que as URLs portuguesas não mudam nem perdem layout (CSS, hero, rodapé).
+4. **Folha de revisão:** exportar os rascunhos para uma folha única (Português | Inglês | Francês | Estado | Comentário) por página e prioridade, e reimportar as correções para os JSON, em vez de rever 50 ficheiros. `reviewed:true` só após revisão humana.
+5. **Orçamento simplificado (proposta, por confirmar):** custo real ~0,10 USD até hoje. Considerar limite de gasto por workspace no Console da Anthropic mais um contador mensal simples, em vez das reservas atómicas em SQL. O teto de 5 USD/mês e a regra de suspender novas chamadas mantêm-se.
+6. **Medir antes de integrar:** cada fatia mede CPU por pedido em `wrangler tail` e bundle; sem rajadas contra produção; testar em Worker separado quando for preciso.
+
+Fora de âmbito (reafirmado): espanhol, chat externo, relatório personalizado do quiz.
+
 Continuação de 2026-11-30: teste de navegador do recrutamento passou em inglês e francês, em viewport de 390 px. Verificados cursor e atualização da projeção do simulador, ressalva de resultados não garantidos, quiz com resultados 30 e 0, armazenamento local e apresentação das confirmações de relatório e candidatura. O proxy local aceitou os quatro pedidos fictícios esperados, sem os reencaminhar; pedidos externos do navegador foram bloqueados. Não valida integrações reais, fidelidade editorial, pressupostos comerciais nem apresentação em desktop. Sem publicação ou chamadas pagas.
 
 Handoff de 2026-10-31. Plano construído com `grill-me`/`grilling` e decisões explícitas do utilizador. Guardado a pedido para retomar noutra conversa.
