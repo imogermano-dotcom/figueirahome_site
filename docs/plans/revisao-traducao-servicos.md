@@ -1,0 +1,14 @@
+# Revisão dos rascunhos de serviços
+
+Os rascunhos `servicos-dados-en.json` e `servicos-dados-fr.json` cobrem 173 campos estruturados. `servicos-inline-en.json` e `servicos-inline-fr.json` acrescentam 46 títulos e parágrafos, `servicos-acoes-en.json` e `servicos-acoes-fr.json` acrescentam 24 grupos de listas, ligações e legendas, `servicos-rotulos-en.json` e `servicos-rotulos-fr.json` acrescentam 44 rótulos e `servicos-restantes-*.json` acrescentam 14 textos de unidades, listas e acessibilidade. Foram combinados apenas no protótipo local, que assinala a tradução incompleta e usa `noindex`; não foram publicados. A validação automática confirma sequência de algarismos e origem, mas não garante significado.
+
+- Rever as designações de tipologia portuguesa T1/T2/T3 etc. para não confundir compradores franceses, onde a convenção de contagem é diferente. Não converter automaticamente sem contexto.
+- Em inglês, rever «Failed deeds», «T4 Floor of a House» e a tradução de «negociação face ao valor anunciado»; manter a distinção entre escritura, reserva e venda.
+- Em francês, uniformizar «prospects» e «leads» entre os casos; rever a expressão «étage de maison» no contexto português.
+- Confirmar valores, períodos, qualificações e afirmações de cada caso com o texto publicado antes da aprovação editorial. Textos de garantia e condições comerciais requerem revisão humana.
+- O lote francês converteu «24/7» em «24h/24, 7j/7»; a forma «24/7» foi restaurada manualmente para passar a verificação dos números, sem nova chamada.
+- Na tradução francesa dos títulos e parágrafos, «24 heures sur 24» e «16 heures» foram revistas para «24 heures par jour» e «4 heures de l’après-midi», preservando os algarismos, sem nova chamada.
+- Nas ações francesas, «24/7» foi restaurado em dois locais. Num deles também foi removida a referência a um processo («dossier») que o original não mencionava. Os lotes foram reaproveitados sem nova chamada.
+- Nas descrições de imagem foi removida a inferência de que a moradia é isolada; rever a expressão «0 failed deeds» / «0 actes authentiques échoués». A imagem sobre negociação mantém texto português incorporado; a prévia apresenta por baixo uma tradução dos três balões e uma descrição localizada da imagem. Rever a solução visual antes de publicar.
+- Rever a formulação da garantia e de direitos de rescisão nas duas línguas. A referência a intermediação de crédito «brevemente» e métricas com datas carecem também de confirmação de atualidade.
+- Ainda faltam textos estáticos e dinâmicos de botões, listas, legendas e outros nós JSX e números acompanhados de unidades. Controlos do vídeo e formulário traduzidos no protótipo continuam sujeitos a revisão. A prévia usa português como idioma de base, assinala os blocos traduzidos e mantém aviso e `noindex`; verificar integralmente a marcação de idioma antes da publicação.

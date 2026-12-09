@@ -1,0 +1,182 @@
+{
+  "leticia-carvalho": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "31693d7cfe082b9d0c22299dc5d174b8a8f186c20fe9b7c79911d70ef2d964d4",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Conseillère immobilière"
+      },
+      {
+        "id": "bio",
+        "text": "Attachée à Figueira da Foz, elle accompagne chaque client avec proximité, transparence et dévouement."
+      },
+      {
+        "id": "profile.0",
+        "text": "Mère de cinq enfants, femme déterminée et passionnée par les gens, Letícia Carvalho a construit son parcours personnel et professionnel avec dévouement, courage et un profond sens des responsabilités."
+      },
+      {
+        "id": "profile.1",
+        "text": "Forte de plus de 30 ans d'expérience dans différents domaines professionnels, où le contact humain a toujours joué un rôle essentiel, elle a appris que savoir écouter, comprendre et créer des relations de confiance fait toute la différence."
+      },
+      {
+        "id": "profile.2",
+        "text": "Attachée à Figueira da Foz et à ses habitants, elle a trouvé dans le secteur immobilier une nouvelle façon de mettre son expérience et sa sensibilité au service des autres. Pour Letícia, une maison est bien plus que quatre murs : c'est un lieu d'affection, de souvenirs et de nouveaux départs."
+      },
+      {
+        "id": "profile.3",
+        "text": "Chez Figueira Home, elle s'engage à accompagner chaque client avec proximité, transparence et dévouement, car elle croit que chaque personne a une histoire et que chaque rêve mérite attention."
+      },
+      {
+        "id": "profile.4",
+        "text": "« Plus que vendre des maisons, je veux aider les gens à trouver leur place, à écrire de nouvelles histoires et à réaliser leurs rêves. »"
+      }
+    ],
+    "reviewed": false
+  },
+  "sofia-monteiro": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "50404883b22a8ccf12b3b64fd340460c77b762224c356255ef0efade809e15ac",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Associée et Gérante"
+      },
+      {
+        "id": "bio",
+        "text": "Responsable du suivi des dossiers, de la documentation et de la préparation des actes notariés."
+      }
+    ],
+    "reviewed": false
+  },
+  "miguel-germano": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "d3fb714e1ebfb09675a1a5a1d11f1f7b96e873208e8b5b168a75ff5c1c8798ad",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Directeur commercial"
+      },
+      {
+        "id": "bio",
+        "text": "Présent dans la médiation immobilière depuis 2006, avec une expérience commerciale et de gestion d'agences."
+      }
+    ],
+    "reviewed": false
+  },
+  "alexandra-santos": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "f98cfab16518b19ed87e512df5cac18c60905721d90475c90fb3db9c4e9c184e",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Consultante"
+      },
+      {
+        "id": "bio",
+        "text": "Consultante titulaire d'une formation en design de communication et production audiovisuelle, elle allie proximité, écoute et communication claire."
+      },
+      {
+        "id": "profile.0",
+        "text": "Originaire de Castelo Branco, c'est à Figueira da Foz qu'elle a trouvé sa place et construit sa vie. Mère de jumeaux, elle connaît de près le sens de la quête d'un foyer : un espace où naissent les souvenirs, où la famille grandit en sécurité et où chaque rêve trouve sa place."
+      },
+      {
+        "id": "profile.1",
+        "text": "Sa formation en design de communication et production audiovisuelle l'a conduite à raconter des histoires à travers les images. Aujourd'hui, elle relève un nouveau défi en tant que consultante immobilière, mettant cette sensibilité au service de chaque client."
+      },
+      {
+        "id": "profile.2",
+        "text": "Pour Alexandra, acheter ou vendre un logement est bien plus qu'une transaction : c'est une décision qui change des vies, marque de nouveaux départs et concrétise des rêves. C'est pourquoi elle accompagne chaque démarche avec dévouement, empathie et l'engagement d'écouter et de comprendre."
+      },
+      {
+        "id": "profile.3",
+        "text": "Avec transparence, professionnalisme et proximité, elle aide chaque personne à trouver le lieu où écrire les prochains chapitres de sa vie."
+      }
+    ],
+    "reviewed": false
+  },
+  "giulia-almeida": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "163a77fe14b2c136a538d12953f6f3a9a228f8547248e50e49ceac5d3864f0e8",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Audiovisuel"
+      },
+      {
+        "id": "bio",
+        "text": "Monteuse vidéo avec une expérience en production audiovisuelle pour des marques et des projets technologiques."
+      }
+    ],
+    "reviewed": false
+  },
+  "alexsandra-ferreira": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "fa4241895fb7b681c70a347e88d66c482e6c46edab7da8f5a4fa24e21e318cdc",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Consultante"
+      },
+      {
+        "id": "bio",
+        "text": "Forte d'une expérience en vente, elle accompagne chaque client avec transparence, honnêteté et dévouement."
+      },
+      {
+        "id": "profile.0",
+        "text": "Mère de deux enfants et immigrée brésilienne au Portugal, Alexsandra Ferreira a recommencé sa vie dans le but d'offrir le meilleur à sa famille."
+      },
+      {
+        "id": "profile.1",
+        "text": "Forte de huit ans d'expérience dans la vente d'équipements pour le bâtiment et de deux ans en télévente, elle a décidé de se tourner vers l'immobilier, un nouveau défi : un domaine dans lequel elle peut évoluer et accompagner des personnes à des moments décisifs."
+      },
+      {
+        "id": "profile.2",
+        "text": "Pour Alexsandra, vendre un bien immobilier est bien plus qu'un processus commercial. C'est souvent la fin d'un chapitre et le début d'un nouveau chemin. C'est pourquoi elle agit avec transparence, honnêteté et une attention totale à la satisfaction de chaque client."
+      },
+      {
+        "id": "profile.3",
+        "text": "Si vous recherchez un accompagnement humain, sérieux et dévoué, elle est prête à vous accompagner."
+      }
+    ],
+    "reviewed": false
+  },
+  "sandra-silva": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "487f5db64523abf9aff68179874140f53bdabc51e8809cde3f1d232e1bc901bc",
+    "segments": [
+      {
+        "id": "role",
+        "text": "Consultante"
+      },
+      {
+        "id": "bio",
+        "text": "Consultante immobilière dédiée à simplifier chaque décision avec proximité, confiance et transparence."
+      },
+      {
+        "id": "profile.0",
+        "text": "Mère de deux garçons, consultante immobilière et passionnée par le fait d'aider les personnes à trouver le lieu où de nouvelles histoires commencent."
+      },
+      {
+        "id": "profile.1",
+        "text": "Pour Sandra, acheter ou vendre un bien immobilier est une décision importante. C'est pourquoi elle est présente à chaque étape, à l'écoute, en comprenant et en trouvant les meilleures solutions pour chaque client."
+      },
+      {
+        "id": "profile.2",
+        "text": "Sa mission est de rendre l'ensemble du processus plus simple, transparent et serein, avec un accompagnement personnalisé fondé sur la confiance, le dévouement et l'engagement."
+      },
+      {
+        "id": "profile.3",
+        "text": "Plus que des biens immobiliers, elle accompagne des personnes dans la réalisation de leurs rêves."
+      }
+    ],
+    "reviewed": false
+  }
+}

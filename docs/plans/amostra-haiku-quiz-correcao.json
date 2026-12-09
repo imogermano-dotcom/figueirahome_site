@@ -1,0 +1,103 @@
+{
+  "model": "claude-haiku-5-5",
+  "sources": {
+    "quiz": "src/lib/recruitment.ts",
+    "properties": [
+      "https://figueirahome.pt/imoveis/fh2397",
+      "https://figueirahome.pt/imoveis/fh2450b"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q8",
+      "question": "Que importância dás à formação e ao desenvolvimento pessoal?",
+      "options": [
+        {
+          "id": "q8o1",
+          "text": "Muito alta; procuro aprender continuamente"
+        },
+        {
+          "id": "q8o2",
+          "text": "Considero importante e valorizo quando existe boa formação"
+        },
+        {
+          "id": "q8o3",
+          "text": "Acho útil, mas não procuro isso ativamente"
+        },
+        {
+          "id": "q8o4",
+          "text": "Não valorizo muito formação nem desenvolvimento contínuo"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "Até que ponto sentes que o teu rendimento atual limita a vida que queres construir?",
+      "options": [
+        {
+          "id": "q9o1",
+          "text": "Limita bastante e quero claramente aumentar o meu potencial de rendimento"
+        },
+        {
+          "id": "q9o2",
+          "text": "Limita em parte e gostava de ter mais margem de crescimento"
+        },
+        {
+          "id": "q9o3",
+          "text": "Não é ideal, mas não é uma prioridade forte para mim"
+        },
+        {
+          "id": "q9o4",
+          "text": "Estou confortável e não valorizo especialmente aumentar rendimento"
+        }
+      ]
+    }
+  ],
+  "properties": [],
+  "runs": [
+    {
+      "locale": "en",
+      "seconds": 5.181,
+      "usage": {
+        "input_tokens": 752,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 969,
+        "output_tokens_details": {
+          "thinking_tokens": 634
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "{\"questions\":[{\"id\":\"q8\",\"question\":\"What importance do you give to training and personal development?\",\"options\":[{\"id\":\"q8o1\",\"text\":\"Very high; I seek to keep learning continuously\"},{\"id\":\"q8o2\",\"text\":\"I consider it important and value it when good training exists\"},{\"id\":\"q8o3\",\"text\":\"I find it useful, but I don't actively seek it out\"},{\"id\":\"q8o4\",\"text\":\"I don't place much value on training or ongoing development\"}]},{\"id\":\"q9\",\"question\":\"To what extent do you feel your current income limits the life you want to build?\",\"options\":[{\"id\":\"q9o1\",\"text\":\"It limits me a great deal and I clearly want to increase my earning potential\"},{\"id\":\"q9o2\",\"text\":\"It limits me in part and I would like more room for growth\"},{\"id\":\"q9o3\",\"text\":\"It's not ideal, but it's not a strong priority for me\"},{\"id\":\"q9o4\",\"text\":\"I'm comfortable and don't particularly value increasing my income\"}]}],\"properties\":[]}"
+    },
+    {
+      "locale": "fr",
+      "seconds": 4.468,
+      "usage": {
+        "input_tokens": 753,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1101,
+        "output_tokens_details": {
+          "thinking_tokens": 637
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "{\"questions\":[{\"id\":\"q8\",\"question\":\"Quelle importance accordes-tu à la formation et au développement personnel ?\",\"options\":[{\"id\":\"q8o1\",\"text\":\"Très élevée ; je cherche à apprendre en permanence\"},{\"id\":\"q8o2\",\"text\":\"Je considère cela comme important et je le valorise lorsqu'il existe une bonne formation\"},{\"id\":\"q8o3\",\"text\":\"Je trouve cela utile, mais je ne le recherche pas activement\"},{\"id\":\"q8o4\",\"text\":\"Je n'accorde pas beaucoup de valeur à la formation ni au développement continu\"}]},{\"id\":\"q9\",\"question\":\"Dans quelle mesure as-tu le sentiment que ton revenu actuel limite la vie que tu veux construire ?\",\"options\":[{\"id\":\"q9o1\",\"text\":\"Il limite beaucoup et je veux clairement augmenter mon potentiel de revenus\"},{\"id\":\"q9o2\",\"text\":\"Il limite en partie et je voudrais avoir davantage de marge de progression\"},{\"id\":\"q9o3\",\"text\":\"Ce n'est pas idéal, mais ce n'est pas une priorité forte pour moi\"},{\"id\":\"q9o4\",\"text\":\"Je suis à l'aise et je n'accorde pas particulièrement d'importance à l'augmentation de mes revenus\"}]}],\"properties\":[]}"
+    }
+  ]
+}

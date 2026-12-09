@@ -1,0 +1,29 @@
+{
+  "comprar-ou-arrendar-casa-saiba-qual-a-melhor-opcao-para-si": {
+    "locale": "en",
+    "glossaryVersion": "v1",
+    "sourceHash": "6eff928337232d13d79902f1bc4f070515670d2c3235dd4f387182d4fd616b0f",
+    "segments": [
+      {
+        "id": "meta.category",
+        "text": "Rent"
+      },
+      {
+        "id": "meta.title",
+        "text": "Buying or renting a home: Find out which option is best for you"
+      },
+      {
+        "id": "meta.description",
+        "text": "Buying or Renting a Home: Find Out Which Option Is Best for You At some point in life, the need or desire arises to choose between buying or renting a home. This decision, however, is not simple, as"
+      },
+      {
+        "id": "meta.readTime",
+        "text": "3 min read"
+      },
+      {
+        "id": "meta.coverImageAlt",
+        "text": "Article image: Buying or renting a home: Find out which option is best for you"
+      }
+    ]
+  }
+}

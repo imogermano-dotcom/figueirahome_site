@@ -1,0 +1,29 @@
+{
+  "comprar-ou-arrendar-casa-saiba-qual-a-melhor-opcao-para-si": {
+    "locale": "fr",
+    "glossaryVersion": "v1",
+    "sourceHash": "6eff928337232d13d79902f1bc4f070515670d2c3235dd4f387182d4fd616b0f",
+    "segments": [
+      {
+        "id": "meta.category",
+        "text": "Louer"
+      },
+      {
+        "id": "meta.title",
+        "text": "Acheter ou louer un logement : découvrez quelle est la meilleure option pour vous"
+      },
+      {
+        "id": "meta.description",
+        "text": "Acheter ou louer une maison : découvrez quelle est la meilleure option pour vous À un moment de la vie, le besoin ou l'envie de choisir entre acheter ou louer une maison se présente. Cette décision, cependant, n'est pas simple, car"
+      },
+      {
+        "id": "meta.readTime",
+        "text": "3 min de lecture"
+      },
+      {
+        "id": "meta.coverImageAlt",
+        "text": "Image de l'article : Acheter ou louer un logement : découvrez quelle est la meilleure option pour vous"
+      }
+    ]
+  }
+}

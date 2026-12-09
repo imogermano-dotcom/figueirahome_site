@@ -1,0 +1,225 @@
+{
+  "locale": "en",
+  "sourceSha256": "73e9e0c988097ca3dad2c6200915530022188c1f1b826d6b45d224377135499e",
+  "reviewed": false,
+  "source": [
+    {
+      "id": "text.0",
+      "text": "Conhecimento local"
+    },
+    {
+      "id": "text.1",
+      "text": "Conhecemos a Figueira da Foz para lá dos mapas: as zonas, os ritmos e o valor de cada localização."
+    },
+    {
+      "id": "text.2",
+      "text": "Apresentação que valoriza"
+    },
+    {
+      "id": "text.3",
+      "text": "Fotografia, vídeo, drone e comunicação digital colocados ao serviço de cada imóvel."
+    },
+    {
+      "id": "text.4",
+      "text": "Relações transparentes"
+    },
+    {
+      "id": "text.5",
+      "text": "Explicamos cada decisão, acompanhamos cada etapa e mantemos o processo claro do início ao fim."
+    },
+    {
+      "id": "text.6",
+      "text": "Rigor no processo"
+    },
+    {
+      "id": "text.7",
+      "text": "Tratamos cada negócio com preparação, acompanhamento documental e foco no resultado certo."
+    },
+    {
+      "id": "text.8",
+      "text": "Espaço de trabalho da Figueira Home com vista para a costa"
+    },
+    {
+      "id": "text.9",
+      "text": "Figueira da Foz desde 2009"
+    },
+    {
+      "id": "text.10",
+      "text": "Uma casa é mais do que um negócio."
+    },
+    {
+      "id": "text.11",
+      "text": "É uma decisão de vida. A Figueira Home junta experiência local, método e proximidade para tornar cada transação mais segura e mais simples."
+    },
+    {
+      "id": "text.12",
+      "text": "A nossa história"
+    },
+    {
+      "id": "text.13",
+      "text": "Imobiliária local, com visão atual."
+    },
+    {
+      "id": "text.14",
+      "text": "A Figueira Home nasceu em 2009 para fazer a diferença no mercado imobiliário da região. Somos uma equipa local, licenciada pelo IMPIC com AMI 7968, que trabalha a compra, venda, arrendamento e avaliação de imóveis com acompanhamento próximo."
+    },
+    {
+      "id": "text.15",
+      "text": "Aliamos relações de confiança a ferramentas atuais de apresentação e divulgação. O objetivo é simples: dar a cada cliente informação clara, exposição eficaz e apoio real em cada decisão."
+    },
+    {
+      "id": "text.16",
+      "text": "Ano de fundação"
+    },
+    {
+      "id": "text.17",
+      "text": "Licença de mediação imobiliária"
+    },
+    {
+      "id": "text.18",
+      "text": "Conhecimento de mercado local"
+    },
+    {
+      "id": "text.19",
+      "text": "Como trabalhamos"
+    },
+    {
+      "id": "text.20",
+      "text": "Cada imóvel merece uma estratégia à medida."
+    },
+    {
+      "id": "text.21",
+      "text": "As pessoas"
+    },
+    {
+      "id": "text.22",
+      "text": "Uma equipa que conhece o seu próximo passo."
+    },
+    {
+      "id": "text.23",
+      "text": "Falar connosco"
+    },
+    {
+      "id": "text.24",
+      "text": "Vamos conversar"
+    },
+    {
+      "id": "text.25",
+      "text": "Procura uma equipa para o acompanhar?"
+    },
+    {
+      "id": "text.26",
+      "text": "Entrar em contacto"
+    }
+  ],
+  "segments": [
+    {
+      "id": "text.0",
+      "text": "Local expertise"
+    },
+    {
+      "id": "text.1",
+      "text": "We know Figueira da Foz beyond the maps: its areas, its rhythms and the value of each location."
+    },
+    {
+      "id": "text.2",
+      "text": "Presentation that adds value"
+    },
+    {
+      "id": "text.3",
+      "text": "Photography, video, drone and digital communication working for each property."
+    },
+    {
+      "id": "text.4",
+      "text": "Transparent relationships"
+    },
+    {
+      "id": "text.5",
+      "text": "We explain every decision, follow every stage and keep the process clear from start to finish."
+    },
+    {
+      "id": "text.6",
+      "text": "Rigour in the process"
+    },
+    {
+      "id": "text.7",
+      "text": "We handle each transaction with careful preparation, document management and a focus on the right result."
+    },
+    {
+      "id": "text.8",
+      "text": "Figueira Home workspace with a view of the coast"
+    },
+    {
+      "id": "text.9",
+      "text": "Figueira da Foz since 2009"
+    },
+    {
+      "id": "text.10",
+      "text": "A home is more than a transaction."
+    },
+    {
+      "id": "text.11",
+      "text": "It is a life decision. Figueira Home brings together local experience, method and closeness to make every transaction safer and simpler."
+    },
+    {
+      "id": "text.12",
+      "text": "Our story"
+    },
+    {
+      "id": "text.13",
+      "text": "A local estate agency with a contemporary outlook."
+    },
+    {
+      "id": "text.14",
+      "text": "Figueira Home was founded in 2009 to make a difference in the property market in the region. We are a local team, licensed by IMPIC with AMI 7968, handling the purchase, sale, letting and valuation of properties with close support."
+    },
+    {
+      "id": "text.15",
+      "text": "We combine relationships built on trust with up-to-date presentation and marketing tools. The aim is simple: to give each client clear information, effective exposure and real support in every decision."
+    },
+    {
+      "id": "text.16",
+      "text": "Year founded"
+    },
+    {
+      "id": "text.17",
+      "text": "Estate agency licence"
+    },
+    {
+      "id": "text.18",
+      "text": "Local market knowledge"
+    },
+    {
+      "id": "text.19",
+      "text": "How we work"
+    },
+    {
+      "id": "text.20",
+      "text": "Every property deserves a tailored strategy."
+    },
+    {
+      "id": "text.21",
+      "text": "The people"
+    },
+    {
+      "id": "text.22",
+      "text": "A team that knows your next step."
+    },
+    {
+      "id": "text.23",
+      "text": "Contact us"
+    },
+    {
+      "id": "text.24",
+      "text": "Let's talk"
+    },
+    {
+      "id": "text.25",
+      "text": "Looking for a team to support you?"
+    },
+    {
+      "id": "text.26",
+      "text": "Get in touch"
+    }
+  ]
+}

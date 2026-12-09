@@ -1,0 +1,35 @@
+{
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "prebuild": "node check-legal-sources.cjs && node check-developments-source.cjs && node check-about-source.cjs && node check-services-source.cjs && node check-home-source.cjs && node ../docs/plans/preparar-servicos-preview.cjs && node ../docs/plans/preparar-home-preview.cjs && node ../docs/plans/preparar-recrutamento-preview.cjs && node ../docs/plans/preparar-comissoes-preview.cjs && node ../docs/plans/preparar-simulador-preview.cjs && node ../docs/plans/preparar-fundador-preview.cjs && node ../docs/plans/preparar-abertura-recrutamento.cjs && node ../docs/plans/preparar-introducao-recrutamento.cjs && node ../docs/plans/preparar-formacao-recrutamento.cjs && node ../docs/plans/preparar-formadores-preview.cjs",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/react": "^3.0.0",
+    "@supabase/supabase-js": "^2.108.2",
+    "@tailwindcss/postcss": "^4.3.1",
+    "ai": "^6.0.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.21.0",
+    "next": "^16.3.4",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "tailwindcss": "^4.3.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^1.20.1",
+    "@types/node": "26.0.0",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.9",
+    "typescript": "6.0.3",
+    "wrangler": "^4.110.0"
+  }
+}

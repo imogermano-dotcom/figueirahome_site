@@ -19,6 +19,23 @@ test-results/
 
 # Local state and visual QA artefacts
 supabase/.temp/
+/.tmp-translation-postgres/
+/.tmp-translation-validation/
+/.tmp-translation-build/
+/.tmp-i18n-prototype/node_modules/
+/.tmp-i18n-prototype/.next/
+/.tmp-i18n-prototype/.open-next/
+/.tmp-i18n-prototype/public/
+/.tmp-i18n-prototype/*.png
+/.tmp-i18n-prototype/*.tsbuildinfo
+/.tmp-i18n-prototype/next-env.d.ts
+/.tmp-i18n-prototype/.env*
+/workers/translation/workers/
+/.translation-work/
+/src/content/blog-translations/*/*.tmp
+/src/content/legal/translations/*.tmp
+/src/content/team-translations/*.tmp
+/workers/translation/.tmp-translation-build/
 /client-reference/
 /hero-*.png
 /visual-hero-*.png

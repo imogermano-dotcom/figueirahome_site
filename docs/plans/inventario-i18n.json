@@ -1,0 +1,3745 @@
+{
+  "description": "Inventário parcial estático; não inclui conteúdo em variáveis, JSON, expressões ou APIs.",
+  "fileCount": 41,
+  "count": 623,
+  "records": [
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 33,
+      "kind": "aria-label",
+      "text": "Navegação estrutural"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 33,
+      "kind": "jsx",
+      "text": "Blog"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 39,
+      "kind": "jsx",
+      "text": "Por"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 39,
+      "kind": "jsx",
+      "text": "· Publicado em"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 44,
+      "kind": "jsx",
+      "text": "Todos os artigos"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 55,
+      "kind": "jsx",
+      "text": "Imagens do artigo"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 59,
+      "kind": "jsx",
+      "text": "Quer conversar sobre o seu próximo passo?"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 59,
+      "kind": "jsx",
+      "text": "Contacte a Figueira Home"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 61,
+      "kind": "jsx",
+      "text": "Continue a ler"
+    },
+    {
+      "file": "src/app/blog/[slug]/page.tsx",
+      "line": 61,
+      "kind": "jsx",
+      "text": "Artigos relacionados"
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 24,
+      "kind": "jsx",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 25,
+      "kind": "jsx",
+      "text": "Guias para tomar decisões com mais confiança."
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 25,
+      "kind": "jsx",
+      "text": "Informação clara para quem quer comprar, vender ou acompanhar o mercado imobiliário na Figueira da Foz."
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 29,
+      "kind": "jsx",
+      "text": "Em destaque"
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 38,
+      "kind": "jsx",
+      "text": "Ler mais"
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 44,
+      "kind": "jsx",
+      "text": "Todos os artigos"
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 44,
+      "kind": "jsx",
+      "text": "Para consultar quando precisar."
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 48,
+      "kind": "jsx",
+      "text": "Tem uma questão sobre o seu imóvel?"
+    },
+    {
+      "file": "src/app/blog/page.tsx",
+      "line": 48,
+      "kind": "jsx",
+      "text": "Fale connosco"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 43,
+      "kind": "jsx",
+      "text": "Equipa Figueira Home"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 49,
+      "kind": "jsx",
+      "text": "Equipa Figueira Home"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 55,
+      "kind": "jsx",
+      "text": "WhatsApp"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 56,
+      "kind": "jsx",
+      "text": "Ver imóveis associados"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 60,
+      "kind": "jsx",
+      "text": "Email"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 70,
+      "kind": "jsx",
+      "text": "Imóveis associados"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 73,
+      "kind": "jsx",
+      "text": "Ver todos os imóveis"
+    },
+    {
+      "file": "src/app/consultores/[slug]/page.tsx",
+      "line": 75,
+      "kind": "jsx",
+      "text": "Os imóveis publicados atribuídos a este elemento da equipa aparecerão aqui automaticamente."
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 14,
+      "kind": "jsx",
+      "text": "Contacto"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "Envie o seu pedido para a equipa Figueira Home. Para avaliação gratuita, inclua a localização e uma breve descrição do imóvel."
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "Morada:"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "Av. do Brasil, 48, 3080-323 Buarcos, Figueira da Foz"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 18,
+      "kind": "jsx",
+      "text": "Telefone:"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 19,
+      "kind": "jsx",
+      "text": "Telemóvel:"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 20,
+      "kind": "jsx",
+      "text": "Email:"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 20,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    },
+    {
+      "file": "src/app/contacto/page.tsx",
+      "line": 21,
+      "kind": "jsx",
+      "text": "AMI:"
+    },
+    {
+      "file": "src/app/empreendimentos/page.tsx",
+      "line": 10,
+      "kind": "jsx",
+      "text": "Empreendimentos"
+    },
+    {
+      "file": "src/app/empreendimentos/page.tsx",
+      "line": 11,
+      "kind": "jsx",
+      "text": "Esta área fica preparada para projetos e empreendimentos. Quando existirem registos publicados na base de dados, podem ser ligados ao mesmo modelo dinâmico dos imóveis."
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 62,
+      "kind": "jsx",
+      "text": "Referência:"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 74,
+      "kind": "jsx",
+      "text": "Descrição"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 78,
+      "kind": "jsx",
+      "text": "Documentação do imóvel"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 79,
+      "kind": "jsx",
+      "text": "Plantas do imóvel"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 83,
+      "kind": "jsx",
+      "text": "Vídeo do imóvel"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 84,
+      "kind": "jsx",
+      "text": "Visita virtual"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 85,
+      "kind": "jsx",
+      "text": "Localização aproximada"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 95,
+      "kind": "jsx",
+      "text": "O mapa indica apenas a zona aproximada do imóvel."
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 99,
+      "kind": "jsx",
+      "text": "Contactar sobre este imóvel"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 104,
+      "kind": "jsx",
+      "text": "Agente responsável"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 115,
+      "kind": "jsx",
+      "text": "Contacto Figueira Home"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 118,
+      "kind": "jsx",
+      "text": "WhatsApp"
+    },
+    {
+      "file": "src/app/imoveis/[slug]/page.tsx",
+      "line": 125,
+      "kind": "jsx",
+      "text": "Imóveis semelhantes"
+    },
+    {
+      "file": "src/app/imoveis/page.tsx",
+      "line": 23,
+      "kind": "jsx",
+      "text": "Imóveis"
+    },
+    {
+      "file": "src/app/imoveis/page.tsx",
+      "line": 24,
+      "kind": "jsx",
+      "text": "Lista dinâmica de imóveis publicados. Imóveis não publicados nunca aparecem nesta página."
+    },
+    {
+      "file": "src/app/imoveis/page.tsx",
+      "line": 28,
+      "kind": "jsx",
+      "text": "resultado(s)"
+    },
+    {
+      "file": "src/app/imoveis/page.tsx",
+      "line": 32,
+      "kind": "jsx",
+      "text": "Não existem imóveis publicados para os filtros selecionados."
+    },
+    {
+      "file": "src/app/not-found.tsx",
+      "line": 6,
+      "kind": "jsx",
+      "text": "Página não encontrada"
+    },
+    {
+      "file": "src/app/not-found.tsx",
+      "line": 7,
+      "kind": "jsx",
+      "text": "O conteúdo pedido não existe ou deixou de estar publicado."
+    },
+    {
+      "file": "src/app/not-found.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Ver imóveis"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 37,
+      "kind": "jsx",
+      "text": "Imóveis"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 37,
+      "kind": "jsx",
+      "text": "em Destaque"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 38,
+      "kind": "jsx",
+      "text": "Uma seleção dos imóveis publicados: os destaques surgem primeiro, do mais recente para o mais antigo, seguidos dos restantes imóveis mais recentes."
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 44,
+      "kind": "jsx",
+      "text": "Ver Todos os Imóveis ("
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 56,
+      "kind": "jsx",
+      "text": "Quem Somos"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 57,
+      "kind": "jsx",
+      "text": "A Figueira Home nasceu em 2009 com o objetivo de fazer a diferença no mercado imobiliário local. Apostamos em métodos de trabalho inovadores, tecnologia digital avançada e numa abordagem transparente."
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 58,
+      "kind": "jsx",
+      "text": "Somos uma equipa local, licenciada pela IMPIC (AMI 7968), com conhecimento de cada zona, rua e bairro da Figueira da Foz."
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 74,
+      "kind": "alt",
+      "text": "Mapa da Figueira da Foz com uma casa, drone e visita virtual"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 84,
+      "kind": "jsx",
+      "text": "Não é só pôr a casa à venda"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 85,
+      "kind": "jsx",
+      "text": "Tecnologia, transparência e dedicação total ao seu processo imobiliário."
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 131,
+      "kind": "jsx",
+      "text": "A Nossa Equipa"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 145,
+      "kind": "jsx",
+      "text": "O que dizem os nossos clientes"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 153,
+      "kind": "aria-label",
+      "text": "5 estrelas"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 154,
+      "kind": "jsx",
+      "text": "&quot;"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 154,
+      "kind": "jsx",
+      "text": "&quot;"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "← Voltar ao início"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Política de Cookies"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Última atualização: 28 de agosto de 2026"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 9,
+      "kind": "jsx",
+      "text": "1. O que são cookies?"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 9,
+      "kind": "jsx",
+      "text": "Cookies são pequenos ficheiros de informação armazenados no seu equipamento através do navegador. Retêm informação relacionada com as suas preferências e com o funcionamento do website, não incluindo, por si só, dados pessoais que o identifiquem diretamente."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 10,
+      "kind": "jsx",
+      "text": "2. Para que servem?"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 10,
+      "kind": "jsx",
+      "text": "Os cookies ajudam a tornar a navegação mais rápida, segura e eficiente, permitindo recordar opções técnicas e compreender o funcionamento do website. Podem também ser usados, quando consentidos, para análise de utilização ou para melhorar os serviços disponibilizados."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 11,
+      "kind": "jsx",
+      "text": "3. Tipos e duração"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 11,
+      "kind": "jsx",
+      "text": "Os cookies de sessão são temporários e são apagados quando fecha o navegador. Os cookies persistentes permanecem no equipamento até serem apagados ou até ao respetivo prazo de expiração, permitindo recordar preferências numa visita futura."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "4. Categorias de cookies"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "Estritamente necessários:"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "permitem a navegação, a segurança e a utilização das funcionalidades essenciais do website. Sem estes cookies, alguns serviços solicitados não podem ser disponibilizados."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "Funcionalidade:"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "guardam preferências de utilização, para que não seja necessário configurar novamente o website em cada visita."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "Analíticos:"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "permitem recolher estatísticas agregadas sobre a utilização do website, para melhorar o seu funcionamento."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "De terceiros e publicidade:"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "podem medir a eficácia de aplicações, conteúdos ou publicidade de terceiros e personalizar comunicações. Estes só serão utilizados quando aplicável e com o consentimento exigido por lei."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "5. Cookies utilizados neste website"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "O website utiliza cookies estritamente necessários ao seu funcionamento e à prestação dos serviços disponibilizados, incluindo o do seletor de idioma (Google Translate)."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "Utilizamos ainda, apenas após o seu consentimento prévio dado no banner de cookies, o"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "Google Analytics"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "(estatísticas agregadas de utilização do website) e o"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "Meta Pixel"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "(medição da eficácia de campanhas de publicidade no Facebook e Instagram). Estes cookies só são instalados depois de aceitar essa opção, e pode retirar o consentimento a qualquer momento em \"Preferências de Cookies\", no rodapé do website."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 14,
+      "kind": "jsx",
+      "text": "6. Gestão das preferências"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 14,
+      "kind": "jsx",
+      "text": "Pode alterar, bloquear ou eliminar cookies nas definições do seu navegador. A desativação de cookies necessários pode afetar algumas funcionalidades do website. Para informação independente sobre gestão de cookies, consulte"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 14,
+      "kind": "jsx",
+      "text": "allaboutcookies.org"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "7. Processamento e transferências"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "As informações recolhidas podem ser tratadas pela Figueira Home ou por prestadores de serviços necessários ao funcionamento do website. Caso exista transferência de informação para fora do Espaço Económico Europeu, serão aplicadas as garantias legalmente exigidas para assegurar a proteção dos dados."
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "8. Alterações a esta política"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "A Figueira Home pode atualizar esta Política de Cookies a qualquer momento. A versão em vigor será sempre a que se encontra publicada nesta página. Para informação sobre o tratamento de dados pessoais, consulte a"
+    },
+    {
+      "file": "src/app/politica-cookies/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "Política de Privacidade"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "← Voltar ao início"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Política de Privacidade"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 8,
+      "kind": "jsx",
+      "text": "Última atualização: 28 de agosto de 2026"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 9,
+      "kind": "jsx",
+      "text": "1. Responsável pelo tratamento"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 9,
+      "kind": "jsx",
+      "text": "A Figueira Home, explorada por Ondaveloz – Mediação Imobiliária, Lda., com sede na Avenida do Brasil, 48, 3080-323 Buarcos, Figueira da Foz, NIPC 508322081 e licença AMI 7968, é responsável pelo tratamento dos dados pessoais recolhidos através deste website."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 9,
+      "kind": "jsx",
+      "text": "Para questões sobre privacidade ou exercício dos seus direitos, contacte-nos através de"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 9,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 10,
+      "kind": "jsx",
+      "text": "2. Objeto desta política"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 10,
+      "kind": "jsx",
+      "text": "Esta política explica como recolhemos, utilizamos, conservamos e protegemos os dados pessoais necessários para disponibilizar os serviços do website, nomeadamente pedidos de contacto e informação, candidaturas, subscrição de comunicações, gestão do website e melhoria dos nossos serviços."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 11,
+      "kind": "jsx",
+      "text": "3. Dados pessoais que podemos recolher"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 11,
+      "kind": "jsx",
+      "text": "Podemos recolher dados de identificação e contacto, como nome, email, telefone ou telemóvel, e dados fornecidos nos formulários, incluindo mensagens, preferência de contacto, localidade, situação profissional e informação relevante para uma candidatura."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 11,
+      "kind": "jsx",
+      "text": "Podemos ainda recolher dados técnicos associados à utilização do website, como endereço IP, navegador e dados de cookies, nos termos da Política de Cookies aplicável."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "4. Finalidades e fundamentos do tratamento"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "Tratamos os seus dados para responder a mensagens, pedidos de informação e apoio ao cliente; dar seguimento a candidaturas; enviar newsletters ou outras comunicações quando solicitado ou consentido; gerir e proteger o website; manter registos de contacto; realizar análises, auditorias e melhorias dos serviços; e prevenir fraudes ou incidentes de segurança."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 12,
+      "kind": "jsx",
+      "text": "O tratamento é realizado, conforme aplicável, com base no seu consentimento, na execução de diligências pré-contratuais solicitadas por si, no cumprimento de obrigações legais e nos interesses legítimos da Figueira Home, sempre com respeito pelo RGPD e pela legislação portuguesa aplicável."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "5. Recolha através do website e cookies"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "Os dados são recolhidos através dos formulários do website, comunicações por email e pela interação do seu equipamento com o website. Os cookies necessários ao funcionamento do website podem ser utilizados; os restantes dependem da sua aceitação, quando legalmente exigida."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 13,
+      "kind": "jsx",
+      "text": "Os serviços não se destinam a menores de 16 anos. Pedimos igualmente que não nos envie dados pessoais sensíveis, como dados de saúde, convicções religiosas ou opiniões políticas, através dos formulários ou email."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 14,
+      "kind": "jsx",
+      "text": "6. Conservação e segurança"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 14,
+      "kind": "jsx",
+      "text": "Conservamos os dados apenas durante o período necessário às finalidades para que foram recolhidos, à gestão da relação consigo ou ao cumprimento de obrigações legais. Adotamos medidas técnicas e organizativas adequadas para limitar o acesso, prevenir perda, alteração, divulgação ou tratamento não autorizado."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "7. Destinatários e transferências"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "Podemos recorrer a prestadores de serviços para alojamento, suporte técnico, gestão de dados e comunicações. No contexto deste website, os dados podem ser tratados através do Supabase para gestão interna e do MailerLite para comunicações às quais tenha aderido ou consentido. Estas entidades apenas recebem os dados necessários à prestação do serviço contratado e atuam sob garantias adequadas de proteção."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "Não vendemos, alugamos ou cedemos os seus dados pessoais a terceiros para fins comerciais próprios. Poderemos comunicar dados quando tal for exigido por lei, autoridade competente ou decisão judicial. Quando ocorrerem transferências para fora do Espaço Económico Europeu, serão aplicadas as garantias legalmente exigidas."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "8. Os seus direitos"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "Pode solicitar acesso, retificação, apagamento, limitação do tratamento, oposição e portabilidade dos seus dados, bem como retirar o consentimento quando esse for o fundamento do tratamento. Para o efeito, contacte"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "Tem ainda o direito de se opor ao processamento automatizado dos seus dados, incluindo a criação de perfis, e a não ficar sujeito a uma decisão baseada exclusivamente nesse processamento sempre que esta produza efeitos legais ou o afete significativamente. É o caso, por exemplo, do questionário de perfil da página de recrutamento: a pontuação obtida serve apenas para orientar um contacto humano posterior, nunca para decidir sozinha sobre uma candidatura."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "Tem também o direito de apresentar reclamação junto da Comissão Nacional de Proteção de Dados, através de"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "www.cnpd.pt"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "9. Contacto via WhatsApp"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "Alguns canais do website (incluindo as páginas de imóveis, de consultores e de serviços) disponibilizam um botão de contacto direto via WhatsApp. Este canal é inteiramente opcional e independente dos restantes consentimentos prestados nos formulários do website."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "Ao iniciar uma conversa por WhatsApp connosco, os dados tratados limitam-se ao número de telemóvel, nome e informação relacionada com o pedido imobiliário em causa (por exemplo, tipo de imóvel, localização ou orçamento). Estes dados são utilizados exclusivamente para dar seguimento a esse pedido — envio de informação sobre imóveis, esclarecimento de dúvidas, agendamento de visitas ou reuniões e acompanhamento do processo em curso — e não para publicidade genérica não relacionada com o mesmo."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "A base legal deste tratamento é o consentimento explícito do titular dos dados (artigo 6.º, n.º 1, alínea a) do RGPD), dado ao iniciar voluntariamente o contacto através deste canal. As mensagens trocadas são conservadas apenas pelo tempo necessário para concluir o processo de mediação imobiliária em causa ou para cumprir obrigações legais aplicáveis à atividade de mediação."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "Pode retirar este consentimento a qualquer momento, respondendo \"PARAR\" na conversa de WhatsApp, enviando um pedido para"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 17,
+      "kind": "jsx",
+      "text": "ou contactando-nos por telefone. Note que o WhatsApp é operado pela WhatsApp LLC (grupo Meta), pelo que a comunicação passa também pelos servidores dessa plataforma, nos termos da respetiva política de privacidade."
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 18,
+      "kind": "jsx",
+      "text": "10. Websites de terceiros e alterações"
+    },
+    {
+      "file": "src/app/politica-privacidade/page.tsx",
+      "line": 18,
+      "kind": "jsx",
+      "text": "O website pode incluir ligações para websites de terceiros, cujas práticas de privacidade são da responsabilidade dos respetivos titulares. Poderemos atualizar esta política a qualquer momento; a versão em vigor será sempre a que estiver publicada nesta página."
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 28,
+      "kind": "alt",
+      "text": "Espa\\u00e7o de trabalho da Figueira Home com vista para a costa"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 37,
+      "kind": "jsx",
+      "text": "Figueira da Foz desde 2009"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 76,
+      "kind": "jsx",
+      "text": "Como trabalhamos"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 94,
+      "kind": "jsx",
+      "text": "As pessoas"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 97,
+      "kind": "jsx",
+      "text": "Falar connosco"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 116,
+      "kind": "jsx",
+      "text": "Vamos conversar"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 117,
+      "kind": "jsx",
+      "text": "Procura uma equipa para o acompanhar?"
+    },
+    {
+      "file": "src/app/quem-somos/page.tsx",
+      "line": 119,
+      "kind": "jsx",
+      "text": "Entrar em contacto"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 104,
+      "kind": "jsx",
+      "text": "Recrutamento · Sem experiência necessária · Figueira da Foz"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "O imobiliário pode"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "mudar"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "a tua vida."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 106,
+      "kind": "jsx",
+      "text": "Se tens ambição, vontade de crescer e estás cansado de continuar no mesmo ponto, esta pode ser a oportunidade certa para começares — mesmo sem experiência."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 108,
+      "kind": "jsx",
+      "text": "Quero perceber se tenho perfil"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 109,
+      "kind": "jsx",
+      "text": "Falar convosco"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 111,
+      "kind": "jsx",
+      "text": "Leva menos de 1 minuto. Sem compromisso."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 113,
+      "kind": "jsx",
+      "text": "Vagas limitadas"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 114,
+      "kind": "jsx",
+      "text": "negócios fechados"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 115,
+      "kind": "jsx",
+      "text": "+1,8M€"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 115,
+      "kind": "jsx",
+      "text": "em comissões faturadas"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 120,
+      "kind": "alt",
+      "text": "Equipa FigueiraHome em sessão de formação sobre o mercado imobiliário"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 122,
+      "kind": "jsx",
+      "text": "Começa com método, não sozinho."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 132,
+      "kind": "jsx",
+      "text": "Esta oportunidade pode ser para ti se..."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 133,
+      "kind": "jsx",
+      "text": "Nem toda a gente que entra no imobiliário vem do imobiliário. Muitas vezes, as pessoas certas chegam de outras áreas, num momento em que já perceberam que querem mais da sua vida profissional."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 149,
+      "kind": "jsx",
+      "text": "Se te revês neste momento de vida, esta página foi feita para ti."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 150,
+      "kind": "jsx",
+      "text": "A maioria das pessoas não fica parada por falta de capacidade."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 150,
+      "kind": "jsx",
+      "text": "Fica parada por falta de direção."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 151,
+      "kind": "jsx",
+      "text": "No imobiliário, isso nota-se ainda mais. Há quem entre e fique perdido. E há quem entra com método, acompanhamento e um plano claro para evoluir."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 152,
+      "kind": "jsx",
+      "text": "A diferença não está apenas na experiência. Está no contexto onde começas."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 153,
+      "kind": "jsx",
+      "text": "Quero começar com direção"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 161,
+      "kind": "jsx",
+      "text": "Diferenciação"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 162,
+      "kind": "jsx",
+      "text": "Aqui não entras para ficar perdido. Entras para ser acompanhado."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 163,
+      "kind": "jsx",
+      "text": "Há estruturas onde entras e és apenas mais um. A nossa proposta é diferente: queremos construir uma equipa forte, moderna e preparada para crescer — e isso começa por dar atenção real às pessoas certas."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 184,
+      "kind": "jsx",
+      "text": "Academia FigueiraHome"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 185,
+      "kind": "jsx",
+      "text": "Não vais começar sozinho. Vais começar com formação de alto nível."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 186,
+      "kind": "jsx",
+      "text": "Para além do acompanhamento direto, vais ter acesso a uma academia com conteúdos práticos, atuais e orientados para resultados no imobiliário."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 201,
+      "kind": "jsx",
+      "text": "Academia FigueiraHome"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 201,
+      "kind": "jsx",
+      "text": "O teu percurso"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 202,
+      "kind": "jsx",
+      "text": "EM CURSO"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 205,
+      "kind": "jsx",
+      "text": "Módulos"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 206,
+      "kind": "jsx",
+      "text": "Incluído"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 207,
+      "kind": "jsx",
+      "text": "Certificado"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 227,
+      "kind": "jsx",
+      "text": "Atualizado mensalmente"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 228,
+      "kind": "jsx",
+      "text": "Novos conteúdos"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 239,
+      "kind": "jsx",
+      "text": "Plano de formação FigueiraHome"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 240,
+      "kind": "jsx",
+      "text": "11 módulos que te levam do"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 240,
+      "kind": "jsx",
+      "text": "zero ao primeiro negócio."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 241,
+      "kind": "jsx",
+      "text": "Um percurso estruturado, do onboarding à fidelização, desenvolvido internamente para consultores FigueiraHome. Formação prática, orientada para resultados reais."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 262,
+      "kind": "jsx",
+      "text": "Complemento de formação"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 263,
+      "kind": "jsx",
+      "text": "Para além do acompanhamento, tens acesso incluído a uma"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 263,
+      "kind": "jsx",
+      "text": "academia de formação"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 263,
+      "kind": "jsx",
+      "text": "que complementa a tua integração."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 264,
+      "kind": "jsx",
+      "text": "Trabalhamos em parceria com a Academia Novo Imobiliário, um programa de formação online estruturado que serve como base de conhecimento para quem se integra connosco. É um complemento à tua evolução — pensado para acelerar a aprendizagem desde o início."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 280,
+      "kind": "jsx",
+      "text": "Acesso incluído na tua integração"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 281,
+      "kind": "jsx",
+      "text": "O que acelera resultados não é só ter formação."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 281,
+      "kind": "jsx",
+      "text": "É ter formação + acompanhamento para aplicar."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 285,
+      "kind": "jsx",
+      "text": "FigueiraHome"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 285,
+      "kind": "jsx",
+      "text": "Acompanhamento prático diário"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 287,
+      "kind": "jsx",
+      "text": "Academia Novo Imobiliário"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 287,
+      "kind": "jsx",
+      "text": "Formação estruturada online"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 289,
+      "kind": "jsx",
+      "text": "Resultado"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 289,
+      "kind": "jsx",
+      "text": "Evolução mais rápida e consistente"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 291,
+      "kind": "jsx",
+      "text": "A maioria entra no imobiliário sem uma base de formação estruturada."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 291,
+      "kind": "jsx",
+      "text": "Aqui, essa base faz parte do teu ponto de partida."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 295,
+      "kind": "jsx",
+      "text": "Academia Novo Imobiliário"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 296,
+      "kind": "jsx",
+      "text": "Conteúdos que te preparam para o mercado real."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 297,
+      "kind": "jsx",
+      "text": "A Academia Novo Imobiliário complementa o teu percurso com formação prática, atualizada e orientada para os desafios reais do dia a dia."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 313,
+      "kind": "jsx",
+      "text": "A diferença está no método"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 314,
+      "kind": "jsx",
+      "text": "A maioria entra no imobiliário sem método."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 314,
+      "kind": "jsx",
+      "text": "Aqui entras com"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 314,
+      "kind": "jsx",
+      "text": "formação + acompanhamento"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 322,
+      "kind": "jsx",
+      "text": "Benefícios"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 323,
+      "kind": "jsx",
+      "text": "O que vais encontrar connosco"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 333,
+      "kind": "jsx",
+      "text": "Não prometemos facilidades."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 333,
+      "kind": "jsx",
+      "text": "Prometemos uma oportunidade séria para quem quer aprender, executar e crescer."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 343,
+      "kind": "jsx",
+      "text": "Como trabalhamos"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 344,
+      "kind": "jsx",
+      "text": "Não é sorte. É método, acompanhamento e ferramentas certas."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 362,
+      "kind": "jsx",
+      "text": "Prova real"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 363,
+      "kind": "jsx",
+      "text": "Resultados começam quando há método, acompanhamento e compromisso."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 367,
+      "kind": "jsx",
+      "text": "Caso real · 2025"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 368,
+      "kind": "jsx",
+      "text": "Uma consultora entrou sem experiência no mercado local, sem rede de contactos consolidada e sem conhecimento prévio do setor. Com acompanhamento, método e consistência, conseguiu evoluir e fechar resultados relevantes num curto espaço de tempo."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 371,
+      "kind": "jsx",
+      "text": "transações fechadas em 2025"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 372,
+      "kind": "jsx",
+      "text": "faturação gerada"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 384,
+      "kind": "jsx",
+      "text": "Plano de comissionamento"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 385,
+      "kind": "jsx",
+      "text": "Quanto mais produzes, mais recebes."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 386,
+      "kind": "jsx",
+      "text": "O teu patamar sobe com a tua faturação anual. Quanto mais negócios fechas, maior a percentagem que recebes de cada transação."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 390,
+      "kind": "jsx",
+      "text": "Patamar"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 390,
+      "kind": "jsx",
+      "text": "Faturação bruta / ano"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 390,
+      "kind": "jsx",
+      "text": "Fee mensal"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 390,
+      "kind": "jsx",
+      "text": "Fee por CMI"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 394,
+      "kind": "jsx",
+      "text": "Reset anual — a faturação conta desde a data de aniversário do teu contrato. Em cada aniversário o contador reinicia: no 1.º ano começas nos 40%; a partir do 2.º ano começas diretamente nos 50%. Os valores dos fees podem ser revistos em função de alterações nos preços praticados pelos portais imobiliários ou outros prestadores de serviços incluídos."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 402,
+      "kind": "alt",
+      "text": "Miguel Germano"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 403,
+      "kind": "jsx",
+      "text": "Miguel Germano"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 403,
+      "kind": "jsx",
+      "text": "Fundador da FigueiraHome · ~20 anos no imobiliário"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 405,
+      "kind": "jsx",
+      "text": "Mensagem do fundador"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 406,
+      "kind": "jsx",
+      "text": "Já estive exatamente onde tu estás hoje. E sei como te levar onde queres chegar."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 408,
+      "kind": "jsx",
+      "text": "Em 2005, tinha aquilo que muitos considerariam um &ldquo;bom emprego&rdquo;. Trabalhava numa empresa pública em Lisboa, tinha estabilidade e uma posição confortável. Mas havia algo que me consumia por dentro: o teto."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 409,
+      "kind": "jsx",
+      "text": "Por mais que me esforçasse, por mais horas que dedicasse ou por melhor que fosse o meu trabalho, o meu rendimento estava bloqueado. Eu tinha um preço/hora estabelecido e não havia forma de o ultrapassar. Sentir que o meu esforço não tinha impacto direto na minha vida financeira era algo que me frustrava profundamente."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 410,
+      "kind": "jsx",
+      "text": "Foi numa conversa com uma amiga que o mercado imobiliário surgiu no meu radar. Percebi rapidamente: se tivesse as ferramentas certas e o apoio adequado, o meu crescimento dependeria apenas de mim. Não hesitei. Despedi-me, deixei o &ldquo;seguro&rdquo; para trás e abri a minha primeira agência imobiliária, sem qualquer experiência prévia no setor."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 411,
+      "kind": "jsx",
+      "text": "O poder do método e do acompanhamento"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 412,
+      "kind": "jsx",
+      "text": "No início, liguei-me a uma marca forte que me deu um apoio incansável. O meu &ldquo;segredo&rdquo;? Apenas pus em prática, à risca, aquilo que me ensinaram. O resultado foi explosivo: em apenas dois anos, cheguei ao Top 10 Nacional. Fui a prova viva de que, com direção, a falta de experiência não é um obstáculo."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 413,
+      "kind": "jsx",
+      "text": "Mas a vida de empresário não é feita só de vitórias. A crise de 2008 atingiu o mercado com violência. Foi um período duríssimo, mas que me obrigou a reinventar. Nessa altura, adquiri a agência na Figueira da Foz. Mesmo no meio da tempestade, continuámos a fechar negócios e a fazer crescer a equipa."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 414,
+      "kind": "jsx",
+      "text": "Mais tarde, um revés financeiro inesperado voltou a testar a minha resiliência. Foram momentos de grande pressão, em que tive de reconstruir muito do que tinha criado. Mas se há algo de que me orgulho é que nunca baixei os braços e nunca deixei de apoiar quem trabalhava comigo."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 415,
+      "kind": "jsx",
+      "text": "A minha visão para o consultor de hoje"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 416,
+      "kind": "jsx",
+      "text": "Se no passado uma grande marca me ajudou a alcançar o sucesso, hoje defendo algo diferente: cada consultor deve ser conhecido pelo seu próprio nome. Esse é que é a sua verdadeira marca."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 417,
+      "kind": "jsx",
+      "text": "A pegada que construíres com clientes satisfeitos deve ficar associada a ti — ao teu nome, aos teus valores, ao teu empenho e à tua credibilidade. Não à marca para a qual trabalhas. Porque as marcas mudam, as agências mudam, mas a confiança que os clientes depositam em ti é tua para sempre."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 418,
+      "kind": "jsx",
+      "text": "O meu papel não é dar-te uma agência luxuosa ou uma localização premium. O cliente não vai à tua agência ver casas num computador — isso já foi. Hoje tens redes sociais, portais imobiliários e ferramentas digitais que chegam ao cliente onde ele está."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 419,
+      "kind": "jsx",
+      "text": "O meu papel é criar as condições, as ferramentas, os recursos e o acompanhamento diário para que te possas focar no teu caminho e encurtares o tempo que te leva ao sucesso. Para que não te preocupes com a preparação de um processo para escritura, com o marketing do imóvel, com as campanhas nas redes sociais, nem com o desenvolvimento de ferramentas de inteligência artificial que te apoiem no dia a dia."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 420,
+      "kind": "jsx",
+      "text": "&ldquo;Eu sou como uma rede que te ampara e não te deixa cair.&rdquo;"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 421,
+      "kind": "jsx",
+      "text": "A minha missão hoje: o teu sucesso"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 422,
+      "kind": "jsx",
+      "text": "Ao longo destes quase 20 anos, vi dezenas de consultores passarem por mim. Muitos deles continuam no mercado hoje, com carreiras sólidas e de sucesso. Posso dizer com orgulho que não há ninguém que tenha trabalhado lado a lado comigo, que se tenha deixado ajudar, e que não tenha alcançado bons resultados."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 423,
+      "kind": "jsx",
+      "text": "Hoje, a minha dedicação não está apenas em fechar as minhas vendas. Está em fechar as tuas."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 424,
+      "kind": "jsx",
+      "text": "Sou obcecado pelo sucesso de quem trabalha comigo. Faço questão de estar presente no terreno: acompanho-te nas tuas primeiras prospeções, vou contigo às primeiras angariações e estou ao teu lado nas negociações e fechos de venda. Faço isto porque sei o que é começar do zero. Sei o que é o medo de falhar. E sei exatamente o que é preciso fazer para transformar esse medo numa carreira altamente rentável."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 425,
+      "kind": "jsx",
+      "text": "Se tens vontade de aprender e recusas-te a baixar os braços, eu dou-te o método, a experiência e o acompanhamento."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 426,
+      "kind": "jsx",
+      "text": "O teu teto acaba aqui."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 429,
+      "kind": "jsx",
+      "text": "Vamos começar? Candidatar-me agora"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 438,
+      "kind": "jsx",
+      "text": "Processo"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 439,
+      "kind": "jsx",
+      "text": "Como funciona o processo"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 450,
+      "kind": "jsx",
+      "text": "Sem pressão. Sem promessas vazias. Apenas uma conversa séria para perceber se faz sentido."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 457,
+      "kind": "jsx",
+      "text": "Dúvidas comuns"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 458,
+      "kind": "jsx",
+      "text": "Talvez estejas a pensar..."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 476,
+      "kind": "jsx",
+      "text": "FAQ"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 477,
+      "kind": "jsx",
+      "text": "Perguntas frequentes"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 493,
+      "kind": "jsx",
+      "text": "O que faz a diferença não é só a formação."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 493,
+      "kind": "jsx",
+      "text": "É ter alguém ao teu lado para aplicar o que aprendes."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 495,
+      "kind": "jsx",
+      "text": "Formação"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 495,
+      "kind": "jsx",
+      "text": "dá conhecimento"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 497,
+      "kind": "jsx",
+      "text": "Acompanhamento"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 497,
+      "kind": "jsx",
+      "text": "transforma em resultados"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 505,
+      "kind": "jsx",
+      "text": "Talvez não precises de outro emprego. Talvez precises de uma nova direção."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 506,
+      "kind": "jsx",
+      "text": "Se tens ambição, vontade de aprender e sentes que está na altura de construir uma nova fase profissional, começa por uma conversa."
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 507,
+      "kind": "jsx",
+      "text": "Quero perceber se tenho perfil"
+    },
+    {
+      "file": "src/app/recrutamento/page.tsx",
+      "line": 508,
+      "kind": "jsx",
+      "text": "Vagas limitadas para garantir acompanhamento próximo."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 143,
+      "kind": "jsx",
+      "text": "Figueira da Foz · Mediação Imobiliária"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 144,
+      "kind": "jsx",
+      "text": "O Seu Imóvel nas"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 144,
+      "kind": "jsx",
+      "text": "Melhores Mãos"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 145,
+      "kind": "jsx",
+      "text": "A estratégia certa para vender bem e depressa."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 147,
+      "kind": "jsx",
+      "text": "Falar com um consultor"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 148,
+      "kind": "jsx",
+      "text": "Ver resultados reais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 152,
+      "kind": "jsx",
+      "text": "Quer saber o valor do seu imóvel?"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 153,
+      "kind": "jsx",
+      "text": "Avaliação gratuita e sem compromisso, por quem acompanha o mercado da Figueira da Foz todos os dias."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 155,
+      "kind": "jsx",
+      "text": "Pedir avaliação"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 158,
+      "kind": "jsx",
+      "text": "Do valor pedido obtido"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 159,
+      "kind": "jsx",
+      "text": "Desde 2009"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 159,
+      "kind": "jsx",
+      "text": "Experiência local"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 160,
+      "kind": "jsx",
+      "text": "+300 Famílias"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 160,
+      "kind": "jsx",
+      "text": "Já confiaram em nós"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 164,
+      "kind": "alt",
+      "text": "Uma família a apertar a mão a dois consultores da Figueira Home à porta de uma moradia, com a placa Vendido no jardim"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 165,
+      "kind": "jsx",
+      "text": "233 408 130 — custo de uma chamada para um operador fixo nacional."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 168,
+      "kind": "jsx",
+      "text": "Descer"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 175,
+      "kind": "jsx",
+      "text": "Resultados"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 176,
+      "kind": "jsx",
+      "text": "Números que falam por si"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 177,
+      "kind": "jsx",
+      "text": "Indicadores reais da nossa atividade — o que um proprietário pode esperar quando confia o seu imóvel à Figueira Home."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 195,
+      "kind": "jsx",
+      "text": "O Nosso Processo"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 196,
+      "kind": "jsx",
+      "text": "Nove etapas. Nenhuma deixada ao acaso."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 197,
+      "kind": "jsx",
+      "text": "Da primeira conversa ao pós-venda, cada fase tem objetivos claros, responsáveis definidos e prazos acordados consigo."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 218,
+      "kind": "jsx",
+      "text": "Divulgação em Detalhe"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 219,
+      "kind": "jsx",
+      "text": "O seu imóvel visto por quem realmente o quer comprar"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 220,
+      "kind": "jsx",
+      "text": "Não basta publicar. Construímos uma narrativa em torno do seu imóvel e levamo-la, com investimento pago e tecnologia, ao perfil certo de comprador."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 235,
+      "kind": "jsx",
+      "text": "Base de Dados Ativa"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 236,
+      "kind": "jsx",
+      "text": "Um agente de IA que contacta centenas de compradores em simultâneo"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 237,
+      "kind": "jsx",
+      "text": "Assim que o seu imóvel entra em carteira, a nossa IA cruza toda a base de dados de compradores e investidores e contacta, em minutos, todos os perfis compatíveis — ainda antes da publicação nos portais."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 260,
+      "kind": "jsx",
+      "text": "A Diferença"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 261,
+      "kind": "jsx",
+      "text": "Imagens simples do imóvel nos portais ou um minifilme com o consultor a contar a história de como é viver ali — qual impacta mais?"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 264,
+      "kind": "jsx",
+      "text": "A resposta é simples: as pessoas"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 264,
+      "kind": "jsx",
+      "text": "ligam-se com pessoas"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 264,
+      "kind": "jsx",
+      "text": ", não com fotografias. Quando o consultor aparece em vídeo, apresenta o imóvel com emoção e detalhe, e a Inteligência Artificial transforma o espaço em cenários reais de vida — o impacto é incomparável."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 265,
+      "kind": "jsx",
+      "text": "Isto é"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 265,
+      "kind": "jsx",
+      "text": "marketing ativo"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 265,
+      "kind": "jsx",
+      "text": ". O seu imóvel aparece a pessoas que não estavam sequer à procura — mas que, ao ver o vídeo, se imaginam imediatamente a viver ali. É assim que surgem mais propostas e melhores valores de venda."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 266,
+      "kind": "jsx",
+      "text": "Muitos dos nossos imóveis são vendidos nesta fase, sem nunca chegarem aos portais."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 285,
+      "kind": "jsx",
+      "text": "Resultados Reais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 286,
+      "kind": "jsx",
+      "text": "O que estamos a conseguir — em números reais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 287,
+      "kind": "jsx",
+      "text": "Dados das escrituras de 2026. Cada imóvel, cada negócio — com resultados que falam por si."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 290,
+      "kind": "jsx",
+      "text": "Como chegou o comprador"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 294,
+      "kind": "jsx",
+      "text": "Compradores das redes sociais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 295,
+      "kind": "jsx",
+      "text": "campanhas e site próprio"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 299,
+      "kind": "jsx",
+      "text": "Compradores vindos da agência"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 300,
+      "kind": "jsx",
+      "text": "contactos que chegam à agência"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 304,
+      "kind": "jsx",
+      "text": "Entrada de loja"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 305,
+      "kind": "jsx",
+      "text": "quem entra pela porta"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 309,
+      "kind": "jsx",
+      "text": "Vendidos sem contacto de portais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 310,
+      "kind": "jsx",
+      "text": "nenhum contacto veio de um portal"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 328,
+      "kind": "jsx",
+      "text": "O imóvel nunca chegou aos portais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 337,
+      "kind": "jsx",
+      "text": "Mais Minifilmes"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 338,
+      "kind": "jsx",
+      "text": "Outras campanhas no ar"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 339,
+      "kind": "jsx",
+      "text": "Cada imóvel tem o seu minifilme, gravado pelo consultor que o acompanha. Carregue em qualquer um para ver — são campanhas a decorrer agora."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 351,
+      "kind": "jsx",
+      "text": "Estratégia em Duas Fases"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 352,
+      "kind": "jsx",
+      "text": "Duas fases, uma estratégia — sempre a pensar em si"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 353,
+      "kind": "jsx",
+      "text": "Se o seu imóvel for vendido na fase de redes sociais, ótimo. Se não, avançamos para a segunda fase — com a mesma qualidade e rigor."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 359,
+      "kind": "jsx",
+      "text": "Pré-Venda nas Redes Sociais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 359,
+      "kind": "jsx",
+      "text": "Antes de entrar em qualquer portal"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 362,
+      "kind": "jsx",
+      "text": "Análise do potencial e produção do minifilme com consultor e IA"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 363,
+      "kind": "jsx",
+      "text": "Campanha paga no Instagram, Facebook, YouTube, TikTok e LinkedIn"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 364,
+      "kind": "jsx",
+      "text": "Agente de IA a contactar ativamente compradores da base de dados"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 365,
+      "kind": "jsx",
+      "text": "Qualificação dos leads e marcação de visitas pelos consultores"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 366,
+      "kind": "jsx",
+      "text": "Mensagem de exclusividade — &ldquo;Seja o primeiro a visitar&rdquo;"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 372,
+      "kind": "jsx",
+      "text": "Mercado Aberto nos Portais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 372,
+      "kind": "jsx",
+      "text": "Se necessário — com destaque garantido"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 375,
+      "kind": "jsx",
+      "text": "Publicação em 33 países e mais de 70 portais nacionais e internacionais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 376,
+      "kind": "jsx",
+      "text": "Destaque nos lugares cimeiros do Idealista — pagamos para que seja visto primeiro"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 377,
+      "kind": "jsx",
+      "text": "Flyers de proximidade distribuídos na zona — muitas vezes quem compra mora a duas ruas"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 378,
+      "kind": "jsx",
+      "text": "Placa com QR Code — aponta-se o telemóvel e fala-se logo com o nosso agente de IA"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 379,
+      "kind": "jsx",
+      "text": "Visita virtual 3D disponível — o comprador percorre o imóvel antes de visitar"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 380,
+      "kind": "jsx",
+      "text": "Agente de IA 24/7 em qualquer língua — tira as dúvidas na hora e, havendo interesse real, encaminha para um consultor"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 391,
+      "kind": "jsx",
+      "text": "Presença Internacional"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 392,
+      "kind": "jsx",
+      "text": "O seu imóvel publicado em 33 países"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 393,
+      "kind": "jsx",
+      "text": "Portais nomeados e confirmados nos principais mercados compradores de imobiliário português — e mais 27 países através da rede global Properstar."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 397,
+      "kind": "jsx",
+      "text": "Países"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 398,
+      "kind": "jsx",
+      "text": "Portais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 399,
+      "kind": "jsx",
+      "text": "Idiomas nas campanhas"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 400,
+      "kind": "jsx",
+      "text": "Visita virtual"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 415,
+      "kind": "jsx",
+      "text": "Mais 27 países via Properstar Global"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 416,
+      "kind": "jsx",
+      "text": "Uma única publicação, distribuída automaticamente pelos portais parceiros da rede internacional Properstar."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 417,
+      "kind": "aria-label",
+      "text": "Bandeiras dos países da rede Properstar Global"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 421,
+      "kind": "jsx",
+      "text": "Portais Premium Globais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 422,
+      "kind": "jsx",
+      "text": "Luxury Estate"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 422,
+      "kind": "jsx",
+      "text": "Property Portal"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 433,
+      "kind": "jsx",
+      "text": "Tecnologia"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 434,
+      "kind": "jsx",
+      "text": "Ferramentas que trabalham por si, 24 horas por dia"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 435,
+      "kind": "jsx",
+      "text": "Investimos em tecnologia por um motivo simples: vender mais depressa, com menos incómodo para si e com compradores mais bem preparados."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 455,
+      "kind": "jsx",
+      "text": "Disponível Sempre"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 456,
+      "kind": "jsx",
+      "text": "Às 4 da manhã ou às 4 da tarde — nunca perde um cliente"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 457,
+      "kind": "jsx",
+      "text": "Nenhum contacto fica sem resposta. Nenhum cliente se perde por falta de disponibilidade. O nosso agente de IA está sempre presente — em qualquer língua, a qualquer hora."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 475,
+      "kind": "jsx",
+      "text": "A Nossa Garantia"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 476,
+      "kind": "jsx",
+      "text": "Comprometemo-nos por escrito"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 477,
+      "kind": "jsx",
+      "text": "Se algum ponto do plano de marketing acordado não for cumprido, tem o direito de rescindir o contrato de mediação imobiliária. Sem penalizações, sem discussão."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 478,
+      "kind": "jsx",
+      "text": "Não escolha uma agência pela marca que representa, mas pelo serviço que apresenta."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 487,
+      "kind": "jsx",
+      "text": "Quem Somos"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 488,
+      "kind": "jsx",
+      "text": "Imobiliária local, com visão atual"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 489,
+      "kind": "jsx",
+      "text": "A Figueira Home nasceu em 2009 e é uma equipa local, licenciada pelo IMPIC com AMI 7968, que trabalha a compra, venda e arrendamento de imóveis — e, brevemente, também a intermediação de crédito. O que nos distingue é a forma como o fazemos: minifilmes e fotografia profissional em cada imóvel, e inteligência artificial no que ela faz melhor — tratar imagem, preparar apresentações, ler o mercado e responder depressa a quem pergunta."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 490,
+      "kind": "jsx",
+      "text": "Somos dos primeiros a adotar cada ferramenta nova, mas só ficamos com a que se traduz num serviço melhor. E há uma linha que não passamos:"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 490,
+      "kind": "jsx",
+      "text": "um negócio só é bom se servir as duas partes"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 490,
+      "kind": "jsx",
+      "text": "— quem compra e quem vende. Preferimos perder um negócio a criar um problema a um cliente."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 498,
+      "kind": "jsx",
+      "text": "Uma equipa que conhece o seu próximo passo"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 518,
+      "kind": "jsx",
+      "text": "Antes de escolher"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 519,
+      "kind": "jsx",
+      "text": "O valor mais alto que lhe prometerem não é o valor que alguém vai pagar"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 520,
+      "kind": "jsx",
+      "text": "Quem promete é a agência. Quem paga é o comprador — e o comprador nunca ouviu a promessa."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 525,
+      "kind": "jsx",
+      "text": "Há quem apresente um valor acima do mercado para conseguir a angariação — e depois passe meses a trazer-lhe propostas bem abaixo dele. Entretanto o seu imóvel perde o que tem de mais valioso: a novidade. Quando finalmente baixa o preço, já toda a gente o viu caro."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 526,
+      "kind": "jsx",
+      "text": "Nós dizemos-lhe o valor que os dados sustentam, mesmo quando não é o que gostaria de ouvir."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 526,
+      "kind": "jsx",
+      "text": "Acertamos no preço à partida, para não termos de o descontar no fim"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 526,
+      "kind": "jsx",
+      "text": "— e é por isso que as nossas negociações fecham perto do que foi pedido, e depressa."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 530,
+      "kind": "alt",
+      "text": "Uma vendedora diz que quer vender por 350.000 euros, um consultor propõe anunciar por 380.000 euros para haver margem de negociação, e o comprador responde que o banco avaliou a casa em 290.000 euros."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 531,
+      "kind": "jsx",
+      "text": "O preço que a agência aceita anunciar não é o preço que o comprador aceita pagar."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 552,
+      "kind": "jsx",
+      "text": "Fale Connosco"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 553,
+      "kind": "jsx",
+      "text": "Quer saber quanto vale o seu imóvel?"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 554,
+      "kind": "jsx",
+      "text": "Deixe os seus dados e um consultor entra em contacto para agendar uma reunião de análise de expectativas — sem compromisso e sem custo."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 562,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 563,
+      "kind": "jsx",
+      "text": "WhatsApp · 913 702 002"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 565,
+      "kind": "jsx",
+      "text": "233 408 130 — custo de uma chamada para um operador fixo nacional."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 565,
+      "kind": "jsx",
+      "text": "913 702 002 — custo da chamada para a rede móvel nacional."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 582,
+      "kind": "aria-label",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 582,
+      "kind": "alt",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 583,
+      "kind": "jsx",
+      "text": "Desde 2009 a acompanhar proprietários da Figueira da Foz na venda do seu imóvel — com estratégia, tecnologia e transparência do primeiro contacto até à escritura."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 586,
+      "kind": "jsx",
+      "text": "Contactos"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 589,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 591,
+      "kind": "jsx",
+      "text": "Custo de uma chamada para um operador fixo nacional."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 592,
+      "kind": "jsx",
+      "text": "Ondaveloz — Mediação Imobiliária, Lda."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 592,
+      "kind": "jsx",
+      "text": "Av. Brasil 48"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 592,
+      "kind": "jsx",
+      "text": "3080-353 Figueira da Foz"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 595,
+      "kind": "jsx",
+      "text": "Navegação"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 597,
+      "kind": "jsx",
+      "text": "O Nosso Processo"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 598,
+      "kind": "jsx",
+      "text": "Divulgação"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 599,
+      "kind": "jsx",
+      "text": "Resultados Reais"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 600,
+      "kind": "jsx",
+      "text": "Duas Fases"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 601,
+      "kind": "jsx",
+      "text": "Presença Internacional"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 602,
+      "kind": "jsx",
+      "text": "Agente de IA 24/7"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 603,
+      "kind": "jsx",
+      "text": "A Nossa Garantia"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 604,
+      "kind": "jsx",
+      "text": "Falar com um consultor"
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 609,
+      "kind": "jsx",
+      "text": "Figueira Home. Todos os direitos reservados."
+    },
+    {
+      "file": "src/app/servicos/page.tsx",
+      "line": 610,
+      "kind": "jsx",
+      "text": "Licença AMI 7968 · IMPIC"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 40,
+      "kind": "jsx",
+      "text": "Nome"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 41,
+      "kind": "jsx",
+      "text": "Email"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 44,
+      "kind": "jsx",
+      "text": "Telefone"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 46,
+      "kind": "jsx",
+      "text": "Tipo de pedido"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 48,
+      "kind": "jsx",
+      "text": "Comprar"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 49,
+      "kind": "jsx",
+      "text": "Vender"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 50,
+      "kind": "jsx",
+      "text": "Arrendar"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 51,
+      "kind": "jsx",
+      "text": "Avaliação gratuita"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 52,
+      "kind": "jsx",
+      "text": "Pedido de visita"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 56,
+      "kind": "jsx",
+      "text": "Mensagem"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 59,
+      "kind": "jsx",
+      "text": "Li a"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 59,
+      "kind": "jsx",
+      "text": "Política de Privacidade"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 59,
+      "kind": "jsx",
+      "text": "e autorizo o tratamento dos meus dados para responder ao meu pedido."
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 61,
+      "kind": "jsx",
+      "text": "Enviar pedido"
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 62,
+      "kind": "jsx",
+      "text": "Pedido recebido. A equipa entrará em contacto."
+    },
+    {
+      "file": "src/components/contact-form.tsx",
+      "line": 63,
+      "kind": "jsx",
+      "text": "Não foi possível enviar. Tente novamente ou contacte por telefone."
+    },
+    {
+      "file": "src/components/cookie-consent-banner.tsx",
+      "line": 35,
+      "kind": "jsx",
+      "text": "Utilizamos cookies estritamente necessários ao funcionamento do site e, com o seu consentimento, cookies analíticos e de publicidade (Google Analytics e Meta Pixel) para perceber como o site é utilizado. Pode aceitar ou rejeitar a qualquer momento — saiba mais na"
+    },
+    {
+      "file": "src/components/cookie-consent-banner.tsx",
+      "line": 36,
+      "kind": "jsx",
+      "text": "Política de Cookies"
+    },
+    {
+      "file": "src/components/cookie-consent-banner.tsx",
+      "line": 39,
+      "kind": "jsx",
+      "text": "Rejeitar"
+    },
+    {
+      "file": "src/components/cookie-consent-banner.tsx",
+      "line": 40,
+      "kind": "jsx",
+      "text": "Aceitar"
+    },
+    {
+      "file": "src/components/google-translate.tsx",
+      "line": 125,
+      "kind": "jsx",
+      "text": "Idioma do site"
+    },
+    {
+      "file": "src/components/google-translate.tsx",
+      "line": 132,
+      "kind": "aria-label",
+      "text": "Idioma do site"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 100,
+      "kind": "alt",
+      "text": "Figueira da Foz"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "A sua imobiliária de referência na"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "Figueira da Foz."
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 106,
+      "kind": "jsx",
+      "text": "Compre, venda ou arrende o seu imóvel com uma equipa local especializada, presente na região desde 2009. Transparência e resultados em cada transação."
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 107,
+      "kind": "jsx",
+      "text": "Ver imóveis"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 107,
+      "kind": "jsx",
+      "text": "Avaliação gratuita"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 109,
+      "kind": "jsx",
+      "text": "Experiência Local"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 109,
+      "kind": "jsx",
+      "text": "Conhecemos o mercado e a região como ninguém."
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 110,
+      "kind": "jsx",
+      "text": "Marketing de Excelência"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 110,
+      "kind": "jsx",
+      "text": "Promovemos o seu imóvel com estratégias eficazes."
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 111,
+      "kind": "jsx",
+      "text": "Acompanhamento Total"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 111,
+      "kind": "jsx",
+      "text": "Estamos consigo em todas as etapas do processo."
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 112,
+      "kind": "jsx",
+      "text": "Resultados Comprovados"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 112,
+      "kind": "jsx",
+      "text": "Focados em resultados reais e clientes satisfeitos."
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 115,
+      "kind": "aria-label",
+      "text": "Vídeos de imóveis Figueira Home"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 116,
+      "kind": "jsx",
+      "text": "Veja o nosso trabalho"
+    },
+    {
+      "file": "src/components/hero-experience.tsx",
+      "line": 116,
+      "kind": "jsx",
+      "text": "Vídeos curtos dos nossos imóveis e projetos."
+    },
+    {
+      "file": "src/components/property-card.tsx",
+      "line": 28,
+      "kind": "jsx",
+      "text": "Ref."
+    },
+    {
+      "file": "src/components/property-card.tsx",
+      "line": 43,
+      "kind": "jsx",
+      "text": "Ver"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Referência:"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Descrição"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Documentação do imóvel"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Plantas do imóvel"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Vídeo do imóvel"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Visita virtual"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Localização aproximada"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Contactar sobre este imóvel"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Agente responsável"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 135,
+      "kind": "jsx",
+      "text": "Contacto Figueira Home"
+    },
+    {
+      "file": "src/components/property-detail-browser-fallback.tsx",
+      "line": 135,
+      "kind": "jsx",
+      "text": "WhatsApp"
+    },
+    {
+      "file": "src/components/property-gallery.tsx",
+      "line": 55,
+      "kind": "jsx",
+      "text": "Abrir planta em PDF"
+    },
+    {
+      "file": "src/components/property-gallery.tsx",
+      "line": 69,
+      "kind": "jsx",
+      "text": "Ver"
+    },
+    {
+      "file": "src/components/property-gallery.tsx",
+      "line": 103,
+      "kind": "jsx",
+      "text": "Abrir planta em PDF"
+    },
+    {
+      "file": "src/components/property-gallery.tsx",
+      "line": 108,
+      "kind": "aria-label",
+      "text": "Fechar fotografia"
+    },
+    {
+      "file": "src/components/property-gallery.tsx",
+      "line": 125,
+      "kind": "aria-label",
+      "text": "Fotografia anterior"
+    },
+    {
+      "file": "src/components/property-gallery.tsx",
+      "line": 128,
+      "kind": "aria-label",
+      "text": "Fotografia seguinte"
+    },
+    {
+      "file": "src/components/property-video.tsx",
+      "line": 15,
+      "kind": "jsx",
+      "text": "O seu navegador não suporta vídeo HTML5."
+    },
+    {
+      "file": "src/components/quick-search.tsx",
+      "line": 7,
+      "kind": "jsx",
+      "text": "Referência"
+    },
+    {
+      "file": "src/components/quick-search.tsx",
+      "line": 8,
+      "kind": "placeholder",
+      "text": "Ex.: FH-123"
+    },
+    {
+      "file": "src/components/quick-search.tsx",
+      "line": 10,
+      "kind": "jsx",
+      "text": "Pesquisa Rápida"
+    },
+    {
+      "file": "src/components/quick-search.tsx",
+      "line": 16,
+      "kind": "jsx",
+      "text": "Pesquisar"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 80,
+      "kind": "jsx",
+      "text": "Questionário de perfil"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 81,
+      "kind": "jsx",
+      "text": "Tens perfil para construir uma carreira no imobiliário?"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 82,
+      "kind": "jsx",
+      "text": "Responde a 10 perguntas rápidas e descobre o teu nível de alinhamento com esta oportunidade."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 83,
+      "kind": "jsx",
+      "text": "Leva menos de 2 minutos"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 90,
+      "kind": "jsx",
+      "text": "Pergunta"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 90,
+      "kind": "jsx",
+      "text": "de"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "Anterior"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 110,
+      "kind": "jsx",
+      "text": "O teu resultado"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 114,
+      "kind": "jsx",
+      "text": "/ 30 pontos"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 122,
+      "kind": "jsx",
+      "text": "Relatório enviado. Verifica o teu email."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 123,
+      "kind": "jsx",
+      "text": "Não encontras o email? Verifica a pasta de spam ou lixo."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 127,
+      "kind": "jsx",
+      "text": "Recebe o teu relatório de perfil por email"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 128,
+      "kind": "jsx",
+      "text": "Enviamos um relatório personalizado com a análise das tuas respostas e os próximos passos recomendados."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 129,
+      "kind": "jsx",
+      "text": "Nome"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 129,
+      "kind": "placeholder",
+      "text": "O teu nome"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 130,
+      "kind": "jsx",
+      "text": "Email *"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 130,
+      "kind": "placeholder",
+      "text": "o.teu@email.com"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 131,
+      "kind": "jsx",
+      "text": "Autorizo o tratamento dos meus dados para receber este relatório e comunicações relacionadas, de acordo com a"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 131,
+      "kind": "jsx",
+      "text": "Política de Privacidade"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 132,
+      "kind": "jsx",
+      "text": "Não foi possível enviar o relatório. Tenta novamente."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 140,
+      "kind": "jsx",
+      "text": "Refazer questionário"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 176,
+      "kind": "jsx",
+      "text": "Vamos conversar"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 177,
+      "kind": "jsx",
+      "text": "Se procuras uma nova carreira e sentes que tens o perfil certo, vamos conversar."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 178,
+      "kind": "jsx",
+      "text": "Se estás cansado de continuar no mesmo ponto, se queres mais autonomia, mais crescimento e uma oportunidade séria para começar no imobiliário, este pode ser o momento certo para dares o primeiro passo."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 180,
+      "kind": "jsx",
+      "text": "Conversa inicial sem compromisso"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 181,
+      "kind": "jsx",
+      "text": "Resposta personalizada em 48h úteis"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 182,
+      "kind": "jsx",
+      "text": "Acompanhamento real desde o primeiro dia"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 189,
+      "kind": "jsx",
+      "text": "Candidatura recebida"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 190,
+      "kind": "jsx",
+      "text": "Obrigado por dares este passo."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 191,
+      "kind": "jsx",
+      "text": "A nossa equipa vai analisar a candidatura e entrar em contacto através do canal que indicaste."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 192,
+      "kind": "jsx",
+      "text": "Voltar ao início"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 198,
+      "kind": "jsx",
+      "text": "Nome *"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 199,
+      "kind": "jsx",
+      "text": "Telefone *"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 200,
+      "kind": "jsx",
+      "text": "Email *"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 201,
+      "kind": "jsx",
+      "text": "Localidade *"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 203,
+      "kind": "jsx",
+      "text": "Situação profissional atual"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 203,
+      "kind": "placeholder",
+      "text": "Ex.: empregado por conta de outrem"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 204,
+      "kind": "jsx",
+      "text": "Porque estás a considerar mudar de carreira?"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 205,
+      "kind": "jsx",
+      "text": "Melhor horário para falar"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 210,
+      "kind": "jsx",
+      "text": "Autorizo o contacto por WhatsApp para agendamento da conversa inicial."
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 211,
+      "kind": "jsx",
+      "text": "Autorizo o tratamento dos meus dados pessoais para fins de recrutamento, de acordo com a"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 211,
+      "kind": "jsx",
+      "text": "Política de Privacidade"
+    },
+    {
+      "file": "src/components/recruitment-form.tsx",
+      "line": 216,
+      "kind": "jsx",
+      "text": "Ao submeteres este formulário, estás apenas a demonstrar interesse em perceber melhor a oportunidade. Entraremos em contacto contigo para uma conversa inicial."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 20,
+      "kind": "jsx",
+      "text": "Testemunho + simulador"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 21,
+      "kind": "jsx",
+      "text": "Vê o que é possível — e simula o teu próprio rendimento."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 22,
+      "kind": "jsx",
+      "text": "Ouve quem já está no terreno e usa a calculadora baseada em dados reais da FigueiraHome para perceberes o esforço que precisas para chegar ao teu objetivo."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 26,
+      "kind": "jsx",
+      "text": "&ldquo;Comecei sem experiência. Hoje tenho método, ferramentas e uma equipa que me empurra para crescer.&rdquo;"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 27,
+      "kind": "jsx",
+      "text": "— Consultor(a) FigueiraHome"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 31,
+      "kind": "jsx",
+      "text": "Rendimento líquido desejado"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 32,
+      "kind": "jsx",
+      "text": "/ano"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 33,
+      "kind": "jsx",
+      "text": "/mês"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 34,
+      "kind": "aria-label",
+      "text": "Rendimento líquido desejado por ano"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 39,
+      "kind": "jsx",
+      "text": "Angariação — vendedores"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 46,
+      "kind": "jsx",
+      "text": "Venda — compradores"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 63,
+      "kind": "jsx",
+      "text": "Atenção ao ritmo:"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 63,
+      "kind": "jsx",
+      "text": "h/semana."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 68,
+      "kind": "jsx",
+      "text": "Considera constituir uma equipa."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 68,
+      "kind": "jsx",
+      "text": "Dividir o trabalho de prospeção e acompanhamento entre consultores é a forma mais eficaz de escalar o rendimento sem sacrificar a qualidade de vida."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 74,
+      "kind": "jsx",
+      "text": "Projeção 3 anos · mesmo esforço"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 76,
+      "kind": "jsx",
+      "text": "Ano"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 76,
+      "kind": "jsx",
+      "text": "Líquido"
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 87,
+      "kind": "jsx",
+      "text": "Valores estimados com base em rácios internos FigueiraHome · 2025. Não constituem garantia de resultados."
+    },
+    {
+      "file": "src/components/recruitment/income-simulator.tsx",
+      "line": 91,
+      "kind": "jsx",
+      "text": "Quero esta oportunidade"
+    },
+    {
+      "file": "src/components/recruitment/mobile-cta-bar.tsx",
+      "line": 23,
+      "kind": "jsx",
+      "text": "Quero perceber se tenho perfil"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 38,
+      "kind": "jsx",
+      "text": "Potencial"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 39,
+      "kind": "jsx",
+      "text": "O salário mínimo cresce de forma previsível. O teu potencial pode crescer muito mais."
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 40,
+      "kind": "jsx",
+      "text": "Nos primeiros meses, a simulação começa a zero. Depois, com método, consistência e acompanhamento, o crescimento pode acelerar."
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 45,
+      "kind": "jsx",
+      "text": "Salário mínimo · 5 anos"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 49,
+      "kind": "jsx",
+      "text": "Simulação imobiliária · 5 anos"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 56,
+      "kind": "jsx",
+      "text": "Salário mínimo"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 57,
+      "kind": "jsx",
+      "text": "Simulação imobiliária"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 60,
+      "kind": "aria-label",
+      "text": "Gráfico interativo comparando salário mínimo e simulação imobiliária ao longo de 5 anos"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 64,
+      "kind": "jsx",
+      "text": "k€"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 72,
+      "kind": "jsx",
+      "text": "Ano"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 78,
+      "kind": "jsx",
+      "text": "↑ ultrapassa"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 87,
+      "kind": "jsx",
+      "text": "Ano"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 88,
+      "kind": "jsx",
+      "text": "Salário mínimo"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 89,
+      "kind": "jsx",
+      "text": "Simulação imobiliária"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 90,
+      "kind": "jsx",
+      "text": "Diferença"
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 95,
+      "kind": "jsx",
+      "text": "Simulação ilustrativa. Resultados dependem do desempenho individual, consistência, mercado e acompanhamento. O salário mínimo foi projetado com crescimento hipotético de 50€/ano."
+    },
+    {
+      "file": "src/components/recruitment/potential-chart.tsx",
+      "line": 99,
+      "kind": "jsx",
+      "text": "Quero perceber o meu potencial"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 44,
+      "kind": "jsx",
+      "text": "A carregar o teu relatório..."
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 52,
+      "kind": "jsx",
+      "text": "Relatório não encontrado"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 53,
+      "kind": "jsx",
+      "text": "Este link pode estar incompleto ou já não é válido. Refaz o questionário para gerares um novo relatório."
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 54,
+      "kind": "jsx",
+      "text": "Refazer questionário"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 65,
+      "kind": "jsx",
+      "text": "Não foi possível carregar o relatório"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 66,
+      "kind": "jsx",
+      "text": "Verifica a tua ligação e tenta novamente."
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 77,
+      "kind": "jsx",
+      "text": "Relatório de perfil"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 82,
+      "kind": "jsx",
+      "text": "/ 30 pontos"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 90,
+      "kind": "jsx",
+      "text": "Pontos fortes"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 96,
+      "kind": "jsx",
+      "text": "Áreas a desenvolver"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 104,
+      "kind": "jsx",
+      "text": "Análise por dimensão"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 116,
+      "kind": "jsx",
+      "text": "Próximos passos"
+    },
+    {
+      "file": "src/components/recruitment/relatorio-view.tsx",
+      "line": 119,
+      "kind": "jsx",
+      "text": "Candidatar-me"
+    },
+    {
+      "file": "src/components/recruitment/trainers.tsx",
+      "line": 26,
+      "kind": "jsx",
+      "text": "Formadores"
+    },
+    {
+      "file": "src/components/recruitment/trainers.tsx",
+      "line": 27,
+      "kind": "jsx",
+      "text": "Aprende com quem já está no terreno"
+    },
+    {
+      "file": "src/components/recruitment/trainers.tsx",
+      "line": 28,
+      "kind": "jsx",
+      "text": "Formação com profissionais que trabalham diariamente no mercado."
+    },
+    {
+      "file": "src/components/recruitment/trainers.tsx",
+      "line": 41,
+      "kind": "jsx",
+      "text": "Clica em qualquer formador para saber mais"
+    },
+    {
+      "file": "src/components/recruitment/trainers.tsx",
+      "line": 48,
+      "kind": "aria-label",
+      "text": "Fechar"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 47,
+      "kind": "jsx",
+      "text": "Pedido enviado"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 48,
+      "kind": "jsx",
+      "text": "Obrigado pelo seu contacto. Um consultor da Figueira Home entrará em contacto consigo nas próximas 24 horas úteis."
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 57,
+      "kind": "jsx",
+      "text": "Nome"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 58,
+      "kind": "placeholder",
+      "text": "O seu nome completo"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 59,
+      "kind": "jsx",
+      "text": "Por favor, indique o seu nome."
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 62,
+      "kind": "jsx",
+      "text": "Telefone"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 64,
+      "kind": "jsx",
+      "text": "Indique um número de telefone válido."
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 69,
+      "kind": "jsx",
+      "text": "Email"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 70,
+      "kind": "placeholder",
+      "text": "o.seu@email.pt"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 71,
+      "kind": "jsx",
+      "text": "Indique um endereço de email válido."
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 75,
+      "kind": "jsx",
+      "text": "Tipo de Imóvel"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 76,
+      "kind": "placeholder",
+      "text": "ex: T3 na Figueira da Foz"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 80,
+      "kind": "jsx",
+      "text": "Mensagem"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 81,
+      "kind": "placeholder",
+      "text": "Fale-nos do seu imóvel: tipologia, localização e o prazo em que gostaria de vender."
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 86,
+      "kind": "jsx",
+      "text": "Autorizo o tratamento dos meus dados para efeitos de contacto pela Figueira Home, nos termos da"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 86,
+      "kind": "jsx",
+      "text": "Política de Privacidade"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 90,
+      "kind": "jsx",
+      "text": "Website"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 96,
+      "kind": "jsx",
+      "text": "Não foi possível enviar o pedido. Tente novamente ou fale connosco diretamente:"
+    },
+    {
+      "file": "src/components/servicos/contact-form.tsx",
+      "line": 96,
+      "kind": "jsx",
+      "text": "WhatsApp 913 702 002"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 41,
+      "kind": "aria-label",
+      "text": "Minifilme do imóvel"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 42,
+      "kind": "aria-label",
+      "text": "Fechar o vídeo e voltar à apresentação"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 42,
+      "kind": "jsx",
+      "text": "Fechar"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 44,
+      "kind": "title",
+      "text": "Minifilme do imóvel"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 46,
+      "kind": "jsx",
+      "text": "Prima"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 46,
+      "kind": "jsx",
+      "text": "Esc"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 46,
+      "kind": "jsx",
+      "text": "ou carregue fora do vídeo para voltar à apresentação."
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 65,
+      "kind": "jsx",
+      "text": "Minifilme"
+    },
+    {
+      "file": "src/components/servicos/video-lightbox.tsx",
+      "line": 90,
+      "kind": "jsx",
+      "text": "Ver o minifilme"
+    },
+    {
+      "file": "src/components/site-chrome.tsx",
+      "line": 35,
+      "kind": "aria-label",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/components/site-chrome.tsx",
+      "line": 35,
+      "kind": "alt",
+      "text": "Figueira Home"
+    },
+    {
+      "file": "src/components/site-chrome.tsx",
+      "line": 35,
+      "kind": "jsx",
+      "text": "Contacto"
+    },
+    {
+      "file": "src/components/site-chrome.tsx",
+      "line": 35,
+      "kind": "aria-label",
+      "text": "Abrir menu"
+    },
+    {
+      "file": "src/components/site-chrome.tsx",
+      "line": 35,
+      "kind": "aria-label",
+      "text": "Fechar menu"
+    },
+    {
+      "file": "src/components/site-chrome.tsx",
+      "line": 35,
+      "kind": "jsx",
+      "text": "Contacto"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 73,
+      "kind": "jsx",
+      "text": "Começar candidatura"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 73,
+      "kind": "jsx",
+      "text": "Pedir Avaliação Gratuita"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 74,
+      "kind": "jsx",
+      "text": "Ver o processo"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 74,
+      "kind": "jsx",
+      "text": "Falar com a Equipa"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 80,
+      "kind": "jsx",
+      "text": "Figueira"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 80,
+      "kind": "jsx",
+      "text": "Home"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 98,
+      "kind": "title",
+      "text": "A Empresa"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 100,
+      "kind": "jsx",
+      "text": "Contacto"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 102,
+      "kind": "jsx",
+      "text": "Av. do Brasil, 48, 3080-323 Buarcos, Figueira da Foz"
+    },
+    {
+      "file": "src/components/video-footer.tsx",
+      "line": 105,
+      "kind": "jsx",
+      "text": "geral@figueirahome.pt"
+    }
+  ]
+}

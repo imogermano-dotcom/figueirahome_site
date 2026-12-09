@@ -1,0 +1,43 @@
+{
+  "locale": "fr",
+  "sourceSha256": "b4151b5bb8f3a0cb3ccb7d755222c88c0c3a2a1d555d6391c4df41bdd91b9e31",
+  "segments": [
+    {
+      "id": "segment.0",
+      "text": "Biens⟦0⟧ en vedette"
+    },
+    {
+      "id": "segment.1",
+      "text": "Une sélection des biens publiés : les biens en vedette apparaissent en premier, du plus récent au plus ancien, suivis des autres biens les plus récents."
+    },
+    {
+      "id": "segment.2",
+      "text": "Qui sommes-nous"
+    },
+    {
+      "id": "segment.3",
+      "text": "Figueira Home a vu le jour en 2009 avec l'objectif de faire la différence sur le marché immobilier local. Nous misons sur des méthodes de travail innovantes, une technologie numérique avancée et une approche transparente."
+    },
+    {
+      "id": "segment.4",
+      "text": "Nous sommes une équipe locale, agréée par l'IMPIC (AMI 7968), qui connaît chaque quartier, chaque rue et chaque secteur de Figueira da Foz."
+    },
+    {
+      "id": "segment.5",
+      "text": "Ce n'est pas seulement mettre le bien en vente"
+    },
+    {
+      "id": "segment.6",
+      "text": "Technologie, transparence et engagement total dans votre projet immobilier."
+    },
+    {
+      "id": "segment.7",
+      "text": "Notre équipe"
+    },
+    {
+      "id": "segment.8",
+      "text": "Ce que disent nos clients"
+    }
+  ],
+  "reviewed": false
+}

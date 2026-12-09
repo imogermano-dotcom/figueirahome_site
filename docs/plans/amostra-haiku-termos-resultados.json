@@ -1,0 +1,96 @@
+{
+  "model": "claude-haiku-5-5",
+  "docs": [
+    {
+      "id": "BLOG-FRACAO",
+      "url": "https://figueirahome.pt/blog/como-vender-o-seu-imovel-sozinho-sem-ajuda-de-uma-agencia-imobiliaria",
+      "paragraphs": [
+        "· Documentos relacionados com o condomínio ­ Se a casa estiver inserida num condomínio, é obrigatória a entrega de uma declaração da empresa responsável pelo condomínio em que conste que não existem dívidas da fração em causa. Deve ser fornecido a ata da última assembleia de condóminos."
+      ]
+    },
+    {
+      "id": "BLOG-RENTABILIZAR",
+      "url": "https://figueirahome.pt/blog/gestao-de-propriedades-para-arrendamento-como-maximizar-o-rendimento-dos-seus-imoveis",
+      "paragraphs": [
+        "Atingindo esses objetivos, os proprietários podem rentabilizar suas propriedades de forma inteligente. Assim, garantem uma renda constante e duradoura.",
+        "Compreender e adaptar-se às exigências fiscais e legais permite rentabilizar suas propriedades de forma inteligente. Assim, você garante uma gestão bem-sucedida dos seus imóveis para arrendamento em Portugal.",
+        "Adotar essas tecnologias pode rentabilizar as suas propriedades de forma inteligente. Isso garante uma gestão mais eficiente e inquilinos mais satisfeitos."
+      ]
+    },
+    {
+      "id": "FH2450",
+      "url": "https://figueirahome.pt/imoveis/fh2450",
+      "paragraphs": [
+        "E, se procura rentabilizar o seu investimento, esta é também uma oportunidade única para arrendamento, já que poderá residir num dos andares e alugar o outro - uma excelente fonte de rendimento, especialmente numa zona tão procurada como esta."
+      ]
+    }
+  ],
+  "source": [
+    {
+      "id": "BLOG-FRACAO-1",
+      "text": "· Documentos relacionados com o condomínio ­ Se a casa estiver inserida num condomínio, é obrigatória a entrega de uma declaração da empresa responsável pelo condomínio em que conste que não existem dívidas da fração em causa. Deve ser fornecido a ata da última assembleia de condóminos."
+    },
+    {
+      "id": "BLOG-RENTABILIZAR-1",
+      "text": "Atingindo esses objetivos, os proprietários podem rentabilizar suas propriedades de forma inteligente. Assim, garantem uma renda constante e duradoura."
+    },
+    {
+      "id": "BLOG-RENTABILIZAR-2",
+      "text": "Compreender e adaptar-se às exigências fiscais e legais permite rentabilizar suas propriedades de forma inteligente. Assim, você garante uma gestão bem-sucedida dos seus imóveis para arrendamento em Portugal."
+    },
+    {
+      "id": "BLOG-RENTABILIZAR-3",
+      "text": "Adotar essas tecnologias pode rentabilizar as suas propriedades de forma inteligente. Isso garante uma gestão mais eficiente e inquilinos mais satisfeitos."
+    },
+    {
+      "id": "FH2450-1",
+      "text": "E, se procura rentabilizar o seu investimento, esta é também uma oportunidade única para arrendamento, já que poderá residir num dos andares e alugar o outro - uma excelente fonte de rendimento, especialmente numa zona tão procurada como esta."
+    }
+  ],
+  "runs": [
+    {
+      "locale": "en",
+      "seconds": 5.455,
+      "usage": {
+        "input_tokens": 799,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1200,
+        "output_tokens_details": {
+          "thinking_tokens": 771
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "[{\"id\":\"BLOG-FRACAO-1\",\"text\":\"· Documents relating to the condominium – If the house forms part of a condominium, a statement from the company responsible for the condominium is mandatory, confirming that there are no outstanding debts relating to the property unit in question. The minutes of the most recent meeting of the condominium owners must also be provided.\"},{\"id\":\"BLOG-RENTABILIZAR-1\",\"text\":\"By achieving these objectives, owners can generate income from their properties in an intelligent way. In this way, they secure a steady and long-lasting income.\"},{\"id\":\"BLOG-RENTABILIZAR-2\",\"text\":\"Understanding and adapting to tax and legal requirements enables you to generate income from your properties in an intelligent way. In this way, you ensure the successful management of your properties for letting in Portugal.\"},{\"id\":\"BLOG-RENTABILIZAR-3\",\"text\":\"Adopting these technologies can help you generate income from your properties in an intelligent way. This ensures more efficient management and more satisfied tenants.\"},{\"id\":\"FH2450-1\",\"text\":\"And if you are looking to generate income from your investment, this is also a unique letting opportunity, as you could live on one of the floors and let the other – an excellent source of income, particularly in such a sought-after area as this one.\"}]"
+    },
+    {
+      "locale": "fr",
+      "seconds": 6.187,
+      "usage": {
+        "input_tokens": 800,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1517,
+        "output_tokens_details": {
+          "thinking_tokens": 939
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "[{\"id\":\"BLOG-FRACAO-1\",\"text\":\"Documents relatifs à la copropriété : si la maison est intégrée dans une copropriété, il est obligatoire de fournir une attestation de la société gestionnaire de la copropriété indiquant qu'il n'existe aucune dette concernant le lot immobilier en question. Le procès-verbal de la dernière assemblée générale des copropriétaires doit également être fourni.\"},{\"id\":\"BLOG-RENTABILIZAR-1\",\"text\":\"En atteignant ces objectifs, les propriétaires peuvent générer des revenus de manière avisée à partir de leurs biens. Ils s'assurent ainsi un revenu constant et durable.\"},{\"id\":\"BLOG-RENTABILIZAR-2\",\"text\":\"Comprendre et s'adapter aux exigences fiscales et juridiques permet de générer des revenus de manière avisée à partir de vos biens. Vous garantissez ainsi une gestion réussie de vos biens immobiliers destinés à la location au Portugal.\"},{\"id\":\"BLOG-RENTABILIZAR-3\",\"text\":\"L'adoption de ces technologies peut permettre de générer des revenus de manière avisée à partir de vos biens. Cela garantit une gestion plus efficace et des locataires plus satisfaits.\"},{\"id\":\"FH2450-1\",\"text\":\"Et si vous cherchez à générer des revenus à partir de votre investissement, c'est aussi une occasion unique de mise en location, puisque vous pourrez occuper l'un des étages et louer l'autre, ce qui constitue une excellente source de revenus, d'autant plus dans une zone aussi recherchée que celle-ci.\"}]"
+    }
+  ]
+}

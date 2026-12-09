@@ -1,0 +1,262 @@
+{
+  "document": "cookies",
+  "edition": "translation-preview",
+  "source": "src/app/politica-cookies/page.tsx",
+  "hash": "fb3a0f700ed26d347c189f0acd3bcedd9045cad1be5612cf68dba1cdc0b8c229",
+  "segments": [
+    {
+      "id": "segment.0",
+      "text": "Figueira Home"
+    },
+    {
+      "id": "segment.1",
+      "text": "Política de Cookies"
+    },
+    {
+      "id": "segment.2",
+      "text": "Última atualização: 28 de agosto de 2026"
+    },
+    {
+      "id": "segment.3",
+      "text": "1. O que são cookies?"
+    },
+    {
+      "id": "segment.4",
+      "text": "Cookies são pequenos ficheiros de informação armazenados no seu equipamento através do navegador. Retêm informação relacionada com as suas preferências e com o funcionamento do website, não incluindo, por si só, dados pessoais que o identifiquem diretamente."
+    },
+    {
+      "id": "segment.5",
+      "text": "2. Para que servem?"
+    },
+    {
+      "id": "segment.6",
+      "text": "Os cookies ajudam a tornar a navegação mais rápida, segura e eficiente, permitindo recordar opções técnicas e compreender o funcionamento do website. Podem também ser usados, quando consentidos, para análise de utilização ou para melhorar os serviços disponibilizados."
+    },
+    {
+      "id": "segment.7",
+      "text": "3. Tipos e duração"
+    },
+    {
+      "id": "segment.8",
+      "text": "Os cookies de sessão são temporários e são apagados quando fecha o navegador. Os cookies persistentes permanecem no equipamento até serem apagados ou até ao respetivo prazo de expiração, permitindo recordar preferências numa visita futura."
+    },
+    {
+      "id": "segment.9",
+      "text": "4. Categorias de cookies"
+    },
+    {
+      "id": "segment.10",
+      "text": "⟦0⟧Estritamente necessários:⟦/0⟧ permitem a navegação, a segurança e a utilização das funcionalidades essenciais do website. Sem estes cookies, alguns serviços solicitados não podem ser disponibilizados."
+    },
+    {
+      "id": "segment.11",
+      "text": "⟦0⟧Funcionalidade:⟦/0⟧ guardam preferências de utilização, para que não seja necessário configurar novamente o website em cada visita."
+    },
+    {
+      "id": "segment.12",
+      "text": "⟦0⟧Analíticos:⟦/0⟧ permitem recolher estatísticas agregadas sobre a utilização do website, para melhorar o seu funcionamento."
+    },
+    {
+      "id": "segment.13",
+      "text": "⟦0⟧De terceiros e publicidade:⟦/0⟧ podem medir a eficácia de aplicações, conteúdos ou publicidade de terceiros e personalizar comunicações. Estes só serão utilizados quando aplicável e com o consentimento exigido por lei."
+    },
+    {
+      "id": "segment.14",
+      "text": "5. Cookies utilizados neste website"
+    },
+    {
+      "id": "segment.15",
+      "text": "O website utiliza cookies estritamente necessários ao seu funcionamento e à prestação dos serviços disponibilizados."
+    },
+    {
+      "id": "segment.16",
+      "text": "Utilizamos ainda, apenas após o seu consentimento prévio dado no banner de cookies, o ⟦0⟧Google Analytics⟦/0⟧ (estatísticas agregadas de utilização do website) e o ⟦1⟧Meta Pixel⟦/1⟧ (medição da eficácia de campanhas de publicidade no Facebook e Instagram). Estes cookies só são instalados depois de aceitar essa opção, e pode retirar o consentimento a qualquer momento em \"Preferências de Cookies\", no rodapé do website."
+    },
+    {
+      "id": "segment.17",
+      "text": "6. Gestão das preferências"
+    },
+    {
+      "id": "segment.18",
+      "text": "Pode alterar, bloquear ou eliminar cookies nas definições do seu navegador. A desativação de cookies necessários pode afetar algumas funcionalidades do website. Para informação independente sobre gestão de cookies, consulte ⟦0⟧allaboutcookies.org⟦/0⟧."
+    },
+    {
+      "id": "segment.19",
+      "text": "7. Processamento e transferências"
+    },
+    {
+      "id": "segment.20",
+      "text": "As informações recolhidas podem ser tratadas pela Figueira Home ou por prestadores de serviços necessários ao funcionamento do website. Caso exista transferência de informação para fora do Espaço Económico Europeu, serão aplicadas as garantias legalmente exigidas para assegurar a proteção dos dados."
+    },
+    {
+      "id": "segment.21",
+      "text": "8. Alterações a esta política"
+    },
+    {
+      "id": "segment.22",
+      "text": "A Figueira Home pode atualizar esta Política de Cookies a qualquer momento. A versão em vigor será sempre a que se encontra publicada nesta página. Para informação sobre o tratamento de dados pessoais, consulte a ⟦0⟧Política de Privacidade⟦/0⟧."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "segment.0",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.1",
+      "tag": "h1",
+      "inline": []
+    },
+    {
+      "id": "segment.2",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.3",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.4",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.5",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.6",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.7",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.8",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.9",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.10",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "strong",
+          "attrs": {}
+        }
+      ]
+    },
+    {
+      "id": "segment.11",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "strong",
+          "attrs": {}
+        }
+      ]
+    },
+    {
+      "id": "segment.12",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "strong",
+          "attrs": {}
+        }
+      ]
+    },
+    {
+      "id": "segment.13",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "strong",
+          "attrs": {}
+        }
+      ]
+    },
+    {
+      "id": "segment.14",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.15",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.16",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "strong",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "attrs": {}
+        }
+      ]
+    },
+    {
+      "id": "segment.17",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.18",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "a",
+          "attrs": {
+            "href": "https://www.allaboutcookies.org/",
+            "target": "_blank",
+            "rel": "noreferrer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "segment.19",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.20",
+      "tag": "p",
+      "inline": []
+    },
+    {
+      "id": "segment.21",
+      "tag": "h2",
+      "inline": []
+    },
+    {
+      "id": "segment.22",
+      "tag": "p",
+      "inline": [
+        {
+          "tag": "Link",
+          "attrs": {
+            "href": "/politica-privacidade"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "locale": "fr",
+  "sourceSha256": "8987528324a50bb36b00542feabe7604d3c9327102edd254f934dabc3eea11c3",
+  "segments": [
+    {
+      "id": "fitReasons.0.1",
+      "text": "Tu es insatisfait de ton travail actuel"
+    },
+    {
+      "id": "fitReasons.0.2",
+      "text": "Tu travailles beaucoup, mais tu ressens peu de reconnaissance, peu de marge de progression ou peu de perspectives d'évolution."
+    },
+    {
+      "id": "fitReasons.1.1",
+      "text": "Tu veux changer de carrière"
+    },
+    {
+      "id": "fitReasons.1.2",
+      "text": "Tu sens que tu es prêt à entamer une nouvelle étape, mais tu n'as pas encore trouvé le contexte adéquat pour franchir ce pas."
+    },
+    {
+      "id": "fitReasons.2.1",
+      "text": "Tu veux gagner davantage"
+    },
+    {
+      "id": "fitReasons.2.2",
+      "text": "Tu recherches une activité dans laquelle tes performances peuvent avoir davantage d'impact sur tes revenus et sur ton avenir."
+    },
+    {
+      "id": "fitReasons.3.1",
+      "text": "Tu accordes de la valeur à l'autonomie"
+    },
+    {
+      "id": "fitReasons.3.2",
+      "text": "Tu veux une carrière offrant plus de liberté, davantage de responsabilités et un plus grand contrôle sur ta journée."
+    },
+    {
+      "id": "fitReasons.4.1",
+      "text": "Tu n'as pas d'expérience, mais tu as de l'ambition"
+    },
+    {
+      "id": "fitReasons.4.2",
+      "text": "Tu sais que tu as encore beaucoup à apprendre, mais tu as l'envie, l'énergie et l'engagement nécessaires pour construire quelque chose de nouveau."
+    },
+    {
+      "id": "differentiators.0.1",
+      "text": "Accompagnement de proximité"
+    },
+    {
+      "id": "differentiators.0.2",
+      "text": "Contact direct, orientation et soutien réel dès le début."
+    },
+    {
+      "id": "differentiators.1.1",
+      "text": "Leadership expérimenté"
+    },
+    {
+      "id": "differentiators.1.2",
+      "text": "Tu apprends auprès de personnes qui connaissent le secteur et savent former des consultants."
+    },
+    {
+      "id": "differentiators.2.1",
+      "text": "Formation continue"
+    },
+    {
+      "id": "differentiators.2.2",
+      "text": "Soutien interne et accès à des contenus de formation complémentaires."
+    },
+    {
+      "id": "differentiators.3.1",
+      "text": "Technologie et IA"
+    },
+    {
+      "id": "differentiators.3.2",
+      "text": "Outils modernes pour accroître la productivité et l'efficacité."
+    },
+    {
+      "id": "differentiators.4.1",
+      "text": "Espace pour grandir"
+    },
+    {
+      "id": "differentiators.4.2",
+      "text": "Nous recherchons des personnes motivées, capables de construire des résultats avec constance."
+    },
+    {
+      "id": "trainingModules.0.1",
+      "text": "Fondamentaux FigueiraHome"
+    },
+    {
+      "id": "trainingModules.1.1",
+      "text": "Outils et technologie"
+    },
+    {
+      "id": "trainingModules.2.1",
+      "text": "Génération d'attention"
+    },
+    {
+      "id": "trainingModules.3.1",
+      "text": "Prospection et canaux d'acquisition"
+    },
+    {
+      "id": "trainingModules.4.1",
+      "text": "Qualification du vendeur"
+    },
+    {
+      "id": "trainingModules.5.1",
+      "text": "Réunion au domicile du propriétaire"
+    },
+    {
+      "id": "trainingModules.6.1",
+      "text": "Captation"
+    },
+    {
+      "id": "trainingModules.7.1",
+      "text": "Mise en valeur du bien"
+    },
+    {
+      "id": "trainingModules.8.1",
+      "text": "Gestion des acquéreurs"
+    },
+    {
+      "id": "trainingModules.9.1",
+      "text": "Négociation et signature"
+    },
+    {
+      "id": "trainingModules.10.1",
+      "text": "Après-vente et fidélisation"
+    },
+    {
+      "id": "academyTopics.0",
+      "text": "Leads « mortes » : opportunités mal exploitées"
+    },
+    {
+      "id": "academyTopics.1",
+      "text": "Conseillers désorganisés, affaires perdues"
+    },
+    {
+      "id": "academyTopics.2",
+      "text": "CPCV : méthode qui transforme l'éthique en résultats"
+    },
+    {
+      "id": "academyTopics.3",
+      "text": "Juridique dans l'immobilier : éthique et cadre légal"
+    },
+    {
+      "id": "academyTopics.4",
+      "text": "Intégrité et commission"
+    },
+    {
+      "id": "academyTopics.5",
+      "text": "PNL dans la captation"
+    },
+    {
+      "id": "academyTopics.6",
+      "text": "Intelligence artificielle dans l'immobilier"
+    },
+    {
+      "id": "academyTopics.7",
+      "text": "La nouvelle ère du CRM"
+    },
+    {
+      "id": "academyTopics.8",
+      "text": "Durabilité dans l'activité"
+    },
+    {
+      "id": "academyTopics.9",
+      "text": "Gestion des risques et résultats"
+    },
+    {
+      "id": "academyTopics.10",
+      "text": "LinkedIn avec l'IA pour générer des clients"
+    },
+    {
+      "id": "academyTopics.11",
+      "text": "Communication professionnelle dans l'immobilier"
+    },
+    {
+      "id": "benefits.0.0",
+      "text": "Commencer sans te sentir perdu"
+    },
+    {
+      "id": "benefits.0.1",
+      "text": "Tu disposes d'une orientation pratique pour comprendre le chemin dès le départ."
+    },
+    {
+      "id": "benefits.1.0",
+      "text": "Gagner en confiance plus vite"
+    },
+    {
+      "id": "benefits.1.1",
+      "text": "Grâce à l'accompagnement, tu évites beaucoup d'erreurs courantes de ceux qui commencent seuls."
+    },
+    {
+      "id": "benefits.2.0",
+      "text": "Apprendre avec méthode"
+    },
+    {
+      "id": "benefits.2.1",
+      "text": "Tu ne dépends pas seulement de l'essai-erreur."
+    },
+    {
+      "id": "benefits.3.0",
+      "text": "Utiliser des outils actuels"
+    },
+    {
+      "id": "benefits.3.1",
+      "text": "Nous travaillons avec la technologie, le CRM, l'automatisation et l'intelligence artificielle."
+    },
+    {
+      "id": "benefits.4.0",
+      "text": "Avoir une culture de croissance"
+    },
+    {
+      "id": "benefits.4.1",
+      "text": "L'ambition, la responsabilité et l'amélioration continue font partie de notre façon de travailler."
+    },
+    {
+      "id": "benefits.5.0",
+      "text": "Construire une carrière prometteuse"
+    },
+    {
+      "id": "benefits.5.1",
+      "text": "Ton effort peut avoir un impact direct sur ta rémunération et ton évolution."
+    },
+    {
+      "id": "howWeWork.0.1",
+      "text": "Méthode commerciale"
+    },
+    {
+      "id": "howWeWork.0.2",
+      "text": "Prospection, suivi, argumentation, propositions et négociation, avec un processus clair."
+    },
+    {
+      "id": "howWeWork.1.1",
+      "text": "Formation appliquée"
+    },
+    {
+      "id": "howWeWork.1.2",
+      "text": "Un apprentissage lié au travail réel du consultant, et pas seulement à la théorie."
+    },
+    {
+      "id": "howWeWork.2.1",
+      "text": "Technologie et IA"
+    },
+    {
+      "id": "howWeWork.2.2",
+      "text": "CRM, automatisations, analyse de données, contenus et suivi (follow-up)."
+    },
+    {
+      "id": "howWeWork.3.1",
+      "text": "Mentorat de proximité"
+    },
+    {
+      "id": "howWeWork.3.2",
+      "text": "Un accompagnement pour comprendre quoi faire, quand le faire et comment corriger plus rapidement."
+    },
+    {
+      "id": "howWeWork.4.1",
+      "text": "Image de marque personnelle"
+    },
+    {
+      "id": "howWeWork.4.2",
+      "text": "Une aide pour mieux communiquer, mieux te mettre en valeur et bâtir une autorité locale."
+    },
+    {
+      "id": "howWeWork.5.1",
+      "text": "Culture d'exécution"
+    },
+    {
+      "id": "howWeWork.5.2",
+      "text": "L'ambition sans exécution ne suffit pas. Nous valorisons l'action, la responsabilité et la constance."
+    },
+    {
+      "id": "processSteps.0.1",
+      "text": "Tu remplis le formulaire"
+    },
+    {
+      "id": "processSteps.0.2",
+      "text": "Tu partages tes données et la raison pour laquelle tu envisages un changement."
+    },
+    {
+      "id": "processSteps.1.1",
+      "text": "Nous échangeons avec toi"
+    },
+    {
+      "id": "processSteps.1.2",
+      "text": "Nous menons un premier échange pour comprendre ton profil, ta motivation et tes objectifs."
+    },
+    {
+      "id": "processSteps.2.1",
+      "text": "Nous présentons l'opportunité"
+    },
+    {
+      "id": "processSteps.2.2",
+      "text": "Nous expliquons notre façon de travailler, ce que nous valorisons et comment nous accompagnons ceux qui débutent."
+    },
+    {
+      "id": "processSteps.3.1",
+      "text": "Nous décidons de la prochaine étape"
+    },
+    {
+      "id": "processSteps.3.2",
+      "text": "Si nous sommes alignés, nous passons à une étape suivante, avec davantage de détails."
+    },
+    {
+      "id": "commonDoubts.0.0",
+      "text": "« Mais je n'ai pas d'expérience. »"
+    },
+    {
+      "id": "commonDoubts.0.1",
+      "text": "Non. Nous valorisons davantage le profil, l'attitude, l'envie d'apprendre et la capacité à évoluer."
+    },
+    {
+      "id": "commonDoubts.1.0",
+      "text": "« Et si je n'y arrive pas ? »"
+    },
+    {
+      "id": "commonDoubts.1.1",
+      "text": "Personne n'entre seul ni sans préparation : tu bénéficies d'une formation structurée, d'un accompagnement rapproché et d'une méthode éprouvée. Le risque d'essayer avec cette base est bien moindre que d'essayer seul."
+    },
+    {
+      "id": "commonDoubts.2.0",
+      "text": "« Je vais être seul au début ? »"
+    },
+    {
+      "id": "commonDoubts.2.1",
+      "text": "Non. L'un des points forts de la proposition est la proximité de l'accompagnement."
+    },
+    {
+      "id": "commonDoubts.3.0",
+      "text": "« Et si ce n'est pas pour moi ? »"
+    },
+    {
+      "id": "commonDoubts.3.1",
+      "text": "C'est justement pour que tu puisses le constater qu'existe un premier échange, sans engagement. Tu n'as pas à décider d'une carrière, seulement à faire le premier pas."
+    },
+    {
+      "id": "commonDoubts.4.0",
+      "text": "« Dois-je décider tout de suite ? »"
+    },
+    {
+      "id": "commonDoubts.4.1",
+      "text": "Non. La première étape n'est qu'une conversation. La décision d'aller de l'avant t'appartient toujours, avec toutes les informations dont tu as besoin."
+    },
+    {
+      "id": "faqs.0.0",
+      "text": "Faut-il avoir de l'expérience dans l'immobilier ?"
+    },
+    {
+      "id": "faqs.0.1",
+      "text": "Non. Nous valorisons davantage le profil, l'attitude, l'envie d'apprendre et la capacité à évoluer."
+    },
+    {
+      "id": "faqs.1.0",
+      "text": "Vais-je recevoir une formation ?"
+    },
+    {
+      "id": "faqs.1.1",
+      "text": "Oui. L'intégration repose sur un accompagnement, une orientation pratique et une formation complémentaire."
+    },
+    {
+      "id": "faqs.2.0",
+      "text": "Cette opportunité est-elle pour tout le monde ?"
+    },
+    {
+      "id": "faqs.2.1",
+      "text": "Non. C'est une activité exigeante et responsable. Elle convient surtout aux personnes ambitieuses, constantes et qui aiment travailler avec les gens."
+    },
+    {
+      "id": "faqs.3.0",
+      "text": "Vais-je être seul au début ?"
+    },
+    {
+      "id": "faqs.3.1",
+      "text": "Non. L'un des points forts de la proposition est la proximité de l'accompagnement."
+    },
+    {
+      "id": "faqs.4.0",
+      "text": "Qu'est-ce que vous valorisez chez un candidat ?"
+    },
+    {
+      "id": "faqs.4.1",
+      "text": "L'ambition, l'engagement, la capacité d'apprendre, le sens des responsabilités, la communication et la réelle envie de construire une nouvelle carrière."
+    },
+    {
+      "id": "faqs.5.0",
+      "text": "Je veux changer de domaine, mais j'ai encore des doutes. Cela a-t-il du sens de vous en parler ?"
+    },
+    {
+      "id": "faqs.5.1",
+      "text": "Oui. Souvent, le bon premier pas est simplement une conversation claire et sans engagement."
+    }
+  ],
+  "reviewed": false
+}

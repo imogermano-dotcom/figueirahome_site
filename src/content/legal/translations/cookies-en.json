@@ -1,0 +1,106 @@
+{
+  "status": "candidate",
+  "reviewed": false,
+  "candidate": {
+    "kind": "complete",
+    "document": "cookies",
+    "sourceHash": "fb3a0f700ed26d347c189f0acd3bcedd9045cad1be5612cf68dba1cdc0b8c229",
+    "textHash": "161874d5a27668ce0a1e80bd1878055acb957eb0b83456aa0b4d51c9c40c3f2f",
+    "glossaryVersion": "v1",
+    "locale": "en",
+    "segments": [
+      {
+        "id": "segment.0",
+        "text": "Figueira Home"
+      },
+      {
+        "id": "segment.1",
+        "text": "Cookie Policy"
+      },
+      {
+        "id": "segment.2",
+        "text": "Last updated: 28 August 2026"
+      },
+      {
+        "id": "segment.3",
+        "text": "1. What are cookies?"
+      },
+      {
+        "id": "segment.4",
+        "text": "Cookies are small information files stored on your device through the browser. They retain information related to your preferences and to the operation of the website, not including, in themselves, personal data that directly identifies you."
+      },
+      {
+        "id": "segment.5",
+        "text": "2. What are they used for?"
+      },
+      {
+        "id": "segment.6",
+        "text": "Cookies help make browsing faster, safer and more efficient, by allowing technical options to be remembered and by helping to understand how the website works. They may also be used, when consented to, for usage analysis or to improve the services made available."
+      },
+      {
+        "id": "segment.7",
+        "text": "3. Types and duration"
+      },
+      {
+        "id": "segment.8",
+        "text": "Session cookies are temporary and are deleted when you close the browser. Persistent cookies remain on your device until they are deleted or until their expiry date, allowing preferences to be remembered on a future visit."
+      },
+      {
+        "id": "segment.9",
+        "text": "4. Categories of cookies"
+      },
+      {
+        "id": "segment.10",
+        "text": "⟦0⟧Strictly necessary:⟦/0⟧ enable navigation, security and the use of the website's essential functionalities. Without these cookies, some requested services cannot be provided."
+      },
+      {
+        "id": "segment.11",
+        "text": "⟦0⟧Functionality:⟦/0⟧ store usage preferences, so that it is not necessary to configure the website again on each visit."
+      },
+      {
+        "id": "segment.12",
+        "text": "⟦0⟧Analytical:⟦/0⟧ allow aggregated statistics on use of the website to be collected, in order to improve its operation."
+      },
+      {
+        "id": "segment.13",
+        "text": "⟦0⟧Third-party and advertising:⟦/0⟧ may measure the effectiveness of third-party applications, content or advertising and personalise communications. These will only be used where applicable and with the consent required by law."
+      },
+      {
+        "id": "segment.14",
+        "text": "5. Cookies used on this website"
+      },
+      {
+        "id": "segment.15",
+        "text": "The website uses cookies that are strictly necessary for its operation and for the provision of the services made available."
+      },
+      {
+        "id": "segment.16",
+        "text": "We also use, only after your prior consent given in the cookie banner, ⟦0⟧Google Analytics⟦/0⟧ (aggregated statistics on website use) and ⟦1⟧Meta Pixel⟦/1⟧ (measurement of the effectiveness of advertising campaigns on Facebook and Instagram). These cookies are only installed after you accept this option, and you may withdraw consent at any time under \"Cookie Preferences\" in the footer of the website."
+      },
+      {
+        "id": "segment.17",
+        "text": "6. Managing preferences"
+      },
+      {
+        "id": "segment.18",
+        "text": "You may change, block or delete cookies in your browser settings. Disabling necessary cookies may affect some functionalities of the website. For independent information on managing cookies, see ⟦0⟧allaboutcookies.org⟦/0⟧."
+      },
+      {
+        "id": "segment.19",
+        "text": "7. Processing and transfers"
+      },
+      {
+        "id": "segment.20",
+        "text": "The information collected may be processed by Figueira Home or by service providers necessary for the operation of the website. If information is transferred outside the European Economic Area, the safeguards legally required to ensure data protection will be applied."
+      },
+      {
+        "id": "segment.21",
+        "text": "8. Changes to this policy"
+      },
+      {
+        "id": "segment.22",
+        "text": "Figueira Home may update this Cookie Policy at any time. The version in force will always be the one published on this page. For information on the processing of personal data, see the ⟦0⟧Privacy Policy⟦/0⟧."
+      }
+    ]
+  }
+}

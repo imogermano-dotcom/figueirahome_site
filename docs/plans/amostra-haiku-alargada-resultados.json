@@ -1,0 +1,288 @@
+{
+  "model": "claude-haiku-5-5",
+  "sources": {
+    "quiz": "src/lib/recruitment.ts",
+    "properties": [
+      "https://figueirahome.pt/imoveis/fh2397",
+      "https://figueirahome.pt/imoveis/fh2450b"
+    ]
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Imaginas-te na tua profissão atual daqui a 5 ou 10 anos?",
+      "options": [
+        {
+          "id": "q1o1",
+          "text": "Não. Sinto claramente que preciso de uma mudança de carreira"
+        },
+        {
+          "id": "q1o2",
+          "text": "Tenho muitas dúvidas e acredito que vou mudar"
+        },
+        {
+          "id": "q1o3",
+          "text": "Talvez, mas ainda não tenho a certeza"
+        },
+        {
+          "id": "q1o4",
+          "text": "Sim. Vejo-me perfeitamente a continuar onde estou"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "O que mais te faria mudar de profissão neste momento?",
+      "options": [
+        {
+          "id": "q2o1",
+          "text": "Mais rendimento, maior crescimento e mais autonomia"
+        },
+        {
+          "id": "q2o2",
+          "text": "Mais perspetiva de evolução e um trabalho com mais sentido"
+        },
+        {
+          "id": "q2o3",
+          "text": "Mais tempo e menos stress, mesmo sem grande ambição de crescimento"
+        },
+        {
+          "id": "q2o4",
+          "text": "Procurar algo mais previsível e com menos exigência"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Até que ponto valorizas autonomia no teu dia a dia profissional?",
+      "options": [
+        {
+          "id": "q3o1",
+          "text": "Valorizo muito trabalhar com autonomia e responsabilidade"
+        },
+        {
+          "id": "q3o2",
+          "text": "Gosto de alguma autonomia, desde que exista orientação"
+        },
+        {
+          "id": "q3o3",
+          "text": "Prefiro funções muito estruturadas e definidas"
+        },
+        {
+          "id": "q3o4",
+          "text": "Não gosto de autonomia; prefiro instruções constantes"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "Como reages quando tens de aprender algo completamente novo?",
+      "options": [
+        {
+          "id": "q4o1",
+          "text": "Entusiasma-me e gosto de aprender rapidamente"
+        },
+        {
+          "id": "q4o2",
+          "text": "Adapto-me bem, mesmo que precise de algum tempo"
+        },
+        {
+          "id": "q4o3",
+          "text": "Sinto resistência inicial, mas tento adaptar-me"
+        },
+        {
+          "id": "q4o4",
+          "text": "Evito sair da minha zona de conforto"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Como te descreves na relação com outras pessoas?",
+      "options": [
+        {
+          "id": "q5o1",
+          "text": "Gosto de comunicar, criar relações e lidar com pessoas diferentes"
+        },
+        {
+          "id": "q5o2",
+          "text": "Sinto-me confortável a comunicar e a conhecer novas pessoas"
+        },
+        {
+          "id": "q5o3",
+          "text": "Comunico bem, mas só em contextos mais familiares"
+        },
+        {
+          "id": "q5o4",
+          "text": "Não gosto muito de contacto frequente com pessoas"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "Como lidas com objetivos e desempenho?",
+      "options": [
+        {
+          "id": "q6o1",
+          "text": "Gosto de trabalhar com objetivos e isso motiva-me"
+        },
+        {
+          "id": "q6o2",
+          "text": "Consigo trabalhar com objetivos, desde que haja acompanhamento"
+        },
+        {
+          "id": "q6o3",
+          "text": "Prefiro funções onde não exista pressão por resultados"
+        },
+        {
+          "id": "q6o4",
+          "text": "Não gosto de trabalhar com metas nem avaliação de desempenho"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "Se tivesses uma semana difícil ou ouvisses vários “nãos”, como reagias?",
+      "options": [
+        {
+          "id": "q7o1",
+          "text": "Mantinha o foco, aprendia com a situação e continuava"
+        },
+        {
+          "id": "q7o2",
+          "text": "Ficava afetado, mas recuperava e voltava a tentar"
+        },
+        {
+          "id": "q7o3",
+          "text": "Desmotivava-me facilmente e precisaria de tempo para recuperar"
+        },
+        {
+          "id": "q7o4",
+          "text": "Perdia rapidamente a vontade e questionava se valia a pena continuar"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "Que importância dás à formação e ao desenvolvimento pessoal?",
+      "options": [
+        {
+          "id": "q8o1",
+          "text": "Muito alta; procuro aprender continuamente"
+        },
+        {
+          "id": "q8o2",
+          "text": "Considero importante e valorizo quando existe boa formação"
+        },
+        {
+          "id": "q8o3",
+          "text": "Acho útil, mas não procuro isso ativamente"
+        },
+        {
+          "id": "q8o4",
+          "text": "Não valorizo muito formação nem desenvolvimento contínuo"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "Até que ponto sentes que o teu rendimento atual limita a vida que queres construir?",
+      "options": [
+        {
+          "id": "q9o1",
+          "text": "Limita bastante e quero claramente aumentar o meu potencial de rendimento"
+        },
+        {
+          "id": "q9o2",
+          "text": "Limita em parte e gostava de ter mais margem de crescimento"
+        },
+        {
+          "id": "q9o3",
+          "text": "Não é ideal, mas não é uma prioridade forte para mim"
+        },
+        {
+          "id": "q9o4",
+          "text": "Estou confortável e não valorizo especialmente aumentar rendimento"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "Acreditas que poderias ter um desempenho forte se tivesses a formação, o acompanhamento e as ferramentas certas?",
+      "options": [
+        {
+          "id": "q10o1",
+          "text": "Sim, acredito muito no meu potencial quando tenho estrutura para crescer"
+        },
+        {
+          "id": "q10o2",
+          "text": "Sim, acredito que me poderia adaptar bem"
+        },
+        {
+          "id": "q10o3",
+          "text": "Talvez, mas tenho algumas dúvidas sobre mim próprio"
+        },
+        {
+          "id": "q10o4",
+          "text": "Não. Acho que provavelmente não seria uma área para mim"
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "id": "FH2397",
+      "text": "Moradia p/ Reabilitação em Buarcos - Rentabilidade 30% Moradia no centro histórico de Buarcos, a poucos passos da praia e da zona típica com restaurantes e comércio. Possibilidade de transformar em 2 apartamentos: T2 (60 m²) T2+1 (90 m², com sótão) Investimento estimado: Compra: 190.000 € Obras: 195.000 € Total: 385.000 € Venda estimada: 500.500 € Rentabilidade estimada: 30% Zona com elevada procura e forte valorização. Excelente oportunidade para fix & flip. Estimativas sujeitas a confirmação de valores. Marque a sua visita!"
+    },
+    {
+      "id": "FH2450B",
+      "text": "Descubra o Encanto de Viver a 100 Metros do Mar! Apresentamos-lhe um excelente apartamento T2+2, localizado na prestigiada e procurada zona histórica das muralhas de Buarcos, na Figueira da Foz. Este imóvel é o cenário perfeito para quem procura uma vida autêntica junto ao mar, onde a brisa marítima se mistura com o charme típico de um bairro de pescadores.\n\nImagine acordar todos os dias e sentir a maresia, sabending que a apenas 100 metros encontra a praia para aproveitar os dias de sol e mergulhos refrescantes. Este é o privilégio de viver com o mar como vizinho, onde o som das ondas e o cheiro do sal se tornam parte do seu dia a dia. Inserido numa zona onde é possível viver sem depender do carro, aqui encontra a facilidade de deslocar-se a pé até aos restaurantes típicos, lojas locais e tudo o que esta vibrante comunidade costeira tem para oferecer.\n\nImagine caminhar pelas ruas pitorescas de Buarcos, sentir a história viva em cada esquina e desfrutar dos melhores petiscos da região a qualquer hora, tudo a poucos passos de casa. Totalmente renovado e equipado, este imóvel foi pensado para proporcionar máximo conforto, acolhimento e funcionalidade. Com uma distribuição inteligente do espaço, conta com 4 quartos no total (configuração T2+2), oferecendo a amplitude ideal para acolher toda a família com comodidade e privacidade.\n\nNo pequeno terraço com vista para o mar, imagine-se a saborear um almoço ao ar livre ou a preparar um churrasco ao fim da tarde, com o pôr do sol como pano de fundo. Este é o local perfeito para criar memórias inesquecíveis e desfrutar do melhor que a vida costeira tem para oferecer. Para os amantes de um estilo de vida ativo e saudável, esta localização não poderia ser melhor.\n\nA poucos metros, tem à sua disposição uma extensa avenida à beira-mar, perfeita para caminhadas relaxantes ou corridas matinais, com o som das ondas a acompanhar cada passo. E se preferir pedalar, aproveite as ciclovias que percorrem a zona, permitindo desfrutar de passeios de bicicleta em segurança enquanto contempla a vista deslumbrante da costa.\n\nO apartamento foi renovado com materiais de qualidade e atenção ao detalhe, incluindo ar condicionado para aquecimento e conforto durante todo o ano, e janelas com vidros duplos e sistema oscilobatente para garantir isolamento e tranquilidade. Se procura um lar que combine o charme de uma zona histórica com a proximidade da praia, a comodidade de estar perto de tudo e o espaço perfeito para acolher a sua família, esta é a sua oportunidade.\n\nVenha descobrir o que é viver com a alma e o coração perto do mar, na Figueira da Foz!"
+    }
+  ],
+  "runs": [
+    {
+      "locale": "en",
+      "seconds": 20.834,
+      "usage": {
+        "input_tokens": 3595,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 5961,
+        "output_tokens_details": {
+          "thinking_tokens": 3258
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "{\"questions\":[{\"id\":\"q1\",\"question\":\"Can you picture yourself in your current profession in 5 or 10 years' time?\",\"options\":[{\"id\":\"q1o1\",\"text\":\"No. I clearly feel I need a career change\"},{\"id\":\"q1o2\",\"text\":\"I have many doubts and I believe I will change\"},{\"id\":\"q1o3\",\"text\":\"Maybe, but I'm not sure yet\"},{\"id\":\"q1o4\",\"text\":\"Yes. I can see myself carrying on exactly where I am\"}]},{\"id\":\"q2\",\"question\":\"What would most make you change profession right now?\",\"options\":[{\"id\":\"q2o1\",\"text\":\"Higher income, greater growth and more autonomy\"},{\"id\":\"q2o2\",\"text\":\"Better prospects for development and more meaningful work\"},{\"id\":\"q2o3\",\"text\":\"More time and less stress, even without much ambition for growth\"},{\"id\":\"q2o4\",\"text\":\"Looking for something more predictable and less demanding\"}]},{\"id\":\"q3\",\"question\":\"To what extent do you value autonomy in your day-to-day work?\",\"options\":[{\"id\":\"q3o1\",\"text\":\"I value working with autonomy and responsibility very much\"},{\"id\":\"q3o2\",\"text\":\"I like some autonomy, as long as there is guidance\"},{\"id\":\"q3o3\",\"text\":\"I prefer very structured and well-defined roles\"},{\"id\":\"q3o4\",\"text\":\"I don't like autonomy; I prefer constant instructions\"}]},{\"id\":\"q4\",\"question\":\"How do you react when you have to learn something completely new?\",\"options\":[{\"id\":\"q4o1\",\"text\":\"It excites me and I enjoy learning quickly\"},{\"id\":\"q4o2\",\"text\":\"I adapt well, even if it takes some time\"},{\"id\":\"q4o3\",\"text\":\"I feel initial resistance, but I try to adapt\"},{\"id\":\"q4o4\",\"text\":\"I avoid leaving my comfort zone\"}]},{\"id\":\"q5\",\"question\":\"How would you describe yourself in your relationships with other people?\",\"options\":[{\"id\":\"q5o1\",\"text\":\"I enjoy communicating, building relationships and dealing with different people\"},{\"id\":\"q5o2\",\"text\":\"I feel comfortable communicating and getting to know new people\"},{\"id\":\"q5o3\",\"text\":\"I communicate well, but only in more familiar settings\"},{\"id\":\"q5o4\",\"text\":\"I don't much enjoy frequent contact with people\"}]},{\"id\":\"q6\",\"question\":\"How do you deal with objectives and performance?\",\"options\":[{\"id\":\"q6o1\",\"text\":\"I enjoy working towards objectives and that motivates me\"},{\"id\":\"q6o2\",\"text\":\"I can work with objectives, as long as there is support\"},{\"id\":\"q6o3\",\"text\":\"I prefer roles where there is no pressure for results\"},{\"id\":\"q6o4\",\"text\":\"I don't like working with targets or performance appraisal\"}]},{\"id\":\"q7\",\"question\":\"If you had a difficult week or heard several “no”s, how would you react?\",\"options\":[{\"id\":\"q7o1\",\"text\":\"I would keep my focus, learn from the situation and carry on\"},{\"id\":\"q7o2\",\"text\":\"I'd be affected, but would recover and try again\"},{\"id\":\"q7o3\",\"text\":\"I would lose motivation easily and would need time to recover\"},{\"id\":\"q7o4\",\"text\":\"I would quickly lose the will and question whether it was worth carrying on\"}]},{\"id\":\"q8\",\"question\":\"How important is training and personal development to you?\",\"options\":[{\"id\":\"q8o1\",\"text\":\"Very high; I seek to keep learning continuously\"},{\"id\":\"q8o2\",\"text\":\"I consider it important and value good training when it exists\"},{\"id\":\"q8o3\",\"text\":\"I find it useful, but I don't actively seek it out\"},{\"id\":\"q8o4\",\"text\":\"I don't place much value on training or ongoing development\"}]},{\"id\":\"q9\",\"question\":\"To what extent do you feel your current income limits the life you want to build?\",\"options\":[{\"id\":\"q9o1\",\"text\":\"It limits me considerably and I clearly want to increase my earning potential\"},{\"id\":\"q9o2\",\"text\":\"It limits me in part and I would like more room to grow\"},{\"id\":\"q9o3\",\"text\":\"It's not ideal, but it isn't a strong priority for me\"},{\"id\":\"q9o4\",\"text\":\"I'm comfortable and don't particularly value increasing my income\"}]},{\"id\":\"q10\",\"question\":\"Do you believe you could perform strongly if you had the right training, support and tools?\",\"options\":[{\"id\":\"q10o1\",\"text\":\"Yes, I strongly believe in my potential when I have structure to grow\"},{\"id\":\"q10o2\",\"text\":\"Yes, I believe I could adapt well\"},{\"id\":\"q10o3\",\"text\":\"Maybe, but I have some doubts about myself\"},{\"id\":\"q10o4\",\"text\":\"No. I think it probably wouldn't be an area for me\"}]}],\"properties\":[{\"id\":\"FH2397\",\"text\":\"House for Renovation in Buarcos - Return 30%\\nHouse in the historic centre of Buarcos, a few steps from the beach and the traditional area with restaurants and shops. Possibility of converting into 2 apartments: T2 (60 m²) and T2+1 (90 m², with attic)\\nEstimated investment:\\nPurchase: €190,000\\nWorks: €195,000\\nTotal: €385,000\\nEstimated sale price: €500,500\\nEstimated return: 30%\\nArea with high demand and strong appreciation. Excellent opportunity for fix & flip.\\nEstimates subject to confirmation of values.\\nBook your viewing!\"},{\"id\":\"FH2450B\",\"text\":\"Discover the Charm of Living 100 Metres from the Sea!\\n\\nWe are pleased to present an excellent T2+2 apartment, located in the prestigious and sought-after historic area of the walls of Buarcos, Figueira da Foz. This property is the perfect setting for anyone seeking an authentic life by the sea, where the sea breeze blends with the typical charm of a fishing quarter.\\n\\nImagine waking up every day to the sea air, knowing that the beach is just 100 metres away, ready for sunny days and refreshing swims. This is the privilege of living with the sea as your neighbour, where the sound of the waves and the smell of salt become part of your everyday life. Set in an area where it is possible to live without depending on a car, here you will find it easy to walk to the traditional restaurants, local shops and everything this vibrant coastal community has to offer.\\n\\nImagine strolling through the picturesque streets of Buarcos, feeling the history come alive on every corner and enjoying the finest local snacks at any hour, all a few steps from home. Fully renovated and equipped, this property has been designed to provide maximum comfort, welcome and functionality. With an intelligent layout of the space, it has 4 bedrooms in total (T2+2 configuration), offering the ideal amount of room to accommodate the whole family with comfort and privacy.\\n\\nOn the small terrace with a sea view, imagine yourself enjoying an outdoor lunch or preparing a barbecue in the late afternoon, with the sunset as a backdrop. This is the perfect place to create unforgettable memories and enjoy the best that coastal living has to offer. For lovers of an active and healthy lifestyle, this location could not be better.\\n\\nA few metres away, you have at your disposal an extensive seafront avenue, perfect for relaxing walks or morning runs, with the sound of the waves accompanying every step. And if you prefer to cycle, make use of the cycle paths that run through the area, allowing you to enjoy bicycle rides safely while taking in the stunning view of the coastline.\\n\\nThe apartment has been renovated with quality materials and attention to detail, including air conditioning for heating and comfort throughout the year, and windows with double glazing and a tilt-and-turn system to ensure insulation and tranquillity. If you are looking for a home that combines the charm of a historic area with proximity to the beach, the convenience of being close to everything, and the perfect space to welcome your family, this is your opportunity.\\n\\nCome and discover what it means to live with your soul and heart close to the sea, in Figueira da Foz!\"}]}"
+    },
+    {
+      "locale": "fr",
+      "seconds": 28.452,
+      "usage": {
+        "input_tokens": 3596,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 8742,
+        "output_tokens_details": {
+          "thinking_tokens": 5210
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "{\"questions\":[{\"id\":\"q1\",\"question\":\"Tu t'imagines dans ta profession actuelle dans 5 ou 10 ans ?\",\"options\":[{\"id\":\"q1o1\",\"text\":\"Non. Je sens clairement que j'ai besoin d'un changement de carrière\"},{\"id\":\"q1o2\",\"text\":\"J'ai beaucoup de doutes et je pense que je vais changer\"},{\"id\":\"q1o3\",\"text\":\"Peut-être, mais je n'ai pas encore la certitude\"},{\"id\":\"q1o4\",\"text\":\"Oui. Je me vois parfaitement continuer là où je suis\"}]},{\"id\":\"q2\",\"question\":\"Qu'est-ce qui te ferait le plus changer de profession en ce moment ?\",\"options\":[{\"id\":\"q2o1\",\"text\":\"Un revenu plus élevé, une croissance plus forte et plus d'autonomie\"},{\"id\":\"q2o2\",\"text\":\"Davantage de perspectives d'évolution et un travail qui ait plus de sens\"},{\"id\":\"q2o3\",\"text\":\"Plus de temps et moins de stress, même sans grande ambition de croissance\"},{\"id\":\"q2o4\",\"text\":\"Chercher quelque chose de plus prévisible et moins exigeant\"}]},{\"id\":\"q3\",\"question\":\"Dans quelle mesure valorises-tu l'autonomie dans ton quotidien professionnel ?\",\"options\":[{\"id\":\"q3o1\",\"text\":\"J'accorde beaucoup de valeur au fait de travailler avec autonomie et responsabilité\"},{\"id\":\"q3o2\",\"text\":\"J'aime une certaine autonomie, à condition qu'il y ait une orientation\"},{\"id\":\"q3o3\",\"text\":\"Je préfère des fonctions très structurées et bien définies\"},{\"id\":\"q3o4\",\"text\":\"Je n'aime pas l'autonomie ; je préfère des instructions constantes\"}]},{\"id\":\"q4\",\"question\":\"Comment réagis-tu quand tu dois apprendre quelque chose de complètement nouveau ?\",\"options\":[{\"id\":\"q4o1\",\"text\":\"Ça m'enthousiasme et j'aime apprendre rapidement\"},{\"id\":\"q4o2\",\"text\":\"Je m'adapte bien, même si j'ai besoin d'un peu de temps\"},{\"id\":\"q4o3\",\"text\":\"J'éprouve une résistance initiale, mais j'essaie de m'adapter\"},{\"id\":\"q4o4\",\"text\":\"J'évite de sortir de ma zone de confort\"}]},{\"id\":\"q5\",\"question\":\"Comment te décris-tu dans tes relations avec les autres ?\",\"options\":[{\"id\":\"q5o1\",\"text\":\"J'aime communiquer, créer des liens et traiter avec des personnes différentes\"},{\"id\":\"q5o2\",\"text\":\"Je me sens à l'aise pour communiquer et rencontrer de nouvelles personnes\"},{\"id\":\"q5o3\",\"text\":\"Je communique bien, mais seulement dans des contextes plus familiers\"},{\"id\":\"q5o4\",\"text\":\"Je n'aime pas beaucoup le contact fréquent avec les gens\"}]},{\"id\":\"q6\",\"question\":\"Comment gères-tu les objectifs et la performance ?\",\"options\":[{\"id\":\"q6o1\",\"text\":\"J'aime travailler avec des objectifs et cela me motive\"},{\"id\":\"q6o2\",\"text\":\"Je peux travailler avec des objectifs, à condition d'être accompagné\"},{\"id\":\"q6o3\",\"text\":\"Je préfère des fonctions où il n'y a pas de pression sur les résultats\"},{\"id\":\"q6o4\",\"text\":\"Je n'aime ni travailler avec des objectifs ni être évalué sur ma performance\"}]},{\"id\":\"q7\",\"question\":\"Si tu avais une semaine difficile ou que tu entendais plusieurs « non », comment réagirais-tu ?\",\"options\":[{\"id\":\"q7o1\",\"text\":\"Je garderais le cap, j'apprendrais de la situation et je continuerais\"},{\"id\":\"q7o2\",\"text\":\"J'en serais affecté, mais je me relèverais et j'essaierais à nouveau\"},{\"id\":\"q7o3\",\"text\":\"Je me démotiverais facilement et j'aurais besoin de temps pour me remettre\"},{\"id\":\"q7o4\",\"text\":\"Je perdrais rapidement l'envie et me demanderais si cela vaut la peine de continuer\"}]},{\"id\":\"q8\",\"question\":\"Quelle importance accordes-tu à la formation et au développement personnel ?\",\"options\":[{\"id\":\"q8o1\",\"text\":\"Très grande ; je cherche à apprendre en permanence\"},{\"id\":\"q8o2\",\"text\":\"Je considère cela important et je valorise une bonne formation\"},{\"id\":\"q8o3\",\"text\":\"Je trouve cela utile, mais je ne le recherche pas activement\"},{\"id\":\"q8o4\",\"text\":\"Je n'accorde pas beaucoup de valeur à la formation ni au développement continu\"}]},{\"id\":\"q9\",\"question\":\"Dans quelle mesure sens-tu que ton revenu actuel limite la vie que tu veux construire ?\",\"options\":[{\"id\":\"q9o1\",\"text\":\"Il la limite beaucoup et je veux clairement augmenter mon potentiel de revenu\"},{\"id\":\"q9o2\",\"text\":\"Il la limite en partie et j'aurais aimé avoir plus de marge de progression\"},{\"id\":\"q9o3\",\"text\":\"Ce n'est pas idéal, mais ce n'est pas une priorité forte pour moi\"},{\"id\":\"q9o4\",\"text\":\"Je suis à l'aise et je n'accorde pas une importance particulière à l'augmentation de mon revenu\"}]},{\"id\":\"q10\",\"question\":\"Penses-tu que tu pourrais avoir de bonnes performances si tu avais la formation, l'accompagnement et les bons outils ?\",\"options\":[{\"id\":\"q10o1\",\"text\":\"Oui, je crois beaucoup en mon potentiel lorsque j'ai un cadre pour progresser\"},{\"id\":\"q10o2\",\"text\":\"Oui, je pense que je pourrais bien m'adapter\"},{\"id\":\"q10o3\",\"text\":\"Peut-être, mais j'ai quelques doutes sur moi-même\"},{\"id\":\"q10o4\",\"text\":\"Non. Je pense que ce ne serait probablement pas un domaine pour moi\"}]}],\"properties\":[{\"id\":\"FH2397\",\"text\":\"Maison à réhabiliter à Buarcos - Rentabilité 30 % Maison dans le centre historique de Buarcos, à quelques pas de la plage et du quartier typique avec restaurants et commerces. Possibilité de la transformer en 2 appartements : T2 (60 m²) T2+1 (90 m², avec grenier) Investissement estimé : Achat : 190 000 € Travaux : 195 000 € Total : 385 000 € Vente estimée : 500 500 € Rentabilité estimée : 30 % Zone à forte demande et forte valorisation. Excellente opportunité pour du fix & flip. Estimations sous réserve de confirmation des valeurs. Prenez rendez-vous pour votre visite !\"},{\"id\":\"FH2450B\",\"text\":\"Découvrez le charme de vivre à 100 mètres de la mer !\\n\\nNous vous présentons un excellent appartement T2+2, situé dans la zone historique prisée et recherchée des remparts de Buarcos, à Figueira da Foz. Ce bien est le cadre idéal pour qui recherche une vie authentique au bord de la mer, où la brise marine se mêle au charme typique d'un quartier de pêcheurs.\\n\\nImaginez vous réveiller chaque jour en sentant les embruns, sachant qu'à seulement 100 mètres se trouve la plage pour profiter des journées ensoleillées et des baignades rafraîchissantes. C'est le privilège de vivre avec la mer pour voisine, où le bruit des vagues et l'odeur du sel font partie de votre quotidien. Situé dans une zone où il est possible de vivre sans dépendre de la voiture, vous trouverez ici la facilité de vous rendre à pied vers les restaurants typiques, les commerces locaux et tout ce que cette communauté côtière dynamique a à offrir.\\n\\nImaginez marcher dans les rues pittoresques de Buarcos, sentir l'histoire vivante à chaque coin de rue et savourer les meilleurs petiscos de la région à toute heure, à quelques pas de chez vous. Entièrement rénové et équipé, ce bien a été conçu pour offrir un confort, un accueil et une fonctionnalité maximum. Grâce à une distribution intelligente de l'espace, il compte 4 chambres au total (configuration T2+2), offrant l'ampleur idéale pour accueillir toute la famille avec confort et intimité.\\n\\nSur la petite terrasse avec vue sur la mer, imaginez-vous savourant un déjeuner en plein air ou préparant un barbecue en fin de journée, le coucher du soleil en toile de fond. C'est l'endroit idéal pour créer des souvenirs inoubliables et profiter du meilleur que la vie côtière a à offrir. Pour les amoureux d'un mode de vie actif et sain, cet emplacement ne pourrait pas être meilleur.\\n\\nÀ quelques mètres, vous disposez d'une longue avenue en bord de mer, parfaite pour des promenades détendantes ou des footings matinaux, le bruit des vagues accompagnant chaque pas. Et si vous préférez le vélo, profitez des pistes cyclables qui traversent la zone, permettant de rouler en toute sécurité tout en admirant la vue époustouflante de la côte.\\n\\nL'appartement a été rénové avec des matériaux de qualité et un souci du détail, y compris une climatisation servant au chauffage et au confort toute l'année, ainsi que des fenêtres à double vitrage et système oscillo-battant pour garantir isolation et tranquillité. Si vous recherchez un foyer alliant le charme d'un centre historique à la proximité de la plage, la commodité d'être proche de tout et l'espace idéal pour accueillir votre famille, c'est votre occasion.\\n\\nVenez découvrir ce que signifie vivre avec l'âme et le cœur près de la mer, à Figueira da Foz !\"}]}"
+    }
+  ]
+}

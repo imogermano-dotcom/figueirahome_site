@@ -1,0 +1,111 @@
+{
+  "locale": "fr",
+  "sourceSha256": "b4151b5bb8f3a0cb3ccb7d755222c88c0c3a2a1d555d6391c4df41bdd91b9e31",
+  "segments": [
+    {
+      "id": "stats.0.1",
+      "text": "Familles satisfaites"
+    },
+    {
+      "id": "stats.1.1",
+      "text": "Années d'expérience"
+    },
+    {
+      "id": "stats.2.1",
+      "text": "Transactions"
+    },
+    {
+      "id": "features.0.1",
+      "text": "Photographie professionnelle"
+    },
+    {
+      "id": "features.0.2",
+      "text": "Photos et vidéos de haute qualité, incluant des prises de vues aériennes par drone."
+    },
+    {
+      "id": "features.1.1",
+      "text": "Estimation de marché"
+    },
+    {
+      "id": "features.1.2",
+      "text": "Analyse rigoureuse de la valeur réelle de votre bien, fondée sur le marché local actuel."
+    },
+    {
+      "id": "features.2.1",
+      "text": "Marketing digital"
+    },
+    {
+      "id": "features.2.2",
+      "text": "Présence sur les portails immobiliers, Google Ads, les réseaux sociaux et l'e-mailing."
+    },
+    {
+      "id": "features.3.1",
+      "text": "Gestion documentaire"
+    },
+    {
+      "id": "features.3.2",
+      "text": "Nous nous occupons de la documentation et de la préparation de l'acte de vente."
+    },
+    {
+      "id": "services.0.1",
+      "text": "Acheter un bien"
+    },
+    {
+      "id": "services.0.2",
+      "text": "Plus de 78 biens à Figueira da Foz. Appartements, maisons, terrains et locaux commerciaux."
+    },
+    {
+      "id": "services.0.3",
+      "text": "Découvrir les biens"
+    },
+    {
+      "id": "services.1.1",
+      "text": "Vendre votre bien"
+    },
+    {
+      "id": "services.1.2",
+      "text": "Estimation gratuite, photographie professionnelle, drone et marketing digital avancé."
+    },
+    {
+      "id": "services.1.3",
+      "text": "En savoir plus"
+    },
+    {
+      "id": "services.2.1",
+      "text": "Louer ou céder un fonds de commerce"
+    },
+    {
+      "id": "services.2.2",
+      "text": "Médiation de locations et de cessions de fonds de commerce. Procédure simple, documentée et rapide."
+    },
+    {
+      "id": "services.2.3",
+      "text": "Voir les biens disponibles"
+    },
+    {
+      "id": "testimonials.0.1",
+      "text": "Vendeuse - Mars 2025"
+    },
+    {
+      "id": "testimonials.0.2",
+      "text": "L'équipe de Figueira Home a été exceptionnelle. Nous avons vendu l'appartement en moins de 3 semaines."
+    },
+    {
+      "id": "testimonials.1.1",
+      "text": "Acheteur - Janvier 2025"
+    },
+    {
+      "id": "testimonials.1.2",
+      "text": "Nous avons trouvé la maison de nos rêves à Quiaios. La démarche s'est déroulée en toute sérénité."
+    },
+    {
+      "id": "testimonials.2.1",
+      "text": "Vendeuse - Novembre 2024"
+    },
+    {
+      "id": "testimonials.2.2",
+      "text": "Les photos par drone de mon bien étaient impressionnantes. Des professionnels d'excellence."
+    }
+  ],
+  "reviewed": false
+}

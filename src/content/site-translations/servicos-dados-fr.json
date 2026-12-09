@@ -1,0 +1,699 @@
+{
+  "locale": "fr",
+  "sourceSha256": "0c5a0f885d8f9ffd0884614a477ef08f9c4b4999b1a7eb55bd9daee8295ec2a7",
+  "segments": [
+    {
+      "id": "metrics.0.label",
+      "text": "Mandats vendus"
+    },
+    {
+      "id": "metrics.0.note",
+      "text": "Parmi les biens dont nous prenons le mandat, 8 sur 10 finissent vendus. 12 derniers mois."
+    },
+    {
+      "id": "metrics.1.label",
+      "text": "Délai jusqu'à l'offre acceptée"
+    },
+    {
+      "id": "metrics.1.note",
+      "text": "Médiane des 24 derniers mois, de la prise de mandat jusqu'à l'offre acceptée."
+    },
+    {
+      "id": "metrics.2.label",
+      "text": "Visites avant la conclusion"
+    },
+    {
+      "id": "metrics.2.note",
+      "text": "Moyenne par bien, pour les actes authentiques signés en 2026. La visite virtuelle 3D permet de faire le tri avant la visite sur place."
+    },
+    {
+      "id": "metrics.3.label",
+      "text": "Actes de vente non aboutis"
+    },
+    {
+      "id": "metrics.3.note",
+      "text": "Accompagnement juridique et documentaire du début à la fin du processus."
+    },
+    {
+      "id": "steps.0.title",
+      "text": "Analyse de vos attentes"
+    },
+    {
+      "id": "steps.0.text",
+      "text": "Nous vous écoutons en premier lieu : prix souhaité, urgence, engagements financiers et votre situation particulière. La stratégie est construite sur mesure."
+    },
+    {
+      "id": "steps.1.title",
+      "text": "Étude de marché"
+    },
+    {
+      "id": "steps.1.text",
+      "text": "Transactions récentes, concurrence directe, tendances du secteur et connaissance locale. Nous aboutissons à un prix juste, et nous le défendons avec des données."
+    },
+    {
+      "id": "steps.2.title",
+      "text": "Analyse de la documentation"
+    },
+    {
+      "id": "steps.2.text",
+      "text": "Caderneta predial, titre de propriété, autorisation d'utilisation et certificat énergétique. Nous réglons les points en suspens avant la mise en vente, et non à la porte de l'étude notariale."
+    },
+    {
+      "id": "steps.3.title",
+      "text": "Diffusion"
+    },
+    {
+      "id": "steps.3.text",
+      "text": "Photographies et vidéos professionnelles, visite virtuelle 3D, campagnes payantes, portails nationaux et internationaux et vitrine sur l'Avenida Marginal."
+    },
+    {
+      "id": "steps.4.title",
+      "text": "Qualification des acquéreurs"
+    },
+    {
+      "id": "steps.4.text",
+      "text": "Avant toute visite, nous vérifions la motivation, le budget, le besoin de financement et le délai de décision. Moins de visites, davantage de qualité."
+    },
+    {
+      "id": "steps.5.title",
+      "text": "Négociation des offres"
+    },
+    {
+      "id": "steps.5.text",
+      "text": "Chaque offre est analysée et présentée avec son contexte. Nous ne cédons pas sous la pression ; nous ne cédons que lorsque les données le justifient."
+    },
+    {
+      "id": "steps.6.title",
+      "text": "Préparation de la signature"
+    },
+    {
+      "id": "steps.6.text",
+      "text": "CPCV, financement, IMT et coordination avec les avocats, les banques, les solicitadores et les études notariales. Sans mauvaise surprise de dernière minute."
+    },
+    {
+      "id": "steps.7.title",
+      "text": "Signature de l'acte authentique"
+    },
+    {
+      "id": "steps.7.text",
+      "text": "Nous vous accompagnons jusqu'au bout. Vous percevez le montant de votre vente en toute sécurité, en toute transparence et dans les meilleurs délais."
+    },
+    {
+      "id": "steps.8.title",
+      "text": "Après-vente"
+    },
+    {
+      "id": "steps.8.text",
+      "text": "Notre relation ne s'arrête pas à la signature de l'acte. Nous vous accompagnons dans le transfert des contrats d'eau, d'électricité, de gaz et de télécommunications, et nous vous recommandons des entreprises de confiance pour les déménagements, les nettoyages et les travaux de rénovation. Nous restons à votre disposition pour tout ce dont vous aurez besoin."
+    },
+    {
+      "id": "pillars.0.title",
+      "text": "Storytelling avec l'IA"
+    },
+    {
+      "id": "pillars.0.text",
+      "text": "Nous donnons vie au potentiel de votre bien : le jardin avec piscine un après-midi d'été, la terrasse en fin de journée avec le soleil qui descend sur la mer. L'acquéreur ne voit pas des pièces, il s'imagine y vivre."
+    },
+    {
+      "id": "pillars.0.tag",
+      "text": "Imaginer avant de visiter"
+    },
+    {
+      "id": "pillars.1.title",
+      "text": "Minifilms avec les conseillers"
+    },
+    {
+      "id": "pillars.1.text",
+      "text": "Le conseiller présente le bien en vidéo et montre l'environnement : accès, commerces, proximité de la mer. Sous-titré en portugais, en anglais et en français, pour Instagram, Facebook, YouTube, TikTok et LinkedIn."
+    },
+    {
+      "id": "pillars.1.tag",
+      "text": "Visage et confiance"
+    },
+    {
+      "id": "pillars.2.title",
+      "text": "Campagnes payantes sur les réseaux sociaux"
+    },
+    {
+      "id": "pillars.2.text",
+      "text": "Publicité ciblée par localisation, âge, centres d'intérêt et comportement de recherche. Un investissement réel pour placer votre bien devant ceux qui ont l'intention d'acheter."
+    },
+    {
+      "id": "pillars.2.tag",
+      "text": "Portée ciblée"
+    },
+    {
+      "id": "pillars.3.title",
+      "text": "Mise en avant sur Idealista"
+    },
+    {
+      "id": "pillars.3.text",
+      "text": "Nous positionnons votre bien en tête de liste du plus grand portail du pays. Sur les premières positions, on reçoit des contacts ; en quatrième page, on ne reçoit que le silence."
+    },
+    {
+      "id": "pillars.3.tag",
+      "text": "Premières places"
+    },
+    {
+      "id": "flowSteps.0.0",
+      "text": "Croisement des profils"
+    },
+    {
+      "id": "flowSteps.0.1",
+      "text": "L'IA analyse l'ensemble du portefeuille et identifie les clients dont les préférences correspondent à votre bien. En quelques minutes, et non en quelques jours."
+    },
+    {
+      "id": "flowSteps.1.0",
+      "text": "Contact proactif"
+    },
+    {
+      "id": "flowSteps.1.1",
+      "text": "Des centaines d'acquéreurs contactés simultanément, de manière personnalisée et prioritaire, sans qu'aucun ne reste sans réponse."
+    },
+    {
+      "id": "flowSteps.2.0",
+      "text": "Qualification finale par le conseiller"
+    },
+    {
+      "id": "flowSteps.2.1",
+      "text": "Ceux qui manifestent un intérêt réel sont transmis au conseiller, qui valide la motivation, le budget et le délai avant de programmer la visite."
+    },
+    {
+      "id": "vsteps.0.0",
+      "text": "Identifier le potentiel"
+    },
+    {
+      "id": "vsteps.0.1",
+      "text": "Avant le tournage, nous analysons votre bien et identifions les atouts qui sauront toucher le bon acquéreur. Un jardin devient un après-midi en famille. Une terrasse, un moment de paix en fin de journée. Un grand séjour, une famille réunie."
+    },
+    {
+      "id": "vsteps.1.0",
+      "text": "Réaliser le minifilm"
+    },
+    {
+      "id": "vsteps.1.1",
+      "text": "Le conseiller présente le bien en vidéo, à la première personne. L'intelligence artificielle complète les scénarios de vie : piscine dans le jardin, barbecue le week-end, quelqu'un qui lit sur la terrasse en fin d'après-midi. Un contenu à fort impact émotionnel immédiat, que peu d'acteurs proposent encore au Portugal."
+    },
+    {
+      "id": "vsteps.2.0",
+      "text": "Campagne payante sur les réseaux sociaux"
+    },
+    {
+      "id": "vsteps.2.1",
+      "text": "Instagram, Facebook, YouTube, TikTok et LinkedIn. Des campagnes payantes et ciblées qui touchent des milliers d'acquéreurs potentiels, y compris ceux qui ne cherchaient même pas de logement. Plus les personnes voient votre bien, plus il est facile d'obtenir le prix que vous souhaitez."
+    },
+    {
+      "id": "cases.0.title",
+      "text": "Appartement T1 dans un emplacement privilégié · Figueira da Foz"
+    },
+    {
+      "id": "cases.0.badgeLabel",
+      "text": "✓ Vendu"
+    },
+    {
+      "id": "cases.0.metrics.0.label",
+      "text": "prospects générés"
+    },
+    {
+      "id": "cases.0.metrics.1.label",
+      "text": "jours jusqu'à l'acceptation d'une offre"
+    },
+    {
+      "id": "cases.0.metrics.2.label",
+      "text": "visite sur place"
+    },
+    {
+      "id": "cases.0.metrics.3.label",
+      "text": "négociation · vendu au prix demandé"
+    },
+    {
+      "id": "cases.0.note",
+      "text": "Une seule visite sur place a suffi pour générer l'offre."
+    },
+    {
+      "id": "cases.0.filmLabel",
+      "text": "La campagne qui a permis de vendre ce bien"
+    },
+    {
+      "id": "cases.1.title",
+      "text": "Appartement · Opportunité de vacances"
+    },
+    {
+      "id": "cases.1.badgeLabel",
+      "text": "✓ Vendu"
+    },
+    {
+      "id": "cases.1.metrics.0.label",
+      "text": "prospects générés"
+    },
+    {
+      "id": "cases.1.metrics.1.label",
+      "text": "jours jusqu'à l'acceptation d'une offre"
+    },
+    {
+      "id": "cases.1.metrics.2.label",
+      "text": "visite sur place"
+    },
+    {
+      "id": "cases.1.metrics.3.label",
+      "text": "négociation par rapport au prix affiché"
+    },
+    {
+      "id": "cases.1.note",
+      "text": "193 prospects et une seule visite sur place ont suffi pour conclure en 15 jours."
+    },
+    {
+      "id": "cases.1.filmLabel",
+      "text": "La campagne qui a permis de vendre ce bien"
+    },
+    {
+      "id": "cases.2.title",
+      "text": "Étage de maison T4 avec garage et annexe"
+    },
+    {
+      "id": "cases.2.badgeLabel",
+      "text": "Réservé"
+    },
+    {
+      "id": "cases.2.metrics.0.label",
+      "text": "prospects générés"
+    },
+    {
+      "id": "cases.2.metrics.1.label",
+      "text": "jours jusqu'à l'acceptation d'une offre"
+    },
+    {
+      "id": "cases.2.metrics.2.label",
+      "text": "visites sur place"
+    },
+    {
+      "id": "cases.2.metrics.3.label",
+      "text": "négociation par rapport au prix affiché"
+    },
+    {
+      "id": "cases.2.note",
+      "text": "Bien d'une plus grande complexité : la négociation reste néanmoins inférieure à la moyenne du marché, qui varie entre 3 % et 10 %."
+    },
+    {
+      "id": "cases.2.filmLabel",
+      "text": "La campagne qui a conduit à la réservation"
+    },
+    {
+      "id": "cases.3.title",
+      "text": "T3 rénové avec garage · Plage de Buarcos"
+    },
+    {
+      "id": "cases.3.badgeLabel",
+      "text": "En campagne"
+    },
+    {
+      "id": "cases.3.metrics.0.label",
+      "text": "leads générés"
+    },
+    {
+      "id": "cases.3.metrics.1.label",
+      "text": "jours de campagne"
+    },
+    {
+      "id": "cases.3.metrics.2.label",
+      "text": "visites sur place"
+    },
+    {
+      "id": "cases.3.note",
+      "text": "En phase de pré-vente sur les réseaux sociaux, avant même d'être mis en ligne sur les portails."
+    },
+    {
+      "id": "cases.3.filmLabel",
+      "text": "La campagne actuellement en ligne"
+    },
+    {
+      "id": "cases.4.title",
+      "text": "T2 vue mer · Résidence de luxe · Face à la plage"
+    },
+    {
+      "id": "cases.4.badgeLabel",
+      "text": "En campagne"
+    },
+    {
+      "id": "cases.4.metrics.0.label",
+      "text": "leads générés"
+    },
+    {
+      "id": "cases.4.metrics.1.label",
+      "text": "jours de campagne"
+    },
+    {
+      "id": "cases.4.metrics.2.label",
+      "text": "prix demandé"
+    },
+    {
+      "id": "cases.4.note",
+      "text": "Bien de luxe : 344 leads qualifiés en 34 jours, en pré-vente exclusive."
+    },
+    {
+      "id": "cases.4.filmLabel",
+      "text": "La campagne actuellement en ligne"
+    },
+    {
+      "id": "cases.5.title",
+      "text": "T2 au centre de Figueira da Foz · Prêt à habiter"
+    },
+    {
+      "id": "cases.5.badgeLabel",
+      "text": "En campagne"
+    },
+    {
+      "id": "cases.5.metrics.0.label",
+      "text": "leads générés"
+    },
+    {
+      "id": "cases.5.metrics.1.label",
+      "text": "jours de campagne"
+    },
+    {
+      "id": "cases.5.metrics.2.label",
+      "text": "visites sur place"
+    },
+    {
+      "id": "cases.5.note",
+      "text": "En phase de qualification des acheteurs avant d'être mis en ligne sur les portails."
+    },
+    {
+      "id": "cases.5.filmLabel",
+      "text": "La campagne actuellement en ligne"
+    },
+    {
+      "id": "videos.0.title",
+      "text": "Maison T5 avec studio indépendant · Quinta da Borloteira"
+    },
+    {
+      "id": "videos.1.title",
+      "text": "Bellevue · Commerces et bureaux dans le Bairro Novo"
+    },
+    {
+      "id": "videos.2.title",
+      "text": "T4 en ville avec garage · Excellent état"
+    },
+    {
+      "id": "videos.3.title",
+      "text": "T2 avec terrasse au centre · Prêt à habiter"
+    },
+    {
+      "id": "videos.4.title",
+      "text": "Maison T2+T2 rénovée · À 100 m de la plage de Buarcos"
+    },
+    {
+      "id": "videos.5.title",
+      "text": "T3 neuf à louer · Buarcos"
+    },
+    {
+      "id": "videos.5.flag",
+      "text": "Réservé"
+    },
+    {
+      "id": "countries.0.name",
+      "text": "Portugal"
+    },
+    {
+      "id": "countries.1.name",
+      "text": "Royaume-Uni"
+    },
+    {
+      "id": "countries.1.soon",
+      "text": "Rightmove — en cours d'analyse"
+    },
+    {
+      "id": "countries.2.name",
+      "text": "France"
+    },
+    {
+      "id": "countries.3.name",
+      "text": "Allemagne / Autriche"
+    },
+    {
+      "id": "countries.4.name",
+      "text": "États-Unis"
+    },
+    {
+      "id": "countries.5.name",
+      "text": "Brésil"
+    },
+    {
+      "id": "properstarFlags.0.0",
+      "text": "Belgique"
+    },
+    {
+      "id": "properstarFlags.1.0",
+      "text": "Pays-Bas"
+    },
+    {
+      "id": "properstarFlags.2.0",
+      "text": "Suisse"
+    },
+    {
+      "id": "properstarFlags.3.0",
+      "text": "Pologne"
+    },
+    {
+      "id": "properstarFlags.4.0",
+      "text": "Roumanie"
+    },
+    {
+      "id": "properstarFlags.5.0",
+      "text": "Grèce"
+    },
+    {
+      "id": "properstarFlags.6.0",
+      "text": "Chypre"
+    },
+    {
+      "id": "properstarFlags.7.0",
+      "text": "Suède"
+    },
+    {
+      "id": "properstarFlags.8.0",
+      "text": "Danemark"
+    },
+    {
+      "id": "properstarFlags.9.0",
+      "text": "Luxembourg"
+    },
+    {
+      "id": "properstarFlags.10.0",
+      "text": "Canada"
+    },
+    {
+      "id": "properstarFlags.11.0",
+      "text": "Mexique"
+    },
+    {
+      "id": "properstarFlags.12.0",
+      "text": "Chine"
+    },
+    {
+      "id": "properstarFlags.13.0",
+      "text": "Inde"
+    },
+    {
+      "id": "properstarFlags.14.0",
+      "text": "Japon"
+    },
+    {
+      "id": "properstarFlags.15.0",
+      "text": "Singapour"
+    },
+    {
+      "id": "properstarFlags.16.0",
+      "text": "Malaisie"
+    },
+    {
+      "id": "properstarFlags.17.0",
+      "text": "Émirats arabes unis"
+    },
+    {
+      "id": "properstarFlags.18.0",
+      "text": "Qatar"
+    },
+    {
+      "id": "properstarFlags.19.0",
+      "text": "Hong Kong"
+    },
+    {
+      "id": "properstarFlags.20.0",
+      "text": "Philippines"
+    },
+    {
+      "id": "properstarFlags.21.0",
+      "text": "Australie"
+    },
+    {
+      "id": "properstarFlags.22.0",
+      "text": "Nouvelle-Zélande"
+    },
+    {
+      "id": "properstarFlags.23.0",
+      "text": "Afrique du Sud"
+    },
+    {
+      "id": "properstarFlags.24.0",
+      "text": "Maurice"
+    },
+    {
+      "id": "techCards.0.title",
+      "text": "Visite virtuelle 3D"
+    },
+    {
+      "id": "techCards.0.text",
+      "text": "L'acheteur parcourt votre bien à toute heure, de n'importe où dans le monde, et peut mesurer les espaces dans l'environnement virtuel pour vérifier si les meubles tiennent, avant même de le visiter."
+    },
+    {
+      "id": "techCards.1.title",
+      "text": "Matching par IA"
+    },
+    {
+      "id": "techCards.1.text",
+      "text": "Croisement automatique entre les caractéristiques de votre bien et les préférences de tous les acheteurs du portefeuille. L'acheteur idéal se trouve peut-être déjà dans notre base de données."
+    },
+    {
+      "id": "techCards.2.title",
+      "text": "Qualification par IA"
+    },
+    {
+      "id": "techCards.2.text",
+      "text": "Tri automatique des personnes intéressées 24/7, dans toutes les langues, avec collecte des informations essentielles avant que le contact n'arrive au conseiller. Aucune opportunité manquée."
+    },
+    {
+      "id": "techCards.2.badge",
+      "text": "En cours de développement"
+    },
+    {
+      "id": "techCards.3.title",
+      "text": "Portail du propriétaire"
+    },
+    {
+      "id": "techCards.3.text",
+      "text": "Tout ce qui est réalisé pour votre bien et ce qu'il a déjà rapporté, en temps réel : campagnes en cours, contacts générés, visites effectuées et avis des personnes ayant visité le logement. Sans avoir à téléphoner pour demander."
+    },
+    {
+      "id": "techCards.3.badge",
+      "text": "Bientôt disponible"
+    },
+    {
+      "id": "ai247Cards.0.title",
+      "text": "Réponse immédiate"
+    },
+    {
+      "id": "ai247Cards.0.text",
+      "text": "L'agent répond instantanément à toute question sur votre bien : caractéristiques, prix, localisation et disponibilité pour une visite."
+    },
+    {
+      "id": "ai247Cards.1.title",
+      "text": "Toutes les langues"
+    },
+    {
+      "id": "ai247Cards.1.text",
+      "text": "Les acheteurs britanniques, français, allemands ou brésiliens bénéficient de la même qualité de service qu'un client portugais."
+    },
+    {
+      "id": "ai247Cards.2.title",
+      "text": "Planification des visites"
+    },
+    {
+      "id": "ai247Cards.2.text",
+      "text": "Lorsque le client est qualifié, l'agent planifie la visite avec le conseiller, sans délai, sans attente, sans opportunité manquée."
+    },
+    {
+      "id": "ai247Cards.3.title",
+      "text": "Contact proactif"
+    },
+    {
+      "id": "ai247Cards.3.text",
+      "text": "En plus de répondre, l'agent contacte activement des centaines d'acquéreurs de notre base de données dont le profil correspond à votre bien immobilier."
+    },
+    {
+      "id": "aboutStats.0.label",
+      "text": "Satisfaites depuis 2009"
+    },
+    {
+      "id": "aboutStats.1.label",
+      "text": "Jusqu'à l'offre acceptée, à 97 % du prix demandé. Médianes des 24 derniers mois"
+    },
+    {
+      "id": "aboutStats.2.label",
+      "text": "Documentation toujours en règle pour la signature de l'acte authentique"
+    },
+    {
+      "id": "team.0.role",
+      "text": "Associée et Gérante"
+    },
+    {
+      "id": "team.0.bio",
+      "text": "Responsable du suivi des dossiers, de la documentation et de la préparation des actes authentiques."
+    },
+    {
+      "id": "team.1.role",
+      "text": "Directeur commercial"
+    },
+    {
+      "id": "team.1.bio",
+      "text": "Active dans l'intermédiation immobilière depuis 2006, avec une expérience commerciale et de gestion d'agences."
+    },
+    {
+      "id": "team.2.role",
+      "text": "Consultante"
+    },
+    {
+      "id": "team.2.bio",
+      "text": "Formée en design de communication et production audiovisuelle ; allie proximité, écoute et communication claire."
+    },
+    {
+      "id": "team.3.role",
+      "text": "Audiovisuel"
+    },
+    {
+      "id": "team.3.bio",
+      "text": "Monteuse vidéo, avec une expérience de production audiovisuelle pour des marques et des projets technologiques."
+    },
+    {
+      "id": "team.4.role",
+      "text": "Consultante"
+    },
+    {
+      "id": "team.4.bio",
+      "text": "Forte d'une expérience en vente, elle accompagne chaque client avec transparence, honnêteté et dévouement."
+    },
+    {
+      "id": "team.5.role",
+      "text": "Consultante"
+    },
+    {
+      "id": "team.5.bio",
+      "text": "Consultante immobilière dédiée à simplifier chaque décision avec proximité, confiance et transparence."
+    },
+    {
+      "id": "precoNums.0.label",
+      "text": "Du prix demandé obtenu"
+    },
+    {
+      "id": "precoNums.0.note",
+      "text": "Médiane des 24 derniers mois."
+    },
+    {
+      "id": "precoNums.1.label",
+      "text": "Jusqu'à l'offre acceptée"
+    },
+    {
+      "id": "precoNums.1.note",
+      "text": "Médiane des 24 derniers mois, de la prise de mandat jusqu'à l'offre acceptée."
+    },
+    {
+      "id": "precoNums.2.label",
+      "text": "Mandats vendus"
+    },
+    {
+      "id": "precoNums.2.note",
+      "text": "12 derniers mois."
+    }
+  ],
+  "reviewed": false
+}

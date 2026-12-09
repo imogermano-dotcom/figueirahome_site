@@ -1,0 +1,63 @@
+{
+  "locale": "en",
+  "sourceSha256": "0c5a0f885d8f9ffd0884614a477ef08f9c4b4999b1a7eb55bd9daee8295ec2a7",
+  "segments": [
+    {
+      "id": "metrics.0.suffix",
+      "text": "in 10"
+    },
+    {
+      "id": "metrics.1.suffix",
+      "text": "days"
+    },
+    {
+      "id": "aboutStats.0.value",
+      "text": "+300 families"
+    },
+    {
+      "id": "aboutStats.1.value",
+      "text": "62 days"
+    },
+    {
+      "id": "aboutStats.2.value",
+      "text": "0 failed deeds"
+    },
+    {
+      "id": "precoNums.1.value",
+      "text": "62 days"
+    },
+    {
+      "id": "precoNums.2.value",
+      "text": "8 in 10"
+    },
+    {
+      "id": "attribute.7",
+      "text": "A family shaking hands with two Figueira Home consultants at the door of a house, with a Sold sign in the garden"
+    },
+    {
+      "id": "attribute.8",
+      "text": "Flags of the countries in the Properstar Global network"
+    },
+    {
+      "id": "attribute.9",
+      "text": "A seller says she wants to sell for 350,000 euros, a consultant proposes listing at 380,000 euros to leave room for negotiation, and the buyer replies that the bank valued the house at 290,000 euros."
+    },
+    {
+      "id": "contact.0",
+      "text": "A well-founded market study of your property"
+    },
+    {
+      "id": "contact.1",
+      "text": "A marketing plan with defined actions and dates"
+    },
+    {
+      "id": "contact.2",
+      "text": "A review of the documentation before going to market"
+    },
+    {
+      "id": "contact.3",
+      "text": "A dedicated consultant from start to finish, right through to the deed"
+    }
+  ],
+  "reviewed": false
+}

@@ -1,0 +1,225 @@
+{
+  "locale": "fr",
+  "sourceSha256": "73e9e0c988097ca3dad2c6200915530022188c1f1b826d6b45d224377135499e",
+  "reviewed": false,
+  "source": [
+    {
+      "id": "text.0",
+      "text": "Conhecimento local"
+    },
+    {
+      "id": "text.1",
+      "text": "Conhecemos a Figueira da Foz para lá dos mapas: as zonas, os ritmos e o valor de cada localização."
+    },
+    {
+      "id": "text.2",
+      "text": "Apresentação que valoriza"
+    },
+    {
+      "id": "text.3",
+      "text": "Fotografia, vídeo, drone e comunicação digital colocados ao serviço de cada imóvel."
+    },
+    {
+      "id": "text.4",
+      "text": "Relações transparentes"
+    },
+    {
+      "id": "text.5",
+      "text": "Explicamos cada decisão, acompanhamos cada etapa e mantemos o processo claro do início ao fim."
+    },
+    {
+      "id": "text.6",
+      "text": "Rigor no processo"
+    },
+    {
+      "id": "text.7",
+      "text": "Tratamos cada negócio com preparação, acompanhamento documental e foco no resultado certo."
+    },
+    {
+      "id": "text.8",
+      "text": "Espaço de trabalho da Figueira Home com vista para a costa"
+    },
+    {
+      "id": "text.9",
+      "text": "Figueira da Foz desde 2009"
+    },
+    {
+      "id": "text.10",
+      "text": "Uma casa é mais do que um negócio."
+    },
+    {
+      "id": "text.11",
+      "text": "É uma decisão de vida. A Figueira Home junta experiência local, método e proximidade para tornar cada transação mais segura e mais simples."
+    },
+    {
+      "id": "text.12",
+      "text": "A nossa história"
+    },
+    {
+      "id": "text.13",
+      "text": "Imobiliária local, com visão atual."
+    },
+    {
+      "id": "text.14",
+      "text": "A Figueira Home nasceu em 2009 para fazer a diferença no mercado imobiliário da região. Somos uma equipa local, licenciada pelo IMPIC com AMI 7968, que trabalha a compra, venda, arrendamento e avaliação de imóveis com acompanhamento próximo."
+    },
+    {
+      "id": "text.15",
+      "text": "Aliamos relações de confiança a ferramentas atuais de apresentação e divulgação. O objetivo é simples: dar a cada cliente informação clara, exposição eficaz e apoio real em cada decisão."
+    },
+    {
+      "id": "text.16",
+      "text": "Ano de fundação"
+    },
+    {
+      "id": "text.17",
+      "text": "Licença de mediação imobiliária"
+    },
+    {
+      "id": "text.18",
+      "text": "Conhecimento de mercado local"
+    },
+    {
+      "id": "text.19",
+      "text": "Como trabalhamos"
+    },
+    {
+      "id": "text.20",
+      "text": "Cada imóvel merece uma estratégia à medida."
+    },
+    {
+      "id": "text.21",
+      "text": "As pessoas"
+    },
+    {
+      "id": "text.22",
+      "text": "Uma equipa que conhece o seu próximo passo."
+    },
+    {
+      "id": "text.23",
+      "text": "Falar connosco"
+    },
+    {
+      "id": "text.24",
+      "text": "Vamos conversar"
+    },
+    {
+      "id": "text.25",
+      "text": "Procura uma equipa para o acompanhar?"
+    },
+    {
+      "id": "text.26",
+      "text": "Entrar em contacto"
+    }
+  ],
+  "segments": [
+    {
+      "id": "text.0",
+      "text": "Connaissance locale"
+    },
+    {
+      "id": "text.1",
+      "text": "Nous connaissons Figueira da Foz au-delà des cartes : les secteurs, les rythmes et la valeur de chaque emplacement."
+    },
+    {
+      "id": "text.2",
+      "text": "Une présentation qui valorise"
+    },
+    {
+      "id": "text.3",
+      "text": "Photographie, vidéo, drone et communication numérique mis au service de chaque bien."
+    },
+    {
+      "id": "text.4",
+      "text": "Des relations transparentes"
+    },
+    {
+      "id": "text.5",
+      "text": "Nous expliquons chaque décision, accompagnons chaque étape et gardons le processus clair du début à la fin."
+    },
+    {
+      "id": "text.6",
+      "text": "Une rigueur dans le processus"
+    },
+    {
+      "id": "text.7",
+      "text": "Nous traitons chaque transaction avec une préparation minutieuse, un suivi documentaire et une attention portée au résultat juste."
+    },
+    {
+      "id": "text.8",
+      "text": "Espace de travail de Figueira Home avec vue sur la côte"
+    },
+    {
+      "id": "text.9",
+      "text": "Figueira da Foz depuis 2009"
+    },
+    {
+      "id": "text.10",
+      "text": "Une maison est plus qu'une transaction."
+    },
+    {
+      "id": "text.11",
+      "text": "C'est une décision de vie. Figueira Home allie expérience locale, méthode et proximité pour rendre chaque transaction plus sûre et plus simple."
+    },
+    {
+      "id": "text.12",
+      "text": "Notre histoire"
+    },
+    {
+      "id": "text.13",
+      "text": "Une agence immobilière locale, avec une vision actuelle."
+    },
+    {
+      "id": "text.14",
+      "text": "Figueira Home a vu le jour en 2009 pour faire la différence sur le marché immobilier de la région. Nous sommes une équipe locale, titulaire de la licence délivrée par l'IMPIC sous le numéro AMI 7968, qui assure l'achat, la vente, la location et l'estimation de biens immobiliers, avec un accompagnement de proximité."
+    },
+    {
+      "id": "text.15",
+      "text": "Nous associons des relations de confiance à des outils actuels de présentation et de diffusion. L'objectif est simple : offrir à chaque client une information claire, une exposition efficace et un soutien réel à chaque décision."
+    },
+    {
+      "id": "text.16",
+      "text": "Année de fondation"
+    },
+    {
+      "id": "text.17",
+      "text": "Licence de médiation immobilière"
+    },
+    {
+      "id": "text.18",
+      "text": "Connaissance du marché local"
+    },
+    {
+      "id": "text.19",
+      "text": "Notre façon de travailler"
+    },
+    {
+      "id": "text.20",
+      "text": "Chaque bien mérite une stratégie sur mesure."
+    },
+    {
+      "id": "text.21",
+      "text": "Les personnes"
+    },
+    {
+      "id": "text.22",
+      "text": "Une équipe qui connaît votre prochaine étape."
+    },
+    {
+      "id": "text.23",
+      "text": "Nous contacter"
+    },
+    {
+      "id": "text.24",
+      "text": "Parlons-en"
+    },
+    {
+      "id": "text.25",
+      "text": "Vous recherchez une équipe pour vous accompagner ?"
+    },
+    {
+      "id": "text.26",
+      "text": "Prendre contact"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "67712dc1489fc46e235de830f03da42f856cb7191a7640beffd8ace752c24de2",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Louer"
+    },
+    {
+      "id": "meta.title",
+      "text": "Acheter ou louer un logement : découvrez quelle est la meilleure option pour vous"
+    },
+    {
+      "id": "meta.description",
+      "text": "Acheter ou louer une maison : découvrez quelle est la meilleure option pour vous À un moment de la vie, le besoin ou l'envie de choisir entre acheter ou louer une maison se présente. Cette décision, cependant, n'est pas simple, car"
+    },
+    {
+      "id": "meta.readTime",
+      "text": "3 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Acheter ou louer un logement : découvrez quelle est la meilleure option pour vous"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Acheter ou louer une maison : découvrez quelle est la meilleure option pour vous"
+    },
+    {
+      "id": "block.1.text",
+      "text": "À un moment de la vie, le besoin ou l'envie de choisir entre acheter ou louer une maison se présente. Cette décision, cependant, n'est pas simple, car elle dépend de plusieurs facteurs, tels que le budget, le mode de vie et la situation personnelle. Pour vous aider à prendre la meilleure décision, nous avons réuni des informations importantes qui expliquent les avantages et inconvénients de chaque option."
+    },
+    {
+      "id": "block.2.text",
+      "text": "La transformation du marché immobilier"
+    },
+    {
+      "id": "block.3.text",
+      "text": "Traditionnellement, les Portugais privilégiaient l'achat d'un logement, en valorisant la stabilité et la sécurité que procure la propriété. Cependant, ces dernières années, la crise financière et les évolutions du marché immobilier ont fait gagner du terrain à la location. Avec des prix élevés et une plus grande mobilité sur le marché du travail, de nombreuses personnes ont commencé à préférer louer plutôt qu'investir dans l'achat."
+    },
+    {
+      "id": "block.4.text",
+      "text": "Acheter une maison : avantages et inconvénients"
+    },
+    {
+      "id": "block.5.text",
+      "text": "Acheter une maison est le rêve de beaucoup de personnes et représente une étape importante de stabilité et de constitution de patrimoine. Cependant, l'achat implique des coûts initiaux élevés et un engagement financier à long terme."
+    },
+    {
+      "id": "block.6.text",
+      "text": "Avantages de l'achat :"
+    },
+    {
+      "id": "block.7.item.0",
+      "text": "Patrimoine propre : vous investissez dans un bien qui vous appartiendra."
+    },
+    {
+      "id": "block.7.item.1",
+      "text": "Liberté de personnalisation : il est possible d'adapter et de remodeler le bien selon vos"
+    },
+    {
+      "id": "block.8.text",
+      "text": "préférences. · Potentiel de revenus : le bien peut être loué, générant un revenu supplémentaire. · Mensualité compétitive : bien souvent, les mensualités de crédit immobilier sont inférieures à la"
+    },
+    {
+      "id": "block.9.text",
+      "text": "valeur du loyer."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Inconvénients de l'achat :"
+    },
+    {
+      "id": "block.11.text",
+      "text": "· Frais supplémentaires : l'IMI, les charges de copropriété et l'entretien du bien incombent au propriétaire."
+    },
+    {
+      "id": "block.12.text",
+      "text": "· Engagement financier : exige une planification rigoureuse pour faire face aux mensualités."
+    },
+    {
+      "id": "block.13.item.0",
+      "text": "Dépréciation du bien : il existe un risque que la valeur du bien diminue avec le temps."
+    },
+    {
+      "id": "block.13.item.1",
+      "text": "Apport initial élevé : la banque finance jusqu'à 90 % de la valeur, mais le reste (10 % ou plus) et"
+    },
+    {
+      "id": "block.14.text",
+      "text": "autres frais doivent être payés à l'avance. Si vous recherchez la stabilité, souhaitez constituer un patrimoine et disposez des moyens financiers nécessaires pour faire face aux coûts, acheter une maison peut être la meilleure option."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Louer une maison : avantages et inconvénients"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Louer un logement, en revanche, est une solution pratique et plus souple, notamment pour ceux qui ne souhaitent pas s'engager dans un crédit immobilier ou qui recherchent de la mobilité."
+    },
+    {
+      "id": "block.17.text",
+      "text": "Avantages de la location :"
+    },
+    {
+      "id": "block.18.item.0",
+      "text": "Investissement initial moindre : il n'est pas nécessaire de payer un apport ni des frais élevés."
+    },
+    {
+      "id": "block.18.item.1",
+      "text": "Plus grande mobilité : permet de changer de logement ou de ville facilement."
+    },
+    {
+      "id": "block.18.item.2",
+      "text": "Moins de responsabilités : le bailleur est responsable des dépenses telles que l'entretien,"
+    },
+    {
+      "id": "block.19.text",
+      "text": "charges de copropriété et impôts."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Inconvénients de la location :"
+    },
+    {
+      "id": "block.21.item.0",
+      "text": "Aucune constitution de patrimoine : la somme versée ne vous permet pas de constituer un investissement."
+    },
+    {
+      "id": "block.21.item.1",
+      "text": "Instabilité contractuelle : Vous dépendez du contrat de location et de la volonté du"
+    },
+    {
+      "id": "block.22.text",
+      "text": "propriétaire bailleur. · Manque de liberté : il n'est pas possible d'apporter des modifications au bien sans autorisation. · Coût à long terme : il peut devenir aussi cher, voire plus cher, que l'achat d'un logement."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Louer convient à ceux qui recherchent de la flexibilité, qui débutent leur carrière ou qui ne disposent pas de la stabilité financière nécessaire pour acheter."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Acheter ou louer ­ Quel est le meilleur choix pour vous ?"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Acheter ou louer un logement est une décision complexe qui exige l'analyse de plusieurs facteurs, tels que votre situation financière, vos objectifs de vie et le marché immobilier. Si vous privilégiez la stabilité et disposez des moyens nécessaires pour réaliser un investissement à long terme, acheter peut être le bon choix. En revanche, si vous recherchez de la flexibilité et préférez éviter l'engagement d'un crédit immobilier, louer peut être la meilleure solution. Évaluez vos besoins, définissez vos priorités et anticipez pour choisir l'option qui s'adapte le mieux à votre moment de vie."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "status": "candidate",
+  "reviewed": false,
+  "candidate": {
+    "kind": "complete",
+    "document": "cookies",
+    "sourceHash": "fb3a0f700ed26d347c189f0acd3bcedd9045cad1be5612cf68dba1cdc0b8c229",
+    "textHash": "161874d5a27668ce0a1e80bd1878055acb957eb0b83456aa0b4d51c9c40c3f2f",
+    "glossaryVersion": "v1",
+    "locale": "fr",
+    "segments": [
+      {
+        "id": "segment.0",
+        "text": "Figueira Home"
+      },
+      {
+        "id": "segment.1",
+        "text": "Politique de cookies"
+      },
+      {
+        "id": "segment.2",
+        "text": "Dernière mise à jour : 28 août 2026"
+      },
+      {
+        "id": "segment.3",
+        "text": "1. Qu'est-ce que les cookies ?"
+      },
+      {
+        "id": "segment.4",
+        "text": "Les cookies sont de petits fichiers d'information stockés sur votre équipement par l'intermédiaire du navigateur. Ils conservent des informations liées à vos préférences et au fonctionnement du site web, sans inclure, en eux-mêmes, de données personnelles permettant de vous identifier directement."
+      },
+      {
+        "id": "segment.5",
+        "text": "2. À quoi servent-ils ?"
+      },
+      {
+        "id": "segment.6",
+        "text": "Les cookies contribuent à rendre la navigation plus rapide, plus sûre et plus efficace, en permettant de mémoriser des options techniques et de comprendre le fonctionnement du site web. Ils peuvent également être utilisés, lorsque le consentement est donné, pour analyser l'utilisation du site ou améliorer les services proposés."
+      },
+      {
+        "id": "segment.7",
+        "text": "3. Types et durée"
+      },
+      {
+        "id": "segment.8",
+        "text": "Les cookies de session sont temporaires et sont supprimés lorsque vous fermez le navigateur. Les cookies persistants restent sur votre équipement jusqu'à leur suppression ou jusqu'à l'expiration de leur durée de validité, ce qui permet de mémoriser vos préférences lors d'une future visite."
+      },
+      {
+        "id": "segment.9",
+        "text": "4. Catégories de cookies"
+      },
+      {
+        "id": "segment.10",
+        "text": "⟦0⟧Strictement nécessaires :⟦/0⟧ permettent la navigation, la sécurité et l'utilisation des fonctionnalités essentielles du site web. Sans ces cookies, certains services demandés ne peuvent pas être fournis."
+      },
+      {
+        "id": "segment.11",
+        "text": "⟦0⟧Fonctionnalité :⟦/0⟧ conservent les préférences d'utilisation, afin qu'il ne soit pas nécessaire de reconfigurer le site web à chaque visite."
+      },
+      {
+        "id": "segment.12",
+        "text": "⟦0⟧Analytiques :⟦/0⟧ permettent de recueillir des statistiques agrégées sur l'utilisation du site web, afin d'en améliorer le fonctionnement."
+      },
+      {
+        "id": "segment.13",
+        "text": "⟦0⟧Tiers et publicité :⟦/0⟧ peuvent mesurer l'efficacité d'applications, de contenus ou de publicités de tiers et personnaliser les communications. Ils ne seront utilisés que lorsque cela est applicable et avec le consentement exigé par la loi."
+      },
+      {
+        "id": "segment.14",
+        "text": "5. Cookies utilisés sur ce site web"
+      },
+      {
+        "id": "segment.15",
+        "text": "Le site web utilise des cookies strictement nécessaires à son fonctionnement et à la fourniture des services proposés."
+      },
+      {
+        "id": "segment.16",
+        "text": "Nous utilisons également, uniquement après votre consentement préalable donné via la bannière cookies, ⟦0⟧Google Analytics⟦/0⟧ (statistiques agrégées d'utilisation du site web) et ⟦1⟧Meta Pixel⟦/1⟧ (mesure de l'efficacité des campagnes publicitaires sur Facebook et Instagram). Ces cookies ne sont installés qu'après acceptation de cette option, et vous pouvez retirer votre consentement à tout moment via \"Préférences de cookies\", en bas de page du site web."
+      },
+      {
+        "id": "segment.17",
+        "text": "6. Gestion des préférences"
+      },
+      {
+        "id": "segment.18",
+        "text": "Vous pouvez modifier, bloquer ou supprimer les cookies dans les paramètres de votre navigateur. La désactivation des cookies nécessaires peut affecter certaines fonctionnalités du site web. Pour des informations indépendantes sur la gestion des cookies, consultez ⟦0⟧allaboutcookies.org⟦/0⟧."
+      },
+      {
+        "id": "segment.19",
+        "text": "7. Traitement et transferts"
+      },
+      {
+        "id": "segment.20",
+        "text": "Les informations collectées peuvent être traitées par Figueira Home ou par des prestataires de services nécessaires au fonctionnement du site web. En cas de transfert d'informations en dehors de l'Espace économique européen, les garanties légalement exigées seront appliquées afin d'assurer la protection des données."
+      },
+      {
+        "id": "segment.21",
+        "text": "8. Modifications de cette politique"
+      },
+      {
+        "id": "segment.22",
+        "text": "Figueira Home peut mettre à jour la présente politique de cookies à tout moment. La version en vigueur sera toujours celle publiée sur cette page. Pour des informations sur le traitement des données personnelles, consultez la ⟦0⟧Politique de confidentialité⟦/0⟧."
+      }
+    ]
+  }
+}

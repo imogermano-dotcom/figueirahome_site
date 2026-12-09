@@ -5,6 +5,7 @@ import { sampleAgents, sampleProperties } from "./sample-data";
 import { figueiraTeam } from "./team";
 import { sendLeadToEgo } from "./ego";
 import { sendEmail } from "./resend";
+import { propertyPublicText } from "./property-public-text";
 import type { Agent, LeadInput, Property, PropertyFilters, PropertyImage } from "./types";
 
 let lastSuccessfulProperties: Property[] | null = null;
@@ -55,10 +56,6 @@ function slugify(value: string) {
     .replace(/^-+|-+$/g, "");
 }
 
-function locationFromImovel(row: ImovelRow) {
-  return [row.zona, row.freguesia, row.concelho].filter(Boolean).join(" - ") || "Figueira da Foz";
-}
-
 function mapLocationFromImovel(row: ImovelRow) {
   return [row.zona, row.freguesia, row.concelho].filter(Boolean).join(", ") || null;
 }
@@ -72,12 +69,6 @@ function priceFromImovel(row: ImovelRow) {
   return businessFromImovel(row) === "arrendar"
     ? Number(row.arrendamento_preco || 0)
     : Number(row.venda_preco || row.arrendamento_preco || 0);
-}
-
-function typeFromImovel(row: ImovelRow) {
-  const natureza = row.natureza || "Imóvel";
-  if (row.quartos && /apartamento|moradia|andar/i.test(natureza)) return `${natureza} T${row.quartos}`;
-  return natureza;
 }
 
 function agentFromName(name: string | null, role: string): Agent | null {
@@ -133,10 +124,7 @@ function mapImovel(row: ImovelRow): Property | null {
   if (!ref) return null;
   const price = priceFromImovel(row);
   const published = row.publicado === true && row.disponibilidade === "Disponível" && price > 0;
-  const type = typeFromImovel(row);
-  const location = locationFromImovel(row);
-  const title = row.titulo?.trim() || `${type} em ${location}`;
-  const description = row.descricao?.trim() || `${type} localizado em ${location}.`;
+  const { type, location, title, description } = propertyPublicText(row);
   const createdAt = row.data_criacao || new Date().toISOString();
   const updatedAt = row.data_alteracao || createdAt;
   const agent = agentFromName(row.angariador || row.vendedor, row.angariador ? "Angariador" : "Consultor");

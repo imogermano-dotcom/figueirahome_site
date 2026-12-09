@@ -1,0 +1,111 @@
+{
+  "locale": "en",
+  "sourceSha256": "b4151b5bb8f3a0cb3ccb7d755222c88c0c3a2a1d555d6391c4df41bdd91b9e31",
+  "segments": [
+    {
+      "id": "stats.0.1",
+      "text": "Satisfied families"
+    },
+    {
+      "id": "stats.1.1",
+      "text": "Years of experience"
+    },
+    {
+      "id": "stats.2.1",
+      "text": "Transactions"
+    },
+    {
+      "id": "features.0.1",
+      "text": "Professional Photography"
+    },
+    {
+      "id": "features.0.2",
+      "text": "High-quality photo and video, including drone footage for aerial capture."
+    },
+    {
+      "id": "features.1.1",
+      "text": "Market Valuation"
+    },
+    {
+      "id": "features.1.2",
+      "text": "Rigorous analysis of the true value of your property based on the current local market."
+    },
+    {
+      "id": "features.2.1",
+      "text": "Digital Marketing"
+    },
+    {
+      "id": "features.2.2",
+      "text": "Presence on property portals, Google Ads, social media and email marketing."
+    },
+    {
+      "id": "features.3.1",
+      "text": "Document Management"
+    },
+    {
+      "id": "features.3.2",
+      "text": "We handle the paperwork and preparation for the escritura."
+    },
+    {
+      "id": "services.0.1",
+      "text": "Buy a Property"
+    },
+    {
+      "id": "services.0.2",
+      "text": "Over 78 properties in Figueira da Foz. Apartments, houses, plots and commercial premises."
+    },
+    {
+      "id": "services.0.3",
+      "text": "Explore Properties"
+    },
+    {
+      "id": "services.1.1",
+      "text": "Sell Your Property"
+    },
+    {
+      "id": "services.1.2",
+      "text": "Free valuation, professional photography, drone and advanced digital marketing."
+    },
+    {
+      "id": "services.1.3",
+      "text": "Learn More"
+    },
+    {
+      "id": "services.2.1",
+      "text": "Let or Transfer a Business"
+    },
+    {
+      "id": "services.2.2",
+      "text": "Brokerage for lettings and business transfers. A simple, documented and swift process."
+    },
+    {
+      "id": "services.2.3",
+      "text": "View Available Listings"
+    },
+    {
+      "id": "testimonials.0.1",
+      "text": "Seller - March 2025"
+    },
+    {
+      "id": "testimonials.0.2",
+      "text": "The Figueira Home team was exceptional. We sold the apartment in under 3 weeks."
+    },
+    {
+      "id": "testimonials.1.1",
+      "text": "Buyer - January 2025"
+    },
+    {
+      "id": "testimonials.1.2",
+      "text": "We found our dream home in Quiaios. The process was very smooth."
+    },
+    {
+      "id": "testimonials.2.1",
+      "text": "Seller - November 2024"
+    },
+    {
+      "id": "testimonials.2.2",
+      "text": "The drone photos of my property were impressive. Professionals of excellence."
+    }
+  ],
+  "reviewed": false
+}

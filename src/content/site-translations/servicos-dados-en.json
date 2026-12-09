@@ -1,0 +1,699 @@
+{
+  "locale": "en",
+  "sourceSha256": "0c5a0f885d8f9ffd0884614a477ef08f9c4b4999b1a7eb55bd9daee8295ec2a7",
+  "segments": [
+    {
+      "id": "metrics.0.label",
+      "text": "Listings sold"
+    },
+    {
+      "id": "metrics.0.note",
+      "text": "Of the properties we take on, 8 in 10 end up sold. Last 12 months."
+    },
+    {
+      "id": "metrics.1.label",
+      "text": "Time to accepted offer"
+    },
+    {
+      "id": "metrics.1.note",
+      "text": "Median over the last 24 months, from listing to accepted offer."
+    },
+    {
+      "id": "metrics.2.label",
+      "text": "Viewings to close"
+    },
+    {
+      "id": "metrics.2.note",
+      "text": "Average per property, across the 2026 deeds. The 3D virtual tour screens buyers before the in-person viewing."
+    },
+    {
+      "id": "metrics.3.label",
+      "text": "Failed deeds"
+    },
+    {
+      "id": "metrics.3.note",
+      "text": "Legal and documentary support from start to finish of the process."
+    },
+    {
+      "id": "steps.0.title",
+      "text": "Expectations Analysis"
+    },
+    {
+      "id": "steps.0.text",
+      "text": "We listen to you first: target price, urgency, financial commitments and your specific situation. The strategy is built around you."
+    },
+    {
+      "id": "steps.1.title",
+      "text": "Market Study"
+    },
+    {
+      "id": "steps.1.text",
+      "text": "Recent transactions, direct competition, area trends and local knowledge. We arrive at a fair price, and we defend it with data."
+    },
+    {
+      "id": "steps.2.title",
+      "text": "Documentation Review"
+    },
+    {
+      "id": "steps.2.text",
+      "text": "Caderneta predial, land registry record, usage licence and energy certificate. We resolve outstanding issues before going to market, not at the notary's door."
+    },
+    {
+      "id": "steps.3.title",
+      "text": "Marketing"
+    },
+    {
+      "id": "steps.3.text",
+      "text": "Professional photography and video, 3D virtual tour, paid campaigns, national and international property portals and a shop-window display on Avenida Marginal."
+    },
+    {
+      "id": "steps.4.title",
+      "text": "Buyer Qualification"
+    },
+    {
+      "id": "steps.4.text",
+      "text": "Before any viewing, we verify motivation, budget, financing needs and decision timeframe. Fewer viewings, higher quality."
+    },
+    {
+      "id": "steps.5.title",
+      "text": "Offer Negotiation"
+    },
+    {
+      "id": "steps.5.text",
+      "text": "Each offer is analysed and presented with context. We do not give way under pressure; we only concede when the data justifies it."
+    },
+    {
+      "id": "steps.6.title",
+      "text": "Preparing for Completion"
+    },
+    {
+      "id": "steps.6.text",
+      "text": "CPCV, financing, IMT and coordination with lawyers, banks, solicitors and notary offices. No last-minute surprises."
+    },
+    {
+      "id": "steps.7.title",
+      "text": "Completion"
+    },
+    {
+      "id": "steps.7.text",
+      "text": "We see the process through to the end. You receive the proceeds of your sale securely, transparently and in the shortest time possible."
+    },
+    {
+      "id": "steps.8.title",
+      "text": "After-Sales Support"
+    },
+    {
+      "id": "steps.8.text",
+      "text": "Our relationship does not end at the signing. We help transfer the water, electricity, gas and telecommunications contracts and recommend trusted companies for removals, cleaning and renovation works. We remain available for whatever you need."
+    },
+    {
+      "id": "pillars.0.title",
+      "text": "Storytelling with AI"
+    },
+    {
+      "id": "pillars.0.text",
+      "text": "We bring the potential of your property to life: the garden with a pool on a summer afternoon, the terrace at the end of the day with the sun setting over the sea. The buyer does not see rooms; they imagine their life there."
+    },
+    {
+      "id": "pillars.0.tag",
+      "text": "Imagine before you visit"
+    },
+    {
+      "id": "pillars.1.title",
+      "text": "Mini-Films with Consultants"
+    },
+    {
+      "id": "pillars.1.text",
+      "text": "The consultant presents the property on video and shows the surroundings: access, shops, proximity to the sea. Subtitled in Portuguese, English and French, for Instagram, Facebook, YouTube, TikTok and LinkedIn."
+    },
+    {
+      "id": "pillars.1.tag",
+      "text": "Face and trust"
+    },
+    {
+      "id": "pillars.2.title",
+      "text": "Paid Campaigns on Social Media"
+    },
+    {
+      "id": "pillars.2.text",
+      "text": "Advertising targeted by location, age, interests and search behaviour. Real investment to put your property in front of those with a genuine intention to buy."
+    },
+    {
+      "id": "pillars.2.tag",
+      "text": "Targeted reach"
+    },
+    {
+      "id": "pillars.3.title",
+      "text": "Featured on Idealista"
+    },
+    {
+      "id": "pillars.3.text",
+      "text": "We position your property in the top spots of the country's largest portal. In the first positions, you receive enquiries; on the fourth page, you receive silence."
+    },
+    {
+      "id": "pillars.3.tag",
+      "text": "Top positions"
+    },
+    {
+      "id": "flowSteps.0.0",
+      "text": "Profile Matching"
+    },
+    {
+      "id": "flowSteps.0.1",
+      "text": "The AI analyses the entire portfolio and identifies the clients whose preferences match your property. In minutes, not days."
+    },
+    {
+      "id": "flowSteps.1.0",
+      "text": "Proactive Contact"
+    },
+    {
+      "id": "flowSteps.1.1",
+      "text": "Hundreds of buyers contacted simultaneously, in a personalised and prioritised way, with none left unanswered."
+    },
+    {
+      "id": "flowSteps.2.0",
+      "text": "Final Qualification by the Consultant"
+    },
+    {
+      "id": "flowSteps.2.1",
+      "text": "Those who show genuine interest are passed to the consultant, who validates motivation, budget and timeline before arranging the viewing."
+    },
+    {
+      "id": "vsteps.0.0",
+      "text": "Identifying the Potential"
+    },
+    {
+      "id": "vsteps.0.1",
+      "text": "Before filming, we analyse your property and identify the strengths that will resonate with the right buyer. A garden becomes a family afternoon. A terrace, a moment of peace at the end of the day. A spacious living room, a family gathered together."
+    },
+    {
+      "id": "vsteps.1.0",
+      "text": "Producing the Mini-Film"
+    },
+    {
+      "id": "vsteps.1.1",
+      "text": "The consultant presents the property on video, in the first person. Artificial Intelligence completes the scenes of everyday life: a pool in the garden, a barbecue at the weekend, someone reading on the terrace late in the afternoon. Content with immediate emotional impact, which few are yet producing in Portugal."
+    },
+    {
+      "id": "vsteps.2.0",
+      "text": "Paid Campaign on Social Media"
+    },
+    {
+      "id": "vsteps.2.1",
+      "text": "Instagram, Facebook, YouTube, TikTok and LinkedIn. Paid, targeted campaigns that reach thousands of potential buyers, including those who were not even looking for a home. The more people see your property, the easier it is to achieve the value you have in mind."
+    },
+    {
+      "id": "cases.0.title",
+      "text": "T1 Apartment in a Prime Location · Figueira da Foz"
+    },
+    {
+      "id": "cases.0.badgeLabel",
+      "text": "✓ Sold"
+    },
+    {
+      "id": "cases.0.metrics.0.label",
+      "text": "leads generated"
+    },
+    {
+      "id": "cases.0.metrics.1.label",
+      "text": "days until offer accepted"
+    },
+    {
+      "id": "cases.0.metrics.2.label",
+      "text": "in-person viewing"
+    },
+    {
+      "id": "cases.0.metrics.3.label",
+      "text": "negotiation · sold at asking price"
+    },
+    {
+      "id": "cases.0.note",
+      "text": "A single in-person viewing was enough to generate the offer."
+    },
+    {
+      "id": "cases.0.filmLabel",
+      "text": "The campaign that sold this property"
+    },
+    {
+      "id": "cases.1.title",
+      "text": "Apartment · Holiday Opportunity"
+    },
+    {
+      "id": "cases.1.badgeLabel",
+      "text": "✓ Sold"
+    },
+    {
+      "id": "cases.1.metrics.0.label",
+      "text": "leads generated"
+    },
+    {
+      "id": "cases.1.metrics.1.label",
+      "text": "days until offer accepted"
+    },
+    {
+      "id": "cases.1.metrics.2.label",
+      "text": "in-person viewing"
+    },
+    {
+      "id": "cases.1.metrics.3.label",
+      "text": "negotiation against advertised value"
+    },
+    {
+      "id": "cases.1.note",
+      "text": "193 leads and a single in-person viewing were enough to close within 15 days."
+    },
+    {
+      "id": "cases.1.filmLabel",
+      "text": "The campaign that sold this property"
+    },
+    {
+      "id": "cases.2.title",
+      "text": "T4 Floor of a House with Garage and Annex"
+    },
+    {
+      "id": "cases.2.badgeLabel",
+      "text": "Reserved"
+    },
+    {
+      "id": "cases.2.metrics.0.label",
+      "text": "leads generated"
+    },
+    {
+      "id": "cases.2.metrics.1.label",
+      "text": "days until offer accepted"
+    },
+    {
+      "id": "cases.2.metrics.2.label",
+      "text": "in-person viewings"
+    },
+    {
+      "id": "cases.2.metrics.3.label",
+      "text": "negotiation against advertised value"
+    },
+    {
+      "id": "cases.2.note",
+      "text": "A more complex property — nevertheless, negotiation below the market average, which ranges between 3% and 10%."
+    },
+    {
+      "id": "cases.2.filmLabel",
+      "text": "The campaign that led to the reservation"
+    },
+    {
+      "id": "cases.3.title",
+      "text": "Renovated T3 with Garage · Praia de Buarcos"
+    },
+    {
+      "id": "cases.3.badgeLabel",
+      "text": "Live campaign"
+    },
+    {
+      "id": "cases.3.metrics.0.label",
+      "text": "leads generated"
+    },
+    {
+      "id": "cases.3.metrics.1.label",
+      "text": "campaign days"
+    },
+    {
+      "id": "cases.3.metrics.2.label",
+      "text": "in-person visits"
+    },
+    {
+      "id": "cases.3.note",
+      "text": "In pre-sale stage on social media, before listing on the property portals."
+    },
+    {
+      "id": "cases.3.filmLabel",
+      "text": "The campaign currently live"
+    },
+    {
+      "id": "cases.4.title",
+      "text": "T2 Sea View · Luxury Condominium · Beachfront"
+    },
+    {
+      "id": "cases.4.badgeLabel",
+      "text": "Live campaign"
+    },
+    {
+      "id": "cases.4.metrics.0.label",
+      "text": "leads generated"
+    },
+    {
+      "id": "cases.4.metrics.1.label",
+      "text": "campaign days"
+    },
+    {
+      "id": "cases.4.metrics.2.label",
+      "text": "asking price"
+    },
+    {
+      "id": "cases.4.note",
+      "text": "Luxury property — 344 qualified leads in 34 days, in exclusive pre-sale."
+    },
+    {
+      "id": "cases.4.filmLabel",
+      "text": "The campaign currently live"
+    },
+    {
+      "id": "cases.5.title",
+      "text": "T2 in Figueira da Foz City Centre · Move-in Ready"
+    },
+    {
+      "id": "cases.5.badgeLabel",
+      "text": "Live campaign"
+    },
+    {
+      "id": "cases.5.metrics.0.label",
+      "text": "leads generated"
+    },
+    {
+      "id": "cases.5.metrics.1.label",
+      "text": "campaign days"
+    },
+    {
+      "id": "cases.5.metrics.2.label",
+      "text": "in-person visits"
+    },
+    {
+      "id": "cases.5.note",
+      "text": "In buyer qualification stage before listing on the property portals."
+    },
+    {
+      "id": "cases.5.filmLabel",
+      "text": "The campaign currently live"
+    },
+    {
+      "id": "videos.0.title",
+      "text": "T5 House with Independent Studio · Quinta da Borloteira"
+    },
+    {
+      "id": "videos.1.title",
+      "text": "Bellevue · Shops and Offices in Bairro Novo"
+    },
+    {
+      "id": "videos.2.title",
+      "text": "T4 in the City with Garage · Excellent Condition"
+    },
+    {
+      "id": "videos.3.title",
+      "text": "T2 with Terrace in the City Centre · Move-in Ready"
+    },
+    {
+      "id": "videos.4.title",
+      "text": "Renovated T2+T2 House · 100 m from Buarcos Beach"
+    },
+    {
+      "id": "videos.5.title",
+      "text": "New T3 to Let · Buarcos"
+    },
+    {
+      "id": "videos.5.flag",
+      "text": "Reserved"
+    },
+    {
+      "id": "countries.0.name",
+      "text": "Portugal"
+    },
+    {
+      "id": "countries.1.name",
+      "text": "United Kingdom"
+    },
+    {
+      "id": "countries.1.soon",
+      "text": "Rightmove — under review"
+    },
+    {
+      "id": "countries.2.name",
+      "text": "France"
+    },
+    {
+      "id": "countries.3.name",
+      "text": "Germany / Austria"
+    },
+    {
+      "id": "countries.4.name",
+      "text": "United States"
+    },
+    {
+      "id": "countries.5.name",
+      "text": "Brazil"
+    },
+    {
+      "id": "properstarFlags.0.0",
+      "text": "Belgium"
+    },
+    {
+      "id": "properstarFlags.1.0",
+      "text": "Netherlands"
+    },
+    {
+      "id": "properstarFlags.2.0",
+      "text": "Switzerland"
+    },
+    {
+      "id": "properstarFlags.3.0",
+      "text": "Poland"
+    },
+    {
+      "id": "properstarFlags.4.0",
+      "text": "Romania"
+    },
+    {
+      "id": "properstarFlags.5.0",
+      "text": "Greece"
+    },
+    {
+      "id": "properstarFlags.6.0",
+      "text": "Cyprus"
+    },
+    {
+      "id": "properstarFlags.7.0",
+      "text": "Sweden"
+    },
+    {
+      "id": "properstarFlags.8.0",
+      "text": "Denmark"
+    },
+    {
+      "id": "properstarFlags.9.0",
+      "text": "Luxembourg"
+    },
+    {
+      "id": "properstarFlags.10.0",
+      "text": "Canada"
+    },
+    {
+      "id": "properstarFlags.11.0",
+      "text": "Mexico"
+    },
+    {
+      "id": "properstarFlags.12.0",
+      "text": "China"
+    },
+    {
+      "id": "properstarFlags.13.0",
+      "text": "India"
+    },
+    {
+      "id": "properstarFlags.14.0",
+      "text": "Japan"
+    },
+    {
+      "id": "properstarFlags.15.0",
+      "text": "Singapore"
+    },
+    {
+      "id": "properstarFlags.16.0",
+      "text": "Malaysia"
+    },
+    {
+      "id": "properstarFlags.17.0",
+      "text": "United Arab Emirates"
+    },
+    {
+      "id": "properstarFlags.18.0",
+      "text": "Qatar"
+    },
+    {
+      "id": "properstarFlags.19.0",
+      "text": "Hong Kong"
+    },
+    {
+      "id": "properstarFlags.20.0",
+      "text": "Philippines"
+    },
+    {
+      "id": "properstarFlags.21.0",
+      "text": "Australia"
+    },
+    {
+      "id": "properstarFlags.22.0",
+      "text": "New Zealand"
+    },
+    {
+      "id": "properstarFlags.23.0",
+      "text": "South Africa"
+    },
+    {
+      "id": "properstarFlags.24.0",
+      "text": "Mauritius"
+    },
+    {
+      "id": "techCards.0.title",
+      "text": "3D Virtual Tour"
+    },
+    {
+      "id": "techCards.0.text",
+      "text": "Buyers can explore your property at any time, from anywhere in the world, and can measure spaces in the virtual environment to check whether furniture will fit, before even visiting."
+    },
+    {
+      "id": "techCards.1.title",
+      "text": "AI Matching"
+    },
+    {
+      "id": "techCards.1.text",
+      "text": "Automatic cross-referencing between your property's features and the preferences of every buyer on our books. The right buyer may already be in our database."
+    },
+    {
+      "id": "techCards.2.title",
+      "text": "AI Qualification"
+    },
+    {
+      "id": "techCards.2.text",
+      "text": "Automatic screening of enquiries 24/7, in any language, collecting the essential information before contact reaches the consultant. No opportunity lost."
+    },
+    {
+      "id": "techCards.2.badge",
+      "text": "In development"
+    },
+    {
+      "id": "techCards.3.title",
+      "text": "Owner Portal"
+    },
+    {
+      "id": "techCards.3.text",
+      "text": "Everything being done for the property and what it has generated, in real time: campaigns running, enquiries generated, viewings carried out and what visitors have said about the home. No need to phone and ask."
+    },
+    {
+      "id": "techCards.3.badge",
+      "text": "Coming soon"
+    },
+    {
+      "id": "ai247Cards.0.title",
+      "text": "Instant Response"
+    },
+    {
+      "id": "ai247Cards.0.text",
+      "text": "The agent instantly answers any question about your property, including its features, price, location and availability for viewing."
+    },
+    {
+      "id": "ai247Cards.1.title",
+      "text": "Any Language"
+    },
+    {
+      "id": "ai247Cards.1.text",
+      "text": "British, French, German or Brazilian buyers receive the same quality of service as a Portuguese client."
+    },
+    {
+      "id": "ai247Cards.2.title",
+      "text": "Viewing Scheduling"
+    },
+    {
+      "id": "ai247Cards.2.text",
+      "text": "When the client is viable, the agent schedules the viewing with the consultant, without delay, without waiting and without lost opportunities."
+    },
+    {
+      "id": "ai247Cards.3.title",
+      "text": "Proactive Contact"
+    },
+    {
+      "id": "ai247Cards.3.text",
+      "text": "As well as responding, the agent actively contacts hundreds of buyers from our database whose profile matches your property."
+    },
+    {
+      "id": "aboutStats.0.label",
+      "text": "Satisfied clients since 2009"
+    },
+    {
+      "id": "aboutStats.1.label",
+      "text": "Up to the accepted offer, at 97% of the asking price. Medians for the last 24 months"
+    },
+    {
+      "id": "aboutStats.2.label",
+      "text": "Documentation always in order for completion"
+    },
+    {
+      "id": "team.0.role",
+      "text": "Partner and Manager"
+    },
+    {
+      "id": "team.0.bio",
+      "text": "Responsible for case management, documentation and preparation of the deeds."
+    },
+    {
+      "id": "team.1.role",
+      "text": "Sales Director"
+    },
+    {
+      "id": "team.1.bio",
+      "text": "Working in estate agency since 2006, with commercial experience and agency management."
+    },
+    {
+      "id": "team.2.role",
+      "text": "Consultant"
+    },
+    {
+      "id": "team.2.bio",
+      "text": "Trained in Communication Design and Audiovisual Production; combines closeness, listening and clear communication."
+    },
+    {
+      "id": "team.3.role",
+      "text": "Audiovisual"
+    },
+    {
+      "id": "team.3.bio",
+      "text": "Video editor with experience in audiovisual production for brands and technology projects."
+    },
+    {
+      "id": "team.4.role",
+      "text": "Consultant"
+    },
+    {
+      "id": "team.4.bio",
+      "text": "With sales experience, supports each client with transparency, honesty and dedication."
+    },
+    {
+      "id": "team.5.role",
+      "text": "Consultant"
+    },
+    {
+      "id": "team.5.bio",
+      "text": "Property consultant dedicated to simplifying every decision with closeness, trust and transparency."
+    },
+    {
+      "id": "precoNums.0.label",
+      "text": "Of the asking price achieved"
+    },
+    {
+      "id": "precoNums.0.note",
+      "text": "Median over the last 24 months."
+    },
+    {
+      "id": "precoNums.1.label",
+      "text": "Up to the accepted offer"
+    },
+    {
+      "id": "precoNums.1.note",
+      "text": "Median over the last 24 months, from listing to accepted offer."
+    },
+    {
+      "id": "precoNums.2.label",
+      "text": "Listings sold"
+    },
+    {
+      "id": "precoNums.2.note",
+      "text": "Last 12 months."
+    }
+  ],
+  "reviewed": false
+}

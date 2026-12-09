@@ -1,0 +1,15 @@
+{
+  "locale": "en",
+  "sourceSha256": "498bb6259e42f6f4083f40a326631b198c27ffafb5f5a08fa9ae25becef7bd0d",
+  "reviewed": false,
+  "segments": [
+    {
+      "id": "text.0",
+      "text": "Developments"
+    },
+    {
+      "id": "text.1",
+      "text": "This area is set up for projects and developments. Once records are published in the database, they can be linked to the same dynamic model as the properties."
+    }
+  ]
+}

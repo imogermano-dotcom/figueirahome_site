@@ -1,0 +1,228 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "quiz-v1",
+  "sourceHash": "34aa3554f29121dcf53522d662230107e3f30cdb1033dc2ac6f7ac98ca854f6b",
+  "reviewed": false,
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Tu t'imagines dans ta profession actuelle dans 5 ou 10 ans ?",
+      "options": [
+        {
+          "id": "q1o1",
+          "text": "Non. Je sens clairement que j'ai besoin d'un changement de carrière"
+        },
+        {
+          "id": "q1o2",
+          "text": "J'ai beaucoup de doutes et je pense que je vais changer"
+        },
+        {
+          "id": "q1o3",
+          "text": "Peut-être, mais je n'ai pas encore la certitude"
+        },
+        {
+          "id": "q1o4",
+          "text": "Oui. Je me vois parfaitement continuer là où je suis"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "Qu'est-ce qui te ferait le plus changer de profession en ce moment ?",
+      "options": [
+        {
+          "id": "q2o1",
+          "text": "Un revenu plus élevé, une croissance plus forte et plus d'autonomie"
+        },
+        {
+          "id": "q2o2",
+          "text": "Davantage de perspectives d'évolution et un travail qui ait plus de sens"
+        },
+        {
+          "id": "q2o3",
+          "text": "Plus de temps et moins de stress, même sans grande ambition de croissance"
+        },
+        {
+          "id": "q2o4",
+          "text": "Chercher quelque chose de plus prévisible et moins exigeant"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "Dans quelle mesure valorises-tu l'autonomie dans ton quotidien professionnel ?",
+      "options": [
+        {
+          "id": "q3o1",
+          "text": "J'accorde beaucoup de valeur au fait de travailler avec autonomie et responsabilité"
+        },
+        {
+          "id": "q3o2",
+          "text": "J'aime une certaine autonomie, à condition qu'il y ait une orientation"
+        },
+        {
+          "id": "q3o3",
+          "text": "Je préfère des fonctions très structurées et bien définies"
+        },
+        {
+          "id": "q3o4",
+          "text": "Je n'aime pas l'autonomie ; je préfère des instructions constantes"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "Comment réagis-tu quand tu dois apprendre quelque chose de complètement nouveau ?",
+      "options": [
+        {
+          "id": "q4o1",
+          "text": "Ça m'enthousiasme et j'aime apprendre rapidement"
+        },
+        {
+          "id": "q4o2",
+          "text": "Je m'adapte bien, même si j'ai besoin d'un peu de temps"
+        },
+        {
+          "id": "q4o3",
+          "text": "J'éprouve une résistance initiale, mais j'essaie de m'adapter"
+        },
+        {
+          "id": "q4o4",
+          "text": "J'évite de sortir de ma zone de confort"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "Comment te décris-tu dans tes relations avec les autres ?",
+      "options": [
+        {
+          "id": "q5o1",
+          "text": "J'aime communiquer, créer des liens et traiter avec des personnes différentes"
+        },
+        {
+          "id": "q5o2",
+          "text": "Je me sens à l'aise pour communiquer et rencontrer de nouvelles personnes"
+        },
+        {
+          "id": "q5o3",
+          "text": "Je communique bien, mais seulement dans des contextes plus familiers"
+        },
+        {
+          "id": "q5o4",
+          "text": "Je n'aime pas beaucoup le contact fréquent avec les gens"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "Comment gères-tu les objectifs et la performance ?",
+      "options": [
+        {
+          "id": "q6o1",
+          "text": "J'aime travailler avec des objectifs et cela me motive"
+        },
+        {
+          "id": "q6o2",
+          "text": "Je peux travailler avec des objectifs, à condition d'être accompagné"
+        },
+        {
+          "id": "q6o3",
+          "text": "Je préfère des fonctions où il n'y a pas de pression sur les résultats"
+        },
+        {
+          "id": "q6o4",
+          "text": "Je n'aime ni travailler avec des objectifs ni être évalué sur ma performance"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "Si tu avais une semaine difficile ou que tu entendais plusieurs « non », comment réagirais-tu ?",
+      "options": [
+        {
+          "id": "q7o1",
+          "text": "Je garderais le cap, j'apprendrais de la situation et je continuerais"
+        },
+        {
+          "id": "q7o2",
+          "text": "J'en serais affecté, mais je me relèverais et j'essaierais à nouveau"
+        },
+        {
+          "id": "q7o3",
+          "text": "Je me démotiverais facilement et j'aurais besoin de temps pour me remettre"
+        },
+        {
+          "id": "q7o4",
+          "text": "Je perdrais rapidement l'envie et me demanderais si cela vaut la peine de continuer"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "Quelle importance accordes-tu à la formation et au développement personnel ?",
+      "options": [
+        {
+          "id": "q8o1",
+          "text": "Très élevée ; je cherche à apprendre en permanence"
+        },
+        {
+          "id": "q8o2",
+          "text": "Je considère cela comme important et je le valorise lorsqu'il existe une bonne formation"
+        },
+        {
+          "id": "q8o3",
+          "text": "Je trouve cela utile, mais je ne le recherche pas activement"
+        },
+        {
+          "id": "q8o4",
+          "text": "Je n'accorde pas beaucoup de valeur à la formation ni au développement continu"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "Dans quelle mesure as-tu le sentiment que ton revenu actuel limite la vie que tu veux construire ?",
+      "options": [
+        {
+          "id": "q9o1",
+          "text": "Il limite beaucoup et je veux clairement augmenter mon potentiel de revenus"
+        },
+        {
+          "id": "q9o2",
+          "text": "Il limite en partie et je voudrais avoir davantage de marge de progression"
+        },
+        {
+          "id": "q9o3",
+          "text": "Ce n'est pas idéal, mais ce n'est pas une priorité forte pour moi"
+        },
+        {
+          "id": "q9o4",
+          "text": "Je suis à l'aise et je n'accorde pas particulièrement d'importance à l'augmentation de mes revenus"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "Penses-tu que tu pourrais avoir de bonnes performances si tu avais la formation, l'accompagnement et les bons outils ?",
+      "options": [
+        {
+          "id": "q10o1",
+          "text": "Oui, je crois beaucoup en mon potentiel lorsque j'ai un cadre pour progresser"
+        },
+        {
+          "id": "q10o2",
+          "text": "Oui, je pense que je pourrais bien m'adapter"
+        },
+        {
+          "id": "q10o3",
+          "text": "Peut-être, mais j'ai quelques doutes sur moi-même"
+        },
+        {
+          "id": "q10o4",
+          "text": "Non. Je pense que ce ne serait probablement pas un domaine pour moi"
+        }
+      ]
+    }
+  ]
+}

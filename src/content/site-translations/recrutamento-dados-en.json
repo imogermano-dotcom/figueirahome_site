@@ -1,0 +1,395 @@
+{
+  "locale": "en",
+  "sourceSha256": "8987528324a50bb36b00542feabe7604d3c9327102edd254f934dabc3eea11c3",
+  "segments": [
+    {
+      "id": "fitReasons.0.1",
+      "text": "You are dissatisfied with your current job"
+    },
+    {
+      "id": "fitReasons.0.2",
+      "text": "You work hard, but you feel little recognition, limited room for growth or few prospects for progression."
+    },
+    {
+      "id": "fitReasons.1.1",
+      "text": "You want to change career"
+    },
+    {
+      "id": "fitReasons.1.2",
+      "text": "You feel ready to start a new chapter, but you have not yet found the right setting to take that step."
+    },
+    {
+      "id": "fitReasons.2.1",
+      "text": "You want to earn more"
+    },
+    {
+      "id": "fitReasons.2.2",
+      "text": "You are looking for an activity where your performance can have a greater impact on your income and your future."
+    },
+    {
+      "id": "fitReasons.3.1",
+      "text": "You value autonomy"
+    },
+    {
+      "id": "fitReasons.3.2",
+      "text": "You want a career with more freedom, more responsibility and greater control over your day."
+    },
+    {
+      "id": "fitReasons.4.1",
+      "text": "You have no experience, but you have ambition"
+    },
+    {
+      "id": "fitReasons.4.2",
+      "text": "You know there is still a lot to learn, but you have the drive, energy and commitment to build something new."
+    },
+    {
+      "id": "differentiators.0.1",
+      "text": "Close support"
+    },
+    {
+      "id": "differentiators.0.2",
+      "text": "Direct contact, guidance and genuine support from the start."
+    },
+    {
+      "id": "differentiators.1.1",
+      "text": "Experienced leadership"
+    },
+    {
+      "id": "differentiators.1.2",
+      "text": "You learn from people who know the sector and know how to train consultants."
+    },
+    {
+      "id": "differentiators.2.1",
+      "text": "Ongoing training"
+    },
+    {
+      "id": "differentiators.2.2",
+      "text": "In-house support and access to additional training content."
+    },
+    {
+      "id": "differentiators.3.1",
+      "text": "Technology and AI"
+    },
+    {
+      "id": "differentiators.3.2",
+      "text": "Modern tools to boost productivity and effectiveness."
+    },
+    {
+      "id": "differentiators.4.1",
+      "text": "Room to grow"
+    },
+    {
+      "id": "differentiators.4.2",
+      "text": "We look for people with the right attitude to build consistent results."
+    },
+    {
+      "id": "trainingModules.0.1",
+      "text": "FigueiraHome Fundamentals"
+    },
+    {
+      "id": "trainingModules.1.1",
+      "text": "Tools and Technology"
+    },
+    {
+      "id": "trainingModules.2.1",
+      "text": "Attention Generation"
+    },
+    {
+      "id": "trainingModules.3.1",
+      "text": "Prospecting and Acquisition Channels"
+    },
+    {
+      "id": "trainingModules.4.1",
+      "text": "Seller Qualification"
+    },
+    {
+      "id": "trainingModules.5.1",
+      "text": "Meeting at the Owner's Home"
+    },
+    {
+      "id": "trainingModules.6.1",
+      "text": "Listing Acquisition"
+    },
+    {
+      "id": "trainingModules.7.1",
+      "text": "Property Marketing"
+    },
+    {
+      "id": "trainingModules.8.1",
+      "text": "Buyer Management"
+    },
+    {
+      "id": "trainingModules.9.1",
+      "text": "Negotiation and Closing"
+    },
+    {
+      "id": "trainingModules.10.1",
+      "text": "After-Sales and Client Retention"
+    },
+    {
+      "id": "academyTopics.0",
+      "text": "Dead leads: poorly handled opportunities"
+    },
+    {
+      "id": "academyTopics.1",
+      "text": "Disorganised consultants, lost deals"
+    },
+    {
+      "id": "academyTopics.2",
+      "text": "CPCV: a method that turns ethics into results"
+    },
+    {
+      "id": "academyTopics.3",
+      "text": "Legal aspects in property: ethics and regulatory framework"
+    },
+    {
+      "id": "academyTopics.4",
+      "text": "Integrity and commission"
+    },
+    {
+      "id": "academyTopics.5",
+      "text": "NLP in listing acquisition"
+    },
+    {
+      "id": "academyTopics.6",
+      "text": "Artificial intelligence in property"
+    },
+    {
+      "id": "academyTopics.7",
+      "text": "The new era of CRM"
+    },
+    {
+      "id": "academyTopics.8",
+      "text": "Sustainability in business"
+    },
+    {
+      "id": "academyTopics.9",
+      "text": "Risk management and results"
+    },
+    {
+      "id": "academyTopics.10",
+      "text": "LinkedIn with AI to generate clients"
+    },
+    {
+      "id": "academyTopics.11",
+      "text": "Professional communication in property"
+    },
+    {
+      "id": "benefits.0.0",
+      "text": "Getting started without feeling lost"
+    },
+    {
+      "id": "benefits.0.1",
+      "text": "You get practical guidance to understand the way forward from the start."
+    },
+    {
+      "id": "benefits.1.0",
+      "text": "Building confidence faster"
+    },
+    {
+      "id": "benefits.1.1",
+      "text": "With support, you avoid many common mistakes made by those who start on their own."
+    },
+    {
+      "id": "benefits.2.0",
+      "text": "Learning with method"
+    },
+    {
+      "id": "benefits.2.1",
+      "text": "You don't rely solely on trial and error."
+    },
+    {
+      "id": "benefits.3.0",
+      "text": "Using up-to-date tools"
+    },
+    {
+      "id": "benefits.3.1",
+      "text": "We work with technology, CRM, automation and artificial intelligence."
+    },
+    {
+      "id": "benefits.4.0",
+      "text": "Having a culture of growth"
+    },
+    {
+      "id": "benefits.4.1",
+      "text": "Ambition, accountability and continuous improvement are part of how we work."
+    },
+    {
+      "id": "benefits.5.0",
+      "text": "Building a career with potential"
+    },
+    {
+      "id": "benefits.5.1",
+      "text": "Your effort can have a direct impact on your income and development."
+    },
+    {
+      "id": "howWeWork.0.1",
+      "text": "Sales method"
+    },
+    {
+      "id": "howWeWork.0.2",
+      "text": "Prospecting, follow-up, argumentation, proposals and negotiation with a clear process."
+    },
+    {
+      "id": "howWeWork.1.1",
+      "text": "Applied training"
+    },
+    {
+      "id": "howWeWork.1.2",
+      "text": "Learning linked to the consultant's real work, not just theory."
+    },
+    {
+      "id": "howWeWork.2.1",
+      "text": "Technology and AI"
+    },
+    {
+      "id": "howWeWork.2.2",
+      "text": "CRM, automations, data analysis, content and follow-up."
+    },
+    {
+      "id": "howWeWork.3.1",
+      "text": "Close mentoring"
+    },
+    {
+      "id": "howWeWork.3.2",
+      "text": "Support to understand what to do, when to do it and how to correct things more quickly."
+    },
+    {
+      "id": "howWeWork.4.1",
+      "text": "Personal brand"
+    },
+    {
+      "id": "howWeWork.4.2",
+      "text": "Help to communicate better, stand out better and build local authority."
+    },
+    {
+      "id": "howWeWork.5.1",
+      "text": "Culture of execution"
+    },
+    {
+      "id": "howWeWork.5.2",
+      "text": "Ambition without execution is not enough. We value action, accountability and consistency."
+    },
+    {
+      "id": "processSteps.0.1",
+      "text": "You fill in the form"
+    },
+    {
+      "id": "processSteps.0.2",
+      "text": "You share your details and the reason you are considering a change."
+    },
+    {
+      "id": "processSteps.1.1",
+      "text": "We speak with you"
+    },
+    {
+      "id": "processSteps.1.2",
+      "text": "We have an initial conversation to understand your profile, motivation and goals."
+    },
+    {
+      "id": "processSteps.2.1",
+      "text": "We present the opportunity"
+    },
+    {
+      "id": "processSteps.2.2",
+      "text": "We explain how we work, what we value and how we support those who are just starting out."
+    },
+    {
+      "id": "processSteps.3.1",
+      "text": "We decide on the next step"
+    },
+    {
+      "id": "processSteps.3.2",
+      "text": "If there is alignment, we move on to a next phase with more detail."
+    },
+    {
+      "id": "commonDoubts.0.0",
+      "text": "“But I don’t have any experience.”"
+    },
+    {
+      "id": "commonDoubts.0.1",
+      "text": "No. We place greater value on profile, attitude, willingness to learn and the ability to grow."
+    },
+    {
+      "id": "commonDoubts.1.0",
+      "text": "“What if I can’t manage it?”"
+    },
+    {
+      "id": "commonDoubts.1.1",
+      "text": "Nobody starts on their own or without preparation. You get structured training, close support and a proven method. The risk of trying with this foundation is much lower than trying on your own."
+    },
+    {
+      "id": "commonDoubts.2.0",
+      "text": "“Will I be on my own at the start?”"
+    },
+    {
+      "id": "commonDoubts.2.1",
+      "text": "No. One of the strengths of the opportunity is the close support provided."
+    },
+    {
+      "id": "commonDoubts.3.0",
+      "text": "“What if this isn’t for me?”"
+    },
+    {
+      "id": "commonDoubts.3.1",
+      "text": "That is exactly why there is an initial conversation, with no commitment. You don’t have to decide on a career, only take the first step."
+    },
+    {
+      "id": "commonDoubts.4.0",
+      "text": "“Do I have to decide now?”"
+    },
+    {
+      "id": "commonDoubts.4.1",
+      "text": "No. The first step is simply a conversation. The decision to go ahead is always yours, with all the information you need."
+    },
+    {
+      "id": "faqs.0.0",
+      "text": "Do I need experience in real estate?"
+    },
+    {
+      "id": "faqs.0.1",
+      "text": "No. We place greater value on profile, attitude, willingness to learn and the ability to grow."
+    },
+    {
+      "id": "faqs.1.0",
+      "text": "Will I receive training?"
+    },
+    {
+      "id": "faqs.1.1",
+      "text": "Yes. The integration is based on support, practical guidance and additional training."
+    },
+    {
+      "id": "faqs.2.0",
+      "text": "Is this opportunity for everyone?"
+    },
+    {
+      "id": "faqs.2.1",
+      "text": "No. It is a demanding activity that carries responsibility. It makes most sense for ambitious, consistent people who enjoy working with others."
+    },
+    {
+      "id": "faqs.3.0",
+      "text": "Will I be on my own at the start?"
+    },
+    {
+      "id": "faqs.3.1",
+      "text": "No. One of the strengths of the opportunity is the close support provided."
+    },
+    {
+      "id": "faqs.4.0",
+      "text": "What do you look for in a candidate?"
+    },
+    {
+      "id": "faqs.4.1",
+      "text": "Ambition, commitment, ability to learn, responsibility, communication and a genuine desire to build a new career."
+    },
+    {
+      "id": "faqs.5.0",
+      "text": "I want to change field, but I still have doubts. Does it make sense to talk to you?"
+    },
+    {
+      "id": "faqs.5.1",
+      "text": "Yes. Very often, the right first step is simply a clear conversation with no commitment."
+    }
+  ],
+  "reviewed": false
+}

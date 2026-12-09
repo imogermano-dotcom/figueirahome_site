@@ -1,0 +1,81 @@
+{
+  "model": "claude-haiku-5-5",
+  "samples": [
+    {
+      "id": 1,
+      "category": "imovel",
+      "pt": "Moradia T2+T2 renovada a 100m da praia de Buarcos na Figueira da Foz"
+    },
+    {
+      "id": 2,
+      "category": "imovel",
+      "pt": "Apresentamos-lhe um excelente apartamento T2+2, localizado na prestigiada e procurada zona histórica das muralhas de Buarcos, na Figueira da Foz."
+    },
+    {
+      "id": 3,
+      "category": "imovel",
+      "pt": "Possibilidade de transformar em 2 apartamentos: T2 (60 m²) T2+1 (90 m², com sótão)"
+    },
+    {
+      "id": 8,
+      "category": "servicos",
+      "pt": "CPCV, financiamento, IMT e articulação com advogados, bancos, solicitadores e cartórios. Sem surpresas de última hora."
+    },
+    {
+      "id": 16,
+      "category": "quiz",
+      "pt": "Mantinha o foco, aprendia com a situação e continuava"
+    },
+    {
+      "id": 19,
+      "category": "legal",
+      "pt": "Os cookies necessários ao funcionamento do website podem ser utilizados; os restantes dependem da sua aceitação, quando legalmente exigida."
+    }
+  ],
+  "runs": [
+    {
+      "locale": "en",
+      "seconds": 6.457,
+      "usage": {
+        "input_tokens": 543,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1346,
+        "output_tokens_details": {
+          "thinking_tokens": 1050
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "[{\"id\":1,\"translation\":\"T2+T2 house renovated 100m from Buarcos beach in Figueira da Foz\"},{\"id\":2,\"translation\":\"We present to you an excellent T2+2 apartment, located in the prestigious and sought-after historic area of the Buarcos walls, in Figueira da Foz.\"},{\"id\":3,\"translation\":\"Possibility to transform into 2 apartments: T2 (60 m²) T2+1 (90 m², with attic)\"},{\"id\":8,\"translation\":\"CPCV, financing, IMT and coordination with lawyers, banks, solicitors and notary offices. No last-minute surprises.\"},{\"id\":16,\"translation\":\"He used to keep focus, learn from the situation and carry on\"},{\"id\":19,\"translation\":\"Cookies necessary for the website to function may be used; the remaining ones depend on your acceptance, where legally required.\"}]"
+    },
+    {
+      "locale": "fr",
+      "seconds": 6.292,
+      "usage": {
+        "input_tokens": 546,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1485,
+        "output_tokens_details": {
+          "thinking_tokens": 1111
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "[\n  {\"id\":1,\"translation\":\"Maison T2+T2 rénovée à 100 m de la plage de Buarcos, à Figueira da Foz\"},\n  {\"id\":2,\"translation\":\"Nous vous présentons un excellent appartement T2+2, situé dans la zone historique prestigieuse et très recherchée des remparts de Buarcos, à Figueira da Foz.\"},\n  {\"id\":3,\"translation\":\"Possibilité de transformer en 2 appartements : T2 (60 m²), T2+1 (90 m², avec grenier)\"},\n  {\"id\":8,\"translation\":\"CPCV, financement, IMT et coordination avec les avocats, les banques, les solicitadores et les études notariales. Pas de mauvaise surprise de dernière minute.\"},\n  {\"id\":16,\"translation\":\"Il gardait le cap, tirait les leçons de la situation et continuait.\"},\n  {\"id\":19,\"translation\":\"Les cookies nécessaires au fonctionnement du site web peuvent être utilisés ; les autres dépendent de votre acceptation, lorsque la loi l'exige.\"}\n]"
+    }
+  ]
+}

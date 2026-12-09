@@ -1,0 +1,158 @@
+{
+  "status": "candidate",
+  "reviewed": false,
+  "candidate": {
+    "kind": "complete",
+    "document": "privacy",
+    "sourceHash": "f1f2a55f4444597a9ceeaeabc1a9f69c16ebdd98d8e288496af730021d7b9810",
+    "textHash": "d65dca9a80f7f4b3b29d134f59f1d2ecb2d90b3a3d473e1d7b9d9fd3f1013a81",
+    "glossaryVersion": "v1",
+    "locale": "en",
+    "segments": [
+      {
+        "id": "segment.0",
+        "text": "Figueira Home"
+      },
+      {
+        "id": "segment.1",
+        "text": "Privacy Policy"
+      },
+      {
+        "id": "segment.2",
+        "text": "Last updated: 23 November 2026"
+      },
+      {
+        "id": "segment.3",
+        "text": "1. Data controller"
+      },
+      {
+        "id": "segment.4",
+        "text": "Figueira Home, operated by Ondaveloz – Mediação Imobiliária, Lda., with registered office at Avenida do Brasil, 48, 3080-323 Buarcos, Figueira da Foz, NIPC 508322081 and AMI licence 7968, is the data controller for the personal data collected through this website."
+      },
+      {
+        "id": "segment.5",
+        "text": "For questions about privacy or to exercise your rights, please contact us at ⟦0⟧geral@figueirahome.pt⟦/0⟧."
+      },
+      {
+        "id": "segment.6",
+        "text": "2. Purpose of this policy"
+      },
+      {
+        "id": "segment.7",
+        "text": "This policy explains how we collect, use, retain and protect the personal data necessary to provide the website's services, namely contact and information requests, applications, subscription to communications, website management and improvement of our services."
+      },
+      {
+        "id": "segment.8",
+        "text": "3. Personal data we may collect"
+      },
+      {
+        "id": "segment.9",
+        "text": "We may collect identification and contact data, such as name, email, telephone or mobile phone number, and data provided in forms, including messages, contact preference, locality, professional situation and information relevant to an application."
+      },
+      {
+        "id": "segment.10",
+        "text": "We may also collect technical data associated with use of the website, such as IP address, browser and cookie data, in accordance with the applicable Cookie Policy."
+      },
+      {
+        "id": "segment.11",
+        "text": "4. Purposes and legal bases of processing"
+      },
+      {
+        "id": "segment.12",
+        "text": "We process your data to respond to messages, information requests and customer support; follow up applications; send newsletters or other communications when requested or consented to; manage and protect the website; keep contact records; carry out analyses, audits and service improvements; and prevent fraud or security incidents."
+      },
+      {
+        "id": "segment.13",
+        "text": "Processing is carried out, as applicable, on the basis of your consent, the performance of pre-contractual steps requested by you, compliance with legal obligations and the legitimate interests of Figueira Home, always in accordance with the GDPR and applicable Portuguese legislation."
+      },
+      {
+        "id": "segment.14",
+        "text": "5. Collection through the website and cookies"
+      },
+      {
+        "id": "segment.15",
+        "text": "Data is collected through the website's forms, email communications and the interaction of your device with the website. Cookies necessary for the operation of the website may be used; the others depend on your acceptance, where legally required."
+      },
+      {
+        "id": "segment.16",
+        "text": "The services are not intended for persons under 16 years of age. We also ask that you do not send us sensitive personal data, such as health data, religious beliefs or political opinions, through the forms or by email."
+      },
+      {
+        "id": "segment.17",
+        "text": "6. Retention and security"
+      },
+      {
+        "id": "segment.18",
+        "text": "We retain data only for as long as necessary for the purposes for which it was collected, for managing our relationship with you or for compliance with legal obligations. We adopt appropriate technical and organisational measures to limit access and to prevent loss, alteration, disclosure or unauthorised processing."
+      },
+      {
+        "id": "segment.19",
+        "text": "7. Recipients and transfers"
+      },
+      {
+        "id": "segment.20",
+        "text": "We may use service providers for hosting, technical support, data management and communications. In the context of this website, data may be processed through Supabase for internal management and through MailerLite for communications to which you have subscribed or consented. These entities only receive the data necessary to provide the contracted service and act under appropriate safeguards of protection."
+      },
+      {
+        "id": "segment.21",
+        "text": "We do not sell, rent or transfer your personal data to third parties for their own commercial purposes. We may disclose data where required by law, by a competent authority or by a court decision. Where transfers outside the European Economic Area take place, the safeguards legally required will be applied."
+      },
+      {
+        "id": "segment.22",
+        "text": "8. Your rights"
+      },
+      {
+        "id": "segment.23",
+        "text": "You may request access, rectification, erasure, restriction of processing, objection and portability of your data, as well as withdraw your consent where it is the basis for processing. To do so, contact ⟦0⟧geral@figueirahome.pt⟦/0⟧."
+      },
+      {
+        "id": "segment.24",
+        "text": "You also have the right to object to the automated processing of your data, including profiling, and not to be subject to a decision based solely on such processing where it produces legal effects or significantly affects you. This is the case, for example, with the profile questionnaire on the recruitment page: the score obtained serves only to guide a subsequent human contact, and never to decide a job application on its own."
+      },
+      {
+        "id": "segment.25",
+        "text": "You also have the right to lodge a complaint with the Comissão Nacional de Proteção de Dados (National Data Protection Commission), through ⟦0⟧www.cnpd.pt⟦/0⟧."
+      },
+      {
+        "id": "segment.26",
+        "text": "9. Contact via WhatsApp"
+      },
+      {
+        "id": "segment.27",
+        "text": "Some channels on the website (including the property, consultant and services pages) provide a direct WhatsApp contact button. This channel is entirely optional and independent of the other consents given in the website's forms."
+      },
+      {
+        "id": "segment.28",
+        "text": "When you start a WhatsApp conversation with us, the data processed is limited to your mobile phone number, your name and information related to the property request in question (for example, property type, location or budget). This data is used exclusively to follow up on that request — sending property information, answering questions, scheduling viewings or meetings and monitoring the ongoing process — and not for generic advertising unrelated to it."
+      },
+      {
+        "id": "segment.29",
+        "text": "The legal basis for this processing is the explicit consent of the data subject (Article 6(1)(a) of the GDPR), given when you voluntarily initiate contact through this channel. The messages exchanged are kept only for as long as necessary to complete the property brokerage process in question or to comply with legal obligations applicable to brokerage activity."
+      },
+      {
+        "id": "segment.30",
+        "text": "You may withdraw this consent at any time by replying \"PARAR\" in the WhatsApp conversation, by sending a request to ⟦0⟧geral@figueirahome.pt⟦/0⟧ or by contacting us by telephone. Please note that WhatsApp is operated by WhatsApp LLC (Meta group), so communications also pass through that platform's servers, in accordance with its privacy policy."
+      },
+      {
+        "id": "segment.31",
+        "text": "10. How to request deletion of your data"
+      },
+      {
+        "id": "segment.32",
+        "text": "You may ask us at any time to delete the data we have received from you via Facebook, Instagram or this website. Simply send an email to ⟦0⟧geral@figueirahome.pt⟦/0⟧ with the subject \"Apagar os meus dados\" (Portuguese for \"Delete my data\") and the name of the Facebook or Instagram account you used. We delete the data within 30 days and confirm by email."
+      },
+      {
+        "id": "segment.33",
+        "text": "You may also withdraw Figueira Home's access in the Facebook settings: Settings and privacy → Settings → Apps and websites."
+      },
+      {
+        "id": "segment.34",
+        "text": "11. Third-party websites and changes"
+      },
+      {
+        "id": "segment.35",
+        "text": "The website may include links to third-party websites, whose privacy practices are the responsibility of those respective parties. We may update this policy at any time; the version in force will always be the one published on this page."
+      }
+    ]
+  }
+}

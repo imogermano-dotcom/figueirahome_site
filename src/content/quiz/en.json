@@ -1,0 +1,228 @@
+{
+  "locale": "en",
+  "glossaryVersion": "quiz-v1",
+  "sourceHash": "34aa3554f29121dcf53522d662230107e3f30cdb1033dc2ac6f7ac98ca854f6b",
+  "reviewed": false,
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Can you picture yourself in your current profession in 5 or 10 years' time?",
+      "options": [
+        {
+          "id": "q1o1",
+          "text": "No. I clearly feel I need a career change"
+        },
+        {
+          "id": "q1o2",
+          "text": "I have many doubts and I believe I will change"
+        },
+        {
+          "id": "q1o3",
+          "text": "Maybe, but I'm not sure yet"
+        },
+        {
+          "id": "q1o4",
+          "text": "Yes. I can see myself carrying on exactly where I am"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "question": "What would most make you change profession right now?",
+      "options": [
+        {
+          "id": "q2o1",
+          "text": "Higher income, greater growth and more autonomy"
+        },
+        {
+          "id": "q2o2",
+          "text": "Better prospects for development and more meaningful work"
+        },
+        {
+          "id": "q2o3",
+          "text": "More time and less stress, even without much ambition for growth"
+        },
+        {
+          "id": "q2o4",
+          "text": "Looking for something more predictable and less demanding"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "question": "To what extent do you value autonomy in your day-to-day work?",
+      "options": [
+        {
+          "id": "q3o1",
+          "text": "I value working with autonomy and responsibility very much"
+        },
+        {
+          "id": "q3o2",
+          "text": "I like some autonomy, as long as there is guidance"
+        },
+        {
+          "id": "q3o3",
+          "text": "I prefer very structured and well-defined roles"
+        },
+        {
+          "id": "q3o4",
+          "text": "I don't like autonomy; I prefer constant instructions"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "question": "How do you react when you have to learn something completely new?",
+      "options": [
+        {
+          "id": "q4o1",
+          "text": "It excites me and I enjoy learning quickly"
+        },
+        {
+          "id": "q4o2",
+          "text": "I adapt well, even if it takes some time"
+        },
+        {
+          "id": "q4o3",
+          "text": "I feel initial resistance, but I try to adapt"
+        },
+        {
+          "id": "q4o4",
+          "text": "I avoid leaving my comfort zone"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "question": "How would you describe yourself in your relationships with other people?",
+      "options": [
+        {
+          "id": "q5o1",
+          "text": "I enjoy communicating, building relationships and dealing with different people"
+        },
+        {
+          "id": "q5o2",
+          "text": "I feel comfortable communicating and getting to know new people"
+        },
+        {
+          "id": "q5o3",
+          "text": "I communicate well, but only in more familiar settings"
+        },
+        {
+          "id": "q5o4",
+          "text": "I don't much enjoy frequent contact with people"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "question": "How do you deal with objectives and performance?",
+      "options": [
+        {
+          "id": "q6o1",
+          "text": "I enjoy working towards objectives and that motivates me"
+        },
+        {
+          "id": "q6o2",
+          "text": "I can work with objectives, as long as there is support"
+        },
+        {
+          "id": "q6o3",
+          "text": "I prefer roles where there is no pressure for results"
+        },
+        {
+          "id": "q6o4",
+          "text": "I don't like working with targets or performance appraisal"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "question": "If you had a difficult week or heard several “no”s, how would you react?",
+      "options": [
+        {
+          "id": "q7o1",
+          "text": "I would keep my focus, learn from the situation and carry on"
+        },
+        {
+          "id": "q7o2",
+          "text": "I'd be affected, but would recover and try again"
+        },
+        {
+          "id": "q7o3",
+          "text": "I would lose motivation easily and would need time to recover"
+        },
+        {
+          "id": "q7o4",
+          "text": "I would quickly lose the will and question whether it was worth carrying on"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "question": "What importance do you give to training and personal development?",
+      "options": [
+        {
+          "id": "q8o1",
+          "text": "Very high; I seek to keep learning continuously"
+        },
+        {
+          "id": "q8o2",
+          "text": "I consider it important and value it when good training exists"
+        },
+        {
+          "id": "q8o3",
+          "text": "I find it useful, but I don't actively seek it out"
+        },
+        {
+          "id": "q8o4",
+          "text": "I don't place much value on training or ongoing development"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "question": "To what extent do you feel your current income limits the life you want to build?",
+      "options": [
+        {
+          "id": "q9o1",
+          "text": "It limits me a great deal and I clearly want to increase my earning potential"
+        },
+        {
+          "id": "q9o2",
+          "text": "It limits me in part and I would like more room for growth"
+        },
+        {
+          "id": "q9o3",
+          "text": "It's not ideal, but it's not a strong priority for me"
+        },
+        {
+          "id": "q9o4",
+          "text": "I'm comfortable and don't particularly value increasing my income"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "Do you believe you could perform strongly if you had the right training, support and tools?",
+      "options": [
+        {
+          "id": "q10o1",
+          "text": "Yes, I strongly believe in my potential when I have structure to grow"
+        },
+        {
+          "id": "q10o2",
+          "text": "Yes, I believe I could adapt well"
+        },
+        {
+          "id": "q10o3",
+          "text": "Maybe, but I have some doubts about myself"
+        },
+        {
+          "id": "q10o4",
+          "text": "No. I think it probably wouldn't be an area for me"
+        }
+      ]
+    }
+  ]
+}

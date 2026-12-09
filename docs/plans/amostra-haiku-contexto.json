@@ -1,0 +1,151 @@
+{
+  "model": "claude-haiku-5-5",
+  "samples": [
+    {
+      "id": 1,
+      "category": "imovel",
+      "pt": "Moradia T2+T2 renovada a 100m da praia de Buarcos na Figueira da Foz"
+    },
+    {
+      "id": 2,
+      "category": "imovel",
+      "pt": "Apresentamos-lhe um excelente apartamento T2+2, localizado na prestigiada e procurada zona histórica das muralhas de Buarcos, na Figueira da Foz."
+    },
+    {
+      "id": 3,
+      "category": "imovel",
+      "pt": "Possibilidade de transformar em 2 apartamentos: T2 (60 m²) T2+1 (90 m², com sótão)"
+    },
+    {
+      "id": 4,
+      "category": "imovel",
+      "pt": "Investimento estimado: Compra: 190.000 € Obras: 195.000 € Total: 385.000 € Venda estimada: 500.500 € Rentabilidade estimada: 30%"
+    },
+    {
+      "id": 5,
+      "category": "imovel",
+      "pt": "Área Útil"
+    },
+    {
+      "id": 6,
+      "category": "servicos",
+      "pt": "Mediana dos últimos 24 meses, da angariação até à proposta aceite."
+    },
+    {
+      "id": 7,
+      "category": "servicos",
+      "pt": "Caderneta, registo, licença de utilização e certificado energético. Resolvemos pendências antes de ir a mercado, não à porta do cartório."
+    },
+    {
+      "id": 8,
+      "category": "servicos",
+      "pt": "CPCV, financiamento, IMT e articulação com advogados, bancos, solicitadores e cartórios. Sem surpresas de última hora."
+    },
+    {
+      "id": 9,
+      "category": "servicos",
+      "pt": "Dos imóveis que angariamos, 8 em cada 10 acabam vendidos. Últimos 12 meses."
+    },
+    {
+      "id": 10,
+      "category": "menu",
+      "pt": "Comprar"
+    },
+    {
+      "id": 11,
+      "category": "menu",
+      "pt": "Arrendar"
+    },
+    {
+      "id": 12,
+      "category": "formulario",
+      "pt": "Nome"
+    },
+    {
+      "id": 13,
+      "category": "contacto",
+      "pt": "Contacte a Figueira Home para comprar, vender, arrendar ou pedir avaliação gratuita."
+    },
+    {
+      "id": 14,
+      "category": "quiz",
+      "pt": "Imaginas-te na tua profissão atual daqui a 5 ou 10 anos?"
+    },
+    {
+      "id": 15,
+      "category": "quiz",
+      "pt": "Se tivesses uma semana difícil ou ouvisses vários “nãos”, como reagias?"
+    },
+    {
+      "id": 16,
+      "category": "quiz",
+      "pt": "Mantinha o foco, aprendia com a situação e continuava"
+    },
+    {
+      "id": 17,
+      "category": "blog",
+      "pt": "Tudo o que Você Precisa Saber Sobre Heranças em Portugal"
+    },
+    {
+      "id": 18,
+      "category": "blog",
+      "pt": "Quando falamos de hereditariedade em Portugal, é essencial saber como funciona. Isso inclui as regras legais e fiscais. Em Portugal, a herança segue regras claras. Elas estão no Código Civil e em regulamentos notariais."
+    },
+    {
+      "id": 19,
+      "category": "legal",
+      "pt": "Os cookies necessários ao funcionamento do website podem ser utilizados; os restantes dependem da sua aceitação, quando legalmente exigida."
+    },
+    {
+      "id": 20,
+      "category": "legal",
+      "pt": "Pode solicitar acesso, retificação, apagamento, limitação do tratamento, oposição e portabilidade dos seus dados, bem como retirar o consentimento quando esse for o fundamento do tratamento."
+    }
+  ],
+  "runs": [
+    {
+      "locale": "en",
+      "seconds": 12.077,
+      "usage": {
+        "input_tokens": 1384,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3113,
+        "output_tokens_details": {
+          "thinking_tokens": 2236
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "[\n{\"id\":1,\"translation\":\"House T2+T2 renovated 100m from Buarcos beach in Figueira da Foz\"},\n{\"id\":2,\"translation\":\"We present an excellent T2+2 apartment, located in the prestigious and sought-after historic area of the Buarcos city walls, in Figueira da Foz.\"},\n{\"id\":3,\"translation\":\"Possibility of transforming into 2 apartments: T2 (60 m²) T2+1 (90 m², with attic)\"},\n{\"id\":4,\"translation\":\"Estimated investment: Purchase: 190,000 € Works: 195,000 € Total: 385,000 € Estimated sale: 500,500 € Estimated return: 30%\"},\n{\"id\":5,\"translation\":\"Net usable area\"},\n{\"id\":6,\"translation\":\"Median over the last 24 months, from property listing to accepted offer.\"},\n{\"id\":7,\"translation\":\"Property tax record (caderneta), registration, use licence and energy performance certificate. We resolve outstanding issues before going to market, not at the notary's door.\"},\n{\"id\":8,\"translation\":\"CPCV, financing, IMT and coordination with lawyers, banks, solicitors and notary offices. No last-minute surprises.\"},\n{\"id\":9,\"translation\":\"Of the properties we list, 8 in 10 end up sold. Last 12 months.\"},\n{\"id\":10,\"translation\":\"Buy\"},\n{\"id\":11,\"translation\":\"Rent\"},\n{\"id\":12,\"translation\":\"Name\"},\n{\"id\":13,\"translation\":\"Contact Figueira Home to buy, sell, rent or request a free valuation.\"},\n{\"id\":14,\"translation\":\"Can you picture yourself in your current profession in 5 or 10 years' time?\"},\n{\"id\":15,\"translation\":\"If you had a difficult week or heard several “no”s, how would you react?\"},\n{\"id\":16,\"translation\":\"I would stay focused, learn from the situation and carry on\"},\n{\"id\":17,\"translation\":\"Everything You Need to Know About Inheritance in Portugal\"},\n{\"id\":18,\"translation\":\"When we talk about inheritance in Portugal, it is essential to know how it works. This includes the legal and tax rules. In Portugal, inheritance follows clear rules. They are set out in the Civil Code and in notarial regulations.\"},\n{\"id\":19,\"translation\":\"Cookies necessary for the website to function may be used; the remaining ones depend on your acceptance, where legally required.\"},\n{\"id\":20,\"translation\":\"You may request access to, rectification, erasure, restriction of processing, objection to and portability of your data, as well as withdraw consent where that is the basis for processing.\"}\n]"
+    },
+    {
+      "locale": "fr",
+      "seconds": 14.661,
+      "usage": {
+        "input_tokens": 1387,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 3671,
+        "output_tokens_details": {
+          "thinking_tokens": 2574
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "stop_reason": "end_turn",
+      "content": "[{\"id\":1,\"translation\":\"Maison T2+T2 rénovée à 100 m de la plage de Buarcos, à Figueira da Foz\"},{\"id\":2,\"translation\":\"Nous vous présentons un excellent appartement T2+2, situé dans le quartier historique des remparts de Buarcos, un quartier prestigieux et très recherché, à Figueira da Foz.\"},{\"id\":3,\"translation\":\"Possibilité de transformer en 2 appartements : T2 (60 m²) et T2+1 (90 m², avec grenier)\"},{\"id\":4,\"translation\":\"Investissement estimé : Achat : 190.000 € Travaux : 195.000 € Total : 385.000 € Vente estimée : 500.500 € Rentabilité estimée : 30 %\"},{\"id\":5,\"translation\":\"Surface utile\"},{\"id\":6,\"translation\":\"Médiane des 24 derniers mois, de la prise de mandat jusqu'à l'offre acceptée.\"},{\"id\":7,\"translation\":\"Caderneta predial, registre, autorisation d'utilisation et certificat énergétique. Nous réglons les points en suspens avant la mise sur le marché, et non à la porte des cartórios.\"},{\"id\":8,\"translation\":\"CPCV, financement, IMT et coordination avec les avocats, les banques, les solicitadores et les cartórios. Pas de surprises de dernière minute.\"},{\"id\":9,\"translation\":\"Parmi les biens dont nous prenons le mandat, 8 sur 10 finissent vendus. Sur les 12 derniers mois.\"},{\"id\":10,\"translation\":\"Acheter\"},{\"id\":11,\"translation\":\"Louer\"},{\"id\":12,\"translation\":\"Nom\"},{\"id\":13,\"translation\":\"Contactez Figueira Home pour acheter, vendre, louer ou demander une estimation gratuite.\"},{\"id\":14,\"translation\":\"Vous imaginez-vous dans votre profession actuelle dans 5 ou 10 ans ?\"},{\"id\":15,\"translation\":\"Si vous aviez une semaine difficile ou si vous entendiez plusieurs « non », comment réagiriez-vous ?\"},{\"id\":16,\"translation\":\"Je garderais le cap, j'apprendrais de la situation et je continuerais.\"},{\"id\":17,\"translation\":\"Tout ce que vous devez savoir sur les successions au Portugal\"},{\"id\":18,\"translation\":\"Lorsqu'on parle d'héritage au Portugal, il est essentiel de savoir comment cela fonctionne. Cela comprend les règles juridiques et fiscales. Au Portugal, la succession obéit à des règles claires. Elles figurent dans le Code civil et dans les réglementations notariales.\"},{\"id\":19,\"translation\":\"Les cookies nécessaires au fonctionnement du site web peuvent être utilisés ; les autres dépendent de votre acceptation, lorsque celle-ci est légalement exigée.\"},{\"id\":20,\"translation\":\"Vous pouvez demander l'accès, la rectification, l'effacement, la limitation du traitement, l'opposition et la portabilité de vos données, ainsi que retirer votre consentement lorsque celui-ci constitue le fondement du traitement.\"}]"
+    }
+  ]
+}

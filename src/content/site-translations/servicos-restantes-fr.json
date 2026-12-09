@@ -1,0 +1,63 @@
+{
+  "locale": "fr",
+  "sourceSha256": "0c5a0f885d8f9ffd0884614a477ef08f9c4b4999b1a7eb55bd9daee8295ec2a7",
+  "segments": [
+    {
+      "id": "metrics.0.suffix",
+      "text": "sur 10"
+    },
+    {
+      "id": "metrics.1.suffix",
+      "text": "jours"
+    },
+    {
+      "id": "aboutStats.0.value",
+      "text": "+300 familles"
+    },
+    {
+      "id": "aboutStats.1.value",
+      "text": "62 jours"
+    },
+    {
+      "id": "aboutStats.2.value",
+      "text": "0 actes authentiques échoués"
+    },
+    {
+      "id": "precoNums.1.value",
+      "text": "62 jours"
+    },
+    {
+      "id": "precoNums.2.value",
+      "text": "8 sur 10"
+    },
+    {
+      "id": "attribute.7",
+      "text": "Une famille serrant la main à deux conseillers Figueira Home devant une maison, avec le panneau Vendu dans le jardin"
+    },
+    {
+      "id": "attribute.8",
+      "text": "Drapeaux des pays du réseau Properstar Global"
+    },
+    {
+      "id": "attribute.9",
+      "text": "Une vendeuse déclare vouloir vendre 350 000 euros, un conseiller propose une mise en vente à 380 000 euros afin de laisser une marge de négociation, et l'acheteur répond que la banque a estimé le bien à 290 000 euros."
+    },
+    {
+      "id": "contact.0",
+      "text": "Étude de marché argumentée de votre bien"
+    },
+    {
+      "id": "contact.1",
+      "text": "Plan marketing avec des actions et des échéances définies"
+    },
+    {
+      "id": "contact.2",
+      "text": "Analyse de la documentation avant la mise sur le marché"
+    },
+    {
+      "id": "contact.3",
+      "text": "Un conseiller dédié du début jusqu'à la signature de l'acte authentique"
+    }
+  ],
+  "reviewed": false
+}

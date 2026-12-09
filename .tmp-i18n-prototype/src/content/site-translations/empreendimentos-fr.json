@@ -1,0 +1,15 @@
+{
+  "locale": "fr",
+  "sourceSha256": "498bb6259e42f6f4083f40a326631b198c27ffafb5f5a08fa9ae25becef7bd0d",
+  "reviewed": false,
+  "segments": [
+    {
+      "id": "text.0",
+      "text": "Projets immobiliers"
+    },
+    {
+      "id": "text.1",
+      "text": "Cet espace est prévu pour les projets et les opérations immobilières. Lorsque des enregistrements seront publiés dans la base de données, ils pourront être reliés au même modèle dynamique que les biens immobiliers."
+    }
+  ]
+}
