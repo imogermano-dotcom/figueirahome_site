@@ -31,7 +31,7 @@ const securityHeaders = [
 // Slug do WordPress antigo → página equivalente (artigos apagados vão para /blog).
 const oldPages: Record<string, string> = {
   "a-qualidade-de-vida-na-europa-pelos-habitantes": "/blog",
-  "agencias": "/consultores",
+  "agencias": "/quem-somos#equipa",
   "ana-daniel-aqui-esta-o-seu-ebook": "/servicos",
   "aquecimento-da-casa-quais-as-melhores-opcoes": "/blog",
   "avaliacao-de-imoveis-quanto-vale-a-minha-casa": "/blog",
@@ -47,8 +47,8 @@ const oldPages: Record<string, string> = {
   "comprar-casa-para-arrendar-em-portugal-e-bom-negocio": "/blog",
   "comprar-ou-arrendar-na-figueira-da-foz-vale-a-pena": "/blog",
   "condicoes-de-contacto-via-whatsapp": "/politica-privacidade",
-  "consultora-alexsandra-ferreira": "/consultores",
-  "consultores": "/consultores",
+  "consultora-alexsandra-ferreira": "/quem-somos#equipa",
+  "consultores": "/quem-somos#equipa",
   "contato": "/contacto",
   "contrato-de-arrendamento-dicas-essenciais-pre-assinatura": "/blog",
   "credito-habitacao-baixar-prestacao-em-2024": "/blog",
@@ -132,7 +132,7 @@ const nextConfig: NextConfig = {
       { source: "/blog/page/:path*", destination: "/blog", permanent: true },
       { source: "/page/:path*", destination: "/", permanent: true },
       { source: "/todos-os-imoveis/:path*", destination: "/imoveis", permanent: true },
-      { source: "/consultor/:path*", destination: "/consultores", permanent: true },
+      { source: "/consultor/:path*", destination: "/quem-somos#equipa", permanent: true },
       // Páginas e artigos do WordPress que já não existem (Search Console 2026-10-12).
       ...Object.entries(oldPages).map(([from, to]) => ({ source: `/${encodeURIComponent(from)}`, destination: to, permanent: true })),
       { source: "/imobiliaria/:path*", destination: "/quem-somos", permanent: true },
