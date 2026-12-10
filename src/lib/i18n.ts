@@ -11,6 +11,10 @@ export function isLocale(value: string): value is Locale {
   return (locales as readonly string[]).includes(value);
 }
 
+export function isTranslatedLocale(value: string): value is (typeof translatedLocales)[number] {
+  return (translatedLocales as readonly string[]).includes(value);
+}
+
 export function localeFromPath(pathname: string): Locale {
   return (/^\/(en|fr)(?=[/?#]|$)/.exec(pathname)?.[1] as Locale | undefined) ?? "pt";
 }

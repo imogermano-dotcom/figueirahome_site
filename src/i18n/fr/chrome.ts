@@ -2,6 +2,20 @@
 import type { ChromeDict } from "../pt/chrome";
 
 const chrome: ChromeDict = {
+  meta: {
+    title: "Figueira Home - Agence immobilière à Figueira da Foz",
+    description: "Agence immobilière agréée (AMI 7968) à Figueira da Foz : achat, vente, location et estimation gratuite avec une équipe locale depuis 2009."
+  },
+  fallback: {
+    title: "Cette page n’est pas encore disponible en français",
+    body: "Pour l’instant, ce contenu n’est disponible qu’en portugais. Les traductions sont en cours de relecture et seront publiées page par page.",
+    link: "Voir la version portugaise"
+  },
+  notFound: {
+    title: "Page introuvable",
+    body: "Le contenu demandé n’existe pas ou n’est plus publié.",
+    cta: "Voir les biens"
+  },
   nav: {
     links: ["Accueil", "Biens", "Qui sommes-nous", "Vendre avec nous", "Recrutement", "Blog"],
     contact: "Contact",

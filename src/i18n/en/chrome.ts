@@ -2,6 +2,20 @@
 import type { ChromeDict } from "../pt/chrome";
 
 const chrome: ChromeDict = {
+  meta: {
+    title: "Figueira Home - Estate Agent in Figueira da Foz",
+    description: "Licensed estate agent (AMI 7968) in Figueira da Foz: buying, selling, renting and free valuations with a local team since 2009."
+  },
+  fallback: {
+    title: "This page is not yet available in English",
+    body: "For now, this content is only available in Portuguese. Translations are being reviewed and will be published page by page.",
+    link: "View the Portuguese version"
+  },
+  notFound: {
+    title: "Page not found",
+    body: "The content you requested does not exist or is no longer published.",
+    cta: "View properties"
+  },
   nav: {
     links: ["Home", "Properties", "About Us", "Sell With Us", "Careers", "Blog"],
     contact: "Contact",

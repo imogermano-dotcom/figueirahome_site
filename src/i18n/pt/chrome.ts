@@ -1,6 +1,20 @@
 // Textos partilhados (menu, rodapé, cookies). Português = fonte; en/fr têm de ter a mesma forma.
 // As ligações (hrefs) ficam nos componentes; as listas aqui seguem a mesma ordem.
 const chrome = {
+  meta: {
+    title: "Figueira Home - Imobiliária na Figueira da Foz",
+    description: "Imobiliária licenciada AMI 7968 em Figueira da Foz. Compra, venda, arrendamento e avaliação gratuita com equipa local desde 2009."
+  },
+  fallback: {
+    title: "Página ainda não traduzida",
+    body: "Este conteúdo está, por agora, disponível apenas em português.",
+    link: "Ver a versão portuguesa"
+  },
+  notFound: {
+    title: "Página não encontrada",
+    body: "O conteúdo pedido não existe ou deixou de estar publicado.",
+    cta: "Ver imóveis"
+  },
   nav: {
     links: ["Home", "Imóveis", "Quem Somos", "Quero Vender", "Recrutamento", "Blog"],
     contact: "Contacto",
