@@ -3,8 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, Phone, Smartphone } from "lucide-react";
-import { fixedPhone, mobilePhone, phoneCallCost } from "@/lib/contact-details";
+import { fixedPhone, mobilePhone } from "@/lib/contact-details";
 import { CookiePreferencesLink } from "@/components/cookie-preferences-link";
+import { useChrome } from "@/components/site-chrome";
+import { localizedPath } from "@/lib/i18n";
 
 // Página de recrutamento é muito comprida (~23000px); com `scroll-behavior:
 // smooth` global (globals.css), o salto do footer até ao topo falha em
@@ -19,24 +21,10 @@ function jumpToAnchor(event: React.MouseEvent<HTMLAnchorElement>, href: string) 
   window.history.pushState(null, "", `#${hash}`);
 }
 
-const footerLinks = {
-  imoveis: [
-    { href: "/imoveis?tipo=Apartamento", label: "Apartamentos" },
-    { href: "/imoveis?tipo=Moradia", label: "Moradias" },
-    { href: "/imoveis?tipo=Terreno", label: "Terrenos" },
-    { href: "/imoveis?tipo=Comercial", label: "Comercial" },
-    { href: "/empreendimentos", label: "Empreendimentos" },
-    { href: "/imoveis?negocio=arrendar", label: "Arrendar" }
-  ],
-  empresa: [
-    { href: "/quem-somos", label: "Quem Somos" },
-    { href: "/quem-somos#equipa", label: "A Nossa Equipa" },
-    { href: "/#testemunhos", label: "Testemunhos" },
-    { href: "/blog", label: "Blog" },
-    { href: "/recrutamento", label: "Recrutamento" },
-    { href: "/contacto?pedido=avaliacao", label: "Vender o Meu Im\u00f3vel" }
-  ]
-} as const;
+// Ligações; os rótulos vêm do dicionário (t.footer.property/company/opportunity), pela mesma ordem.
+const propertyHrefs = ["/imoveis?tipo=Apartamento", "/imoveis?tipo=Moradia", "/imoveis?tipo=Terreno", "/imoveis?tipo=Comercial", "/empreendimentos", "/imoveis?negocio=arrendar"];
+const companyHrefs = ["/quem-somos", "/quem-somos#equipa", "/#testemunhos", "/blog", "/recrutamento", "/contacto?pedido=avaliacao"];
+const opportunityHrefs = ["/recrutamento#quiz", "/recrutamento#processo", "/recrutamento#formulario", "/politica-privacidade"];
 
 const socialLinks = [
   { href: "https://www.instagram.com/figueirahome/", label: "Instagram", icon: "instagram" },
@@ -46,39 +34,32 @@ const socialLinks = [
 ] as const;
 
 export function VideoFooter({ variant = "default" }: { variant?: "default" | "recruitment" }) {
+  const { locale, t: { footer: t } } = useChrome();
   const isRecruitment = variant === "recruitment";
-  const opportunityLinks = [
-    { href: "/recrutamento#quiz", label: "Questionário de perfil" },
-    { href: "/recrutamento#processo", label: "Como funciona" },
-    { href: "/recrutamento#formulario", label: "Candidatar-me" },
-    { href: "/politica-privacidade", label: "Privacidade no recrutamento" },
-  ];
-  const companyLinks = isRecruitment
-    ? [
-        { href: "/quem-somos", label: "Quem Somos" },
-        { href: "/quem-somos#equipa", label: "A Nossa Equipa" },
-        { href: "/#testemunhos", label: "Testemunhos" },
-        { href: "/blog", label: "Blog" },
-        { href: "/recrutamento", label: "Recrutamento" },
-      ]
-    : footerLinks.empresa;
+  const href = (path: string) => localizedPath(path, locale);
+  const zip = (hrefs: string[], labels: string[]) => hrefs.map((path, i) => ({ href: href(path), label: labels[i] }));
+  const opportunityLinks = zip(opportunityHrefs, t.opportunity);
+  // No recrutamento a coluna «A Empresa» não repete «Vender o Meu Imóvel».
+  const companyLinks = zip(companyHrefs, t.company).slice(0, isRecruitment ? 5 : 6);
+  const propertyLinks = zip(propertyHrefs, t.property);
+  const quiz = href("/recrutamento#quiz"), processo = href("/recrutamento#processo");
   return (
     <div className="relative overflow-hidden bg-[var(--navy)] text-white">
       <Image src={isRecruitment ? "/recrutamento.webp" : "/blog.webp"} alt="" fill priority={false} className="object-cover opacity-70" sizes="100vw" />
       <div className="absolute inset-0 bg-[rgba(5,15,30,0.58)]" />
       <section className="container relative py-16 text-center">
-        <h2 className="font-body-heading text-3xl font-extrabold md:text-5xl">{isRecruitment ? "Pronto para perceber se este caminho é para si?" : "Quer vender o seu imóvel ao melhor preço?"}</h2>
-        <p className="mx-auto mt-5 max-w-2xl text-white/72">{isRecruitment ? "Comece pelo questionário de perfil. A candidatura demora poucos minutos e a nossa equipa analisa cada passo com atenção." : "Fazemos uma avaliação gratuita e sem compromisso. A nossa equipa coloca o seu imóvel à frente de compradores ativos na região."}</p>
+        <h2 className="font-body-heading text-3xl font-extrabold md:text-5xl">{isRecruitment ? t.recruitHeading : t.heading}</h2>
+        <p className="mx-auto mt-5 max-w-2xl text-white/72">{isRecruitment ? t.recruitDescription : t.description}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          {isRecruitment ? <a href="/recrutamento#quiz" onClick={(e) => jumpToAnchor(e, "/recrutamento#quiz")} className="btn btn-gold">Começar candidatura</a> : <Link prefetch={false} href="/contacto?pedido=avaliacao" className="btn btn-gold">Pedir Avaliação Gratuita</Link>}
-          {isRecruitment ? <a href="/recrutamento#processo" onClick={(e) => jumpToAnchor(e, "/recrutamento#processo")} className="btn btn-outline-light">Ver o processo</a> : <Link prefetch={false} href="/contacto" className="btn btn-outline-light">Falar com a Equipa</Link>}
+          {isRecruitment ? <a href={quiz} onClick={(e) => jumpToAnchor(e, quiz)} className="btn btn-gold">{t.apply}</a> : <Link prefetch={false} href={href("/contacto?pedido=avaliacao")} className="btn btn-gold">{t.cta}</Link>}
+          {isRecruitment ? <a href={processo} onClick={(e) => jumpToAnchor(e, processo)} className="btn btn-outline-light">{t.process}</a> : <Link prefetch={false} href={href("/contacto")} className="btn btn-outline-light">{t.team}</Link>}
         </div>
       </section>
       <footer className="container relative grid gap-8 border-t border-white/12 py-12 md:grid-cols-4">
         <div>
-          <div className="mb-3 inline-flex rounded-sm bg-[var(--gold)] px-3 py-1 text-xs font-extrabold">{"Licen\u00e7a AMI 7968"}</div>
+          <div className="mb-3 inline-flex rounded-sm bg-[var(--gold)] px-3 py-1 text-xs font-extrabold">{t.license}</div>
           <div className="display-font text-2xl font-extrabold">Figueira<span className="text-[var(--gold-l)]">Home</span></div>
-          <p className="mt-3 text-sm leading-7 text-white/65">{"A sua imobili\u00e1ria de refer\u00eancia na Figueira da Foz. Ondaveloz - Media\u00e7\u00e3o Imobili\u00e1ria Lda, desde 2009."}</p>
+          <p className="mt-3 text-sm leading-7 text-white/65">{t.intro}</p>
           <div className="mt-4 flex gap-2">
             {socialLinks.map((social) => (
               <a
@@ -86,7 +67,7 @@ export function VideoFooter({ variant = "default" }: { variant?: "default" | "re
                 href={social.href}
                 target="_blank"
                 rel="noreferrer"
-                aria-label={`${social.label} da Figueira Home (abre numa nova janela)`}
+                aria-label={t.social.replace("{name}", social.label)}
                 className="grid h-10 w-10 place-items-center rounded-full border border-white/25 text-white/85 transition hover:-translate-y-0.5 hover:border-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--gold)] focus:ring-offset-2 focus:ring-offset-[var(--navy)]"
               >
                 <SocialIcon name={social.icon} />
@@ -94,24 +75,24 @@ export function VideoFooter({ variant = "default" }: { variant?: "default" | "re
             ))}
           </div>
         </div>
-        <FooterCol title={isRecruitment ? "A oportunidade" : "Imóveis"} items={isRecruitment ? opportunityLinks : footerLinks.imoveis} />
-        <FooterCol title="A Empresa" items={companyLinks} />
+        <FooterCol title={isRecruitment ? t.opportunityTitle : t.propertyTitle} items={isRecruitment ? opportunityLinks : propertyLinks} />
+        <FooterCol title={t.companyTitle} items={companyLinks} />
         <div>
-          <h3 className="mb-4 font-extrabold">Contacto</h3>
+          <h3 className="mb-4 font-extrabold">{t.contact}</h3>
           <div className="grid gap-3 text-sm text-white/70">
             <p className="flex gap-2"><MapPin size={17} /> Av. do Brasil, 48, 3080-323 Buarcos, Figueira da Foz</p>
-            <p className="flex gap-2"><Phone className="mt-0.5 shrink-0" size={17} /><span>{fixedPhone}<small className="block text-white/55">{phoneCallCost(fixedPhone)}</small></span></p>
-            <p className="flex gap-2"><Smartphone className="mt-0.5 shrink-0" size={17} /><span>{mobilePhone}<small className="block text-white/55">{phoneCallCost(mobilePhone)}</small></span></p>
+            <p className="flex gap-2"><Phone className="mt-0.5 shrink-0" size={17} /><span>{fixedPhone}<small className="block text-white/55">{t.fixedCost}</small></span></p>
+            <p className="flex gap-2"><Smartphone className="mt-0.5 shrink-0" size={17} /><span>{mobilePhone}<small className="block text-white/55">{t.mobileCost}</small></span></p>
             <p className="flex gap-2"><Mail size={17} /> geral@figueirahome.pt</p>
           </div>
         </div>
         <div className="border-t border-white/12 pt-6 text-xs text-white/55 md:col-span-4 md:flex md:items-center md:justify-between">
           <span>{"\u00a9 2026 Figueira Home \u00b7 Ondaveloz Media\u00e7\u00e3o Imobili\u00e1ria Lda \u00b7 AMI 7968"}</span>
           <div className="mt-3 flex gap-4 md:mt-0">
-            <Link prefetch={false} href="/politica-privacidade">{"Pol\u00edtica de Privacidade"}</Link>
-            <Link prefetch={false} href="/politica-cookies">{"Pol\u00edtica de Cookies"}</Link>
+            <Link prefetch={false} href={href("/politica-privacidade")}>{t.privacy}</Link>
+            <Link prefetch={false} href={href("/politica-cookies")}>{t.cookies}</Link>
             <CookiePreferencesLink />
-            <Link prefetch={false} href="https://www.livroreclamacoes.pt/">{"Livro de Reclama\u00e7\u00f5es"}</Link>
+            <Link prefetch={false} href="https://www.livroreclamacoes.pt/">{t.complaints}</Link>
           </div>
         </div>
       </footer>
