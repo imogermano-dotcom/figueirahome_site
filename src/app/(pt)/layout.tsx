@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 import { SiteChrome } from "@/components/site-chrome";
 import { AnalyticsScripts } from "@/components/analytics-scripts";
 import { CookieConsentBanner } from "@/components/cookie-consent-banner";

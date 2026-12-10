@@ -103,6 +103,7 @@ const oldPages: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
+  experimental: { globalNotFound: true },
   images: {
     // O /_next/image não otimiza no Worker (devolve o original, sem Cache-Control)
     // e gasta CPU do Worker. As imagens de public/ já estão redimensionadas em WebP
