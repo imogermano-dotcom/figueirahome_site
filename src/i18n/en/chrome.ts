@@ -16,6 +16,28 @@ const chrome: ChromeDict = {
     body: "The content you requested does not exist or is no longer published.",
     cta: "View properties"
   },
+  contact: {
+    metaTitle: "Contact",
+    metaDescription: "Contact Figueira Home to buy, sell or rent a property, or to request a free valuation.",
+    title: "Contact",
+    intro: "Send your enquiry to the Figueira Home team. For a free valuation, please include the location and a brief description of the property.",
+    address: "Address",
+    phone: "Phone",
+    mobile: "Mobile",
+    form: {
+      name: "Name",
+      phone: "Phone",
+      type: "Enquiry type",
+      options: ["Buy", "Sell", "Rent", "Free valuation", "Request a viewing"],
+      message: "Message",
+      consentBefore: "I have read the",
+      privacy: "Privacy Policy (in Portuguese)",
+      consentAfter: "and consent to my data being processed to respond to my enquiry.",
+      send: "Send enquiry",
+      success: "Your enquiry has been received. Our team will be in touch.",
+      error: "The enquiry could not be sent. Please try again or contact us by phone."
+    }
+  },
   nav: {
     links: ["Home", "Properties", "About Us", "Sell With Us", "Careers", "Blog"],
     contact: "Contact",

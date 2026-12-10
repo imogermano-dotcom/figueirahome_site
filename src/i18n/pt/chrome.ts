@@ -15,6 +15,28 @@ const chrome = {
     body: "O conteúdo pedido não existe ou deixou de estar publicado.",
     cta: "Ver imóveis"
   },
+  contact: {
+    metaTitle: "Contacto",
+    metaDescription: "Contacte a Figueira Home para comprar, vender, arrendar ou pedir avaliação gratuita.",
+    title: "Contacto",
+    intro: "Envie o seu pedido para a equipa Figueira Home. Para avaliação gratuita, inclua a localização e uma breve descrição do imóvel.",
+    address: "Morada",
+    phone: "Telefone",
+    mobile: "Telemóvel",
+    form: {
+      name: "Nome",
+      phone: "Telefone",
+      type: "Tipo de pedido",
+      options: ["Comprar", "Vender", "Arrendar", "Avaliação gratuita", "Pedido de visita"],
+      message: "Mensagem",
+      consentBefore: "Li a",
+      privacy: "Política de Privacidade",
+      consentAfter: "e autorizo o tratamento dos meus dados para responder ao meu pedido.",
+      send: "Enviar pedido",
+      success: "Pedido recebido. A equipa entrará em contacto.",
+      error: "Não foi possível enviar. Tente novamente ou contacte por telefone."
+    }
+  },
   nav: {
     links: ["Home", "Imóveis", "Quem Somos", "Quero Vender", "Recrutamento", "Blog"],
     contact: "Contacto",

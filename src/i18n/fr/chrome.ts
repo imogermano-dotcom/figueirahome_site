@@ -16,6 +16,28 @@ const chrome: ChromeDict = {
     body: "Le contenu demandé n’existe pas ou n’est plus publié.",
     cta: "Voir les biens"
   },
+  contact: {
+    metaTitle: "Contact",
+    metaDescription: "Contactez Figueira Home pour acheter, vendre ou louer un bien, ou pour demander une estimation gratuite.",
+    title: "Contact",
+    intro: "Envoyez votre demande à l’équipe Figueira Home. Pour une estimation gratuite, indiquez l’emplacement et une brève description du bien.",
+    address: "Adresse",
+    phone: "Téléphone",
+    mobile: "Portable",
+    form: {
+      name: "Nom",
+      phone: "Téléphone",
+      type: "Type de demande",
+      options: ["Acheter", "Vendre", "Louer", "Estimation gratuite", "Demande de visite"],
+      message: "Message",
+      consentBefore: "J’ai lu la",
+      privacy: "politique de confidentialité (en portugais)",
+      consentAfter: "et j’autorise le traitement de mes données pour répondre à ma demande.",
+      send: "Envoyer la demande",
+      success: "Votre demande a bien été reçue. Notre équipe vous contactera.",
+      error: "L’envoi a échoué. Veuillez réessayer ou nous contacter par téléphone."
+    }
+  },
   nav: {
     links: ["Accueil", "Biens", "Qui sommes-nous", "Vendre avec nous", "Recrutement", "Blog"],
     contact: "Contact",

@@ -6,11 +6,11 @@ import blogIndex from "./src/content/blog/index.json";
 // cobre os scripts inline do GA4/Pixel/schema.org e o <style> injetado pelo widget.js.
 const cspHeader = `
   default-src 'self';
-  script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://translate.google.com https://translate.googleapis.com https://www.gstatic.com;
-  style-src 'self' 'unsafe-inline' https://www.gstatic.com;
+  script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net;
+  style-src 'self' 'unsafe-inline';
   img-src 'self' https: data: blob:;
   font-src 'self' data:;
-  connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://connect.facebook.net https://translate.googleapis.com;
+  connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://connect.facebook.net;
   frame-src 'self' https:;
   object-src 'none';
   base-uri 'self';
