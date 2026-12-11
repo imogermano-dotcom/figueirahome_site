@@ -29,8 +29,8 @@ export async function LangLayout({ locale, children }: { locale: TranslatedLocal
 }
 
 // Páginas ainda sem tradução revista: aviso + ligação para a versão portuguesa (noindex vem do layout).
-// Secções ainda sem tradução (a home e /contacto já têm rotas próprias em app/en e app/fr).
-export const untranslatedSections = ["imoveis", "quem-somos", "servicos", "recrutamento", "blog", "empreendimentos", "consultores", "politica-privacidade", "politica-cookies"];
+// Secções ainda sem tradução (a home, /quem-somos e /contacto já têm rotas próprias em app/en e app/fr).
+export const untranslatedSections = ["imoveis", "servicos", "recrutamento", "blog", "empreendimentos", "consultores", "politica-privacidade", "politica-cookies"];
 const sections = new Set(untranslatedSections);
 
 export async function UntranslatedPage({ locale, rest }: { locale: TranslatedLocale; rest: string[] }) {

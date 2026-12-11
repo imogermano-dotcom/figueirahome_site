@@ -1,4 +1,5 @@
 import type { ChromeDict } from "@/i18n/pt/chrome";
+import type { AboutDict } from "@/i18n/pt/about";
 import type { HomeDict } from "@/i18n/pt/home";
 import type { Locale } from "@/lib/i18n";
 
@@ -21,4 +22,14 @@ const home: Record<Locale, () => Promise<{ default: HomeDict }>> = {
 
 export async function loadHome(locale: Locale): Promise<HomeDict> {
   return (await home[locale]()).default;
+}
+
+const about: Record<Locale, () => Promise<{ default: AboutDict }>> = {
+  pt: () => import("@/i18n/pt/about"),
+  en: () => import("@/i18n/en/about"),
+  fr: () => import("@/i18n/fr/about")
+};
+
+export async function loadAbout(locale: Locale): Promise<AboutDict> {
+  return (await about[locale]()).default;
 }
