@@ -61,7 +61,7 @@ const chrome = {
     apply: "Começar candidatura",
     process: "Ver o processo",
     propertyTitle: "Imóveis",
-    property: ["Apartamentos", "Moradias", "Terrenos", "Comercial", "Empreendimentos", "Arrendar"],
+    property: ["Apartamentos", "Moradias", "Terrenos", "Comercial", "Arrendar"],
     companyTitle: "A Empresa",
     company: ["Quem Somos", "A Nossa Equipa", "Testemunhos", "Blog", "Recrutamento", "Vender o Meu Imóvel"],
     opportunityTitle: "A oportunidade",

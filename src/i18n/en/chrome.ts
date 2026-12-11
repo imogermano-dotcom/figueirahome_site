@@ -62,7 +62,7 @@ const chrome: ChromeDict = {
     apply: "Start your application",
     process: "See the process",
     propertyTitle: "Properties",
-    property: ["Apartments", "Houses", "Land", "Commercial", "Developments", "Rent"],
+    property: ["Apartments", "Houses", "Land", "Commercial", "Rent"],
     companyTitle: "The Company",
     company: ["About Us", "Our Team", "Testimonials", "Blog", "Careers", "Sell My Property"],
     opportunityTitle: "The opportunity",

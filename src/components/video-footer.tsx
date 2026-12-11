@@ -22,7 +22,7 @@ function jumpToAnchor(event: React.MouseEvent<HTMLAnchorElement>, href: string) 
 }
 
 // Ligações; os rótulos vêm do dicionário (t.footer.property/company/opportunity), pela mesma ordem.
-const propertyHrefs = ["/imoveis?tipo=Apartamento", "/imoveis?tipo=Moradia", "/imoveis?tipo=Terreno", "/imoveis?tipo=Comercial", "/empreendimentos", "/imoveis?negocio=arrendar"];
+const propertyHrefs = ["/imoveis?tipo=Apartamento", "/imoveis?tipo=Moradia", "/imoveis?tipo=Terreno", "/imoveis?tipo=Comercial", "/imoveis?negocio=arrendar"];
 const companyHrefs = ["/quem-somos", "/quem-somos#equipa", "/#testemunhos", "/blog", "/recrutamento", "/contacto?pedido=avaliacao"];
 const opportunityHrefs = ["/recrutamento#quiz", "/recrutamento#processo", "/recrutamento#formulario", "/politica-privacidade"];
 

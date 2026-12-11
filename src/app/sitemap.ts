@@ -5,7 +5,7 @@ import { figueiraTeam } from "@/lib/team";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const base = process.env.NEXT_PUBLIC_SITE_URL || "https://figueirahome.pt";
-  const staticRoutes = ["", "/imoveis", "/empreendimentos", "/quem-somos", "/blog", "/contacto"].map((path) => ({
+  const staticRoutes = ["", "/imoveis", "/quem-somos", "/blog", "/contacto"].map((path) => ({
     url: `${base}${path}`,
     lastModified: new Date()
   }));

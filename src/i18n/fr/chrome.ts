@@ -62,7 +62,7 @@ const chrome: ChromeDict = {
     apply: "Commencer ma candidature",
     process: "Voir le processus",
     propertyTitle: "Biens",
-    property: ["Appartements", "Maisons", "Terrains", "Locaux commerciaux", "Programmes immobiliers", "Louer"],
+    property: ["Appartements", "Maisons", "Terrains", "Locaux commerciaux", "Louer"],
     companyTitle: "L’entreprise",
     company: ["Qui sommes-nous", "Notre équipe", "Témoignages", "Blog", "Recrutement", "Vendre mon bien"],
     opportunityTitle: "L’opportunité",
