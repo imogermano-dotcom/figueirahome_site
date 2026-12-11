@@ -1,3 +1,4 @@
+import type { BlogDict } from "@/i18n/pt/blog";
 import type { ChromeDict } from "@/i18n/pt/chrome";
 import type { AboutDict } from "@/i18n/pt/about";
 import type { HomeDict } from "@/i18n/pt/home";
@@ -65,4 +66,14 @@ const property: Record<Locale, () => Promise<{ default: PropertyDict }>> = {
 
 export async function loadProperty(locale: Locale): Promise<PropertyDict> {
   return (await property[locale]()).default;
+}
+
+const blog: Record<Locale, () => Promise<{ default: BlogDict }>> = {
+  pt: () => import("@/i18n/pt/blog"),
+  en: () => import("@/i18n/en/blog"),
+  fr: () => import("@/i18n/fr/blog")
+};
+
+export async function loadBlog(locale: Locale): Promise<BlogDict> {
+  return (await blog[locale]()).default;
 }

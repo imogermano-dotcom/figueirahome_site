@@ -1,3 +1,6 @@
+import { applyBlogMeta, applyBlogSegments, type BlogSegment } from "./blog-i18n";
+import { htmlLang, type Locale } from "./i18n";
+
 export type BlogBlock =
   | { type: "heading"; text: string }
   | { type: "paragraph"; text: string }
@@ -49,8 +52,22 @@ async function loadBlogIndex(): Promise<BlogPostMeta[]> {
   return cachedIndex;
 }
 
-export async function getAllBlogPosts() {
-  return loadBlogIndex();
+// en/fr: tradução em src/content/blog-translations/<locale>/ (rascunhos por rever). Sem tradução completa e atual, cai no português.
+type TranslatedMeta = { segments: BlogSegment[] };
+const cachedTranslatedIndex: Partial<Record<Locale, Record<string, TranslatedMeta>>> = {};
+async function loadTranslatedIndex(locale: Locale) {
+  if (!cachedTranslatedIndex[locale]) {
+    const index = await import(`@/content/blog-translations/${locale}/index.json`);
+    cachedTranslatedIndex[locale] = index.default as Record<string, TranslatedMeta>;
+  }
+  return cachedTranslatedIndex[locale]!;
+}
+
+export async function getAllBlogPosts(locale: Locale = "pt") {
+  const posts = await loadBlogIndex();
+  if (locale === "pt") return posts;
+  const translated = await loadTranslatedIndex(locale);
+  return posts.map((post) => translated[post.slug] ? applyBlogMeta(post, translated[post.slug].segments) : post);
 }
 
 function splitTableLine(line: string, columnCount: number) {
@@ -135,16 +152,19 @@ export function mergeBlogTableBlocks(blocks: BlogBlock[]) {
   return mergedBlocks;
 }
 
-export async function getBlogPost(slug: string) {
+export async function getBlogPost(slug: string, locale: Locale = "pt") {
   // Checking the index first keeps the dynamic import limited to known slugs.
   const posts = await loadBlogIndex();
   if (!posts.some((post) => post.slug === slug)) return undefined;
-  const post = await import(`@/content/blog/posts/${slug}.json`);
-  return post.default as BlogPost;
+  const post = (await import(`@/content/blog/posts/${slug}.json`)).default as BlogPost;
+  if (locale === "pt") return post;
+  const stored = (await import(`@/content/blog-translations/${locale}/${slug}.json`).catch(() => null))?.default as { segments: BlogSegment[] } | undefined;
+  const translated = stored && applyBlogSegments(post, stored.segments);
+  return translated ? { ...translated, translated: true } : { ...post, translated: false };
 }
 
-export async function getRelatedBlogPosts(slug: string, max = 3) {
-  const posts = await loadBlogIndex();
+export async function getRelatedBlogPosts(slug: string, max = 3, locale: Locale = "pt") {
+  const posts = await getAllBlogPosts(locale);
   const currentPost = posts.find((post) => post.slug === slug);
   if (!currentPost) return [];
 
@@ -155,8 +175,8 @@ export async function getRelatedBlogPosts(slug: string, max = 3) {
   return [...sameCategory, ...remainingPosts].slice(0, max);
 }
 
-export function formatBlogDate(date: string) {
-  return new Intl.DateTimeFormat("pt-PT", {
+export function formatBlogDate(date: string, locale: Locale = "pt") {
+  return new Intl.DateTimeFormat(htmlLang[locale], {
     day: "numeric",
     month: "long",
     year: "numeric"
