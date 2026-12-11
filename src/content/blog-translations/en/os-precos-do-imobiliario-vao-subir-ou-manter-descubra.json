@@ -1,0 +1,791 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "ca29c4ce4c3aea15f351b4c3f6063b8aa9719f467cb784eadee63e98f69a86f8",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Property market"
+    },
+    {
+      "id": "meta.title",
+      "text": "Will property prices rise or stay the same? Find out."
+    },
+    {
+      "id": "meta.description",
+      "text": "Are you wondering whether property prices in Portugal will rise or stay the same? Many people who want to buy or sell a home ask themselves this question."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "14 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: Will property prices rise or stay the same? Find out."
+    },
+    {
+      "id": "block.0.text",
+      "text": "Are you wondering whether property prices in Portugal will rise or stay the same? Many people who want to buy or sell a home ask themselves this. Experts say prices may continue to rise, but more slowly. This is because the market is gradually stabilising. Understanding property market trends helps you make better decisions. In this way, you can make more well-judged choices about buying or selling a property."
+    },
+    {
+      "id": "block.1.text",
+      "text": "The current state of the property market in Portugal"
+    },
+    {
+      "id": "block.2.text",
+      "text": "The property market in Portugal is influenced by economic and social factors. With the economy growing and interest rates falling, there is a great deal of activity in this sector."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Price trends in 2023"
+    },
+    {
+      "id": "block.4.text",
+      "text": "In 2023, prices in the Portuguese property market continued to rise. The low unemployment rate and demand for housing, especially in urban areas, helped drive these prices. Cities such as Lisbon and Porto continued to see high demand for housing. This caused property prices in these regions to increase."
+    },
+    {
+      "id": "block.5.text",
+      "text": "The influence of inflation"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Inflation has a significant impact on the property market. It affects construction costs and consumers' purchasing power. In periods of high inflation, construction materials cost more, which can push up property prices."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Inflation can also change interest rates. And interest rates affect the cost of mortgage credit. This, in turn, can change demand for housing."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Understanding these dynamics is essential when considering buying a property. It helps you make informed decisions."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Factors that will affect property prices"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Several factors will influence property prices in the coming years. It is crucial to understand these factors in order to make informed decisions in the property market."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Interest rates and financing"
+    },
+    {
+      "id": "block.12.text",
+      "text": "Interest rates have a significant impact on property prices. When interest rates are low, financing becomes more accessible. This can drive demand for property and push up prices."
+    },
+    {
+      "id": "block.13.text",
+      "text": "A reduction in interest rates can stimulate the property market. This makes loans cheaper and increases consumers' purchasing power."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Unemployment rates and purchasing power"
+    },
+    {
+      "id": "block.15.text",
+      "text": "The unemployment rate is another crucial factor affecting property prices. A stable labour market with low unemployment rates generally leads to an increase in purchasing power. This can drive up property prices."
+    },
+    {
+      "id": "block.16.text",
+      "text": "The table below illustrates the relationship between unemployment rates and property prices in some regions of Portugal."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Region"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Unemployment Rate (%)"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Change in Property Prices"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "(%)"
+    },
+    {
+      "id": "block.17.line.2.part.0",
+      "text": "Lisbon"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "5.2"
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "8.5"
+    },
+    {
+      "id": "block.17.line.3.part.0",
+      "text": "Porto"
+    },
+    {
+      "id": "block.17.line.3.part.2",
+      "text": "4.8"
+    },
+    {
+      "id": "block.17.line.3.part.4",
+      "text": "7.2"
+    },
+    {
+      "id": "block.17.line.4.part.0",
+      "text": "Algarve"
+    },
+    {
+      "id": "block.17.line.4.part.2",
+      "text": "6.1"
+    },
+    {
+      "id": "block.17.line.4.part.4",
+      "text": "5.5"
+    },
+    {
+      "id": "block.18.text",
+      "text": "The government's housing policy"
+    },
+    {
+      "id": "block.19.text",
+      "text": "Government housing policy also plays an important role in determining property prices. Government initiatives to increase the supply of affordable housing can help to control prices."
+    },
+    {
+      "id": "block.20.text",
+      "text": "In addition, policies encouraging the construction of new property developments can increase supply. This may affect prices."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Analysis of regions with rising prices"
+    },
+    {
+      "id": "block.22.text",
+      "text": "The property market in Portugal is changing. Some regions are seeing a large increase in the prices of growing property. This is happening due to several property market trends affecting the country."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Lisbon: The epicentre of the price increase"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Lisbon is the city where property prices are rising the most. We attract many investors and buyers. This is due to its rich history, culture and cosmopolitan lifestyle."
+    },
+    {
+      "id": "block.25.text",
+      "text": "Demand for luxury housing and tourist apartments is increasing. This is pushing up prices in Lisbon."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Porto: A city on the rise"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Porto is also seeing an increase in property prices. It is famous for its historic architecture, port wine and vibrant culture. Porto's popularity among tourists and professionals is increasing."
+    },
+    {
+      "id": "block.28.text",
+      "text": "This is leading to more demand for housing. And this results in higher prices."
+    },
+    {
+      "id": "block.29.text",
+      "text": "The Algarve: The tourist destination and its impact"
+    },
+    {
+      "id": "block.30.text",
+      "text": "The Algarve is a highly sought-after tourist destination, especially among international visitors. Demand for second homes and short-term rental accommodation is increasing. This is driving property prices up in the region."
+    },
+    {
+      "id": "block.31.text",
+      "text": "The improvement of infrastructure and accessibility is also helping the growth of the property market in the Algarve."
+    },
+    {
+      "id": "block.32.text",
+      "text": "Analysing these regions, we can see that the property market in Portugal is changing considerably. Rising property prices in these areas reflect the country's property market trends."
+    },
+    {
+      "id": "block.33.text",
+      "text": "The future of the property market"
+    },
+    {
+      "id": "block.34.text",
+      "text": "Looking to the future, it is essential to understand the trends that will shape the property market. Forecasts for 2024 and 2025 show that prices will continue to rise, but more slowly."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Forecasts for 2024 and 2025"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Sector analyses indicate that prices in Portugal will rise in 2024 and 2025. However, this will be slower than in previous years. This is due to economic stability and demand for homes."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Some of the main forecasts are:"
+    },
+    {
+      "id": "block.38.item.0",
+      "text": "Increasing demand for luxury homes;"
+    },
+    {
+      "id": "block.38.item.1",
+      "text": "Continuation of the urbanisation trend;"
+    },
+    {
+      "id": "block.38.item.2",
+      "text": "Greater investment in sustainability and energy efficiency."
+    },
+    {
+      "id": "block.39.text",
+      "text": "The impact of the pandemic on the sector's recovery"
+    },
+    {
+      "id": "block.40.text",
+      "text": "The COVID-19 pandemic had a significant impact on the property market. But the sector is now recovering. New trends are emerging."
+    },
+    {
+      "id": "block.41.text",
+      "text": "The table below shows the main impacts of the pandemic:"
+    },
+    {
+      "id": "block.42.line.0.part.0",
+      "text": "Factor"
+    },
+    {
+      "id": "block.42.line.0.part.2",
+      "text": "Impact"
+    },
+    {
+      "id": "block.42.line.1.part.0",
+      "text": "Demand for housing"
+    },
+    {
+      "id": "block.42.line.1.part.2",
+      "text": "Increased demand for homes with more space and"
+    },
+    {
+      "id": "block.42.line.2.part.2",
+      "text": "green areas"
+    },
+    {
+      "id": "block.42.line.3.part.0",
+      "text": "Prices"
+    },
+    {
+      "id": "block.42.line.3.part.2",
+      "text": "Initial stability followed by a gradual increase"
+    },
+    {
+      "id": "block.42.line.4.part.0",
+      "text": "Investment"
+    },
+    {
+      "id": "block.42.line.4.part.2",
+      "text": "Shift towards more sustainable and efficient investments"
+    },
+    {
+      "id": "block.43.text",
+      "text": "In summary, the future of the property market in Portugal looks promising. The upward trend in prices will continue. There will also be a greater emphasis on sustainability and energy efficiency."
+    },
+    {
+      "id": "block.44.text",
+      "text": "The role of foreign investment"
+    },
+    {
+      "id": "block.45.text",
+      "text": "The property market in Portugal is strongly influenced by international investment. In recent years, more foreign capital has entered the country. This has helped to transform the property sector."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Attracting international investors"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Portugal is economically and politically stable. Its location and pleasant climate also attract investors. The Golden Visa encourages foreigners to purchase property by offering residence. International investors favour several regions of Portugal, each with its own distinctive characteristics:"
+    },
+    {
+      "id": "block.48.item.0",
+      "text": "Lisbon: Rich history and a vibrant cultural life."
+    },
+    {
+      "id": "block.48.item.1",
+      "text": "Porto: Famous architecture and port wine."
+    },
+    {
+      "id": "block.48.item.2",
+      "text": "Algarve: Popular with northern Europeans for tourism."
+    },
+    {
+      "id": "block.49.text",
+      "text": "The impact on the local market"
+    },
+    {
+      "id": "block.50.text",
+      "text": "Foreign investment affects the property market in two ways. It can increase demand and prices. However, it also brings capital to the local economy, improving infrastructure and services."
+    },
+    {
+      "id": "block.51.text",
+      "text": "The main effects include: 1 More construction. 2 Renovation of urban and rural areas. 3 Jobs in property-related sectors."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Over time, foreign investment may make the property market stronger. This helps it withstand changes in the economy."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Assessing housing demand"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Understanding housing demand is essential to grasping the property market in Portugal. Whether you are a buyer or an investor, it is important to be aware of current and future trends. This helps you take more informed decisions."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Changes in housing demand are influenced by several factors. These include demographics and economic conditions."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Housing types in high demand"
+    },
+    {
+      "id": "block.57.text",
+      "text": "There is currently strong demand for modern homes. This includes eco-friendly apartments and houses."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Apartments in urban centres such as Lisbon and Porto are highly sought after. This is due to their proximity to services and transport."
+    },
+    {
+      "id": "block.59.text",
+      "text": "The effect of demographics on housing choices"
+    },
+    {
+      "id": "block.60.text",
+      "text": "Demographics are crucial to housing choices. Young families prefer homes with more space. Young professionals, on the other hand, seek compact and affordable apartments."
+    },
+    {
+      "id": "block.61.text",
+      "text": "The ageing population also influences demand. It seeks apartments adapted to its needs, such as accessibility for people with reduced mobility."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Understanding these property market trends helps to make more informed decisions. This is important when buying or investing in property."
+    },
+    {
+      "id": "block.63.text",
+      "text": "The impact of new construction"
+    },
+    {
+      "id": "block.64.text",
+      "text": "New construction is changing the property market in Portugal. They affect prices and supply. With more new properties, prices may change in several ways."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Increased supply and its effect on prices"
+    },
+    {
+      "id": "block.66.text",
+      "text": "With more new properties, prices may fall. This happens if demand does not grow as much as supply. But if many people want these properties, prices may rise."
+    },
+    {
+      "id": "block.67.text",
+      "text": "The location and features of new properties are very important. Urban areas with good infrastructure and easy access attract more buyers. This can push prices up"
+    },
+    {
+      "id": "block.68.text",
+      "text": "in these areas."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Sustainability and eco-friendly construction"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Sustainability is gaining ground in the Portuguese property market. Buyers want environmentally efficient properties. This may affect prices."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Properties with sustainable construction practices are worth more. They are more attractive to buyers. This may push prices up."
+    },
+    {
+      "id": "block.72.text",
+      "text": "When buying a property, look at the price, features and location. The trend towards sustainability will continue to influence the market."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Current legislation and regulations"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Changes to tenancy policies and taxes are causing the property market to change significantly. It is essential to understand how these changes are affecting the sector."
+    },
+    {
+      "id": "block.75.text",
+      "text": "The new tenancy laws are having a major impact. They seek to balance the rights of tenants and landlords. But they are also changing the prices and supply of homes."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Changes to tenancy laws"
+    },
+    {
+      "id": "block.77.text",
+      "text": "The new tenancy laws have brought major changes. For example, they have limited rent increases and extended contracts. These changes aim to protect tenants, but they may affect landlords' decisions to invest."
+    },
+    {
+      "id": "block.78.text",
+      "text": "The main points of the new laws include:"
+    },
+    {
+      "id": "block.79.item.0",
+      "text": "Limitation of annual rent increases"
+    },
+    {
+      "id": "block.79.item.1",
+      "text": "Automatic extension of tenancy contracts"
+    },
+    {
+      "id": "block.79.item.2",
+      "text": "Strengthening of tenants' rights in cases of eviction"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Property taxes and their influence"
+    },
+    {
+      "id": "block.81.text",
+      "text": "Property taxes are also very important. Changes in tax rates can make investing in property more or less attractive."
+    },
+    {
+      "id": "block.82.text",
+      "text": "The table below summarises the main changes to property taxes:"
+    },
+    {
+      "id": "block.83.line.0.part.0",
+      "text": "Tax"
+    },
+    {
+      "id": "block.83.line.0.part.2",
+      "text": "Previous Rate"
+    },
+    {
+      "id": "block.83.line.0.part.4",
+      "text": "Current Rate"
+    },
+    {
+      "id": "block.83.line.1.part.2",
+      "text": "Variable"
+    },
+    {
+      "id": "block.83.line.2.part.0",
+      "text": "IMT (Municipal Tax on"
+    },
+    {
+      "id": "block.83.line.2.part.2",
+      "text": "Increased for some bands of"
+    },
+    {
+      "id": "block.83.line.3.part.0",
+      "text": "Transmissões)"
+    },
+    {
+      "id": "block.83.line.3.part.2",
+      "text": "Variable"
+    },
+    {
+      "id": "block.83.line.3.part.4",
+      "text": "price"
+    },
+    {
+      "id": "block.84.line.0.part.0",
+      "text": "IMI (Municipal Tax on Immovable Property)"
+    },
+    {
+      "id": "block.84.line.0.part.2",
+      "text": "Maintained, but with exemptions for certain"
+    },
+    {
+      "id": "block.84.line.1.part.2",
+      "text": "cases"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Investors and buyers should be alert to these changes. Understanding these changes is crucial for making sound decisions in the property market."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Opinions of sector experts"
+    },
+    {
+      "id": "block.87.text",
+      "text": "Real-estate sector experts share their forecasts. Housing demand and economic conditions are changing. Understanding these trends is essential for investors and buyers. Property consultants are optimistic. They say the post-pandemic economic recovery has helped stabilise prices."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Property consultants and their forecasts"
+    },
+    {
+      "id": "block.89.text",
+      "text": "Experts point to several important factors:"
+    },
+    {
+      "id": "block.90.item.0",
+      "text": "The interest rate and financing conditions;"
+    },
+    {
+      "id": "block.90.item.1",
+      "text": "The unemployment level and the population's purchasing power;"
+    },
+    {
+      "id": "block.90.item.2",
+      "text": "The government's housing policy and sector regulations."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Property consultants believe prices will rise, but at a slower pace. This is because property price forecasts are linked to economic stability."
+    },
+    {
+      "id": "block.92.text",
+      "text": "The role of estate agencies"
+    },
+    {
+      "id": "block.93.text",
+      "text": "Estate agencies are essential in the market. They help buyers and sellers understand the sector. They offer information on trends and help set competitive prices. Agencies are also using new technologies. They offer more personalised and efficient services. This includes:"
+    },
+    {
+      "id": "block.94.text",
+      "text": "1 Online platforms to make property searches easier; 2 Consultancy services to support decision-making; 3 Targeted marketing to attract potential buyers."
+    },
+    {
+      "id": "block.95.text",
+      "text": "Understanding the factors that influence property prices and experts' forecasts helps you make informed decisions. This is important for investment and purchases in the property market."
+    },
+    {
+      "id": "block.96.text",
+      "text": "The buyer's experience"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Buying a property can be complex. But, with the right tips, you can find good opportunities. It is crucial to analyse the property market to understand trends and make informed decisions."
+    },
+    {
+      "id": "block.98.text",
+      "text": "Tips for finding good opportunities"
+    },
+    {
+      "id": "block.99.text",
+      "text": "When looking for properties, consider regions with rising prices. Lisbon and Porto have high prices due to strong demand. It is also important to keep an eye on emerging areas. The Algarve, for example, is a popular tourist destination, which can affect property prices."
+    },
+    {
+      "id": "block.100.item.0",
+      "text": "Research market trends"
+    },
+    {
+      "id": "block.100.item.1",
+      "text": "Consider location and accessibility"
+    },
+    {
+      "id": "block.100.item.2",
+      "text": "Check the condition of the property"
+    },
+    {
+      "id": "block.101.text",
+      "text": "How to negotiate property prices"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Negotiating property prices requires skill and market knowledge. Rising prices can present an opportunity for advantageous negotiations. A good strategy is to make an initial offer below the asking price. This leaves room for negotiation. Being prepared to argue with market data also helps. Tips for effective negotiation: 1 Carry out detailed market research 2 Set a price limit 3 Be prepared to negotiate"
+    },
+    {
+      "id": "block.103.text",
+      "text": "Comparison with international markets"
+    },
+    {
+      "id": "block.104.text",
+      "text": "International property markets show trends and strategies that are useful for Portugal. This helps investors and buyers make decisions based on global data."
+    },
+    {
+      "id": "block.105.text",
+      "text": "What can we learn from other countries?"
+    },
+    {
+      "id": "block.106.text",
+      "text": "Countries such as Spain face similar challenges. Their solutions, such as policies against speculation, may serve as an example for Portugal."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Germany stands out for sustainability and the construction of affordable housing. These practices may encourage changes in the Portuguese market."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Global trends affecting Portugal"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Global trends, such as urbanisation and the search for sustainable housing, are influencing the Portuguese real-estate market. Demand for green spaces and eco-friendly buildings is changing the way properties are built."
+    },
+    {
+      "id": "block.110.line.0.part.0",
+      "text": "Country"
+    },
+    {
+      "id": "block.110.line.0.part.2",
+      "text": "Trend"
+    },
+    {
+      "id": "block.110.line.0.part.4",
+      "text": "Impact on the Market"
+    },
+    {
+      "id": "block.110.line.1.part.0",
+      "text": "Spain"
+    },
+    {
+      "id": "block.110.line.1.part.2",
+      "text": "Control of real-estate speculation"
+    },
+    {
+      "id": "block.110.line.1.part.4",
+      "text": "Reduction in prices"
+    },
+    {
+      "id": "block.110.line.2.part.0",
+      "text": "Germany"
+    },
+    {
+      "id": "block.110.line.2.part.2",
+      "text": "Sustainability and affordable housing"
+    },
+    {
+      "id": "block.110.line.2.part.4",
+      "text": "Increased supply of eco-friendly housing"
+    },
+    {
+      "id": "block.110.line.3.part.0",
+      "text": "United Kingdom"
+    },
+    {
+      "id": "block.110.line.3.part.2",
+      "text": "Investment in technology for property management"
+    },
+    {
+      "id": "block.110.line.3.part.4",
+      "text": "Improved efficiency in property management"
+    },
+    {
+      "id": "block.114.text",
+      "text": "Understanding global trends and learning from other countries helps the Portuguese real-estate market. In this way, stakeholders can better prepare for future challenges and opportunities."
+    },
+    {
+      "id": "block.115.text",
+      "text": "Final considerations on the future of real estate"
+    },
+    {
+      "id": "block.116.text",
+      "text": "The real-estate market in Portugal is constantly changing. This happens because of many economic and political factors. It is very important to look carefully at the forecast for property prices. We should consider current trends and what may happen in the coming years."
+    },
+    {
+      "id": "block.117.text",
+      "text": "Expectations for the market"
+    },
+    {
+      "id": "block.118.text",
+      "text": "Forecasts show that property prices are going to rise. However, the pace of this increase may vary considerably. It depends on the location and the type of home."
+    },
+    {
+      "id": "block.119.text",
+      "text": "Demand for homes in large cities, such as Lisbon and Porto, remains high. This is due to the strong tourist appeal and the search for homes by people from outside."
+    },
+    {
+      "id": "block.120.text",
+      "text": "Keeping up with market trends"
+    },
+    {
+      "id": "block.121.text",
+      "text": "To make good choices in the real-estate market, it is essential to follow trends and the opinions of experts. Real-estate market analysis should be an important part of the lives of anyone who invests in or buys homes. It helps to find good opportunities and to better understand the sector."
+    },
+    {
+      "id": "block.122.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Will property prices in Portugal rise or remain stable in 2024?"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Prices may not change much or may rise slightly. This depends on many things, such as the economy and government legislation."
+    },
+    {
+      "id": "block.125.text",
+      "text": "What are the main factors that influence property prices?"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Several factors are important. Interest rates, unemployment, government policies, inflation and demand for homes are some examples."
+    },
+    {
+      "id": "block.127.text",
+      "text": "How does inflation affect the property market?"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Inflation can cause property prices to rise. This happens because construction costs increase. It can also change interest rates and what we are able to buy."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Which regions of Portugal have seen the biggest price increases?"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Lisbon, Porto and the Algarve are among the most expensive regions. This is due to strong demand from tourists and investors."
+    },
+    {
+      "id": "block.131.text",
+      "text": "How does foreign investment affect the property market in Portugal?"
+    },
+    {
+      "id": "block.132.text",
+      "text": "Investment from foreign buyers makes more people want homes. This can push prices up, especially in tourist areas."
+    },
+    {
+      "id": "block.133.text",
+      "text": "What global trends are affecting the property market in Portugal?"
+    },
+    {
+      "id": "block.134.text",
+      "text": "There are several important trends. For example, the search for sustainable homes and the construction of eco-friendly buildings. Also changes to tenancy laws."
+    },
+    {
+      "id": "block.135.text",
+      "text": "How can I find good opportunities in the property market?"
+    },
+    {
+      "id": "block.136.text",
+      "text": "To find good opportunities, it is important to keep up with the trends. Working with reliable estate agencies helps. And do not forget to negotiate prices."
+    },
+    {
+      "id": "block.137.text",
+      "text": "What role do estate agencies play in the market?"
+    },
+    {
+      "id": "block.138.text",
+      "text": "Estate agencies are essential. They help connect buyers and sellers. They offer advice and make it easier to buy and sell properties."
+    },
+    {
+      "id": "block.139.text",
+      "text": "How do changes to tenancy laws affect the market?"
+    },
+    {
+      "id": "block.140.text",
+      "text": "Changes to tenancy laws can alter supply and demand. This affects prices and rental conditions."
+    },
+    {
+      "id": "block.141.text",
+      "text": "What can we learn from other countries in terms of the property market?"
+    },
+    {
+      "id": "block.142.text",
+      "text": "We can learn from regulatory strategies and housing policies. We can also learn from construction innovations that could be applied in Portugal."
+    }
+  ]
+}

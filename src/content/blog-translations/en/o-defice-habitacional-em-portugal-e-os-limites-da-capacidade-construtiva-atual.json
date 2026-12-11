@@ -1,0 +1,1119 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "dbecebaf8505d00c008e97d0fcbbc7c352b4bf5174574d635b96f2a0d10e4641",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Property Market"
+    },
+    {
+      "id": "meta.title",
+      "text": "The Housing Deficit in Portugal and the Limits of Current Construction Capacity"
+    },
+    {
+      "id": "meta.description",
+      "text": "Have you ever wondered how the housing deficit affects people's lives in Portugal? Substandard housing is becoming a major problem. It affects a large part of the population."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "18 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: The Housing Deficit in Portugal and the Limits of Current Construction Capacity"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Have you ever wondered how the housing deficit affects people's lives in Portugal? Substandard housing is becoming a major problem. It affects a large part of the population. Current construction capacity faces many limits. These include the lack of land and regulatory restrictions. For this reason, limited construction is common. This makes the housing deficit worse. In this article, we will discuss the causes and effects of this problem. We will also look at how the housing situation in Portugal can be improved."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Understanding the Housing Deficit in Portugal"
+    },
+    {
+      "id": "block.2.text",
+      "text": "The housing deficit in Portugal is complex. It involves a shortage of affordable homes and more people wanting to live in them. Many families struggle to find a good and inexpensive home."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Definition of the Housing Deficit"
+    },
+    {
+      "id": "block.4.text",
+      "text": "The housing deficit is the difference between the homes that people need and those that exist. This may be due to a shortage of homes or to homes not being good enough."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Causes of the Housing Deficit"
+    },
+    {
+      "id": "block.6.text",
+      "text": "There are several reasons for the housing deficit. Property speculation and the lack of homes for low-income families are major problems. Speculation drives prices up, making homes more expensive."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Failed policies and excessive bureaucracy also contribute to worsening the situation."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Impact on the Population"
+    },
+    {
+      "id": "block.9.text",
+      "text": "The housing deficit affects people greatly. Many families struggle to find a good home. This can cause health and education problems."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Living in substandard conditions is very difficult. Without access to basic services, life becomes very complicated."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Substandard conditions can cause mental and physical health problems. They can also affect children's school performance."
+    },
+    {
+      "id": "block.12.text",
+      "text": "The Current Situation of Construction in Portugal"
+    },
+    {
+      "id": "block.13.text",
+      "text": "Construction in Portugal faces major challenges. The sector struggles to meet the country's housing and infrastructure needs. This is due to several factors that limit its capacity."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Recent Statistics on Construction"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Recent statistics show a decline in construction activity. This mainly affects construction workers. The lack of skilled labour and regulatory restrictions are the main reasons."
+    },
+    {
+      "id": "block.16.text",
+      "text": "The latest data indicate a significant reduction in the construction of new homes. This has a direct impact on the availability of affordable housing for the population."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Year"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "New Dwellings"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Activity Index"
+    },
+    {
+      "id": "block.17.line.1.part.0",
+      "text": "2020"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "10,000"
+    },
+    {
+      "id": "block.17.line.1.part.4",
+      "text": "100"
+    },
+    {
+      "id": "block.17.line.2.part.0",
+      "text": "2021"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "8,500"
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "85"
+    },
+    {
+      "id": "block.17.line.3.part.0",
+      "text": "2022"
+    },
+    {
+      "id": "block.17.line.3.part.2",
+      "text": "7,000"
+    },
+    {
+      "id": "block.17.line.3.part.4",
+      "text": "70"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Ongoing Projects"
+    },
+    {
+      "id": "block.19.text",
+      "text": "Ongoing projects focus on public infrastructure and large-scale property developments. They are essential for urban development and for meeting housing needs."
+    },
+    {
+      "id": "block.20.text",
+      "text": "However, the delivery of these projects faces challenges. Land availability and regulatory restrictions are the main obstacles. It is crucial to find solutions that allow these projects to continue without compromising quality and safety."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Most Affected Sectors"
+    },
+    {
+      "id": "block.22.text",
+      "text": "The construction sector covers several areas, from residential construction to public infrastructure. The sectors most affected by the decline include the construction of social housing and urban regeneration."
+    },
+    {
+      "id": "block.23.text",
+      "text": "A lack of investment in these areas may lead to a deterioration of living conditions in cities. In addition, it may increase the housing deficit. Therefore, it is essential to develop strategies to revitalise these sectors."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Limits of Construction Capacity in Portugal"
+    },
+    {
+      "id": "block.25.text",
+      "text": "It is essential to understand the limits of construction in Portugal. This helps to understand the housing deficit. Construction capacity faces challenges that affect the supply of affordable housing."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Factors Restricting Construction"
+    },
+    {
+      "id": "block.27.text",
+      "text": "There are several factors that limit construction in Portugal. They include the lack of land, regulatory restrictions and the need for adequate infrastructure."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Land availability is a major challenge. The scarcity of viable land, especially in urban areas, increases costs. This makes it harder to build affordable housing."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Land Availability"
+    },
+    {
+      "id": "block.30.text",
+      "text": "The lack of available land for construction is a major obstacle. Many existing plots are subject to environmental or land-use restrictions. This limits their potential for residential development."
+    },
+    {
+      "id": "block.31.line.0.part.0",
+      "text": "Factor"
+    },
+    {
+      "id": "block.31.line.0.part.2",
+      "text": "Impact"
+    },
+    {
+      "id": "block.31.line.0.part.4",
+      "text": "Potential Solution"
+    },
+    {
+      "id": "block.31.line.1.part.0",
+      "text": "Land Shortage"
+    },
+    {
+      "id": "block.31.line.1.part.2",
+      "text": "Increased Costs"
+    },
+    {
+      "id": "block.31.line.1.part.4",
+      "text": "Review of Land-Use Policies"
+    },
+    {
+      "id": "block.31.line.2.part.0",
+      "text": "Regulatory Restrictions"
+    },
+    {
+      "id": "block.31.line.2.part.2",
+      "text": "Delays to Projects"
+    },
+    {
+      "id": "block.31.line.2.part.4",
+      "text": "Simplification of Processes"
+    },
+    {
+      "id": "block.31.line.3.part.0",
+      "text": "Need for Infrastructure"
+    },
+    {
+      "id": "block.31.line.3.part.2",
+      "text": "Limitations on Construction"
+    },
+    {
+      "id": "block.31.line.3.part.4",
+      "text": "Investment in Infrastructure"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Regulatory Restrictions"
+    },
+    {
+      "id": "block.33.text",
+      "text": "Regulatory constraints are very important. Strict standards and regulations can delay projects and increase their costs. This makes housing less affordable."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Understanding and addressing these factors helps to find solutions. This increases construction capacity in Portugal and tackles the housing deficit."
+    },
+    {
+      "id": "block.35.text",
+      "text": "The Role of Construction Workers"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Construction workers face many challenges. They lack training and work in difficult conditions. However, they are essential to the development of infrastructure and to solving the housing shortage in Portugal."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Labour Requirements"
+    },
+    {
+      "id": "block.38.text",
+      "text": "Construction depends heavily on skilled labour. However, there is a shortage of qualified workers. This affects the capacity to solve the housing shortage."
+    },
+    {
+      "id": "block.39.text",
+      "text": "It is crucial to invest in training new workers. It is also important to upskill those already in the market. In this way, the industry can meet the needs of the property market."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Training and Qualifications"
+    },
+    {
+      "id": "block.41.text",
+      "text": "The training and qualification of workers are essential. They improve the productivity and quality of works. Targeted training programmes can help to fill the shortage of technical skills."
+    },
+    {
+      "id": "block.42.text",
+      "text": "Furthermore, continuous qualification helps workers adapt to new technologies. This makes the industry more efficient and competitive."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Working Conditions"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Working conditions in the construction sector are often precarious. This poses risks to workers' health and safety. Improving these conditions is vital to protect workers and increase their productivity. Investing in safety equipment and safe working practices can reduce accidents. This creates a healthier working environment."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Challenges in the Construction Industry"
+    },
+    {
+      "id": "block.46.text",
+      "text": "The construction industry in Portugal faces many challenges. These challenges affect its capacity to meet demand for housing. It is essential to analyse these challenges carefully in order to overcome them."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Rising Material Costs"
+    },
+    {
+      "id": "block.48.text",
+      "text": "A major challenge is the rising cost of materials. This affects the economic viability of projects. The scarcity of natural resources and the volatility of global prices are factors that contribute to this. This increase in costs reduces builders' profit margins. This can lead to a decline in the quality of materials or even to projects being halted."
+    },
+    {
+      "id": "block.49.text",
+      "text": "Project Overload"
+    },
+    {
+      "id": "block.50.text",
+      "text": "Growing demand for housing leads to project overload. This can reduce the quality of construction and increase the risk of workplace accidents."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Overload also stretches the industry's capacity. This can cause delays and increase costs."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Lack of Innovation"
+    },
+    {
+      "id": "block.53.text",
+      "text": "The lack of innovation is a crucial challenge. The adoption of advanced technologies and sustainable practices can improve efficiency and reduce costs."
+    },
+    {
+      "id": "block.54.text",
+      "text": "However, resistance to change and a lack of investment in research and development are barriers to innovation."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Possible Solutions to the Housing Deficit"
+    },
+    {
+      "id": "block.56.text",
+      "text": "To address the housing deficit, we need several approaches. It is essential to consider the need for affordable homes and sustainability."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Government Incentives"
+    },
+    {
+      "id": "block.58.text",
+      "text": "Government incentives are very important. They help to build homes for those who cannot afford them. These include subsidies, tax benefits and simplified bureaucratic procedures."
+    },
+    {
+      "id": "block.59.text",
+      "text": "There are government programmes to support the construction of affordable homes. It is important to keep an eye on the opportunities available."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Public-Private Partnerships"
+    },
+    {
+      "id": "block.61.text",
+      "text": "Partnerships between government and private companies are very effective. They combine the resources and expertise of both sectors."
+    },
+    {
+      "id": "block.62.text",
+      "text": "With the help of companies, the government can deliver more homes quickly. This benefits many people with affordable housing."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Sustainable Initiatives"
+    },
+    {
+      "id": "block.64.text",
+      "text": "It is crucial to have sustainable initiatives for new homes. This means using eco-friendly materials and building in a way that does not harm the environment."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Supporting and taking part in eco-friendly housing projects helps to build a better future."
+    },
+    {
+      "id": "block.66.line.0.part.0",
+      "text": "Solutions"
+    },
+    {
+      "id": "block.66.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.66.line.0.part.4",
+      "text": "Benefits"
+    },
+    {
+      "id": "block.66.line.1.part.0",
+      "text": "Government Incentives"
+    },
+    {
+      "id": "block.66.line.1.part.2",
+      "text": "Subsidies and tax benefits for the construction of social housing"
+    },
+    {
+      "id": "block.66.line.1.part.4",
+      "text": "Increased supply of affordable housing"
+    },
+    {
+      "id": "block.66.line.2.part.0",
+      "text": "Public-Private Partnerships"
+    },
+    {
+      "id": "block.66.line.2.part.2",
+      "text": "Collaboration between the public and private sectors on housing projects"
+    },
+    {
+      "id": "block.66.line.2.part.4",
+      "text": "Accelerated delivery of housing projects"
+    },
+    {
+      "id": "block.66.line.3.part.0",
+      "text": "Sustainable Initiatives"
+    },
+    {
+      "id": "block.66.line.3.part.2",
+      "text": "Use of eco-friendly materials and sustainable construction practices"
+    },
+    {
+      "id": "block.66.line.3.part.4",
+      "text": "Reduced environmental impact"
+    },
+    {
+      "id": "block.69.text",
+      "text": "The Impact of New Technologies on Construction"
+    },
+    {
+      "id": "block.70.text",
+      "text": "New technologies can greatly improve efficiency in construction. Construction in Portugal faces challenges such as a shortage of skilled labour and tight budgets. However, using new technologies can change everything."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Automation and Digitalisation"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Automation and digitalisation are changing how we carry out construction. Automated machinery and management software help to reduce errors and increase productivity. Digitalisation also improves coordination between teams."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Modular Construction"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Modular construction is becoming increasingly popular. It involves building parts in a factory and then assembling them on site. This can make construction faster and less harmful to the environment, creating sustainable housing solutions."
+    },
+    {
+      "id": "block.75.text",
+      "text": "Information Technology"
+    },
+    {
+      "id": "block.76.text",
+      "text": "Information technology (IT) is essential for modernising construction. Tools such as Building Information Modelling (BIM) help to visualise and manage projects. This makes decision-making and collaboration between everyone easier."
+    },
+    {
+      "id": "block.77.text",
+      "text": "Adopting these technologies can help the construction industry in Portugal overcome challenges such as limited construction. They can also improve efficiency and ease the pressure on construction workers, allowing them to focus on more important tasks."
+    },
+    {
+      "id": "block.78.text",
+      "text": "The Role of Cities in Tackling the Housing Deficit"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Cities play an important role in tackling the housing deficit. They can implement urban policies that help to reduce this problem in Portugal."
+    },
+    {
+      "id": "block.80.text",
+      "text": "Sustainable Urban Planning"
+    },
+    {
+      "id": "block.81.text",
+      "text": "Sustainable urban planning is essential for creating affordable housing. This includes creating green spaces and sustainable construction. It is also important to have efficient infrastructure."
+    },
+    {
+      "id": "block.82.item.0",
+      "text": "Promote the construction of energy-efficient buildings."
+    },
+    {
+      "id": "block.82.item.1",
+      "text": "Encourage the use of sustainable building materials."
+    },
+    {
+      "id": "block.82.item.2",
+      "text": "Develop public spaces that foster social cohesion."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Mobility and Accessibility"
+    },
+    {
+      "id": "block.84.text",
+      "text": "Mobility and accessibility are crucial to making housing accessible to everyone. This involves efficient public transport networks and infrastructure for pedestrians and cyclists."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Benefits of Mobility and Accessibility: 1 Reduced dependence on private vehicles. 2 Improved air quality. 3 Greater access to services and opportunities."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Revitalisation of Abandoned Areas"
+    },
+    {
+      "id": "block.87.text",
+      "text": "Revitalising abandoned areas is an opportunity to create affordable housing. This may include the rehabilitation of historic buildings and the creation of new public spaces."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Through revitalisation, cities can not only reduce the housing deficit. They also promote social cohesion and economic development."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Housing Policies in Portugal"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Portugal needs strong housing policies now more than ever. The housing deficit is a major problem. Housing policies are essential to resolving this problem. They directly affect the affordability and quality of housing."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Analysis of Current Policies"
+    },
+    {
+      "id": "block.92.text",
+      "text": "Housing policies in Portugal are the subject of debate. Despite various initiatives, major challenges remain."
+    },
+    {
+      "id": "block.93.item.0",
+      "text": "The lack of affordable housing is a major problem."
+    },
+    {
+      "id": "block.93.item.1",
+      "text": "Bureaucracy in financing housing projects is an obstacle."
+    },
+    {
+      "id": "block.93.item.2",
+      "text": "Coordination between different government bodies is crucial."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Proposals for Improvement"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Various proposals have been put forward to improve housing policies: 1 Encourage the construction of affordable housing through subsidies and tax benefits. 2 Simplify bureaucratic procedures to facilitate the implementation of projects. 3 Promote collaboration between the public and private sectors to maximise resources."
+    },
+    {
+      "id": "block.96.text",
+      "text": "These proposals aim to increase the supply of housing. They also seek to make it affordable and sustainable."
+    },
+    {
+      "id": "block.97.text",
+      "text": "Success Stories"
+    },
+    {
+      "id": "block.98.text",
+      "text": "There are examples of successful housing policies that could be adapted for Portugal:"
+    },
+    {
+      "id": "block.99.line.0.part.0",
+      "text": "Country"
+    },
+    {
+      "id": "block.99.line.0.part.2",
+      "text": "Policy"
+    },
+    {
+      "id": "block.99.line.0.part.4",
+      "text": "Results"
+    },
+    {
+      "id": "block.99.line.1.part.0",
+      "text": "Spain"
+    },
+    {
+      "id": "block.99.line.1.part.2",
+      "text": "Incentives for urban renewal"
+    },
+    {
+      "id": "block.99.line.1.part.4",
+      "text": "Increase in housing quality"
+    },
+    {
+      "id": "block.99.line.2.part.0",
+      "text": "France"
+    },
+    {
+      "id": "block.99.line.2.part.2",
+      "text": "Affordable housing programmes"
+    },
+    {
+      "id": "block.99.line.2.part.4",
+      "text": "Reduction in the housing deficit"
+    },
+    {
+      "id": "block.100.text",
+      "text": "These examples show that appropriate policies can improve the property market."
+    },
+    {
+      "id": "block.101.text",
+      "text": "The Future of Construction in Portugal"
+    },
+    {
+      "id": "block.102.text",
+      "text": "The future of construction in Portugal is linked to market trends. It also depends on the capacity to face current challenges. It is essential to understand the factors that will influence its development."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Market Trends"
+    },
+    {
+      "id": "block.104.text",
+      "text": "The construction market in Portugal is changing. Some of the main trends include:"
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "Growing demand for affordable housing"
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "Growing importance of sustainability and energy efficiency"
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "Technological innovation, including modular construction and automation"
+    },
+    {
+      "id": "block.106.text",
+      "text": "These trends offer opportunities for the industry to adapt and innovate. Thus, improving the quality and efficiency of projects."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Challenges and Opportunities"
+    },
+    {
+      "id": "block.108.text",
+      "text": "The construction industry faces challenges, such as a shortage of skilled labour and rising material costs. However, these challenges also offer opportunities to: 1 Innovate through technology and automation 2 Develop training programmes for workers 3 Invest in sustainable and efficient materials By facing these challenges, the industry can create a more sustainable and prosperous future."
+    },
+    {
+      "id": "block.109.text",
+      "text": "Long-Term Vision"
+    },
+    {
+      "id": "block.110.text",
+      "text": "For a prosperous future for construction in Portugal, it is essential to have a long-term vision. This includes:"
+    },
+    {
+      "id": "block.111.item.0",
+      "text": "Strategic planning for urban development"
+    },
+    {
+      "id": "block.111.item.1",
+      "text": "Incentives for innovation and sustainability"
+    },
+    {
+      "id": "block.111.item.2",
+      "text": "Collaboration between the public and private sectors By working together, we can create a construction sector that leads in innovation and sustainability."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Community Participation in Housing Construction"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Housing projects that involve the community are more effective. Residents' participation improves acceptance and adapts solutions to local needs."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Civic Engagement"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Civic engagement is essential to the success of projects. When citizens take part, they feel more connected to the outcome. This happens in meetings, workshops and public consultations. Collaboration between residents and builders helps to understand the needs of the community. Thus, viable and acceptable solutions are developed."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Collaborative Housing Projects"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Collaborative housing projects show how the community can solve problems. They involve cooperation between residents, local organisations and authorities. Thus, affordable and sustainable housing is created. Collaborative housing addresses the housing deficit. It also promotes social cohesion and a sense of community."
+    },
+    {
+      "id": "block.118.text",
+      "text": "The Importance of Social Acceptance"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Social acceptance is crucial to the success of projects. When the community supports a project, it tends to be successful. Social acceptance increases with transparency and the inclusion of community feedback."
+    },
+    {
+      "id": "block.120.line.0.part.0",
+      "text": "Factors"
+    },
+    {
+      "id": "block.120.line.0.part.2",
+      "text": "Importance"
+    },
+    {
+      "id": "block.120.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.120.line.1.part.0",
+      "text": "Civic Engagement"
+    },
+    {
+      "id": "block.120.line.1.part.2",
+      "text": "High"
+    },
+    {
+      "id": "block.120.line.2.part.0",
+      "text": "Collaborative Housing"
+    },
+    {
+      "id": "block.120.line.2.part.2",
+      "text": "High"
+    },
+    {
+      "id": "block.120.line.2.part.4",
+      "text": "Improves acceptance and sustainability"
+    },
+    {
+      "id": "block.120.line.3.part.0",
+      "text": "Social Acceptance"
+    },
+    {
+      "id": "block.120.line.3.part.2",
+      "text": "Critical"
+    },
+    {
+      "id": "block.120.line.3.part.4",
+      "text": "to the projects"
+    },
+    {
+      "id": "block.121.line.0.part.2",
+      "text": "Promotes social cohesion and resolves the"
+    },
+    {
+      "id": "block.121.line.1.part.2",
+      "text": "housing deficit"
+    },
+    {
+      "id": "block.122.line.0.part.2",
+      "text": "Determines the long-term success of the"
+    },
+    {
+      "id": "block.122.line.1.part.2",
+      "text": "projects"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Promoting community participation improves housing construction. In this way, we create effective and sustainable solutions for the housing deficit in Portugal."
+    },
+    {
+      "id": "block.124.text",
+      "text": "The State's Role in Regulation"
+    },
+    {
+      "id": "block.125.text",
+      "text": "The State plays a crucial role in ensuring quality and safety in construction. With sound regulation, the government can improve the property market and housing policies."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Laws and Regulations"
+    },
+    {
+      "id": "block.127.text",
+      "text": "The State creates laws and regulations for construction. These rules are essential for the safety and quality of projects."
+    },
+    {
+      "id": "block.128.text",
+      "text": "The laws cover everything from workplace safety to material specifications. Regulations on land use and urban zoning are key to sustainable development."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Inspection and Compliance"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Inspection is fundamental to State regulation. It ensures that projects comply with laws and regulations."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Maintaining compliance ensures the safety and quality of construction. It also protects consumers and promotes fair competition in the property market."
+    },
+    {
+      "id": "block.132.line.0.part.0",
+      "text": "Inspection Area"
+    },
+    {
+      "id": "block.132.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.132.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.132.line.1.part.0",
+      "text": "Workplace Safety"
+    },
+    {
+      "id": "block.132.line.1.part.2",
+      "text": "Verification of working conditions"
+    },
+    {
+      "id": "block.132.line.1.part.4",
+      "text": "Reduction of accidents"
+    },
+    {
+      "id": "block.132.line.2.part.0",
+      "text": "Technical Specifications"
+    },
+    {
+      "id": "block.132.line.2.part.2",
+      "text": "Verification of material quality"
+    },
+    {
+      "id": "block.132.line.2.part.4",
+      "text": "Improvement in construction quality"
+    },
+    {
+      "id": "block.132.line.3.part.0",
+      "text": "Urban Zoning"
+    },
+    {
+      "id": "block.132.line.3.part.2",
+      "text": "Control of land use"
+    },
+    {
+      "id": "block.132.line.3.part.4",
+      "text": "Sustainable urban development"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Tax Incentives"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Tax incentives are an important tool of the State. They encourage sustainable and affordable construction. They include tax deductions for projects with green technologies or for social interest housing."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Through tax incentives, the State encourages the property market. This helps to invest in projects that benefit society. It contributes to a fairer and more sustainable development."
+    },
+    {
+      "id": "block.136.text",
+      "text": "International Case Studies"
+    },
+    {
+      "id": "block.137.text",
+      "text": "By exploring international cases, we see strategies for tackling the housing deficit in Portugal. Other countries have faced similar challenges. They have created innovative solutions that could be applied in Portugal."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Successful Examples in Other Countries"
+    },
+    {
+      "id": "block.139.text",
+      "text": "Countries such as Spain and France have created affordable housing programmes. This helped to reduce the housing deficit. Spain, for example, regenerated urban areas with new homes."
+    },
+    {
+      "id": "block.140.text",
+      "text": "France, in turn, used public-private partnerships to finance housing. These strategies could serve as an example for Portugal."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Lessons Learned"
+    },
+    {
+      "id": "block.142.text",
+      "text": "One of the most important lessons is the importance of an integrated approach. This involves building new homes and improving urban areas. It is also essential to have affordable housing policies."
+    },
+    {
+      "id": "block.143.text",
+      "text": "Community participation and collaboration between different parties are fundamental. They are essential to the success of projects."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Adapting to the Portuguese Context"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Adapting these lessons to Portugal requires an understanding of the local housing market. This includes considering the availability of land, the laws and the needs of the population."
+    },
+    {
+      "id": "block.146.text",
+      "text": "With a tailored approach based on international practice, Portugal can find effective solutions to the housing deficit."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Contemporary Debates on Housing"
+    },
+    {
+      "id": "block.148.text",
+      "text": "The housing deficit in Portugal is a complex issue. It involves many perspectives and possible solutions."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Expert Opinions"
+    },
+    {
+      "id": "block.150.text",
+      "text": "Urban planners and property sector experts debate the causes of the deficit. Many point to housing policies as a major problem."
+    },
+    {
+      "id": "block.151.text",
+      "text": "Others advocate greater investment in construction. This would help to increase the supply of affordable homes."
+    },
+    {
+      "id": "block.152.line.0.part.0",
+      "text": "Expert"
+    },
+    {
+      "id": "block.152.line.0.part.2",
+      "text": "Opinion"
+    },
+    {
+      "id": "block.152.line.0.part.4",
+      "text": "Proposed Solution"
+    },
+    {
+      "id": "block.152.line.1.part.0",
+      "text": "Urban planner João Silva"
+    },
+    {
+      "id": "block.152.line.1.part.2",
+      "text": "The housing deficit is the result of inadequate housing policies."
+    },
+    {
+      "id": "block.152.line.1.part.4",
+      "text": "Review of housing policies and increased investment in construction."
+    },
+    {
+      "id": "block.152.line.2.part.0",
+      "text": "Economist Maria Santos"
+    },
+    {
+      "id": "block.152.line.2.part.2",
+      "text": "The lack of affordable housing supply is the main problem."
+    },
+    {
+      "id": "block.152.line.2.part.4",
+      "text": "Incentives for the construction of homes at controlled prices."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Public Debates"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Debates on the housing deficit are increasingly present in the media and on social networks. The population is more aware of the need for solutions."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Community groups and protesters organise events. They discuss the issue and press the authorities to act."
+    },
+    {
+      "id": "block.157.text",
+      "text": "The Role of the Press"
+    },
+    {
+      "id": "block.158.text",
+      "text": "The press plays an important role in covering the housing deficit. It brings stories of the people affected and investigates the causes. Detailed reporting informs the public. It also pressures politicians to find solutions. Understanding the views of experts, public debates and the role of the press helps to see the complexity of the housing deficit. It also shows the possible solutions to this major problem in Portugal."
+    },
+    {
+      "id": "block.159.text",
+      "text": "What You Can Do"
+    },
+    {
+      "id": "block.160.text",
+      "text": "You can help to solve the housing deficit. There are several ways to do this. You can help personally or campaign for larger changes."
+    },
+    {
+      "id": "block.161.text",
+      "text": "Personal Involvement with the Community"
+    },
+    {
+      "id": "block.162.text",
+      "text": "You can start by helping with local projects. This could mean helping organisations that seek affordable housing. Or taking part in community projects that create new solutions. By getting involved with the community, you help to build homes. You also help to show the importance of sustainable housing."
+    },
+    {
+      "id": "block.163.text",
+      "text": "Advocacy for Change"
+    },
+    {
+      "id": "block.164.text",
+      "text": "You can help improve the housing situation in Portugal. This can be done by advocating for policies that help build affordable homes. You can write letters, take part in hearings or support organisations that seek change. To be an effective advocate, it is important to be well informed. Keep up to date with news and studies on housing."
+    },
+    {
+      "id": "block.165.text",
+      "text": "Informing Yourself and Educating Others"
+    },
+    {
+      "id": "block.166.text",
+      "text": "One effective way to help is to educate others. Share articles, videos and other resources on the housing deficit. This helps people to understand the causes and solutions. When you educate others, you help to create a more aware community. This is essential for making major changes. You have the power to make a difference. By getting involved personally, campaigning for change and educating others, you help enormously. This can solve the housing deficit in Portugal."
+    },
+    {
+      "id": "block.167.text",
+      "text": "Conclusion: Towards an Affordable Future"
+    },
+    {
+      "id": "block.168.text",
+      "text": "To solve the housing deficit in Portugal, we need several actions. It is essential that government, the private sector and the community work together. In this way, we can meet this great challenge."
+    },
+    {
+      "id": "block.169.text",
+      "text": "Key Challenges and Opportunities"
+    },
+    {
+      "id": "block.170.text",
+      "text": "The housing deficit is a major problem that calls for new solutions. Housing policies need to be reviewed and updated. This will help to meet the needs of the population."
+    },
+    {
+      "id": "block.171.text",
+      "text": "A Call to Action"
+    },
+    {
+      "id": "block.172.text",
+      "text": "It is time to act. You can help to change the world by supporting sustainable housing projects. It is also important to take part in discussions about housing. Together, we can create a future with decent housing for all."
+    },
+    {
+      "id": "block.173.text",
+      "text": "Vision for the Future"
+    },
+    {
+      "id": "block.174.text",
+      "text": "The future of cities must be sustainable and affordable. With effective housing policies and innovative construction, we can create prosperous and inclusive places."
+    },
+    {
+      "id": "block.175.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.176.text",
+      "text": "What is the housing deficit?"
+    },
+    {
+      "id": "block.177.text",
+      "text": "The housing deficit is the difference between the number of homes we need and the number that exist."
+    },
+    {
+      "id": "block.178.text",
+      "text": "What are the main causes of the housing deficit in Portugal?"
+    },
+    {
+      "id": "block.179.text",
+      "text": "The main causes are property speculation, a lack of investment in homes for everyone, and the economic crisis."
+    },
+    {
+      "id": "block.180.text",
+      "text": "How can housing policies help to solve the housing deficit?"
+    },
+    {
+      "id": "block.181.text",
+      "text": "Policies need to change to encourage the construction of affordable homes. This includes government support and partnerships between the public and private sectors."
+    },
+    {
+      "id": "block.182.text",
+      "text": "What role do cities play in resolving the housing deficit?"
+    },
+    {
+      "id": "block.183.text",
+      "text": "Cities have a major role. They can promote sustainable homes, improve mobility and revitalise abandoned areas."
+    },
+    {
+      "id": "block.184.text",
+      "text": "How can new technologies contribute to resolving the housing deficit?"
+    },
+    {
+      "id": "block.185.text",
+      "text": "New technologies, such as automation, can make projects more efficient and of higher quality."
+    },
+    {
+      "id": "block.186.text",
+      "text": "How important is community participation in housing construction?"
+    },
+    {
+      "id": "block.187.text",
+      "text": "The community is essential to the success of projects. It helps ensure that homes are well accepted and sustainable."
+    },
+    {
+      "id": "block.188.text",
+      "text": "How can the State contribute to resolving the housing deficit?"
+    },
+    {
+      "id": "block.189.text",
+      "text": "The State is crucial. It creates laws that guarantee the safety and quality of homes."
+    },
+    {
+      "id": "block.190.text",
+      "text": "What can you do to help resolve the housing deficit?"
+    },
+    {
+      "id": "block.191.text",
+      "text": "You can help by getting involved with the community, campaigning for change and informing others about the issue."
+    },
+    {
+      "id": "block.192.text",
+      "text": "What are the main challenges facing the construction industry in Portugal?"
+    },
+    {
+      "id": "block.193.text",
+      "text": "The biggest challenges are high material costs, project overload and a lack of innovation."
+    },
+    {
+      "id": "block.194.text",
+      "text": "How can public-private partnerships help resolve the housing deficit?"
+    },
+    {
+      "id": "block.195.text",
+      "text": "Partnerships between the public and private sectors can help build affordable homes. They combine the resources and expertise of both sectors."
+    }
+  ]
+}

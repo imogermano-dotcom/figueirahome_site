@@ -1,0 +1,1243 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "3f6b81f73cc27641d3331d9de35b9aa36c1a4b4c7791484408d111d8bb6bf3e5",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Stratégie complète du programme Construir Portugal pour le logement en 2025"
+    },
+    {
+      "id": "meta.description",
+      "text": "Vous découvrirez comment le programme Construir Portugal transformera le marché du logement en 2025. Ce programme apporte des mesures innovantes pour améliorer la qualité et l'accessibilité du logement au Portugal."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Stratégie complète du programme Construir Portugal pour le logement en 2025"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Vous découvrirez comment Construir Portugal transformera le marché du logement en 2025. Ce programme apporte des mesures innovantes pour améliorer la qualité et l'accessibilité du logement au Portugal. Le programme Construir Portugal se concentre sur les besoins de la population portugaise. Il promet des solutions efficaces aux défis du marché du logement. Vous verrez comment ces mesures peuvent améliorer l'avenir du logement dans le pays. En explorant les stratégies du programme, vous comprendrez comment le Portugal prépare l'avenir du logement. Il sera plus accessible et plus durable pour tous."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Introduction au programme Construir Portugal"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Le programme Construir Portugal est une initiative importante pour résoudre le manque de logements dans le pays. Il vise à améliorer la qualité des logements et à revitaliser le secteur immobilier. Ce programme reconnaît l'importance des politiques du logement. Il présente des mesures pour répondre aux besoins de la population. Cela comprend la construction de nouveaux logements et l'amélioration des zones urbaines."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Qu'est-ce que le programme ?"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Le programme Construir Portugal est une action du gouvernement visant à accroître l'offre de logements. Il couvre plusieurs domaines, tels que la construction de nouveaux logements, la réhabilitation des bâtiments et la durabilité."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Objectifs principaux"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Les objectifs du programme Construir Portugal sont :"
+    },
+    {
+      "id": "block.7.item.0",
+      "text": "Accroître l'offre de logements abordables ;"
+    },
+    {
+      "id": "block.7.item.1",
+      "text": "Améliorer la qualité des logements existants ;"
+    },
+    {
+      "id": "block.7.item.2",
+      "text": "Promouvoir la durabilité dans la construction."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Pour atteindre ces objectifs, le programme prévoit plusieurs mesures. Cela comprend des incitations financières et la simplification des procédures d'autorisation."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Importance du logement au Portugal"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Le logement est essentiel à l'économie et à la société portugaises. Le manque de logements abordables peut engendrer de graves problèmes sociaux, tels que l'exclusion et la pauvreté."
+    },
+    {
+      "id": "block.11.line.0.part.0",
+      "text": "Domaine d'intervention"
+    },
+    {
+      "id": "block.11.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.11.line.0.part.4",
+      "text": "Impact attendu"
+    },
+    {
+      "id": "block.11.line.1.part.0",
+      "text": "Construction de nouveaux logements"
+    },
+    {
+      "id": "block.11.line.1.part.2",
+      "text": "Réduction du déficit en logements"
+    },
+    {
+      "id": "block.11.line.2.part.0",
+      "text": "Réhabilitation urbaine"
+    },
+    {
+      "id": "block.11.line.2.part.2",
+      "text": "Augmentation de l'offre de logements"
+    },
+    {
+      "id": "block.11.line.2.part.4",
+      "text": "Valorisation des zones urbaines"
+    },
+    {
+      "id": "block.12.line.0.part.0",
+      "text": "Durabilité"
+    },
+    {
+      "id": "block.12.line.0.part.2",
+      "text": "Amélioration des conditions de logement"
+    },
+    {
+      "id": "block.12.line.0.part.4",
+      "text": "Réduction de l'impact environnemental"
+    },
+    {
+      "id": "block.12.line.1.part.2",
+      "text": "existantes"
+    },
+    {
+      "id": "block.13.line.0.part.2",
+      "text": "Mise en œuvre de pratiques de"
+    },
+    {
+      "id": "block.13.line.1.part.2",
+      "text": "construction durable"
+    },
+    {
+      "id": "block.14.text",
+      "text": "Grâce à ces actions, le programme Construir Portugal joue un rôle essentiel pour améliorer la vie des citoyens. Il contribue au développement durable du secteur immobilier."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Présentation générale des 30 mesures"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Le programme Construir Portugal comprend 30 mesures visant à améliorer le logement au Portugal. Ces mesures ont pour objectif de répondre de manière globale aux problèmes de logement. Elles garantissent ainsi tant la quantité que la qualité des logements."
+    },
+    {
+      "id": "block.17.text",
+      "text": "Les 30 mesures se répartissent en trois groupes : structurelles, de soutien à la construction et de durabilité. Chaque groupe est essentiel à un marché du logement solide et durable."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Mesures structurelles"
+    },
+    {
+      "id": "block.19.text",
+      "text": "Les mesures structurelles sont essentielles à la création d'un environnement favorable à la construction et à la réhabilitation des logements. Elles comprennent :"
+    },
+    {
+      "id": "block.20.item.0",
+      "text": "Révision des politiques d'aménagement du territoire : afin de planifier le développement urbain de manière efficace."
+    },
+    {
+      "id": "block.20.item.1",
+      "text": "Simplification des procédures d'autorisation : cela permet de construire des logements plus rapidement, en réduisant la bureaucratie."
+    },
+    {
+      "id": "block.20.item.2",
+      "text": "Investissement dans les infrastructures : améliore les réseaux de transport et les services publics pour la croissance des villes."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Mesures de soutien à la construction"
+    },
+    {
+      "id": "block.22.text",
+      "text": "Le programme propose plusieurs aides à la construction de logements, notamment :"
+    },
+    {
+      "id": "block.23.item.0",
+      "text": "Lignes de crédit accessibles : facilitent l'acquisition de terrains et la construction de logements."
+    },
+    {
+      "id": "block.23.item.1",
+      "text": "Incitations fiscales : soutiennent les entreprises qui investissent dans le logement."
+    },
+    {
+      "id": "block.23.item.2",
+      "text": "Subventions pour les jeunes et les familles : aident à l'achat de la première résidence."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Mesures de durabilité"
+    },
+    {
+      "id": "block.25.text",
+      "text": "La durabilité constitue un axe majeur du programme Construir Portugal. Les mesures comprennent :"
+    },
+    {
+      "id": "block.26.item.0",
+      "text": "Promotion des énergies renouvelables : encourage l'utilisation de l'énergie solaire et d'autres sources propres."
+    },
+    {
+      "id": "block.26.item.1",
+      "text": "Matériaux de construction durables : encourage l'utilisation de matériaux écologiques."
+    },
+    {
+      "id": "block.26.item.2",
+      "text": "Projets d'efficacité énergétique : améliorent la performance énergétique des logements."
+    },
+    {
+      "id": "block.27.text",
+      "text": "Avec ces 30 mesures, le programme Construir Portugal vise à augmenter l'offre de logements. Il entend également que ces logements soient durables et accessibles à tous."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Mesures visant à accroître l'offre de logements"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Le programme Construir Portugal vise à répondre à la demande de logement. Il met en œuvre des mesures innovantes pour accroître l'offre de logements abordables. Cela améliore la qualité de vie des citoyens."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Construction de logements neufs"
+    },
+    {
+      "id": "block.31.text",
+      "text": "La construction de logements neufs est essentielle pour accroître l'offre. Le programme encourage la construction de logements abordables. Cela se fait à travers :"
+    },
+    {
+      "id": "block.32.item.0",
+      "text": "Incitations financières pour les constructeurs et les promoteurs immobiliers."
+    },
+    {
+      "id": "block.32.item.1",
+      "text": "Simplification des procédures d'autorisation."
+    },
+    {
+      "id": "block.32.item.2",
+      "text": "Partenariats public-privé pour développer des projets de logement. Ces actions encouragent l'investissement immobilier. Ainsi, davantage de personnes ont accès à un logement décent."
+    },
+    {
+      "id": "block.33.text",
+      "text": "Réhabilitation urbaine"
+    },
+    {
+      "id": "block.34.text",
+      "text": "La réhabilitation urbaine est essentielle pour accroître l'offre de logements. Le Programme réhabilite des bâtiments anciens et dégradés. Cela :"
+    },
+    {
+      "id": "block.35.item.0",
+      "text": "Préserve le patrimoine historique et culturel."
+    },
+    {
+      "id": "block.35.item.1",
+      "text": "Améliore l'efficacité énergétique des bâtiments."
+    },
+    {
+      "id": "block.35.item.2",
+      "text": "Accroît l'offre de logements dans les zones urbaines consolidées. Cette action revitalise également les zones urbaines. Elle les rend plus attractives et durables."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Régénération des zones dégradées"
+    },
+    {
+      "id": "block.37.text",
+      "text": "La régénération des zones dégradées est essentielle pour améliorer la qualité de vie. Le Programme se concentre sur :"
+    },
+    {
+      "id": "block.38.item.0",
+      "text": "Le nettoyage et la réhabilitation des espaces publics."
+    },
+    {
+      "id": "block.38.item.1",
+      "text": "Le développement des infrastructures de base."
+    },
+    {
+      "id": "block.38.item.2",
+      "text": "La création de programmes de logement social."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Ces actions améliorent les conditions de logement. Elles favorisent l'inclusion sociale et la cohésion communautaire."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Le Programme Construir Portugal s'engage en faveur de politiques du logement efficaces. Il vise à répondre aux besoins des citoyens et à promouvoir un développement durable."
+    },
+    {
+      "id": "block.41.text",
+      "text": "Mesures de soutien financier"
+    },
+    {
+      "id": "block.42.text",
+      "text": "Le programme Construir Portugal prévoit plusieurs mesures destinées à soutenir le secteur immobilier. Cela rend le logement plus accessible. Ces actions sont essentielles à la croissance des projets de logement et à la dynamisation du marché immobilier."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Lignes de crédit pour la construction"
+    },
+    {
+      "id": "block.44.text",
+      "text": "L'une des principales actions consiste à créer des lignes de crédit destinées à la construction de nouveaux logements. Ces lignes présentent des conditions avantageuses. Par exemple, des taux d'intérêt réduits et des durées de remboursement plus longues."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Exemple de lignes de crédit :"
+    },
+    {
+      "id": "block.46.line.0.part.0",
+      "text": "Type de crédit"
+    },
+    {
+      "id": "block.46.line.0.part.2",
+      "text": "Taux d'intérêt"
+    },
+    {
+      "id": "block.46.line.0.part.4",
+      "text": "Durée de remboursement"
+    },
+    {
+      "id": "block.46.line.1.part.0",
+      "text": "Crédit pour la construction"
+    },
+    {
+      "id": "block.46.line.1.part.2",
+      "text": "2 %"
+    },
+    {
+      "id": "block.46.line.1.part.4",
+      "text": "20 ans"
+    },
+    {
+      "id": "block.46.line.2.part.0",
+      "text": "Crédit pour la réhabilitation"
+    },
+    {
+      "id": "block.46.line.2.part.2",
+      "text": "1,5 %"
+    },
+    {
+      "id": "block.46.line.2.part.4",
+      "text": "15 ans"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Subventions pour les jeunes"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Le Construir Portugal propose également des subventions destinées aux jeunes. L'objectif est de faciliter l'achat de la première résidence. Ces subventions s'appliquent à l'achat de logements neufs ou anciens et apportent une aide financière importante."
+    },
+    {
+      "id": "block.49.text",
+      "text": "Avantages pour les jeunes :"
+    },
+    {
+      "id": "block.50.item.0",
+      "text": "Subvention pouvant atteindre 10 % de la valeur du logement"
+    },
+    {
+      "id": "block.50.item.1",
+      "text": "Aide supplémentaire pour les familles nombreuses"
+    },
+    {
+      "id": "block.51.text",
+      "text": "Incitations fiscales"
+    },
+    {
+      "id": "block.52.text",
+      "text": "Le programme prévoit également des incitations fiscales pour les promoteurs et les acquéreurs. Ces incitations peuvent comprendre des exonérations ou des réductions d'impôts. Cela rend l'achat et la construction de logements plus accessibles."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Grâce à ces mesures, le programme Construir Portugal crée un environnement favorable. Cela contribue au développement du secteur immobilier et à la promotion du logement abordable au Portugal."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Valorisation de la durabilité"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Vous allez découvrir comment le programme Construir Portugal transforme la construction de logements au Portugal. Ce programme vise à promouvoir des pratiques qui réduisent l'impact sur l'environnement. Il cherche également à améliorer la qualité de vie des habitants de ces logements."
+    },
+    {
+      "id": "block.56.text",
+      "text": "La durabilité est un axe majeur du programme Construir Portugal. Le logement durable est aujourd'hui indispensable. En effet, nous sommes confrontés au changement climatique et nous utilisons moins de ressources naturelles."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Logement à énergie renouvelable"
+    },
+    {
+      "id": "block.58.text",
+      "text": "L'utilisation d'énergies renouvelables dans les logements contribue à réduire la consommation de combustibles fossiles. Le programme Construir Portugal encourage l'installation de panneaux solaires et de systèmes éoliens. Cela permet de diminuer les émissions de carbone."
+    },
+    {
+      "id": "block.59.text",
+      "text": "Ces systèmes permettent également de réduire les coûts énergétiques pour les occupants."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Matériaux de construction durables"
+    },
+    {
+      "id": "block.61.text",
+      "text": "Le choix de matériaux durables est essentiel pour réduire l'impact environnemental. Le programme encourage l'utilisation de matériaux recyclés et de bois certifié. Il suggère également des matériaux à plus faible empreinte carbone."
+    },
+    {
+      "id": "block.62.item.0",
+      "text": "Matériaux recyclés"
+    },
+    {
+      "id": "block.62.item.1",
+      "text": "Bois certifié"
+    },
+    {
+      "id": "block.62.item.2",
+      "text": "Matériaux à faible émission de carbone"
+    },
+    {
+      "id": "block.63.text",
+      "text": "Projets d'efficacité énergétique"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Le programme Construir Portugal vise également à améliorer l'efficacité énergétique. Cela comprend l'utilisation d'une isolation thermique, de fenêtres performantes et de systèmes d'éclairage moins énergivores."
+    },
+    {
+      "id": "block.65.line.0.part.0",
+      "text": "Mesure"
+    },
+    {
+      "id": "block.65.line.0.part.2",
+      "text": "Avantage"
+    },
+    {
+      "id": "block.65.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.65.line.1.part.0",
+      "text": "Panneaux solaires"
+    },
+    {
+      "id": "block.65.line.1.part.2",
+      "text": "Réduction des coûts énergétiques"
+    },
+    {
+      "id": "block.65.line.1.part.4",
+      "text": "Élevé"
+    },
+    {
+      "id": "block.65.line.2.part.0",
+      "text": "Matériaux recyclés"
+    },
+    {
+      "id": "block.65.line.2.part.2",
+      "text": "Moindre impact environnemental"
+    },
+    {
+      "id": "block.65.line.2.part.4",
+      "text": "Moyen"
+    },
+    {
+      "id": "block.65.line.3.part.0",
+      "text": "Isolation thermique"
+    },
+    {
+      "id": "block.65.line.3.part.2",
+      "text": "Amélioration de l'efficacité énergétique"
+    },
+    {
+      "id": "block.65.line.3.part.4",
+      "text": "Élevé"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Dans une logique de durabilité, le programme Construir Portugal améliore la qualité de vie des habitants. Il contribue également à préparer un avenir meilleur pour les générations futures."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Promotion de l'accessibilité et de l'inclusion"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Le programme Construir Portugal vise à rendre le logement accessible à tous. Il souhaite que chacun dispose d'un lieu de vie digne. Cela vaut aussi bien pour les familles nombreuses que pour les personnes ayant besoin de conditions particulières."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Logement pour les familles nombreuses"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Pour les familles nombreuses, le programme propose des logements comportant davantage de chambres. Cela garantit confort et intimité pour chacun. Des options répondent aux besoins de votre famille."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Projets pour les personnes handicapées"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Les projets destinés aux personnes handicapées comportent des adaptations spécifiques. Par exemple, des rampes et des ascenseurs pour une accessibilité totale. Ces aménagements sont essentiels à l'inclusion sociale."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Intégration des minorités ethniques"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Pour les minorités ethniques, il existe des programmes de logement inclusif. Ils proposent des logements à des prix abordables. Ces initiatives contribuent à l'intégration de ces communautés."
+    },
+    {
+      "id": "block.75.line.0.part.0",
+      "text": "Initiative"
+    },
+    {
+      "id": "block.75.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.75.line.0.part.4",
+      "text": "Bénéficiaires"
+    },
+    {
+      "id": "block.75.line.1.part.0",
+      "text": "Logement pour les familles nombreuses"
+    },
+    {
+      "id": "block.75.line.1.part.2",
+      "text": "Logements comportant davantage de chambres"
+    },
+    {
+      "id": "block.75.line.1.part.4",
+      "text": "Familles de 4 membres et plus"
+    },
+    {
+      "id": "block.75.line.2.part.0",
+      "text": "Projets pour les personnes handicapées"
+    },
+    {
+      "id": "block.75.line.2.part.2",
+      "text": "Adaptations spécifiques pour"
+    },
+    {
+      "id": "block.75.line.2.part.4",
+      "text": "Personnes handicapées"
+    },
+    {
+      "id": "block.75.line.3.part.2",
+      "text": "accessibilité"
+    },
+    {
+      "id": "block.75.line.4.part.0",
+      "text": "Intégration des minorités ethniques"
+    },
+    {
+      "id": "block.75.line.4.part.2",
+      "text": "Programmes de logement inclusif"
+    },
+    {
+      "id": "block.75.line.4.part.4",
+      "text": "Minorités ethniques"
+    },
+    {
+      "id": "block.76.text",
+      "text": "Partenariats public-privé"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Le Construir Portugal recherche des solutions de logement innovantes grâce à des partenariats public-privé. Ces partenariats associent ressources et expertise pour créer des solutions durables. Découvrez comment ils transforment le secteur immobilier au Portugal."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Rôle de l'État"
+    },
+    {
+      "id": "block.79.text",
+      "text": "L'État joue un rôle essentiel dans les partenariats public-privé. Il agit en tant que régulateur et facilitateur. Cela comprend l'élaboration de politiques du logement qui incitent le secteur privé à s'engager."
+    },
+    {
+      "id": "block.80.text",
+      "text": "Importance des entreprises privées"
+    },
+    {
+      "id": "block.81.text",
+      "text": "Les entreprises privées apportent efficacité et innovation aux projets. Elles sont cruciales pour la réalisation de grands projets et l'adoption de nouvelles technologies dans le secteur immobilier."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Exemples de collaboration efficace"
+    },
+    {
+      "id": "block.83.text",
+      "text": "Un exemple de réussite est le projet de requalification urbaine de Lisbonne. Il s'agit d'un partenariat entre la municipalité et des entreprises privées. Ce projet a amélioré l'infrastructure du logement et revitalisé des zones dégradées."
+    },
+    {
+      "id": "block.84.text",
+      "text": "Les partenariats public-privé donnent des résultats impressionnants. Voici quelques données comparatives ci-dessous :"
+    },
+    {
+      "id": "block.85.line.0.part.0",
+      "text": "Projet"
+    },
+    {
+      "id": "block.85.line.0.part.2",
+      "text": "Partenaires"
+    },
+    {
+      "id": "block.85.line.0.part.4",
+      "text": "Résultats"
+    },
+    {
+      "id": "block.86.line.0.part.0",
+      "text": "Réhabilitation urbaine à Lisbonne"
+    },
+    {
+      "id": "block.86.line.0.part.2",
+      "text": "Municipalité de Lisbonne et entreprises privées 500 nouveaux logements et revitalisation de"
+    },
+    {
+      "id": "block.86.line.1.part.2",
+      "text": "zones dégradées"
+    },
+    {
+      "id": "block.87.line.0.part.0",
+      "text": "Construction de logements durables État et secteur privé"
+    },
+    {
+      "id": "block.87.line.0.part.2",
+      "text": "1 000 logements à énergie renouvelable"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Ces partenariats accélèrent le développement des projets de logement. Ils garantissent des solutions innovantes et durables. Compter sur ces collaborations est essentiel pour l'avenir du logement au Portugal."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Procédures d'autorisation simplifiées"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Le programme Construir Portugal vise à faciliter le développement urbain. Il contribue à construire davantage de logements et à améliorer les zones dégradées."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Réduction de la bureaucratie"
+    },
+    {
+      "id": "block.92.text",
+      "text": "Tout d'abord, la bureaucratie est réduite. Cela signifie supprimer les formalités inutiles et tout dématérialiser en ligne. Ainsi, les démarches deviennent plus simples et plus rapides."
+    },
+    {
+      "id": "block.93.item.0",
+      "text": "Mise en place de plateformes en ligne pour le dépôt des demandes"
+    },
+    {
+      "id": "block.93.item.1",
+      "text": "Simplification des formulaires et des documents requis"
+    },
+    {
+      "id": "block.93.item.2",
+      "text": "Réduction du délai de réponse des autorités compétentes"
+    },
+    {
+      "id": "block.94.text",
+      "text": "Délai d'autorisation"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Fixer des délais clairs est un autre point important. Cela évite les retards dus à des attentes excessives. 1 Fixation de délais maximums pour l'examen des demandes 2 Notification automatique des demandeurs sur l'état d'avancement du dossier 3 Pénalités pour retards injustifiés"
+    },
+    {
+      "id": "block.96.text",
+      "text": "Transparence des procédures"
+    },
+    {
+      "id": "block.97.text",
+      "text": "La transparence est essentielle. Elle garantit que tous connaissent les règles et les étapes. Cela comprend des guides détaillés et des informations toujours à jour."
+    },
+    {
+      "id": "block.98.line.0.part.0",
+      "text": "Mesure"
+    },
+    {
+      "id": "block.98.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.98.line.0.part.4",
+      "text": "Avantage"
+    },
+    {
+      "id": "block.98.line.1.part.0",
+      "text": "Guides détaillés"
+    },
+    {
+      "id": "block.98.line.2.part.2",
+      "text": "Publication de guides pas à pas pour"
+    },
+    {
+      "id": "block.98.line.2.part.4",
+      "text": "Réduction de l'incertitude et renforcement de la"
+    },
+    {
+      "id": "block.98.line.3.part.2",
+      "text": "la procédure d'autorisation"
+    },
+    {
+      "id": "block.98.line.3.part.4",
+      "text": "confiance"
+    },
+    {
+      "id": "block.99.line.0.part.0",
+      "text": "Mesure"
+    },
+    {
+      "id": "block.99.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.99.line.0.part.4",
+      "text": "Avantage"
+    },
+    {
+      "id": "block.99.line.1.part.0",
+      "text": "Informations mises à jour"
+    },
+    {
+      "id": "block.99.line.1.part.2",
+      "text": "Facilite l'accès à des informations précises"
+    },
+    {
+      "id": "block.99.line.2.part.2",
+      "text": "Maintien d'un référentiel de"
+    },
+    {
+      "id": "block.99.line.3.part.2",
+      "text": "informations mises à jour sur"
+    },
+    {
+      "id": "block.99.line.4.part.2",
+      "text": "les autorisations d'urbanisme"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Avec ces évolutions, le Programme Construir Portugal accomplit un travail important. Il contribue fortement au développement urbain et aux politiques du logement. Il accélère la construction et la réhabilitation des logements. Il rend également l'ensemble plus transparent et plus simple pour tous."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Impact social du programme"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Le programme Construir Portugal se concentre sur l'amélioration de la qualité de vie. Il vise à montrer comment les logements abordables et les politiques du logement transforment les communautés."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Amélioration de la qualité de vie"
+    },
+    {
+      "id": "block.104.text",
+      "text": "L'un des grands objectifs du programme est d'améliorer la vie des personnes. Cela passe par la construction de logements abordables et la requalification de quartiers dégradés. Avantages :"
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "Amélioration des conditions de logement"
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "Renforcement de la sécurité"
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "Promotion de la santé et du bien-être"
+    },
+    {
+      "id": "block.106.text",
+      "text": "Réduction de la pauvreté liée au logement"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Le programme vise à réduire la pauvreté liée au logement. Cela se fait grâce à un soutien financier et à des aides destinés aux jeunes et aux familles disposant de ressources limitées."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Le tableau ci-dessous illustre les résultats attendus :"
+    },
+    {
+      "id": "block.109.line.0.part.0",
+      "text": "Mesure"
+    },
+    {
+      "id": "block.109.line.0.part.2",
+      "text": "Objectif"
+    },
+    {
+      "id": "block.109.line.0.part.4",
+      "text": "Résultat attendu"
+    },
+    {
+      "id": "block.109.line.1.part.0",
+      "text": "Lignes de crédit pour la construction"
+    },
+    {
+      "id": "block.109.line.2.part.2",
+      "text": "Augmenter l'offre de logements"
+    },
+    {
+      "id": "block.109.line.2.part.4",
+      "text": "Réduction de 20 % de la pauvreté"
+    },
+    {
+      "id": "block.109.line.3.part.0",
+      "text": "Aides pour les jeunes"
+    },
+    {
+      "id": "block.109.line.3.part.2",
+      "text": "abordable"
+    },
+    {
+      "id": "block.109.line.3.part.4",
+      "text": "logement"
+    },
+    {
+      "id": "block.110.line.0.part.2",
+      "text": "Soutenir les jeunes dans l'acquisition d'un logement Hausse de 30 % du taux d'"
+    },
+    {
+      "id": "block.110.line.1.part.2",
+      "text": "accession à la propriété des jeunes"
+    },
+    {
+      "id": "block.111.text",
+      "text": "Promotion de l'égalité sociale"
+    },
+    {
+      "id": "block.112.text",
+      "text": "Le programme Construir Portugal œuvre en faveur de l'égalité sociale. Cela passe par la création d'opportunités de logement pour tous, sans distinction de classe sociale."
+    },
+    {
+      "id": "block.113.text",
+      "text": "Grâce à la promotion de l'égalité et à la réduction de la pauvreté, le programme a un impact social important. Cet impact est durable et positif."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Évaluation et suivi continu"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Pour la réussite du Programme Construir Portugal, il est essentiel de disposer d'une évaluation et d'un suivi continus. Cela permet de voir où nous pouvons nous améliorer, et d'ajuster les politiques du logement pour répondre aux besoins réels."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Méthodes d'évaluation"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Pour évaluer le Programme Construir Portugal, nous utilisons plusieurs méthodes. Elles comprennent :"
+    },
+    {
+      "id": "block.118.item.0",
+      "text": "Analyse des données statistiques sur la construction et la réhabilitation de logements."
+    },
+    {
+      "id": "block.118.item.1",
+      "text": "Enquêtes auprès des communautés touchées par le programme."
+    },
+    {
+      "id": "block.118.item.2",
+      "text": "Évaluation des objectifs atteints par rapport aux objectifs fixés."
+    },
+    {
+      "id": "block.119.text",
+      "text": "Ces méthodes nous aident à comprendre l'impact du programme, et à trouver des moyens de l'améliorer."
+    },
+    {
+      "id": "block.120.text",
+      "text": "Importance du suivi"
+    },
+    {
+      "id": "block.121.text",
+      "text": "Le suivi continu est essentiel à la réussite du Programme Construir Portugal. Il permet : 1 de suivre l'avancement des initiatives en matière de logement ; 2 d'identifier et de résoudre les problèmes de manière proactive ; 3 d'adapter les stratégies en fonction de l'évolution des besoins de la population."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Un suivi de qualité garantit que le programme reste pertinent et efficace."
+    },
+    {
+      "id": "block.123.text",
+      "text": "Ajustements des politiques du logement"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Sur la base de l'évaluation et du suivi, nous procédons à des ajustements des politiques du logement. Cela améliore l'efficacité du Programme Construir Portugal. Nous pouvons :"
+    },
+    {
+      "id": "block.125.item.0",
+      "text": "Revoir les objectifs et les cibles du programme."
+    },
+    {
+      "id": "block.125.item.1",
+      "text": "Modifier les procédures d'octroi de licences et d'approbation."
+    },
+    {
+      "id": "block.125.item.2",
+      "text": "Réaffecter les ressources vers les zones où les besoins sont les plus importants. Ces ajustements sont essentiels pour garantir que le programme continue de répondre aux besoins de la population."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Implication de la communauté"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Vous pouvez changer l'avenir des villes en participant. Le programme Construir Portugal accorde une grande importance à l'implication de la communauté. Il sait que ce n'est qu'avec l'aide de tous que les choses peuvent réussir."
+    },
+    {
+      "id": "block.128.text",
+      "text": "Consultation publique"
+    },
+    {
+      "id": "block.129.text",
+      "text": "La consultation publique revêt une grande importance. Elle permet de comprendre ce dont nous avons besoin et ce que nous souhaitons. Le programme souhaite écouter tout le monde, de manière claire et équitable. Comment participer ? Vous pouvez vous joindre aux consultations publiques en ligne ou lors de réunions. Le programme propose plusieurs moyens de vous impliquer."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Participation des citoyens"
+    },
+    {
+      "id": "block.131.text",
+      "text": "La participation des citoyens est essentielle à des villes meilleures. Chacun est invité à apporter ses idées pour améliorer la vie dans les villes."
+    },
+    {
+      "id": "block.132.item.0",
+      "text": "Participez aux discussions communautaires"
+    },
+    {
+      "id": "block.132.item.1",
+      "text": "Envoyez vos propositions au programme"
+    },
+    {
+      "id": "block.132.item.2",
+      "text": "Engagez-vous dans des projets locaux"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Projets communautaires"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Les projets communautaires témoignent de l'engagement de chacun. Ils répondent aux besoins locaux et rendent les villes meilleures pour tous."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Parmi les exemples de projets communautaires figurent la rénovation des espaces publics et les programmes de logements abordables. Ils incluent également l'éducation environnementale."
+    },
+    {
+      "id": "block.136.text",
+      "text": "Lorsque nous participons, nous aidons notre communauté et contribuons à façonner l'avenir des villes au Portugal."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Avenir du logement au Portugal"
+    },
+    {
+      "id": "block.138.text",
+      "text": "L'avenir du logement en France vaut être influencé par de nouvelles tendances et de nouveaux défis. Il est important de comprendre les prévisions jusqu'en 2030. Elles vont transformer le secteur du logement."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Projections jusqu'en 2030"
+    },
+    {
+      "id": "block.140.text",
+      "text": "D'ici 2030, la France connaîtra une demande accrue de logements durables et abordables. Les politiques gouvernementales seront essentielles à cet avenir. Parmi les prévisions, on compte notamment :"
+    },
+    {
+      "id": "block.141.item.0",
+      "text": "De nouveaux logements écologiques seront construits"
+    },
+    {
+      "id": "block.141.item.1",
+      "text": "Les investissements dans les technologies énergétiques vont augmenter"
+    },
+    {
+      "id": "block.141.item.2",
+      "text": "Des projets de logements abordables destinés aux jeunes et aux familles seront développés"
+    },
+    {
+      "id": "block.142.text",
+      "text": "Nouvelles tendances"
+    },
+    {
+      "id": "block.143.text",
+      "text": "De nouvelles tendances émergent dans le secteur du logement en France. Elles sont portées par la technologie et par la nécessité de durabilité. Certaines de ces tendances sont :"
+    },
+    {
+      "id": "block.144.item.0",
+      "text": "Intégration des énergies renouvelables dans les projets de logement"
+    },
+    {
+      "id": "block.144.item.1",
+      "text": "Utilisation de matériaux de construction durables"
+    },
+    {
+      "id": "block.144.item.2",
+      "text": "Développement de communautés intelligentes"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Défis à relever"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Malgré les prévisions positives et les nouvelles tendances, le secteur du logement en France fait face à des défis."
+    },
+    {
+      "id": "block.147.line.0.part.0",
+      "text": "Défi"
+    },
+    {
+      "id": "block.147.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.147.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.147.line.1.part.0",
+      "text": "Pénurie de main-d'œuvre qualifiée"
+    },
+    {
+      "id": "block.147.line.1.part.2",
+      "text": "Retards dans les projets de logement"
+    },
+    {
+      "id": "block.147.line.2.part.2",
+      "text": "Manque de professionnels qualifiés dans le"
+    },
+    {
+      "id": "block.147.line.3.part.0",
+      "text": "Prix élevés du logement"
+    },
+    {
+      "id": "block.147.line.3.part.2",
+      "text": "bâtiment"
+    },
+    {
+      "id": "block.147.line.3.part.4",
+      "text": "Difficulté d'accès au logement pour"
+    },
+    {
+      "id": "block.147.line.4.part.2",
+      "text": "les jeunes et les familles"
+    },
+    {
+      "id": "block.147.line.5.part.2",
+      "text": "Coût élevé de l'immobilier et des loyers"
+    },
+    {
+      "id": "block.148.line.0.part.0",
+      "text": "FigueiraHome | Blog 2025-2026"
+    },
+    {
+      "id": "block.148.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.148.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.149.line.0.part.2",
+      "text": "Défi"
+    },
+    {
+      "id": "block.149.line.0.part.4",
+      "text": "Impacts du changement climatique sur le"
+    },
+    {
+      "id": "block.149.line.0.part.6",
+      "text": "Nécessité d'adaptation et de résilience"
+    },
+    {
+      "id": "block.149.line.1.part.2",
+      "text": "Changements climatiques"
+    },
+    {
+      "id": "block.150.line.0.part.2",
+      "text": "construction et entretien de logements dans les projets d'habitat"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Conclusion"
+    },
+    {
+      "id": "block.152.text",
+      "text": "Le programme Construir Portugal pour le logement en 2025 dispose d'un plan complet. Il cherche à résoudre les problèmes de logement au Portugal. Il est essentiel de rappeler ses apports et de comprendre ce que chacun doit faire."
+    },
+    {
+      "id": "block.153.text",
+      "text": "Principaux apports"
+    },
+    {
+      "id": "block.154.text",
+      "text": "Le programme vise davantage de logements, une plus grande durabilité et une inclusion accrue. Il y parviendra grâce à des mesures importantes, un soutien financier et une attention portée à la durabilité."
+    },
+    {
+      "id": "block.155.text",
+      "text": "Appel à l'action"
+    },
+    {
+      "id": "block.156.text",
+      "text": "Il est très important que chacun travaille ensemble. Citoyens, entreprises et pouvoirs publics doivent contribuer à la réussite du programme. Votre aide est cruciale pour son succès."
+    },
+    {
+      "id": "block.157.text",
+      "text": "Remarques finales"
+    },
+    {
+      "id": "block.158.text",
+      "text": "Réfléchir au programme Construir Portugal montre que nous avons besoin de tous. Par un travail conjoint, nous pouvons construire un avenir meilleur pour le logement au Portugal."
+    },
+    {
+      "id": "block.159.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.160.text",
+      "text": "Qu'est-ce que le programme Construir Portugal ?"
+    },
+    {
+      "id": "block.161.text",
+      "text": "Le programme Construir Portugal est une initiative du gouvernement. Il a pour objectif d'améliorer le logement au Portugal. Cela se fera au moyen de plusieurs mesures."
+    },
+    {
+      "id": "block.162.text",
+      "text": "Quels sont les principaux objectifs du programme Construir Portugal ?"
+    },
+    {
+      "id": "block.163.text",
+      "text": "Les principaux objectifs sont d'augmenter l'offre de logements. Il vise également à promouvoir la durabilité et à améliorer l'accessibilité. Il cherche en outre à soutenir financièrement la construction et la réhabilitation de logements."
+    },
+    {
+      "id": "block.164.text",
+      "text": "Quelles mesures sont incluses dans le programme Construir Portugal ?"
+    },
+    {
+      "id": "block.165.text",
+      "text": "Le programme comprend 30 mesures. Elles vont des mesures structurelles à l'aide financière. Il comprend aussi des incitations fiscales et des subventions pour les jeunes."
+    },
+    {
+      "id": "block.166.text",
+      "text": "Comment le programme Construir Portugal entend-il augmenter l'offre de logements ?"
+    },
+    {
+      "id": "block.167.text",
+      "text": "Le programme entend augmenter l'offre de logements. Cela se fera par la construction de nouveaux logements et la réhabilitation de zones urbaines. Il vise aussi à régénérer des zones dégradées."
+    },
+    {
+      "id": "block.168.text",
+      "text": "Quelles sont les mesures d'aide financière incluses dans le programme ?"
+    },
+    {
+      "id": "block.169.text",
+      "text": "Le programme propose des lignes de crédit pour la construction. Il prévoit également des subventions pour les jeunes et des incitations fiscales. Ces mesures visent à soutenir la construction et la réhabilitation de logements."
+    },
+    {
+      "id": "block.170.text",
+      "text": "Comment le programme Construir Portugal promeut-il la durabilité ?"
+    },
+    {
+      "id": "block.171.text",
+      "text": "Le programme promeut la durabilité de plusieurs manières. Il intègre les énergies renouvelables et des matériaux durables. Il encourage en outre les projets d'efficacité énergétique."
+    },
+    {
+      "id": "block.172.text",
+      "text": "Quelles sont les initiatives visant à promouvoir l'accessibilité et l'inclusion ?"
+    },
+    {
+      "id": "block.173.text",
+      "text": "Le programme comprend des initiatives pour les logements destinés aux familles nombreuses. Il prévoit aussi des projets pour les personnes handicapées. Il vise en outre à intégrer les minorités ethniques."
+    },
+    {
+      "id": "block.174.text",
+      "text": "Quel est le rôle des partenariats public-privé dans le programme Construir Portugal ?"
+    },
+    {
+      "id": "block.175.text",
+      "text": "Les partenariats public-privé sont essentiels à la réussite du programme. Ils impliquent la collaboration entre l'État et les entreprises privées. Cela contribue à soutenir la construction et la réhabilitation de logements."
+    },
+    {
+      "id": "block.176.text",
+      "text": "Comment le programme simplifie-t-il les procédures d'autorisation ?"
+    },
+    {
+      "id": "block.177.text",
+      "text": "Le programme simplifie les procédures d'autorisation. Il réduit la bureaucratie et fixe des délais clairs. Il accroît également la transparence des procédures."
+    },
+    {
+      "id": "block.178.text",
+      "text": "Quel est l'impact social attendu du programme Construir Portugal ?"
+    },
+    {
+      "id": "block.179.text",
+      "text": "Le programme vise à améliorer la qualité de vie. Il cherche également à réduire la précarité en matière de logement. Et à promouvoir l'égalité sociale grâce à des logements abordables."
+    },
+    {
+      "id": "block.180.text",
+      "text": "Comment l'évaluation et le suivi du Programme Construir Portugal seront-ils réalisés ?"
+    },
+    {
+      "id": "block.181.text",
+      "text": "L'évaluation et le suivi seront réalisés selon des méthodes spécifiques. Cela comprend un suivi continu et des ajustements des politiques du logement. Ainsi, le programme garantit son efficacité."
+    },
+    {
+      "id": "block.182.text",
+      "text": "Quel est le rôle de la communauté dans le Programme Construir Portugal ?"
+    },
+    {
+      "id": "block.183.text",
+      "text": "La communauté joue un rôle fondamental. Elle participe aux consultations publiques et aux projets communautaires. Cela contribue à impliquer la société dans le programme."
+    },
+    {
+      "id": "block.184.text",
+      "text": "Quelles sont les projections pour l'avenir du logement au Portugal ?"
+    },
+    {
+      "id": "block.185.text",
+      "text": "Les projections prévoient une augmentation de l'offre de logements. Il existe également des attentes concernant de nouvelles tendances dans le domaine du logement. Toutefois, des défis restent à relever pour un avenir durable et équitable."
+    },
+    {
+      "id": "block.186.text",
+      "text": "Qu'attend-on du Programme Construir Portugal à l'horizon 2030 ?"
+    },
+    {
+      "id": "block.187.text",
+      "text": "À l'horizon 2030, le programme devrait largement contribuer au logement au Portugal. On s'attend à ce que les logements deviennent plus abordables, plus durables et plus équitables."
+    }
+  ]
+}

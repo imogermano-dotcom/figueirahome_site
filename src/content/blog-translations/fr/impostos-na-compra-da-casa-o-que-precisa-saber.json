@@ -1,0 +1,1059 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "66ee0ed07238c4ca3495057849468dcbcf6e75a0a4c642e795efbf956559e7b9",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Acheter"
+    },
+    {
+      "id": "meta.title",
+      "text": "Impôts à l'achat d'une maison : ce qu'il faut savoir"
+    },
+    {
+      "id": "meta.description",
+      "text": "L'achat d'une maison est un investissement important. Outre le prix, il existe des coûts supplémentaires, tels que les frais et les impôts. Lorsque vous envisagez d'acheter une maison au Portugal, il est essentiel de connaître les impôts et les taxes."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "14 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Impôts à l'achat d'une maison : ce qu'il faut savoir"
+    },
+    {
+      "id": "block.0.text",
+      "text": "L'achat d'une maison est un investissement important. Outre le prix, il existe des coûts supplémentaires, tels que les frais et les impôts. Lorsque vous envisagez d'acheter une maison au Portugal, il est essentiel de connaître les impôts et les taxes. L'IMT (impôt municipal sur les mutations à titre onéreux) et le droit de timbre sont importants. Comprendre ces coûts vous aide à prendre de meilleures décisions. Et à mieux planifier votre investissement."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Introduction aux impôts lors de l'achat d'un logement"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Les impôts liés à l'achat d'une maison peuvent avoir un impact considérable sur vos finances. Il est crucial d'en connaître le fonctionnement. Lors de l'achat d'une maison, il ne suffit pas de regarder le prix. Il est important de connaître les dépenses, y compris les impôts."
+    },
+    {
+      "id": "block.3.text",
+      "text": "L'importance de connaître les impôts"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Connaître les impôts applicables à l'achat d'un logement est essentiel. La fiscalité applicable à l'achat d'un logement varie considérablement. Cela dépend de l'emplacement du bien et de son prix. Comprendre la législation fiscale applicable à l'achat de biens immobiliers permet d'éviter les mauvaises surprises. Il est important de savoir ce que vous devez payer et quelles exonérations vous pourriez obtenir."
+    },
+    {
+      "id": "block.5.text",
+      "text": "L'impact financier de l'acquisition"
+    },
+    {
+      "id": "block.6.text",
+      "text": "L'achat d'une maison entraîne plusieurs dépenses liées à l'acquisition. Celles-ci comprennent les impôts, les taxes et les honoraires de notaire. Ces coûts peuvent être élevés et doivent être pris en compte dans votre budget."
+    },
+    {
+      "id": "block.7.line.0.part.0",
+      "text": "Dépense"
+    },
+    {
+      "id": "block.7.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.7.line.0.part.4",
+      "text": "Impact financier"
+    },
+    {
+      "id": "block.7.line.1.part.0",
+      "text": "IMT (impôt municipal sur"
+    },
+    {
+      "id": "block.7.line.1.part.2",
+      "text": "Variable, selon la valeur du"
+    },
+    {
+      "id": "block.7.line.2.part.0",
+      "text": "les mutations à titre onéreux)"
+    },
+    {
+      "id": "block.7.line.2.part.2",
+      "text": "Impôt sur le transfert de"
+    },
+    {
+      "id": "block.7.line.2.part.4",
+      "text": "propriété"
+    },
+    {
+      "id": "block.7.line.3.part.0",
+      "text": "Droit de timbre"
+    },
+    {
+      "id": "block.7.line.3.part.2",
+      "text": "propriété"
+    },
+    {
+      "id": "block.7.line.3.part.4",
+      "text": "Pourcentage de la valeur de la transaction"
+    },
+    {
+      "id": "block.8.line.0.part.0",
+      "text": "Honoraires de notaire"
+    },
+    {
+      "id": "block.8.line.0.part.2",
+      "text": "Impôt sur les documents et actes"
+    },
+    {
+      "id": "block.8.line.0.part.4",
+      "text": "Forfaitaires ou en pourcentage de la valeur de la transaction"
+    },
+    {
+      "id": "block.8.line.1.part.2",
+      "text": "juridiques"
+    },
+    {
+      "id": "block.9.line.0.part.2",
+      "text": "Frais liés à l'acte authentique"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Objectifs de ce guide"
+    },
+    {
+      "id": "block.11.text",
+      "text": "Ce guide vise à vous donner un aperçu des impôts liés à l'achat d'une maison au Portugal. Nous souhaitons vous aider à comprendre vos obligations fiscales et à planifier vos finances."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Dans ce guide, nous allons explorer les impôts et taxes applicables. Nous donnerons des exemples et des conseils pour rendre l'achat d'un logement plus simple et moins coûteux."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Impôt municipal sur les transmissions onéreuses de biens immobiliers (IMT)"
+    },
+    {
+      "id": "block.14.text",
+      "text": "Comprendre l'IMT est essentiel pour quiconque achète un bien immobilier au Portugal. Cet impôt porte sur l'achat et la vente de propriétés. Il s'agit d'un impôt municipal."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Qu'est-ce que l'IMT ?"
+    },
+    {
+      "id": "block.16.text",
+      "text": "L'IMT est perçu auprès de l'acheteur lors de l'acquisition d'un bien immobilier. Le montant de l'impôt varie en fonction du prix de la transaction. Cela dépend de la localisation et du type de bien."
+    },
+    {
+      "id": "block.17.text",
+      "text": "Comment calculer l'IMT"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Le calcul de l'IMT tient compte de la valeur du bien et de son type. Le taux peut aller de 0 % à 8 %. Cela dépend de la valeur de la transaction et des caractéristiques du bien."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Voici un exemple simple de calcul de l'IMT :"
+    },
+    {
+      "id": "block.20.line.0.part.0",
+      "text": "Valeur de la transaction"
+    },
+    {
+      "id": "block.20.line.0.part.2",
+      "text": "Taux d'IMT"
+    },
+    {
+      "id": "block.20.line.0.part.4",
+      "text": "IMT à payer"
+    },
+    {
+      "id": "block.20.line.1.part.0",
+      "text": "Jusqu'à 92.407"
+    },
+    {
+      "id": "block.20.line.1.part.2",
+      "text": "0 %"
+    },
+    {
+      "id": "block.20.line.2.part.0",
+      "text": "Entre 92.407 et 126.403"
+    },
+    {
+      "id": "block.20.line.2.part.2",
+      "text": "2 %"
+    },
+    {
+      "id": "block.20.line.2.part.4",
+      "text": "0"
+    },
+    {
+      "id": "block.20.line.3.part.0",
+      "text": "Entre 126.403 et 172.348"
+    },
+    {
+      "id": "block.20.line.3.part.2",
+      "text": "5 %"
+    },
+    {
+      "id": "block.20.line.4.part.2",
+      "text": "Calculé sur la valeur excédant"
+    },
+    {
+      "id": "block.20.line.5.part.0",
+      "text": "Supérieur à 172.348"
+    },
+    {
+      "id": "block.20.line.5.part.2",
+      "text": "8 %"
+    },
+    {
+      "id": "block.20.line.5.part.4",
+      "text": "92.407"
+    },
+    {
+      "id": "block.21.line.0.part.2",
+      "text": "Calculé sur la valeur comprise entre 92.407 et"
+    },
+    {
+      "id": "block.21.line.1.part.2",
+      "text": "126.403 à 2 %, et la valeur excédant"
+    },
+    {
+      "id": "block.21.line.2.part.2",
+      "text": "126.403 à 5 %"
+    },
+    {
+      "id": "block.22.line.0.part.2",
+      "text": "Calculé sur les tranches précédentes et"
+    },
+    {
+      "id": "block.22.line.1.part.2",
+      "text": "la valeur excédant 172.348 à 8 %"
+    },
+    {
+      "id": "block.23.text",
+      "text": "Exonérations et réductions de l'IMT"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Dans certains cas, l'acheteur peut ne pas payer l'IMT ou bénéficier d'une réduction. Cela se produit lorsque l'achat est destiné à une habitation propre et permanente. Certaines conditions doivent être remplies."
+    },
+    {
+      "id": "block.25.text",
+      "text": "Exemples d'exonérations ou de réductions :"
+    },
+    {
+      "id": "block.26.item.0",
+      "text": "Celui qui achète sa première maison peut ne pas payer l'IMT si la valeur ne dépasse pas une certaine limite."
+    },
+    {
+      "id": "block.26.item.1",
+      "text": "Les biens immobiliers destinés à l'habitation propre et permanente peuvent bénéficier d'une réduction du taux de l'IMT. Comprendre l'IMT permet de mieux planifier les coûts de l'achat d'un bien immobilier au Portugal."
+    },
+    {
+      "id": "block.27.text",
+      "text": "L'Imposto de Selo lors de l'achat de biens immobiliers"
+    },
+    {
+      "id": "block.28.text",
+      "text": "Comprendre l'Imposto de Selo est essentiel pour quiconque souhaite acquérir un bien. Cet impôt est perçu lors de certaines transactions, notamment l'achat de biens immobiliers."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Qu'est-ce que l'Imposto de Selo ?"
+    },
+    {
+      "id": "block.30.text",
+      "text": "L'Imposto de Selo est un impôt national. Il porte sur les actes et les contrats, tels que l'achat et la vente de biens immobiliers. Il est perçu par l'État portugais."
+    },
+    {
+      "id": "block.31.text",
+      "text": "Lors de l'achat d'un bien immobilier, l'impôt est calculé sur la valeur de la transaction, ou sur la valeur patrimoniale du bien si celle-ci est plus élevée."
+    },
+    {
+      "id": "block.32.text",
+      "text": "Taux applicables à l'Imposto de Selo"
+    },
+    {
+      "id": "block.33.text",
+      "text": "Le taux de l'Imposto de Selo varie. Pour l'achat de biens immobiliers, il s'élève généralement à 0,8 % de la valeur de la transaction."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Les taux peuvent changer selon l'emplacement du bien, ainsi que selon que l'acheteur soit un particulier ou une entreprise."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Exceptions et cas particuliers"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Il existe des cas où l'achat de biens immobiliers peut bénéficier d'une exonération ou d'un taux réduit de l'Imposto de Selo. Par exemple, l'achat destiné à l'habitation propre peut être exonéré, s'il répond à certains critères."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Certaines opérations spécifiques, comme la restructuration d'entreprises, peuvent également bénéficier de régimes fiscaux particuliers."
+    },
+    {
+      "id": "block.38.text",
+      "text": "Impôts sur la propriété après l'achat"
+    },
+    {
+      "id": "block.39.text",
+      "text": "Lorsque vous achetez un bien immobilier, il est essentiel de connaître les impôts qu'il entraîne. L'Imposto Municipal sobre Transmissões Onerosas de Imóveis (IMT) est payé lors de l'achat. Mais il existe un autre impôt annuel à prendre en compte : l'Imposto Municipal sobre Imóveis (IMI)."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Imposto Municipal sobre Imóveis (IMI)"
+    },
+    {
+      "id": "block.41.text",
+      "text": "L'IMI est un impôt annuel perçu par les municipalités. Il porte sur la valeur patrimoniale des immeubles urbains et ruraux. La valeur patrimoniale est définie par l'administration fiscale."
+    },
+    {
+      "id": "block.42.text",
+      "text": "Valeur patrimoniale : cette valeur tient compte de l'emplacement, du type de construction et de la superficie du bien."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Taux et calcul de l'IMI"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Le taux de l'IMI varie selon la municipalité et le type de bien. Il se situe généralement entre 0,3 % et 0,45 % de la valeur patrimoniale."
+    },
+    {
+      "id": "block.45.line.0.part.0",
+      "text": "Type de bien"
+    },
+    {
+      "id": "block.45.line.0.part.2",
+      "text": "Taux d'IMI"
+    },
+    {
+      "id": "block.45.line.1.part.0",
+      "text": "Immeubles urbains"
+    },
+    {
+      "id": "block.45.line.1.part.2",
+      "text": "0,3 % à 0,35 %"
+    },
+    {
+      "id": "block.45.line.2.part.0",
+      "text": "Immeubles ruraux"
+    },
+    {
+      "id": "block.45.line.2.part.2",
+      "text": "0,8 %"
+    },
+    {
+      "id": "block.46.text",
+      "text": "Pour calculer l'IMI, multipliez la valeur patrimoniale par le pourcentage du taux. Par exemple, un immeuble urbain d'une valeur patrimoniale de 100 000 et soumis à un taux de 0,3 % aura un IMI annuel de 300."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Déductions et avantages sur l'IMI"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Il existe des déductions et des avantages pouvant réduire l'IMI. Les biens destinés à l'habitation propre et permanente peuvent bénéficier d'une réduction de la valeur imposable. Avantages fiscaux : certaines municipalités accordent des avantages fiscaux pour des biens spécifiques, comme le logement social ou les immeubles historiques. Il est conseillé de s'adresser à la câmara municipal ou à un professionnel de la fiscalité. Ils peuvent vous aider à comprendre les déductions et avantages applicables à votre situation."
+    },
+    {
+      "id": "block.49.text",
+      "text": "L'importance de la caderneta predial"
+    },
+    {
+      "id": "block.50.text",
+      "text": "Il est essentiel de comprendre la fiche foncière (caderneta predial) pour quiconque possède ou souhaite acquérir un bien immobilier. Ce document contient des informations importantes sur le bien."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Qu'est-ce que la fiche foncière ?"
+    },
+    {
+      "id": "block.52.text",
+      "text": "La fiche foncière est un registre contenant des informations sur le bien immobilier. Elle comprend la localisation, la description et les données du propriétaire. Elle sert à identifier le bien à des fins fiscales et administratives. Importance de la fiche foncière : Elle facilite la gestion de la propriété. Elle permet aux propriétaires de connaître leurs obligations fiscales et administratives."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Comment s'effectue sa mise à jour ?"
+    },
+    {
+      "id": "block.54.text",
+      "text": "La mise à jour de la fiche foncière intervient lors de modifications importantes. Cela comprend les changements de propriétaire, la description du bien ou son utilisation."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Étapes de la mise à jour :"
+    },
+    {
+      "id": "block.56.item.0",
+      "text": "Vérifier que les informations actuelles sont exactes et complètes."
+    },
+    {
+      "id": "block.56.item.1",
+      "text": "Réunir les documents nécessaires à la mise à jour."
+    },
+    {
+      "id": "block.56.item.2",
+      "text": "Soumettre la demande de mise à jour aux autorités compétentes."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Voici un exemple de la manière dont les informations de la fiche foncière sont organisées :"
+    },
+    {
+      "id": "block.58.line.0.part.0",
+      "text": "Information"
+    },
+    {
+      "id": "block.58.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.58.line.0.part.4",
+      "text": "Exemple"
+    },
+    {
+      "id": "block.58.line.1.part.0",
+      "text": "Localisation"
+    },
+    {
+      "id": "block.58.line.1.part.2",
+      "text": "Rua Exemplo, 123, Lisboa"
+    },
+    {
+      "id": "block.58.line.2.part.0",
+      "text": "Description"
+    },
+    {
+      "id": "block.58.line.2.part.2",
+      "text": "Adresse complète du bien"
+    },
+    {
+      "id": "block.58.line.2.part.4",
+      "text": "Immeuble d'appartements, 3 étages"
+    },
+    {
+      "id": "block.59.line.0.part.0",
+      "text": "Propriétaire"
+    },
+    {
+      "id": "block.59.line.0.part.2",
+      "text": "Détails sur le type et les caractéristiques"
+    },
+    {
+      "id": "block.59.line.0.part.4",
+      "text": "João Silva, joao.silva@email.com"
+    },
+    {
+      "id": "block.59.line.1.part.2",
+      "text": "du bien"
+    },
+    {
+      "id": "block.60.line.0.part.2",
+      "text": "Nom et coordonnées du"
+    },
+    {
+      "id": "block.60.line.1.part.2",
+      "text": "propriétaire"
+    },
+    {
+      "id": "block.61.text",
+      "text": "Il est essentiel de maintenir la fiche foncière à jour. Les propriétaires évitent ainsi les difficultés fiscales et administratives."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Frais associés à l'acte de vente"
+    },
+    {
+      "id": "block.63.text",
+      "text": "L'acte de vente est une étape essentielle lors de l'achat d'un logement. Il implique des frais spécifiques dont vous devez avoir connaissance. Outre le prix du logement, des frais supplémentaires sont dus pour formaliser la transaction."
+    },
+    {
+      "id": "block.64.text",
+      "text": "Honoraires de notaire"
+    },
+    {
+      "id": "block.65.text",
+      "text": "Les honoraires de notaire constituent une dépense importante. Les notaires authentifient la transaction et veillent à ce que tout soit conforme à la loi. Le montant des honoraires dépend de la complexité de la transaction et de la valeur du logement."
+    },
+    {
+      "id": "block.66.text",
+      "text": "Il est recommandé de demander un devis des honoraires de notaire avant de commencer. Cela permet d'éviter les mauvaises surprises et facilite la planification de vos finances."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Enregistrement de la propriété et ses frais"
+    },
+    {
+      "id": "block.68.text",
+      "text": "L'enregistrement de la propriété constitue un autre coût élevé. Cette procédure inscrit le bien au registre foncier, établissant ainsi légalement sa propriété. Les frais d'enregistrement varient selon le montant de la transaction et peuvent comporter des frais supplémentaires pour certains services."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Pour mieux comprendre les coûts, il est conseillé de consulter un professionnel. Celui-ci peut vous aider à comprendre les frais d'enregistrement et les autres coûts."
+    },
+    {
+      "id": "block.70.item.0",
+      "text": "Vérifiez les honoraires de notaire et les frais d'enregistrement avant de finaliser l'achat."
+    },
+    {
+      "id": "block.70.item.1",
+      "text": "Tenez compte de la complexité de la transaction lors du calcul des coûts."
+    },
+    {
+      "id": "block.70.item.2",
+      "text": "Obtenez un devis détaillé afin d'éviter les mauvaises surprises financières."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Planification financière pour l'achat de la maison"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Bien planifier ses finances est essentiel pour acheter une maison sans difficultés. Lorsque l'on envisage d'acheter une maison, il faut garder à l'esprit que les coûts sont supérieurs au prix de la maison."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Les impôts et autres dépenses liés à l'achat et à la propriété sont élevés. Il est important de les intégrer à votre budget afin d'éviter des problèmes financiers."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Comment intégrer les impôts à votre budget"
+    },
+    {
+      "id": "block.75.text",
+      "text": "Pour intégrer les impôts à votre budget, commencez par bien comprendre lesquels s'appliquent. L'Imposto Municipal sobre Transmissões Onerosas de Imóveis (IMT) et l'Imposto de Selo (droit de timbre) sont les principaux."
+    },
+    {
+      "id": "block.76.item.0",
+      "text": "IMT : calculé sur la valeur la plus élevée entre le montant de la transaction et la valeur patrimoniale du bien immobilier."
+    },
+    {
+      "id": "block.76.item.1",
+      "text": "Imposto de Selo : appliqué sur le montant de l'achat ou du prêt, le cas échéant."
+    },
+    {
+      "id": "block.77.text",
+      "text": "Voici un exemple de calcul des impôts et de leur intégration au budget :"
+    },
+    {
+      "id": "block.78.line.0.part.0",
+      "text": "Coût"
+    },
+    {
+      "id": "block.78.line.0.part.2",
+      "text": "Montant"
+    },
+    {
+      "id": "block.78.line.0.part.4",
+      "text": "Pourcentage/Montant fixe"
+    },
+    {
+      "id": "block.78.line.1.part.0",
+      "text": "Prix d'achat"
+    },
+    {
+      "id": "block.78.line.1.part.2",
+      "text": "200,000"
+    },
+    {
+      "id": "block.78.line.1.part.4",
+      "text": "­"
+    },
+    {
+      "id": "block.78.line.2.part.0",
+      "text": "IMT"
+    },
+    {
+      "id": "block.78.line.2.part.2",
+      "text": "8,000"
+    },
+    {
+      "id": "block.78.line.2.part.4",
+      "text": "4 % du prix d'achat"
+    },
+    {
+      "id": "block.78.line.3.part.0",
+      "text": "Imposto de Selo"
+    },
+    {
+      "id": "block.78.line.3.part.2",
+      "text": "400"
+    },
+    {
+      "id": "block.78.line.3.part.4",
+      "text": "0.2 % du prix d'achat (ou du montant du"
+    },
+    {
+      "id": "block.78.line.4.part.2",
+      "text": "prêt)"
+    },
+    {
+      "id": "block.78.line.5.part.0",
+      "text": "Total"
+    },
+    {
+      "id": "block.78.line.5.part.2",
+      "text": "208,400"
+    },
+    {
+      "id": "block.78.line.5.part.4",
+      "text": "­"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Importance de l'anticipation des coûts"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Anticiper les coûts est essentiel pour éviter de mauvaises surprises financières. Outre les impôts, d'autres coûts, comme les honoraires de notaire et les frais d'enregistrement de la propriété, doivent être pris en compte."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Planifier à l'avance permet d'ajuster le budget et de prendre des décisions éclairées concernant l'achat de la maison."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Comprendre et anticiper l'ensemble des coûts garantit un achat immobilier positif et financièrement durable."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Implications fiscales de l'achat d'une deuxième maison"
+    },
+    {
+      "id": "block.84.text",
+      "text": "L'achat d'une deuxième maison peut avoir des implications fiscales importantes. En effet, l'acquisition d'une deuxième maison peut être soumise à des taxes et impôts différents de ceux applicables à la première maison."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Différences par rapport à la première habitation"
+    },
+    {
+      "id": "block.86.text",
+      "text": "L'achat d'une deuxième maison ne bénéficie pas des mêmes exonérations fiscales que la première. Par exemple, l'IMT (Imposto Municipal sobre as Transmissões Onerosas de Imóveis) peut être calculé de manière différente."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Par ailleurs, la législation peut appliquer des taux plus élevés aux deuxièmes habitations. Cela est particulièrement le cas lorsque le logement est considéré comme un investissement ou une résidence secondaire."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Hausses des impôts applicables"
+    },
+    {
+      "id": "block.89.text",
+      "text": "Lorsque vous achetez une deuxième maison, prévoyez d'éventuelles hausses des impôts. Celles-ci peuvent comprendre :"
+    },
+    {
+      "id": "block.90.item.0",
+      "text": "un IMT plus élevé en raison de l'absence d'exonérations ;"
+    },
+    {
+      "id": "block.90.item.1",
+      "text": "le droit de timbre sur l'achat ;"
+    },
+    {
+      "id": "block.90.item.2",
+      "text": "l'IMI (impôt municipal sur les biens immobiliers) annuel, qui peut varier selon la valeur du bien."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Voici un exemple de la manière dont les impôts peuvent varier :"
+    },
+    {
+      "id": "block.92.line.0.part.0",
+      "text": "Impôt"
+    },
+    {
+      "id": "block.92.line.0.part.2",
+      "text": "Première habitation"
+    },
+    {
+      "id": "block.92.line.0.part.4",
+      "text": "Deuxième habitation"
+    },
+    {
+      "id": "block.92.line.1.part.0",
+      "text": "IMT"
+    },
+    {
+      "id": "block.92.line.1.part.2",
+      "text": "Exonération ou taux réduit"
+    },
+    {
+      "id": "block.92.line.1.part.4",
+      "text": "Taux normal ou plus élevé"
+    },
+    {
+      "id": "block.92.line.2.part.0",
+      "text": "Droit de timbre"
+    },
+    {
+      "id": "block.92.line.2.part.2",
+      "text": "Taux standard"
+    },
+    {
+      "id": "block.92.line.2.part.4",
+      "text": "Taux standard ou plus élevé"
+    },
+    {
+      "id": "block.92.line.3.part.0",
+      "text": "IMI"
+    },
+    {
+      "id": "block.92.line.3.part.2",
+      "text": "Taux annuel selon la valeur"
+    },
+    {
+      "id": "block.92.line.3.part.4",
+      "text": "Taux annuel selon la valeur,"
+    },
+    {
+      "id": "block.92.line.4.part.2",
+      "text": "potentiellement plus élevé"
+    },
+    {
+      "id": "block.93.text",
+      "text": "Il est essentiel de consulter un spécialiste en fiscalité. Vous comprendrez ainsi les implications propres à votre situation et pourrez mieux planifier."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Quand et comment payer les impôts"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Les impôts liés à l'achat de biens immobiliers obéissent à des délais et à des modalités de paiement spécifiques. Connaître ces détails permet d'éviter des difficultés financières. Vous vous assurez ainsi que l'achat se déroule sans encombre."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Délais de paiement"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Les délais de paiement des impôts varient selon le type. Par exemple, l'Imposto Municipal sobre Transmissões Onerosas de Imóveis (IMT) doit être payé dans les 30 jours suivant l'acte authentique. En revanche, l'Imposto de Selo est payé au moment de la transaction. Il est essentiel de connaître ces délais afin d'éviter les amendes et les intérêts de retard. Vous pouvez vérifier les délais précis dans la documentation officielle ou en contactant les autorités fiscales."
+    },
+    {
+      "id": "block.98.text",
+      "text": "Modes de paiement disponibles"
+    },
+    {
+      "id": "block.99.text",
+      "text": "Il existe plusieurs moyens de payer les impôts lors de l'achat d'un logement. Les plus courants sont :"
+    },
+    {
+      "id": "block.100.item.0",
+      "text": "Paiement en ligne via le portail des Finanças."
+    },
+    {
+      "id": "block.100.item.1",
+      "text": "Paiement auprès des banques ou des établissements financiers agréés."
+    },
+    {
+      "id": "block.100.item.2",
+      "text": "Prélèvement automatique, si préalablement autorisé."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Choisissez le mode de paiement qui correspond le mieux à vos besoins. Et assurez-vous que le paiement est effectué dans les délais."
+    },
+    {
+      "id": "block.102.text",
+      "text": "En suivant ces conseils, vous pouvez bien gérer les impôts liés à l'achat de votre logement. Vous évitez ainsi les complications et rendez la transaction plus sereine."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Consulter un spécialiste"
+    },
+    {
+      "id": "block.104.text",
+      "text": "L'achat d'un logement comporte de nombreuses complexités fiscales. Ces questions peuvent être plus facilement gérées avec l'aide d'un professionnel. Comprendre les lois fiscales peut représenter un défi important, en particulier pour les personnes qui ne connaissent pas bien le système fiscal portugais."
+    },
+    {
+      "id": "block.105.text",
+      "text": "Quand envisager l'aide d'un professionnel"
+    },
+    {
+      "id": "block.106.text",
+      "text": "Il est bon de recourir à une aide spécialisée dans les situations fiscales complexes. Ou lorsque l'on souhaite tirer le meilleur parti des avantages fiscaux. Un spécialiste peut répondre à vos questions et donner des conseils personnalisés, en tenant compte de votre situation particulière."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Avantages de consulter un avocat ou un gestor"
+    },
+    {
+      "id": "block.108.text",
+      "text": "Faire appel à un avocat ou à un gestor présente de nombreux avantages. Ils peuvent :"
+    },
+    {
+      "id": "block.109.item.0",
+      "text": "Interpréter les lois fiscales et garantir le respect des obligations fiscales ;"
+    },
+    {
+      "id": "block.109.item.1",
+      "text": "Identifier les opportunités d'économies fiscales ;"
+    },
+    {
+      "id": "block.109.item.2",
+      "text": "Vous guider dans la structuration de l'achat afin de minimiser les impôts ;"
+    },
+    {
+      "id": "block.109.item.3",
+      "text": "Résoudre les questions juridiques ou fiscales susceptibles de survenir au cours du processus."
+    },
+    {
+      "id": "block.110.line.0.part.0",
+      "text": "Avantage"
+    },
+    {
+      "id": "block.110.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.110.line.1.part.0",
+      "text": "Interprétation des lois fiscales"
+    },
+    {
+      "id": "block.110.line.1.part.2",
+      "text": "Garantir le respect des obligations fiscales et éviter"
+    },
+    {
+      "id": "block.110.line.2.part.2",
+      "text": "les pénalités."
+    },
+    {
+      "id": "block.110.line.3.part.0",
+      "text": "Économies fiscales"
+    },
+    {
+      "id": "block.110.line.3.part.2",
+      "text": "Identifier les opportunités de réduire la charge fiscale."
+    },
+    {
+      "id": "block.110.line.4.part.0",
+      "text": "Orientation dans la structuration de l'achat"
+    },
+    {
+      "id": "block.110.line.4.part.2",
+      "text": "Minimiser les impôts applicables à l'achat du logement."
+    },
+    {
+      "id": "block.111.text",
+      "text": "En faisant appel à une aide spécialisée, vous effectuez des choix éclairés. Cela peut conduire à de grandes économies et à moins de stress lors de l'achat d'un logement."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Questions fréquentes sur les impôts lors de l'achat d'un bien immobilier"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Acheter une maison peut être un défi en raison des impôts. Mais, avec les bonnes informations, vous pouvez surmonter ces obstacles. Explorons quelques questions courantes sur les impôts lors de l'achat d'un bien immobilier."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Réponses aux questions les plus courantes"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Vous avez probablement plusieurs questions sur les impôts liés à l'achat d'une maison. Voici quelques réponses pour éclaircir ces points."
+    },
+    {
+      "id": "block.116.item.0",
+      "text": "IMT (Impôt municipal sur les transmissions onéreuses de biens immobiliers) : cet impôt s'applique à l'achat de biens immobiliers. Son montant dépend de la valeur de la transaction et de la localisation."
+    },
+    {
+      "id": "block.116.item.1",
+      "text": "Taxe de timbre (Imposto de Selo) : cet impôt s'applique aux actes juridiques liés à l'achat, tels que l'acte authentique (escritura pública)."
+    },
+    {
+      "id": "block.116.item.2",
+      "text": "IMI (Impôt municipal sur les immeubles) : il s'agit d'un impôt annuel sur la valeur patrimoniale des biens immobiliers."
+    },
+    {
+      "id": "block.117.text",
+      "text": "Pour mieux comprendre le calcul et l'application de ces impôts, consultez le tableau ci-dessous :"
+    },
+    {
+      "id": "block.118.line.0.part.0",
+      "text": "Impôt"
+    },
+    {
+      "id": "block.118.line.0.part.2",
+      "text": "Base de calcul"
+    },
+    {
+      "id": "block.118.line.0.part.4",
+      "text": "Taux"
+    },
+    {
+      "id": "block.118.line.1.part.0",
+      "text": "IMT"
+    },
+    {
+      "id": "block.118.line.1.part.2",
+      "text": "Valeur de la transaction"
+    },
+    {
+      "id": "block.118.line.1.part.4",
+      "text": "0 % à 8 %"
+    },
+    {
+      "id": "block.118.line.2.part.0",
+      "text": "Taxe de timbre"
+    },
+    {
+      "id": "block.118.line.2.part.2",
+      "text": "Valeur de la transaction"
+    },
+    {
+      "id": "block.118.line.2.part.4",
+      "text": "0,8 %"
+    },
+    {
+      "id": "block.118.line.3.part.0",
+      "text": "IMI"
+    },
+    {
+      "id": "block.118.line.3.part.2",
+      "text": "Valeur patrimoniale du bien immobilier"
+    },
+    {
+      "id": "block.118.line.3.part.4",
+      "text": "0,3 % à 0,45 %"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Ressources utiles pour plus d'informations"
+    },
+    {
+      "id": "block.120.text",
+      "text": "Pour plus d'informations sur les impôts lors de l'achat d'un bien immobilier, consultez les ressources ci-dessous :"
+    },
+    {
+      "id": "block.121.item.0",
+      "text": "Autorité fiscale et douanière (AT) : fournit des détails sur les impôts et sur leur application."
+    },
+    {
+      "id": "block.121.item.1",
+      "text": "Portail des Finances : propose des guides et des ressources pour comprendre les obligations fiscales."
+    },
+    {
+      "id": "block.121.item.2",
+      "text": "Associations de propriétaires de biens immobiliers : elles offrent des conseils et un soutien spécifiques. Comprendre les questions fiscales liées à l'achat d'une maison aide à prendre des décisions éclairées. Cela permet aussi d'éviter les mauvaises surprises. Faites toujours appel à des professionnels qualifiés pour obtenir des conseils."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Conclusion sur les impôts lors de l'achat de la maison"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Lorsque l'on envisage d'acheter une maison, il est essentiel de connaître les impôts. Dans ce guide, nous avons abordé les principaux impôts en vigueur au Portugal."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Principales obligations fiscales"
+    },
+    {
+      "id": "block.125.text",
+      "text": "Il est important de connaître l'IMT, la taxe de timbre et l'IMI. N'oubliez pas non plus les frais d'acte authentique et d'enregistrement de la propriété."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Étapes à suivre avant l'achat"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Avant d'acheter une maison, prévoyez soigneusement les impôts et les frais. Renseignez-vous sur les taxes, examinez les exonérations et demandez l'aide d'un spécialiste."
+    },
+    {
+      "id": "block.128.text",
+      "text": "Vous serez ainsi prêt à acheter votre maison au Portugal."
+    },
+    {
+      "id": "block.129.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Quels sont les impôts que je dois payer lorsque j'achète une maison ?"
+    },
+    {
+      "id": "block.131.text",
+      "text": "Lors de l'achat d'une maison, vous payez des impôts tels que l'IMT et l'Imposto de Selo. Il faut ensuite prendre en compte l'IMI."
+    },
+    {
+      "id": "block.132.text",
+      "text": "Comment l'IMT est-il calculé ?"
+    },
+    {
+      "id": "block.133.text",
+      "text": "L'IMT repose sur la valeur de la transaction. Le taux varie en fonction de la valeur du bien immobilier."
+    },
+    {
+      "id": "block.134.text",
+      "text": "Puis-je bénéficier d'une exonération ou d'une réduction de l'IMT ?"
+    },
+    {
+      "id": "block.135.text",
+      "text": "Oui, il existe des cas d'exonération ou de réduction de l'IMT. Cela concerne notamment la première maison ou certaines situations juridiques spécifiques."
+    },
+    {
+      "id": "block.136.text",
+      "text": "Qu'est-ce que l'Imposto de Selo et comment est-il calculé ?"
+    },
+    {
+      "id": "block.137.text",
+      "text": "L'Imposto de Selo s'applique aux actes juridiques, tel que l'achat de biens immobiliers. Le taux correspond à un pourcentage de la valeur de la transaction."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Quels sont les frais liés à l'acte de vente ?"
+    },
+    {
+      "id": "block.139.text",
+      "text": "Outre les impôts, il convient de prévoir les honoraires des notaires ainsi que les frais d'enregistrement de la propriété."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Comment puis-je intégrer les impôts dans mon budget pour l'achat de la maison ?"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Pour établir votre budget, prenez en compte l'IMT, l'Imposto de Selo, les honoraires des notaires et les frais d'enregistrement."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Quelles sont les implications fiscales de l'achat d'une deuxième maison ?"
+    },
+    {
+      "id": "block.143.text",
+      "text": "L'achat d'une deuxième maison entraîne des implications fiscales différentes. Cela comprend des taux d'IMT plus élevés ainsi que d'autres considérations."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Quand et comment dois-je payer les impôts ?"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Acquittez les impôts dans les délais légaux. Les modes de paiement varient, par exemple en ligne ou auprès des banques."
+    },
+    {
+      "id": "block.146.text",
+      "text": "Dois-je consulter un spécialiste pour m'accompagner dans les démarches fiscales liées à l'achat de la maison ?"
+    },
+    {
+      "id": "block.147.text",
+      "text": "Oui, il est recommandé de consulter un avocat ou un gestionnaire. Ils peuvent vous fournir des conseils personnalisés en matière d'impôts et de droit."
+    },
+    {
+      "id": "block.148.text",
+      "text": "Où puis-je trouver davantage d'informations sur la fiscalité liée à l'achat de biens immobiliers ?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Les informations sur la fiscalité figurent sur les sites gouvernementaux et sur les pages des banques. Il est également utile de consulter un spécialiste."
+    }
+  ]
+}

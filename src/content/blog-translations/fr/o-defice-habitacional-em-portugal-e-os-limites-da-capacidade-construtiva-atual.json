@@ -1,0 +1,1119 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "dbecebaf8505d00c008e97d0fcbbc7c352b4bf5174574d635b96f2a0d10e4641",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Le déficit de logements au Portugal et les limites de la capacité de construction actuelle"
+    },
+    {
+      "id": "meta.description",
+      "text": "Vous êtes-vous déjà demandé comment le déficit de logements affecte la vie des habitants du Portugal ? L'habitat précaire devient un problème majeur. Cela touche fortement la population."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "18 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Le déficit de logements au Portugal et les limites de la capacité de construction actuelle"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Vous êtes-vous déjà demandé comment le déficit de logements affecte la vie des habitants du Portugal ? L'habitat précaire devient un problème majeur. Cela touche fortement la population. La capacité de construction actuelle se heurte à de nombreuses limites. Cela comprend le manque de terrains et les contraintes réglementaires. Ainsi, une construction limitée est courante. Cela aggrave le déficit de logements. Dans cet article, nous aborderons les causes et les effets de ce problème. Nous verrons également comment améliorer la situation du logement au Portugal."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Comprendre le déficit de logements au Portugal"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Le déficit de logements au Portugal est complexe. Il implique le manque de logements abordables et l'augmentation du nombre de personnes souhaitant se loger. De nombreuses familles peinent à trouver un logement convenable et bon marché."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Définition du déficit de logements"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Le déficit de logements correspond à l'écart entre les logements dont les personnes ont besoin et ceux qui existent. Cela peut résulter d'un manque de logements ou de logements qui ne sont pas suffisamment satisfaisants."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Causes du déficit de logements"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Les raisons du déficit de logements sont multiples. La spéculation immobilière et le manque de logements pour les familles pauvres constituent des problèmes majeurs. La spéculation fait monter les prix, rendant les logements plus chers."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Des politiques inefficaces et une bureaucratie excessive contribuent également à aggraver la situation."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Impact sur la population"
+    },
+    {
+      "id": "block.9.text",
+      "text": "Le déficit de logements affecte profondément les personnes. De nombreuses familles peinent à trouver un logement convenable. Cela peut entraîner des problèmes de santé et d'éducation."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Vivre dans des conditions précaires est très difficile. Sans accès aux services de base, la vie devient extrêmement compliquée."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Les conditions précaires peuvent provoquer des problèmes de santé mentale et physique. Elles peuvent aussi affecter les résultats scolaires des enfants."
+    },
+    {
+      "id": "block.12.text",
+      "text": "La situation actuelle de la construction au Portugal"
+    },
+    {
+      "id": "block.13.text",
+      "text": "La construction au Portugal fait face à de grands défis. Le secteur peine à répondre aux besoins du pays en matière de logement et d'infrastructures. Cela tient à plusieurs facteurs qui limitent sa capacité."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Statistiques récentes sur la construction"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Les statistiques récentes font état d'un recul de l'activité de construction. Cela touche principalement les travailleurs du bâtiment. Le manque de main-d'œuvre qualifiée et les contraintes réglementaires en sont les principales causes."
+    },
+    {
+      "id": "block.16.text",
+      "text": "Les dernières données indiquent une forte baisse de la construction de nouveaux logements. Cela a un impact direct sur la disponibilité de logements abordables pour la population."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Année"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Nouveaux logements"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Indice d'activité"
+    },
+    {
+      "id": "block.17.line.1.part.0",
+      "text": "2020"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "10 000"
+    },
+    {
+      "id": "block.17.line.1.part.4",
+      "text": "100"
+    },
+    {
+      "id": "block.17.line.2.part.0",
+      "text": "2021"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "8 500"
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "85"
+    },
+    {
+      "id": "block.17.line.3.part.0",
+      "text": "2022"
+    },
+    {
+      "id": "block.17.line.3.part.2",
+      "text": "7,000"
+    },
+    {
+      "id": "block.17.line.3.part.4",
+      "text": "70"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Projets en cours"
+    },
+    {
+      "id": "block.19.text",
+      "text": "Les projets en cours sont axés sur les infrastructures publiques et les grands programmes immobiliers. Ils sont essentiels au développement urbain et à la réponse aux besoins en logements."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Toutefois, la mise en œuvre de ces projets se heurte à des difficultés. La disponibilité des terrains et les contraintes réglementaires constituent les principaux obstacles. Il est crucial de trouver des solutions permettant la poursuite de ces projets sans compromettre la qualité et la sécurité."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Secteurs les plus touchés"
+    },
+    {
+      "id": "block.22.text",
+      "text": "Le secteur de la construction couvre plusieurs domaines, depuis la construction résidentielle jusqu'aux infrastructures publiques. Les secteurs les plus touchés par le recul comprennent la construction de logements sociaux et le renouvellement urbain."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Le manque d'investissement dans ces domaines peut entraîner une dégradation des conditions de vie dans les villes. En outre, il peut accroître le déficit de logements. Il est donc essentiel d'élaborer des stratégies pour relancer ces secteurs."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Limites de la capacité de construction au Portugal"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Il est essentiel de comprendre les limites de la construction au Portugal. Cela permet de mieux appréhender le déficit de logements. La capacité de construction se heurte à des difficultés qui affectent l'offre de logements abordables."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Facteurs limitant la construction"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Plusieurs facteurs limitent la construction au Portugal. Il s'agit notamment du manque de terrains, des contraintes réglementaires et de la nécessité d'infrastructures adéquates."
+    },
+    {
+      "id": "block.28.text",
+      "text": "La disponibilité des terrains constitue un défi majeur. La rareté des terrains constructibles, en particulier dans les zones urbaines, fait grimper les coûts. Cela rend difficile la construction de logements abordables."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Disponibilité des terrains"
+    },
+    {
+      "id": "block.30.text",
+      "text": "Le manque de terrains disponibles pour la construction est un obstacle majeur. De nombreux terrains existants sont soumis à des restrictions environnementales ou d'utilisation des sols. Cela limite leur potentiel de développement de logements."
+    },
+    {
+      "id": "block.31.line.0.part.0",
+      "text": "Facteur"
+    },
+    {
+      "id": "block.31.line.0.part.2",
+      "text": "Impact"
+    },
+    {
+      "id": "block.31.line.0.part.4",
+      "text": "Solution potentielle"
+    },
+    {
+      "id": "block.31.line.1.part.0",
+      "text": "Rareté des terrains"
+    },
+    {
+      "id": "block.31.line.1.part.2",
+      "text": "Hausse des coûts"
+    },
+    {
+      "id": "block.31.line.1.part.4",
+      "text": "Révision des politiques d'utilisation des sols"
+    },
+    {
+      "id": "block.31.line.2.part.0",
+      "text": "Contraintes réglementaires"
+    },
+    {
+      "id": "block.31.line.2.part.2",
+      "text": "Retards dans les projets"
+    },
+    {
+      "id": "block.31.line.2.part.4",
+      "text": "Simplification des procédures"
+    },
+    {
+      "id": "block.31.line.3.part.0",
+      "text": "Besoin d'infrastructures"
+    },
+    {
+      "id": "block.31.line.3.part.2",
+      "text": "Limitations de la construction"
+    },
+    {
+      "id": "block.31.line.3.part.4",
+      "text": "Investissement dans les infrastructures"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Contraintes réglementaires"
+    },
+    {
+      "id": "block.33.text",
+      "text": "Les contraintes réglementaires sont très importantes. Des normes et des règlements stricts peuvent retarder les projets et en augmenter les coûts. Cela rend le logement moins accessible."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Comprendre et traiter ces facteurs aide à trouver des solutions. Cela accroît la capacité de construction au Portugal et permet de résorber le déficit de logements."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Le rôle des travailleurs du bâtiment"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Les travailleurs du bâtiment font face à de nombreux défis. Ils manquent de formation et évoluent dans des conditions de travail difficiles. Pourtant, ils sont essentiels au développement des infrastructures et à la résorption du manque de logements au Portugal."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Besoins en main-d'œuvre"
+    },
+    {
+      "id": "block.38.text",
+      "text": "Le secteur de la construction dépend fortement d'une main-d'œuvre qualifiée. Or, les travailleurs qualifiés font défaut. Cela affecte la capacité à résorber le manque de logements."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Il est crucial d'investir dans la formation de nouveaux travailleurs. Il est également important de qualifier ceux qui sont déjà sur le marché. Ainsi, l'industrie peut répondre aux besoins du marché immobilier."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Formation et qualification"
+    },
+    {
+      "id": "block.41.text",
+      "text": "La formation et la qualification des travailleurs sont essentielles. Elles améliorent la productivité et la qualité des chantiers. Des programmes de formation spécifiques peuvent contribuer à combler le manque de compétences techniques."
+    },
+    {
+      "id": "block.42.text",
+      "text": "En outre, la qualification continue aide les travailleurs à s'adapter aux nouvelles technologies. Cela rend l'industrie plus efficace et plus compétitive."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Conditions de travail"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Les conditions de travail dans le bâtiment sont souvent précaires. Cela fait peser des risques sur la santé et la sécurité des travailleurs. Améliorer ces conditions est indispensable pour protéger les travailleurs et accroître leur productivité. Investir dans les équipements de sécurité et dans des pratiques de travail sécurisées peut réduire les accidents. Cela crée un environnement de travail plus sain."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Défis de l'industrie du bâtiment"
+    },
+    {
+      "id": "block.46.text",
+      "text": "L'industrie du bâtiment au Portugal fait face à de nombreux défis. Ces défis affectent sa capacité à répondre à la demande de logements. Il est essentiel d'analyser attentivement ces défis afin de les surmonter."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Hausse des coûts des matériaux"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Un défi majeur est la hausse des coûts des matériaux. Cela affecte la viabilité économique des projets. La rareté des ressources naturelles et la volatilité des prix mondiaux sont des facteurs qui y contribuent. Cette hausse des coûts réduit la marge bénéficiaire des constructeurs. Elle peut conduire à une baisse de la qualité des matériaux, voire à l'arrêt des projets."
+    },
+    {
+      "id": "block.49.text",
+      "text": "Surcharge de projets"
+    },
+    {
+      "id": "block.50.text",
+      "text": "La demande croissante de logements entraîne une surcharge de projets. Cela peut réduire la qualité de la construction et accroître le risque d'accidents du travail."
+    },
+    {
+      "id": "block.51.text",
+      "text": "La surcharge tend également à éprouver la capacité de l'industrie. Cela peut provoquer des retards et augmenter les coûts."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Manque d'innovation"
+    },
+    {
+      "id": "block.53.text",
+      "text": "Le manque d'innovation constitue un défi crucial. L'adoption de technologies avancées et de pratiques durables peut améliorer l'efficacité et réduire les coûts."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Toutefois, la résistance au changement et le manque d'investissement dans la recherche et le développement constituent des freins à l'innovation."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Solutions possibles au déficit de logements"
+    },
+    {
+      "id": "block.56.text",
+      "text": "Pour résorber le déficit de logements, plusieurs approches sont nécessaires. Il est essentiel de tenir compte du besoin de logements abordables et de la durabilité."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Incitations gouvernementales"
+    },
+    {
+      "id": "block.58.text",
+      "text": "Les incitations gouvernementales jouent un rôle très important. Elles aident à construire des logements pour les personnes qui ne peuvent pas payer. Cela comprend des subventions, des avantages fiscaux et la simplification des démarches administratives."
+    },
+    {
+      "id": "block.59.text",
+      "text": "Il existe des programmes gouvernementaux pour aider à la construction de logements abordables. Il est important de rester attentif aux opportunités."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Partenariats public-privé"
+    },
+    {
+      "id": "block.61.text",
+      "text": "Les partenariats entre l'État et les entreprises privées sont très efficaces. Ils associent les ressources et l'expertise des deux secteurs."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Avec l'aide des entreprises, l'État peut livrer plus de logements rapidement. Cela profite à de nombreuses personnes grâce à des logements abordables."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Initiatives durables"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Il est essentiel de mettre en place des initiatives durables pour les nouveaux logements. Cela signifie utiliser des matériaux écologiques et construire d'une manière qui ne nuise pas à l'environnement."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Soutenir et participer à des projets de logement écologique contribue à construire un avenir meilleur."
+    },
+    {
+      "id": "block.66.line.0.part.0",
+      "text": "Solutions"
+    },
+    {
+      "id": "block.66.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.66.line.0.part.4",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.66.line.1.part.0",
+      "text": "Incitations gouvernementales"
+    },
+    {
+      "id": "block.66.line.1.part.2",
+      "text": "Subventions et avantages fiscaux pour la construction de logements sociaux"
+    },
+    {
+      "id": "block.66.line.1.part.4",
+      "text": "Augmentation de l'offre de logements abordables"
+    },
+    {
+      "id": "block.66.line.2.part.0",
+      "text": "Partenariats public-privé"
+    },
+    {
+      "id": "block.66.line.2.part.2",
+      "text": "Collaboration entre le secteur public et le secteur privé pour des projets de logement"
+    },
+    {
+      "id": "block.66.line.2.part.4",
+      "text": "Livraison accélérée des projets de logement"
+    },
+    {
+      "id": "block.66.line.3.part.0",
+      "text": "Initiatives durables"
+    },
+    {
+      "id": "block.66.line.3.part.2",
+      "text": "Utilisation de matériaux écologiques et de pratiques de construction durable"
+    },
+    {
+      "id": "block.66.line.3.part.4",
+      "text": "Réduction de l'impact environnemental"
+    },
+    {
+      "id": "block.69.text",
+      "text": "L'impact des nouvelles technologies dans la construction"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Les nouvelles technologies peuvent considérablement améliorer l'efficacité de la construction. Le secteur de la construction au Portugal est confronté à des défis tels que le manque de main-d'œuvre qualifiée et des budgets serrés. Mais l'utilisation de nouvelles technologies peut tout changer."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Automatisation et numérisation"
+    },
+    {
+      "id": "block.72.text",
+      "text": "L'automatisation et la numérisation transforment la manière de construire. Les machines automatisées et les logiciels de gestion contribuent à réduire les erreurs et à augmenter la productivité. La numérisation améliore également la coordination entre les équipes."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Construction modulaire"
+    },
+    {
+      "id": "block.74.text",
+      "text": "La construction modulaire gagne en popularité. Elle consiste à fabriquer des éléments en usine, puis à les assembler sur site. Cela peut rendre la construction plus rapide et moins préjudiciable à l'environnement, tout en permettant de créer des solutions de logement durables."
+    },
+    {
+      "id": "block.75.text",
+      "text": "Technologies de l'information"
+    },
+    {
+      "id": "block.76.text",
+      "text": "Les technologies de l'information (TI) sont essentielles pour moderniser la construction. Des outils comme le Building Information Modeling (BIM) aident à visualiser et à gérer les projets. Cela facilite la prise de décision et la collaboration entre tous les acteurs."
+    },
+    {
+      "id": "block.77.text",
+      "text": "Adopter ces technologies peut aider l'industrie de la construction au Portugal à surmonter des défis tels que la construction limitée. Elles peuvent également améliorer l'efficacité et alléger la pression sur les ouvriers du bâtiment, leur permettant de se concentrer sur des tâches plus importantes."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Le rôle des villes dans la résorption du déficit de logements"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Les villes jouent un rôle important dans la résorption du déficit de logements. Elles peuvent mettre en œuvre des politiques urbaines qui contribuent à réduire ce problème au Portugal."
+    },
+    {
+      "id": "block.80.text",
+      "text": "Urbanisme durable"
+    },
+    {
+      "id": "block.81.text",
+      "text": "L'urbanisme durable est essentiel pour créer des logements abordables. Cela comprend la création d'espaces verts et la construction durable. Il est également important de disposer d'infrastructures efficaces."
+    },
+    {
+      "id": "block.82.item.0",
+      "text": "Promouvoir la construction de bâtiments énergétiquement efficaces."
+    },
+    {
+      "id": "block.82.item.1",
+      "text": "Encourager l'utilisation de matériaux de construction durables."
+    },
+    {
+      "id": "block.82.item.2",
+      "text": "Développer des espaces publics favorisant la cohésion sociale."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Mobilité et accessibilité"
+    },
+    {
+      "id": "block.84.text",
+      "text": "La mobilité et l'accessibilité sont essentielles pour rendre les logements accessibles à tous. Cela implique des réseaux de transports en commun efficaces et des infrastructures pour les piétons et les cyclistes."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Avantages de la mobilité et de l'accessibilité : 1 Réduction de la dépendance aux véhicules particuliers. 2 Amélioration de la qualité de l'air. 3 Accroissement de l'accès aux services et aux opportunités."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Revitalisation des zones abandonnées"
+    },
+    {
+      "id": "block.87.text",
+      "text": "Revitaliser les zones abandonnées est une occasion de créer des logements accessibles. Cela peut passer par la réhabilitation de bâtiments historiques et la création de nouveaux espaces publics."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Grâce à la revitalisation, les villes peuvent non seulement réduire le déficit de logements. Elles favorisent aussi la cohésion sociale et le développement économique."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Politiques du logement au Portugal"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Le Portugal a besoin de politiques du logement solides, plus que jamais. Le déficit de logements est un problème majeur. Les politiques du logement sont essentielles pour résoudre ce problème. Elles affectent directement l'accessibilité et la qualité du logement."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Analyse des politiques actuelles"
+    },
+    {
+      "id": "block.92.text",
+      "text": "Les politiques du logement au Portugal font l'objet de débats. Malgré plusieurs initiatives, de grands défis subsistent."
+    },
+    {
+      "id": "block.93.item.0",
+      "text": "Le manque de logements accessibles est un problème majeur."
+    },
+    {
+      "id": "block.93.item.1",
+      "text": "La lourdeur administrative liée au financement des projets immobiliers est un obstacle."
+    },
+    {
+      "id": "block.93.item.2",
+      "text": "La coordination entre les différentes entités gouvernementales est cruciale."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Propositions d'amélioration"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Plusieurs propositions ont été formulées pour améliorer les politiques du logement : 1 Encourager la construction de logements accessibles grâce à des subventions et des avantages fiscaux. 2 Simplifier les procédures administratives afin de faciliter la mise en œuvre des projets. 3 Promouvoir la collaboration entre le secteur public et le secteur privé afin de maximiser les ressources."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Ces propositions visent à augmenter l'offre de logements. Elles cherchent également à les rendre accessibles et durables."
+    },
+    {
+      "id": "block.97.text",
+      "text": "Exemples de réussite"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Il existe des exemples de réussite en matière de politiques du logement qui pourraient être adaptés au Portugal :"
+    },
+    {
+      "id": "block.99.line.0.part.0",
+      "text": "Pays"
+    },
+    {
+      "id": "block.99.line.0.part.2",
+      "text": "Politique"
+    },
+    {
+      "id": "block.99.line.0.part.4",
+      "text": "Résultats"
+    },
+    {
+      "id": "block.99.line.1.part.0",
+      "text": "Espagne"
+    },
+    {
+      "id": "block.99.line.1.part.2",
+      "text": "Incitations à la rénovation urbaine"
+    },
+    {
+      "id": "block.99.line.1.part.4",
+      "text": "Amélioration de la qualité du logement"
+    },
+    {
+      "id": "block.99.line.2.part.0",
+      "text": "France"
+    },
+    {
+      "id": "block.99.line.2.part.2",
+      "text": "Programmes de logements abordables"
+    },
+    {
+      "id": "block.99.line.2.part.4",
+      "text": "Réduction du déficit de logements"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Ces exemples montrent que des politiques adaptées peuvent améliorer le marché immobilier."
+    },
+    {
+      "id": "block.101.text",
+      "text": "L'avenir de la construction au Portugal"
+    },
+    {
+      "id": "block.102.text",
+      "text": "L'avenir de la construction au Portugal dépend des tendances du marché. Il dépend aussi de la capacité à relever les défis actuels. Il est essentiel de comprendre les facteurs qui influenceront son développement."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Tendances du marché"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Le marché de la construction au Portugal est en pleine mutation. Parmi les principales tendances figurent :"
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "Hausse de la demande de logements abordables"
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "Importance croissante de la durabilité et de l'efficacité énergétique"
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "Innovation technologique, notamment la construction modulaire et l'automatisation"
+    },
+    {
+      "id": "block.106.text",
+      "text": "Ces tendances offrent à l'industrie des opportunités de s'adapter et d'innover. Elles contribuent ainsi à améliorer la qualité et l'efficacité des projets."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Défis et opportunités"
+    },
+    {
+      "id": "block.108.text",
+      "text": "L'industrie de la construction fait face à des défis, tels que le manque de main-d'œuvre qualifiée et la hausse des coûts des matériaux. Toutefois, ces défis offrent également des opportunités de : 1 innover grâce à la technologie et à l'automatisation 2 développer des programmes de formation pour les travailleurs 3 investir dans des matériaux durables et efficaces En relevant ces défis, l'industrie peut créer un avenir plus durable et plus prospère."
+    },
+    {
+      "id": "block.109.text",
+      "text": "Vision à long terme"
+    },
+    {
+      "id": "block.110.text",
+      "text": "Pour un avenir prospère de la construction au Portugal, il est essentiel de disposer d'une vision à long terme. Celle-ci comprend :"
+    },
+    {
+      "id": "block.111.item.0",
+      "text": "Planification stratégique du développement urbain"
+    },
+    {
+      "id": "block.111.item.1",
+      "text": "Incitations à l'innovation et à la durabilité"
+    },
+    {
+      "id": "block.111.item.2",
+      "text": "Collaboration entre les secteurs public et privé. En travaillant ensemble, nous pouvons faire du secteur de la construction un leader de l'innovation et de la durabilité."
+    },
+    {
+      "id": "block.112.text",
+      "text": "La participation de la communauté à la construction de logements"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Les projets de logement qui impliquent la communauté sont plus efficaces. La participation des habitants améliore l'acceptation et adapte les solutions aux besoins locaux."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Engagement citoyen"
+    },
+    {
+      "id": "block.115.text",
+      "text": "L'engagement citoyen est essentiel à la réussite des projets. Lorsque les citoyens participent, ils se sentent davantage liés au résultat. Cela se produit lors de réunions, d'ateliers et de consultations publiques. La collaboration entre habitants et constructeurs permet de comprendre les besoins de la communauté. Ainsi, des solutions viables et acceptables se développent."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Projets de logement collaboratif"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Les projets de logement collaboratif montrent comment la communauté peut résoudre des problèmes. Ils reposent sur la coopération entre habitants, organisations locales et autorités. Ainsi, des logements abordables et durables voient le jour. Le logement collaboratif contribue à résorber le déficit de logements. Il favorise également la cohésion sociale et le sentiment d'appartenance à une communauté."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Importance de l'acceptation sociale"
+    },
+    {
+      "id": "block.119.text",
+      "text": "L'acceptation sociale est cruciale pour la réussite des projets. Lorsque la communauté soutient un projet, celui-ci tend à réussir. L'acceptation sociale augmente avec la transparence et la prise en compte des retours de la communauté."
+    },
+    {
+      "id": "block.120.line.0.part.0",
+      "text": "Facteurs"
+    },
+    {
+      "id": "block.120.line.0.part.2",
+      "text": "Importance"
+    },
+    {
+      "id": "block.120.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.120.line.1.part.0",
+      "text": "Engagement citoyen"
+    },
+    {
+      "id": "block.120.line.1.part.2",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.120.line.2.part.0",
+      "text": "Logement collaboratif"
+    },
+    {
+      "id": "block.120.line.2.part.2",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.120.line.2.part.4",
+      "text": "Améliore l'acceptation et la durabilité"
+    },
+    {
+      "id": "block.120.line.3.part.0",
+      "text": "Acceptation sociale"
+    },
+    {
+      "id": "block.120.line.3.part.2",
+      "text": "Critique"
+    },
+    {
+      "id": "block.120.line.3.part.4",
+      "text": "des projets"
+    },
+    {
+      "id": "block.121.line.0.part.2",
+      "text": "Favorise la cohésion sociale et résout le"
+    },
+    {
+      "id": "block.121.line.1.part.2",
+      "text": "déficit de logements"
+    },
+    {
+      "id": "block.122.line.0.part.2",
+      "text": "Détermine le succès à long terme des"
+    },
+    {
+      "id": "block.122.line.1.part.2",
+      "text": "projets"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Favoriser la participation de la communauté améliore la construction de logements. Ainsi, nous créons des solutions efficaces et durables pour résorber le déficit de logements au Portugal."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Le rôle de l'État dans la réglementation"
+    },
+    {
+      "id": "block.125.text",
+      "text": "L'État joue un rôle crucial pour garantir la qualité et la sécurité de la construction. Grâce à une bonne réglementation, le gouvernement peut améliorer le marché immobilier et les politiques du logement."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Lois et règlements"
+    },
+    {
+      "id": "block.127.text",
+      "text": "L'État élabore des lois et des règlements pour la construction. Ces normes sont essentielles à la sécurité et à la qualité des projets."
+    },
+    {
+      "id": "block.128.text",
+      "text": "Les lois couvrent des domaines allant de la sécurité au travail aux spécifications des matériaux. Les règles relatives à l'utilisation des sols et au zonage urbain sont essentielles au développement durable."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Contrôle et conformité"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Le contrôle est essentiel à la réglementation étatique. Il garantit que les projets respectent les lois et les règlements."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Le maintien de la conformité assure la sécurité et la qualité des constructions. Il protège également les consommateurs et favorise une concurrence loyale sur le marché immobilier."
+    },
+    {
+      "id": "block.132.line.0.part.0",
+      "text": "Domaine de contrôle"
+    },
+    {
+      "id": "block.132.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.132.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.132.line.1.part.0",
+      "text": "Sécurité au travail"
+    },
+    {
+      "id": "block.132.line.1.part.2",
+      "text": "Vérification des conditions de travail"
+    },
+    {
+      "id": "block.132.line.1.part.4",
+      "text": "Réduction des accidents"
+    },
+    {
+      "id": "block.132.line.2.part.0",
+      "text": "Spécifications techniques"
+    },
+    {
+      "id": "block.132.line.2.part.2",
+      "text": "Vérification de la qualité des matériaux"
+    },
+    {
+      "id": "block.132.line.2.part.4",
+      "text": "Amélioration de la qualité des constructions"
+    },
+    {
+      "id": "block.132.line.3.part.0",
+      "text": "Zonage urbain"
+    },
+    {
+      "id": "block.132.line.3.part.2",
+      "text": "Contrôle de l'utilisation des sols"
+    },
+    {
+      "id": "block.132.line.3.part.4",
+      "text": "Développement urbain durable"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Incitations fiscales"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Les incitations fiscales sont un outil important de l'État. Elles encouragent la construction durable et accessible. Elles comprennent des déductions fiscales pour les projets intégrant des technologies vertes ou pour le logement d'intérêt social."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Grâce à des incitations fiscales, l'État encourage le marché immobilier. Cela facilite l'investissement dans des projets bénéfiques pour la société. Cela contribue à un développement plus équitable et durable."
+    },
+    {
+      "id": "block.136.text",
+      "text": "Études de cas internationales"
+    },
+    {
+      "id": "block.137.text",
+      "text": "En examinant des cas internationaux, nous constatons des stratégies pour résorber le déficit de logements au Portugal. D'autres pays ont connu des défis semblables. Ils ont mis au point des solutions innovantes qui peuvent être appliquées au Portugal."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Exemples de réussite dans d'autres pays"
+    },
+    {
+      "id": "block.139.text",
+      "text": "Des pays comme l'Espagne et la France ont mis en place des programmes de logements abordables. Cela a contribué à réduire le déficit de logements. L'Espagne, par exemple, a rénové des zones urbaines avec de nouveaux logements."
+    },
+    {
+      "id": "block.140.text",
+      "text": "La France, quant à elle, a recouru à des partenariats public-privé pour financer des logements. Ces stratégies peuvent servir d'exemple au Portugal."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Enseignements tirés"
+    },
+    {
+      "id": "block.142.text",
+      "text": "L'une des leçons les plus importantes est l'importance d'une approche intégrée. Celle-ci suppose la construction de nouveaux logements et l'amélioration des zones urbaines. Il est également essentiel de disposer de politiques de logement abordable."
+    },
+    {
+      "id": "block.143.text",
+      "text": "La participation de la communauté et la collaboration entre les différents acteurs sont fondamentales. Elles sont essentielles à la réussite des projets."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Adaptation au contexte portugais"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Adapter ces enseignements au Portugal exige de comprendre le marché local du logement. Cela implique de tenir compte de la disponibilité des terrains, des lois et des besoins de la population."
+    },
+    {
+      "id": "block.146.text",
+      "text": "Grâce à une approche personnalisée, fondée sur les pratiques internationales, le Portugal peut trouver des solutions efficaces au déficit de logements."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Débats contemporains sur le logement"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Le déficit de logements au Portugal est une question complexe. Elle met en jeu de nombreuses perspectives et des solutions possibles diverses."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Avis d'experts"
+    },
+    {
+      "id": "block.150.text",
+      "text": "Des urbanistes et des experts du secteur immobilier débattent des causes du déficit. Beaucoup pointent du doigt les politiques de logement comme un problème majeur."
+    },
+    {
+      "id": "block.151.text",
+      "text": "D'autres plaident pour davantage d'investissements dans la construction. Cela contribuerait à accroître l'offre de logements abordables."
+    },
+    {
+      "id": "block.152.line.0.part.0",
+      "text": "Expert"
+    },
+    {
+      "id": "block.152.line.0.part.2",
+      "text": "Avis"
+    },
+    {
+      "id": "block.152.line.0.part.4",
+      "text": "Solution proposée"
+    },
+    {
+      "id": "block.152.line.1.part.0",
+      "text": "Urbaniste João Silva"
+    },
+    {
+      "id": "block.152.line.1.part.2",
+      "text": "Le déficit de logements résulte de politiques du logement inadaptées."
+    },
+    {
+      "id": "block.152.line.1.part.4",
+      "text": "Révision des politiques du logement et augmentation de l'investissement dans la construction."
+    },
+    {
+      "id": "block.152.line.2.part.0",
+      "text": "Économiste Maria Santos"
+    },
+    {
+      "id": "block.152.line.2.part.2",
+      "text": "Le manque d'offre de logements abordables est le principal problème."
+    },
+    {
+      "id": "block.152.line.2.part.4",
+      "text": "Incitations à la construction de logements à prix maîtrisés."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Débats publics"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Les débats sur le déficit de logements sont de plus en plus présents dans les médias et sur les réseaux sociaux. La population est davantage consciente de la nécessité de trouver des solutions."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Des groupes communautaires et des manifestants organisent des événements. Ils discutent du sujet et exercent une pression sur les autorités pour qu'elles agissent."
+    },
+    {
+      "id": "block.157.text",
+      "text": "Le rôle de la presse"
+    },
+    {
+      "id": "block.158.text",
+      "text": "La presse joue un rôle important dans la couverture du déficit de logement. Elle fait connaître les histoires des personnes touchées et enquête sur les causes. Les reportages détaillés informent le public. Ils font aussi pression sur les responsables politiques pour qu'ils trouvent des solutions. Comprendre les avis des experts, les débats publics et le rôle de la presse permet de mesurer la complexité du déficit de logement. Cela montre également les solutions possibles à ce grand problème au Portugal."
+    },
+    {
+      "id": "block.159.text",
+      "text": "Ce que vous pouvez faire"
+    },
+    {
+      "id": "block.160.text",
+      "text": "Vous pouvez contribuer à résorber le déficit de logement. Il existe plusieurs façons de le faire. Vous pouvez agir personnellement ou vous engager pour des changements plus importants."
+    },
+    {
+      "id": "block.161.text",
+      "text": "Engagement personnel auprès de la communauté"
+    },
+    {
+      "id": "block.162.text",
+      "text": "Vous pouvez commencer par participer à des projets locaux. Il peut s'agir d'aider des organisations qui recherchent des logements abordables. Ou de prendre part à des projets communautaires qui créent des solutions nouvelles. En vous impliquant auprès de la communauté, vous contribuez à construire des logements. Et vous aidez aussi à montrer l'importance des logements durables."
+    },
+    {
+      "id": "block.163.text",
+      "text": "Plaidoyer pour le changement"
+    },
+    {
+      "id": "block.164.text",
+      "text": "Vous pouvez améliorer la situation du logement au Portugal. Cela peut passer par la défense de politiques qui favorisent la construction de logements abordables. Vous pouvez écrire des courriers, participer à des auditions ou soutenir des organisations qui militent pour le changement. Pour être un bon défenseur, il est important d'être bien informé. Restez à jour sur l'actualité et les études relatives au logement."
+    },
+    {
+      "id": "block.165.text",
+      "text": "S'informer et éduquer les autres"
+    },
+    {
+      "id": "block.166.text",
+      "text": "Éduquer les autres est un moyen efficace de contribuer. Partagez des articles, des vidéos et d'autres ressources sur le déficit de logement. Cela aide à comprendre les causes et les solutions. Lorsque vous éduquez les autres, vous contribuez à créer une communauté plus consciente. Cela est essentiel pour engager de grands changements. Vous avez le pouvoir de faire la différence. En vous impliquant personnellement, en luttant pour le changement et en éduquant les autres, vous apportez une aide précieuse. Cela peut permettre de résoudre le déficit de logement au Portugal."
+    },
+    {
+      "id": "block.167.text",
+      "text": "Conclusion : vers un avenir accessible"
+    },
+    {
+      "id": "block.168.text",
+      "text": "Pour résorber le déficit de logement au Portugal, plusieurs actions sont nécessaires. Il est essentiel que le gouvernement, le secteur privé et la communauté travaillent ensemble. Ainsi, nous pourrons relever ce grand défi."
+    },
+    {
+      "id": "block.169.text",
+      "text": "Principaux défis et opportunités"
+    },
+    {
+      "id": "block.170.text",
+      "text": "Le déficit de logement est un problème majeur qui appelle des solutions nouvelles. Les politiques du logement doivent être réexaminées et actualisées. Cela permettra de répondre aux besoins de la population."
+    },
+    {
+      "id": "block.171.text",
+      "text": "Un appel à l'action"
+    },
+    {
+      "id": "block.172.text",
+      "text": "Il est temps d'agir. Vous pouvez contribuer au changement en soutenant des projets de logement durable. Il est également important de participer aux discussions sur le logement. Ensemble, nous pouvons construire un avenir où chacun disposera d'un logement digne."
+    },
+    {
+      "id": "block.173.text",
+      "text": "Vision d'avenir"
+    },
+    {
+      "id": "block.174.text",
+      "text": "L'avenir des villes doit être durable et accessible. Grâce à des politiques du logement efficaces et à une construction innovante, nous pouvons créer des lieux prospères et inclusifs."
+    },
+    {
+      "id": "block.175.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.176.text",
+      "text": "Qu'est-ce que le déficit de logement ?"
+    },
+    {
+      "id": "block.177.text",
+      "text": "Le déficit de logement correspond à l'écart entre le nombre de logements dont nous avons besoin et le nombre de logements existants."
+    },
+    {
+      "id": "block.178.text",
+      "text": "Quelles sont les principales causes du déficit de logement au Portugal ?"
+    },
+    {
+      "id": "block.179.text",
+      "text": "Les principales causes sont la spéculation immobilière, le manque d'investissement dans des logements pour tous et la crise économique."
+    },
+    {
+      "id": "block.180.text",
+      "text": "Comment les politiques du logement peuvent-elles contribuer à résorber le déficit de logement ?"
+    },
+    {
+      "id": "block.181.text",
+      "text": "Les politiques doivent évoluer afin d'encourager la construction de logements abordables. Cela comprend des aides de l'État et des partenariats entre le secteur public et le secteur privé."
+    },
+    {
+      "id": "block.182.text",
+      "text": "Quel est le rôle des villes dans la résorption du déficit de logement ?"
+    },
+    {
+      "id": "block.183.text",
+      "text": "Les villes jouent un rôle important. Elles peuvent promouvoir des logements durables, améliorer la mobilité et revitaliser les zones délaissées."
+    },
+    {
+      "id": "block.184.text",
+      "text": "Comment les nouvelles technologies peuvent-elles contribuer à résorber le déficit de logement ?"
+    },
+    {
+      "id": "block.185.text",
+      "text": "Les nouvelles technologies, comme l'automatisation, peuvent rendre les projets plus efficaces et de meilleure qualité."
+    },
+    {
+      "id": "block.186.text",
+      "text": "Quelle est l'importance de la participation de la communauté à la construction de logements ?"
+    },
+    {
+      "id": "block.187.text",
+      "text": "La communauté est essentielle à la réussite des projets. Elle contribue à ce que les logements soient bien acceptés et durables."
+    },
+    {
+      "id": "block.188.text",
+      "text": "Comment l'État peut-il contribuer à la résorption du déficit de logements ?"
+    },
+    {
+      "id": "block.189.text",
+      "text": "L'État joue un rôle crucial. Il élabore des lois qui garantissent la sécurité et la qualité des logements."
+    },
+    {
+      "id": "block.190.text",
+      "text": "Que pouvez-vous faire pour contribuer à la résorption du déficit de logements ?"
+    },
+    {
+      "id": "block.191.text",
+      "text": "Vous pouvez aider en vous impliquant auprès de la communauté, en militant pour le changement et en informant les autres sur le sujet."
+    },
+    {
+      "id": "block.192.text",
+      "text": "Quels sont les principaux défis de l'industrie de la construction au Portugal ?"
+    },
+    {
+      "id": "block.193.text",
+      "text": "Les plus grands défis sont le coût élevé des matériaux, la surcharge de projets et le manque d'innovations."
+    },
+    {
+      "id": "block.194.text",
+      "text": "Comment les partenariats public-privé peuvent-ils contribuer à la résorption du déficit de logements ?"
+    },
+    {
+      "id": "block.195.text",
+      "text": "Les partenariats entre le secteur public et le secteur privé peuvent contribuer à la construction de logements abordables. Ils associent les ressources et l'expertise des deux secteurs."
+    }
+  ]
+}

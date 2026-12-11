@@ -1,0 +1,1079 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "d350e7d7a678722629f1c9bb05ec187b568ce3add55ac871cd122998522364bc",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Acheter"
+    },
+    {
+      "id": "meta.title",
+      "text": "Guide complet pour acheter votre première maison au Portugal en 2026"
+    },
+    {
+      "id": "meta.description",
+      "text": "Si vous souhaitez acquérir votre propre maison en 2026, il est temps de commencer à vous préparer. Anticiper le crédit peut faire toute la différence pour obtenir la maison de vos rêves. Acheter une maison au Portugal peut sembler compliqué."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Guide complet pour acheter votre première maison au Portugal en 2026"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Si vous souhaitez acquérir votre propre maison en 2026, il est temps de commencer à vous préparer. Anticiper le crédit peut faire toute la différence pour obtenir la maison de vos rêves. Acheter une maison au Portugal peut sembler compliqué. Mais avec les bonnes informations, vous pouvez faire de ce rêve une réalité. Voyons les étapes pour atteindre cet objectif. Préparer le crédit et négocier le prix sont des étapes essentielles. Avec les bons conseils et un plan de financement adapté, vous serez plus proche de réaliser votre rêve."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Pourquoi acheter votre première maison au Portugal ?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Acheter une maison au Portugal présente de nombreux avantages. Vous n'acquérez pas seulement un bien de valeur. Vous améliorez aussi votre qualité de vie et la stabilité de votre famille."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Avantages d'être propriétaire"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Être propriétaire d'une maison au Portugal est très avantageux. Vous pouvez personnaliser l'espace comme vous le souhaitez. Cela procure un sentiment d'accomplissement et de sécurité."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Investissement à long terme"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Acheter une maison au Portugal est un investissement sûr. Le marché immobilier portugais croît au fil des années. Cela fait de l'achat d'un bien immobilier une bonne option d'investissement."
+    },
+    {
+      "id": "block.7.line.0.part.0",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.7.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.7.line.0.part.4",
+      "text": "Bénéfices"
+    },
+    {
+      "id": "block.7.line.1.part.0",
+      "text": "Personnalisation"
+    },
+    {
+      "id": "block.7.line.1.part.2",
+      "text": "Liberté de modifier le bien selon vos besoins"
+    },
+    {
+      "id": "block.7.line.1.part.4",
+      "text": "Améliore la qualité de vie"
+    },
+    {
+      "id": "block.7.line.2.part.0",
+      "text": "Investissement"
+    },
+    {
+      "id": "block.7.line.2.part.2",
+      "text": "Potentiel de valorisation du bien au fil du temps"
+    },
+    {
+      "id": "block.7.line.2.part.4",
+      "text": "Rentabilité à long terme"
+    },
+    {
+      "id": "block.7.line.3.part.0",
+      "text": "Stabilité"
+    },
+    {
+      "id": "block.7.line.3.part.2",
+      "text": "Procure un sentiment de sécurité et de stabilité pour la famille"
+    },
+    {
+      "id": "block.7.line.3.part.4",
+      "text": "Améliore la qualité de vie"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Stabilité et sécurité familiale"
+    },
+    {
+      "id": "block.11.text",
+      "text": "Acheter une maison au Portugal apporte stabilité et sécurité à la famille. Un lieu fixe réduit le stress et l'incertitude. Cela vous permet, à vous et à votre famille, de vous installer et de vous enraciner."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Avant d'acheter une maison au Portugal, il est essentiel de prendre en compte les avantages et les défis. Avec les bonnes informations et une bonne planification, vous pouvez faire un choix éclairé. Vous profitez ainsi des avantages d'être propriétaire d'une maison dans ce pays."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Ce qu'il faut considérer avant d'acheter"
+    },
+    {
+      "id": "block.14.text",
+      "text": "Avant de commencer à chercher une maison, il est essentiel de savoir ce que vous voulez. Réfléchissez au type de maison, à la surface et au nombre de chambres dont vous avez besoin. Ce sont des étapes importantes pour trouver ce que vous recherchez."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Budget et coûts"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Définir votre budget est la première étape. Vous devez prendre en compte le prix de la maison ainsi que les autres coûts qui y sont associés. Cela comprend les impôts, les frais d'enregistrement et les frais d'entretien."
+    },
+    {
+      "id": "block.17.item.0",
+      "text": "Coûts d'achat : impôts et taxes"
+    },
+    {
+      "id": "block.17.item.1",
+      "text": "Coûts d'entretien : charges de copropriété, réparations"
+    },
+    {
+      "id": "block.17.item.2",
+      "text": "Dépenses mensuelles : eau, électricité, gaz. Avec ces coûts en tête, vous aurez une idée plus précise de ce que vous pouvez dépenser."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Emplacement et accessibilité"
+    },
+    {
+      "id": "block.19.text",
+      "text": "L'emplacement du bien est très important. Un bon emplacement peut augmenter la valeur de la maison et améliorer votre quotidien. 1 Proximité du lieu de travail et des services 2 Accessibilité aux transports en commun 3 Sécurité et environnement de quartier. Lorsque vous évaluez l'emplacement, pensez aux écoles, aux hôpitaux et aux espaces de loisirs."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Types de biens immobiliers disponibles"
+    },
+    {
+      "id": "block.21.text",
+      "text": "Il existe de nombreux types de biens immobiliers sur le marché. Chacun a ses caractéristiques et ses avantages."
+    },
+    {
+      "id": "block.22.item.0",
+      "text": "Immeubles neufs ou immeubles anciens"
+    },
+    {
+      "id": "block.22.item.1",
+      "text": "Équipements et finitions"
+    },
+    {
+      "id": "block.22.item.2",
+      "text": "Espaces communs et espaces de loisirs. Le choix du bien immobilier dépend de vos besoins et de vos préférences."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Étapes d'acquisition d'un bien immobilier"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Lorsque vous décidez d'acheter votre première maison au Portugal, il est essentiel de suivre les bonnes étapes. L'achat d'un bien immobilier comprend plusieurs étapes. Elles vont de la recherche initiale jusqu'à la négociation finale."
+    },
+    {
+      "id": "block.25.text",
+      "text": "Étude du marché"
+    },
+    {
+      "id": "block.26.text",
+      "text": "L'étude du marché est la première étape importante. Vous pouvez commencer par explorer les offres en ligne auprès des agences immobilières et sur les plateformes de vente de biens immobiliers. En outre, visiter les zones où vous souhaitez acheter une maison peut vous donner une vision plus claire du marché."
+    },
+    {
+      "id": "block.27.text",
+      "text": "Il existe plusieurs façons de trouver des biens immobiliers, notamment :"
+    },
+    {
+      "id": "block.28.item.0",
+      "text": "Plateformes immobilières en ligne"
+    },
+    {
+      "id": "block.28.item.1",
+      "text": "Agences immobilières locales"
+    },
+    {
+      "id": "block.28.item.2",
+      "text": "Réseaux sociaux et annonces en ligne"
+    },
+    {
+      "id": "block.28.item.3",
+      "text": "Visite des quartiers et des zones d'intérêt"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Visites de biens immobiliers"
+    },
+    {
+      "id": "block.30.text",
+      "text": "Une fois les biens potentiels identifiés, il est temps de les visiter. Pendant les visites, observez les conditions du bien, son état de conservation et les environs. Il est conseillé de prendre des notes et des photos afin de faciliter la comparaison entre les différentes options."
+    },
+    {
+      "id": "block.31.line.0.part.0",
+      "text": "Caractéristiques"
+    },
+    {
+      "id": "block.31.line.0.part.2",
+      "text": "Bien A"
+    },
+    {
+      "id": "block.31.line.0.part.4",
+      "text": "Bien B"
+    },
+    {
+      "id": "block.31.line.1.part.0",
+      "text": "Emplacement"
+    },
+    {
+      "id": "block.31.line.1.part.2",
+      "text": "Centre-ville"
+    },
+    {
+      "id": "block.31.line.1.part.4",
+      "text": "Zone résidentielle"
+    },
+    {
+      "id": "block.31.line.2.part.0",
+      "text": "Prix"
+    },
+    {
+      "id": "block.31.line.2.part.2",
+      "text": "250.000"
+    },
+    {
+      "id": "block.31.line.2.part.4",
+      "text": "280.000"
+    },
+    {
+      "id": "block.31.line.3.part.0",
+      "text": "Condition"
+    },
+    {
+      "id": "block.31.line.3.part.2",
+      "text": "Nécessite une rénovation"
+    },
+    {
+      "id": "block.31.line.3.part.4",
+      "text": "Prêt à habiter"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Évaluation et négociation"
+    },
+    {
+      "id": "block.33.text",
+      "text": "L'évaluation du bien immobilier est essentielle pour déterminer sa valeur sur le marché. Vous pouvez faire appel à un expert professionnel afin d'obtenir une estimation précise. Après l'évaluation, vous pouvez entamer la négociation du prix avec le vendeur."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Les stratégies de négociation comprennent :"
+    },
+    {
+      "id": "block.35.text",
+      "text": "1 Faire une offre initiale inférieure au prix demandé"
+    },
+    {
+      "id": "block.36.text",
+      "text": "2 Négocier les conditions de paiement"
+    },
+    {
+      "id": "block.37.text",
+      "text": "3 Inclure des éléments supplémentaires dans la vente, tels que le mobilier"
+    },
+    {
+      "id": "block.38.text",
+      "text": "En suivant ces étapes, vous serez bien préparé pour acheter votre premier logement au Portugal en toute confiance."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Financement immobilier au Portugal"
+    },
+    {
+      "id": "block.40.text",
+      "text": "Acheter un bien immobilier au Portugal exige souvent un crédit immobilier. Il est essentiel de connaître les options disponibles et les conditions proposées par les établissements financiers."
+    },
+    {
+      "id": "block.41.text",
+      "text": "Types de prêts disponibles"
+    },
+    {
+      "id": "block.42.text",
+      "text": "Sur le marché immobilier portugais, il existe plusieurs prêts pour l'achat d'un logement. Les plus courants sont :"
+    },
+    {
+      "id": "block.43.item.0",
+      "text": "Prêts à taux fixe"
+    },
+    {
+      "id": "block.43.item.1",
+      "text": "Prêts à taux variable"
+    },
+    {
+      "id": "block.43.item.2",
+      "text": "Prêts mixtes (combinaison de taux fixe et variable) Chaque prêt présente ses avantages et ses inconvénients. Par exemple, les prêts à taux fixe maintiennent des mensualités stables. En revanche, les prêts à taux variable peuvent réduire les mensualités si les taux d'intérêt baissent."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Conditions de financement"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Les conditions de financement varient fortement d'une banque à l'autre. Il est essentiel de comparer les offres afin de trouver la meilleure pour vous. Parmi les facteurs importants à prendre en compte figurent :"
+    },
+    {
+      "id": "block.46.item.0",
+      "text": "Taux d'intérêt"
+    },
+    {
+      "id": "block.46.item.1",
+      "text": "Durée de remboursement"
+    },
+    {
+      "id": "block.46.item.2",
+      "text": "Frais associés au prêt Bien choisir ces conditions permet d'éviter de désagréables surprises à l'avenir."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Choix de la banque ou de l'établissement financier"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Choisir la bonne banque est essentiel pour obtenir de bonnes conditions de financement. Il est recommandé de :"
+    },
+    {
+      "id": "block.49.item.0",
+      "text": "Rechercher et comparer les offres de différents établissements"
+    },
+    {
+      "id": "block.49.item.1",
+      "text": "Prendre en compte la réputation et la stabilité de l'établissement"
+    },
+    {
+      "id": "block.49.item.2",
+      "text": "Évaluer la qualité du service client"
+    },
+    {
+      "id": "block.50.text",
+      "text": "Avec un choix éclairé, vous vous assurez la meilleure offre pour votre crédit immobilier."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Comment préparer les documents nécessaires"
+    },
+    {
+      "id": "block.52.text",
+      "text": "Pour obtenir un crédit afin d'acheter une maison, il est essentiel de rassembler tous les documents nécessaires. Bien que cela puisse sembler compliqué, bien se préparer facilite grandement la démarche. Ainsi, vous pouvez acquérir votre maison au Portugal plus facilement."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Documents personnels"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Les documents personnels sont essentiels pour prouver qui vous êtes et que vous disposez de moyens financiers. Vous aurez besoin de :"
+    },
+    {
+      "id": "block.55.item.0",
+      "text": "Carte de citoyen ou passeport"
+    },
+    {
+      "id": "block.55.item.1",
+      "text": "Justificatif de domicile"
+    },
+    {
+      "id": "block.55.item.2",
+      "text": "Déclarations d'IRS des dernières années"
+    },
+    {
+      "id": "block.55.item.3",
+      "text": "Justificatif de revenus"
+    },
+    {
+      "id": "block.56.text",
+      "text": "Documents relatifs au bien immobilier"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Pour le bien immobilier que vous souhaitez acheter, vous avez également besoin de certaines informations. Cela comprend :"
+    },
+    {
+      "id": "block.58.item.0",
+      "text": "Identification du bien (matrícula ou escritura)"
+    },
+    {
+      "id": "block.58.item.1",
+      "text": "Plan du bien"
+    },
+    {
+      "id": "block.58.item.2",
+      "text": "Détails du contrat d'achat et de vente"
+    },
+    {
+      "id": "block.59.text",
+      "text": "Certificats et licences"
+    },
+    {
+      "id": "block.60.text",
+      "text": "Les certificats et licences sont des documents juridiques qui attestent que l'achat est légal. Vous aurez besoin de :"
+    },
+    {
+      "id": "block.61.item.0",
+      "text": "Certificat d'inscription au registre foncier"
+    },
+    {
+      "id": "block.61.item.1",
+      "text": "Attestation de non-dette envers l'administration fiscale"
+    },
+    {
+      "id": "block.61.item.2",
+      "text": "Licence d'habitabilité (si applicable)"
+    },
+    {
+      "id": "block.62.text",
+      "text": "Une fois tous ces documents prêts, vous serez prêt à acheter votre maison au Portugal. N'oubliez pas que la documentation correcte est le secret d'une procédure sans complications."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Conseils pour négocier le prix de la maison"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Lorsque vous achetez une maison, il est essentiel de savoir négocier le prix. Cela vous aide à conclure une bonne affaire. Pour bien négocier, il est important de comprendre la valeur du bien, de disposer de stratégies efficaces et de savoir quand faire une offre."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Analyse de la valeur du marché"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Il est essentiel de comprendre la valeur marchande de la maison avant de négocier. Vous pouvez y parvenir en analysant des biens similaires dans la zone. Étapes de l'analyse de la valeur marchande :"
+    },
+    {
+      "id": "block.67.item.0",
+      "text": "Rechercher les biens récemment vendus dans la zone"
+    },
+    {
+      "id": "block.67.item.1",
+      "text": "Prendre en compte des caractéristiques telles que la surface, l'état et l'emplacement"
+    },
+    {
+      "id": "block.67.item.2",
+      "text": "Utiliser des outils d'estimation immobilière en ligne"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Stratégies de négociation"
+    },
+    {
+      "id": "block.69.text",
+      "text": "Élaborer des stratégies de négociation est fondamental. Cela implique de faire une offre initiale, de connaître votre limite de prix et de savoir répondre aux contre-offres."
+    },
+    {
+      "id": "block.70.line.0.part.0",
+      "text": "Stratégie"
+    },
+    {
+      "id": "block.70.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.70.line.0.part.4",
+      "text": "Avantage"
+    },
+    {
+      "id": "block.70.line.1.part.0",
+      "text": "Faire une offre initiale"
+    },
+    {
+      "id": "block.70.line.1.part.2",
+      "text": "Engager la négociation avec une offre raisonnable"
+    },
+    {
+      "id": "block.70.line.1.part.4",
+      "text": "Donne le ton de la négociation"
+    },
+    {
+      "id": "block.70.line.2.part.0",
+      "text": "Connaître la limite de prix"
+    },
+    {
+      "id": "block.70.line.2.part.2",
+      "text": "Savoir quel est le prix maximum que vous êtes prêt à payer"
+    },
+    {
+      "id": "block.70.line.2.part.4",
+      "text": "Évite de dépasser votre budget"
+    },
+    {
+      "id": "block.70.line.3.part.0",
+      "text": "Répondre aux contre-offres"
+    },
+    {
+      "id": "block.70.line.3.part.2",
+      "text": "Être prêt à négocier après une contre-offre"
+    },
+    {
+      "id": "block.70.line.3.part.4",
+      "text": "Permet de parvenir à un accord mutuellement avantageux"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Quand faire une offre"
+    },
+    {
+      "id": "block.75.text",
+      "text": "Savoir quand faire une offre est tout aussi important que l'offre elle-même. Il est préférable de faire une offre lorsque le marché est calme ou lorsque le vendeur souhaite vendre rapidement."
+    },
+    {
+      "id": "block.76.text",
+      "text": "En suivant ces conseils, vous serez prêt à négocier efficacement le prix de la maison. Vous garantirez ainsi une bonne affaire."
+    },
+    {
+      "id": "block.77.text",
+      "text": "Le rôle de l'intermédiaire immobilier"
+    },
+    {
+      "id": "block.78.text",
+      "text": "L'intermédiaire immobilier joue un rôle très important sur le marché immobilier du Portugal. Il vous aide à acheter et à vendre des biens immobiliers de manière simple et sûre. Si vous envisagez d'acheter votre première maison au Portugal, comprendre le rôle de l'intermédiaire peut vous être très utile."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Avantages de recourir à un intermédiaire"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Faire appel à un intermédiaire immobilier présente de nombreux avantages, en particulier pour ceux qui achètent leur première maison. Les principaux avantages sont les suivants :"
+    },
+    {
+      "id": "block.81.item.0",
+      "text": "Accès à de nombreux biens, y compris ceux qui ne sont pas publiquement annoncés."
+    },
+    {
+      "id": "block.81.item.1",
+      "text": "Connaissance approfondie du marché immobilier local, qui aide à repérer de bonnes opportunités."
+    },
+    {
+      "id": "block.81.item.2",
+      "text": "Compétences en négociation pouvant permettre d'obtenir de meilleurs prix et de meilleures conditions."
+    },
+    {
+      "id": "block.81.item.3",
+      "text": "Aide à se repérer dans le processus d'achat, y compris les questions juridiques et financières."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Avec un intermédiaire immobilier, le processus d'achat devient plus simple et moins stressant."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Comment choisir un intermédiaire fiable"
+    },
+    {
+      "id": "block.84.text",
+      "text": "Choisir le bon intermédiaire immobilier est essentiel pour réussir un achat. Voici quelques conseils pour trouver un intermédiaire fiable : 1 Vérifiez les qualifications et l'expérience de l'intermédiaire sur le marché immobilier. 2 Demandez des références et consultez les avis de clients précédents. 3 Assurez-vous que l'intermédiaire connaît bien la zone dans laquelle vous souhaitez acheter. 4 Exprimez clairement à l'intermédiaire vos besoins et vos attentes."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Coûts liés à l'intermédiaire"
+    },
+    {
+      "id": "block.86.text",
+      "text": "Les services d'un intermédiaire immobilier ont généralement un coût. Ces coûts peuvent varier selon l'agence et le service fourni. En général, l'acheteur ou le vendeur verse une commission à l'intermédiaire après la transaction. Lorsque vous envisagez d'acheter votre première maison au Portugal, intégrez les coûts de l'intermédiaire dans votre budget. Nombreux sont ceux qui estiment que les avantages de faire appel à un intermédiaire dépassent les coûts. Cela tient à l'efficacité et à la connaissance du marché qu'il apporte au processus."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Informations sur les impôts lors de l'achat d'un bien immobilier"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Lorsque l'on envisage d'acheter un bien immobilier au Portugal, il est essentiel de connaître les impôts. Ils représentent une part importante du coût d'achat. Il est important de connaître les différents impôts et la manière dont ils affectent le prix total."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Impôt municipal sur les transmissions"
+    },
+    {
+      "id": "block.90.text",
+      "text": "L'impôt municipal sur les transmissions (IMT) est dû lors de l'achat d'un bien immobilier. Le montant de l'IMT dépend de la valeur du bien et de sa localisation. Il peut varier de 0 % à 8 % de la valeur du bien. Pour les acheteurs d'une première maison, il est essentiel de bien comprendre l'IMT."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Dans certains cas, l'IMT peut être réduit, voire exonéré. Par exemple, si le bien est destiné à être votre habitation principale. Il est recommandé de consulter les barèmes de l'IMT pour en savoir plus sur les taux."
+    },
+    {
+      "id": "block.92.text",
+      "text": "Imposto de Selo"
+    },
+    {
+      "id": "block.93.text",
+      "text": "Le Imposto de Selo est perçu lors de l'achat de biens immobiliers. Il s'applique à l'acte authentique. Le taux est de 0,8 % de la valeur de la transaction. Cet impôt est payé par l'acquéreur lors de la signature de l'acte. Il s'agit d'une dépense supplémentaire à prendre en compte dans le budget."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Déductions fiscales disponibles"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Les impôts peuvent paraître lourds, mais certaines déductions peuvent aider. Par exemple, les intérêts des prêts hypothécaires peuvent être déduits de l'IRS. Pour bénéficier de ces déductions, il est important de conserver les justificatifs de toutes les dépenses. Consulter un professionnel de la fiscalité permet également de savoir quelles déductions sont possibles. Comprendre les impôts et les déductions est essentiel pour prendre de bonnes décisions. L'achat d'un logement implique de nombreuses considérations financières et juridiques."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Évaluation immobilière : comment cela fonctionne-t-il ?"
+    },
+    {
+      "id": "block.97.text",
+      "text": "La valeur d'un bien immobilier est déterminée à l'issue d'une évaluation détaillée. Ce processus est essentiel pour l'acquéreur comme pour le vendeur. Il permet de fixer un prix juste pour la transaction."
+    },
+    {
+      "id": "block.98.text",
+      "text": "Importance de l'évaluation"
+    },
+    {
+      "id": "block.99.text",
+      "text": "L'évaluation des biens immobiliers est essentielle pour plusieurs raisons. Tout d'abord, elle définit la valeur de marché, cruciale pour le financement immobilier et les autres transactions. Elle influence également la décision d'achat ou de vente."
+    },
+    {
+      "id": "block.100.text",
+      "text": "Méthodes d'évaluation"
+    },
+    {
+      "id": "block.101.text",
+      "text": "Il existe différentes méthodes pour évaluer les biens immobiliers. Parmi elles :"
+    },
+    {
+      "id": "block.102.item.0",
+      "text": "Méthode par comparaison : elle utilise des biens semblables vendus récemment comme référence."
+    },
+    {
+      "id": "block.102.item.1",
+      "text": "Méthode par le coût : elle calcule le coût de reconstruction du bien, en tenant compte de la dépréciation."
+    },
+    {
+      "id": "block.102.item.2",
+      "text": "Méthode par le rendement : elle évalue le potentiel de générer des revenus, par exemple au moyen de loyers."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Chaque méthode présente ses avantages. Le choix dépend des caractéristiques du bien et de l'objet de l'évaluation."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Le rôle de l'expert"
+    },
+    {
+      "id": "block.105.text",
+      "text": "L'expert joue un rôle essentiel dans le processus. Il s'agit de professionnels qui mettent leur expérience au service de la détermination de la valeur. Ils prennent en compte des facteurs tels que l'état du bien, sa localisation et les tendances du marché."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Suivre les étapes de l'achat d'un bien immobilier et réaliser une évaluation minutieuse est essentiel. Cela permet de prendre des décisions éclairées et d'éviter les mauvaises surprises."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Pour un crédit immobilier au Portugal, une évaluation précise est essentielle. Elle affecte directement le montant du prêt."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Qu'est-ce que l'acte de vente authentique ?"
+    },
+    {
+      "id": "block.109.text",
+      "text": "L'acte de vente authentique est un document clé. Il constitue le transfert officiel de propriété d'un bien immobilier. Il est indispensable pour que la transaction soit légale et protège les droits des deux parties."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Acheter un logement au Portugal exige de bien comprendre la procédure. Il est important de savoir ce qui se passe avant et pendant la signature, ainsi que les coûts engagés. Cela permet d'éviter les mauvaises surprises."
+    },
+    {
+      "id": "block.111.text",
+      "text": "Démarches avant la signature de l'acte"
+    },
+    {
+      "id": "block.112.text",
+      "text": "Avant la signature de l'acte, il y a des étapes importantes à suivre. Tout d'abord, il est crucial d'avoir tous les documents en règle. Cela comprend les documents personnels et les justificatifs de domicile."
+    },
+    {
+      "id": "block.113.text",
+      "text": "Il est également recommandé de faire inspecter le bien. Cela permet de vérifier son état et d'éviter les problèmes cachés. Par ailleurs, il est important de négocier les conditions de la vente avec le vendeur."
+    },
+    {
+      "id": "block.114.item.0",
+      "text": "Vérifier la documentation du bien immobilier"
+    },
+    {
+      "id": "block.114.item.1",
+      "text": "Réaliser une inspection du bien immobilier"
+    },
+    {
+      "id": "block.114.item.2",
+      "text": "Négocier les conditions de la vente"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Ce qui se passe pendant la signature de l'acte"
+    },
+    {
+      "id": "block.116.text",
+      "text": "Pendant la signature de l'acte, l'acquéreur et le vendeur signent le document devant un notaire. Le notaire vérifie l'identité des parties et s'assure qu'elles ont pleinement conscience de l'acte. Ainsi, la transaction est conforme à la loi."
+    },
+    {
+      "id": "block.117.text",
+      "text": "Ensuite, l'acte est enregistré au Registre foncier. Cela officialise le transfert de propriété."
+    },
+    {
+      "id": "block.118.line.0.part.0",
+      "text": "Étape"
+    },
+    {
+      "id": "block.118.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.118.line.1.part.0",
+      "text": "Rendez-vous chez le notaire"
+    },
+    {
+      "id": "block.118.line.1.part.2",
+      "text": "Signature de l'acte authentique en présence d'un notaire"
+    },
+    {
+      "id": "block.119.line.0.part.0",
+      "text": "Étape"
+    },
+    {
+      "id": "block.119.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.119.line.1.part.0",
+      "text": "Enregistrement foncier"
+    },
+    {
+      "id": "block.119.line.1.part.2",
+      "text": "Enregistrement officiel du transfert de propriété"
+    },
+    {
+      "id": "block.120.text",
+      "text": "Frais liés à l'acte authentique"
+    },
+    {
+      "id": "block.121.text",
+      "text": "Les frais de l'acte comprennent les émoluments du notaire et les impôts. Il est essentiel de connaître ces frais pour établir le budget de l'achat."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Il est recommandé de consulter un avocat ou un spécialiste de l'immobilier. Ils peuvent vous conseiller sur les frais et les démarches."
+    },
+    {
+      "id": "block.123.text",
+      "text": "Exemple de frais :"
+    },
+    {
+      "id": "block.124.line.0.part.0",
+      "text": "Frais"
+    },
+    {
+      "id": "block.124.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.124.line.0.part.4",
+      "text": "Montant approximatif"
+    },
+    {
+      "id": "block.124.line.1.part.0",
+      "text": "Émoluments du notaire"
+    },
+    {
+      "id": "block.124.line.1.part.2",
+      "text": "Honoraires perçus par le notaire"
+    },
+    {
+      "id": "block.124.line.1.part.4",
+      "text": "500 ­ 1,000"
+    },
+    {
+      "id": "block.124.line.2.part.0",
+      "text": "Impôt sur les transmissions"
+    },
+    {
+      "id": "block.124.line.2.part.2",
+      "text": "Impôt sur l'acquisition du bien immobilier"
+    },
+    {
+      "id": "block.124.line.2.part.4",
+      "text": "Variable"
+    },
+    {
+      "id": "block.125.text",
+      "text": "Considérations juridiques relatives à la propriété immobilière"
+    },
+    {
+      "id": "block.126.text",
+      "text": "L'achat d'un bien immobilier au Portugal implique plusieurs lois importantes. Il est essentiel de les connaître afin d'éviter des problèmes à l'avenir."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Protection du consommateur"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Lors de l'achat d'un bien immobilier, la protection du consommateur est primordiale. Le Portugal dispose de dispositions légales solides pour protéger les acquéreurs. Celles-ci garantissent que les informations soient claires et précises. Parmi ces protections figurent :"
+    },
+    {
+      "id": "block.129.item.0",
+      "text": "La garantie que les informations relatives au bien immobilier sont exactes et transparentes."
+    },
+    {
+      "id": "block.129.item.1",
+      "text": "Le droit à remboursement en cas de fraude ou d'informations trompeuses."
+    },
+    {
+      "id": "block.129.item.2",
+      "text": "La réglementation des pratiques de marketing et de vente."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Droits et obligations du propriétaire"
+    },
+    {
+      "id": "block.131.text",
+      "text": "Toute personne qui achète un bien immobilier au Portugal dispose de droits et d'obligations. Il est important de les connaître afin de respecter la loi. Parmi les droits figurent :"
+    },
+    {
+      "id": "block.132.item.0",
+      "text": "Droit d'usage et de jouissance de la propriété."
+    },
+    {
+      "id": "block.132.item.1",
+      "text": "Droit de vendre ou de louer la propriété. Certaines obligations comprennent :"
+    },
+    {
+      "id": "block.132.item.2",
+      "text": "Payer les impôts sur la propriété."
+    },
+    {
+      "id": "block.132.item.3",
+      "text": "Maintenir la propriété en bon état."
+    },
+    {
+      "id": "block.132.item.4",
+      "text": "Respecter les règles de construction et de zonage."
+    },
+    {
+      "id": "block.133.text",
+      "text": "Questions liées à la propriété"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Il existe des questions importantes concernant la propriété. Celles-ci incluent les litiges de bornage, les droits de passage et les responsabilités envers les voisins."
+    },
+    {
+      "id": "block.135.line.0.part.0",
+      "text": "Question"
+    },
+    {
+      "id": "block.135.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.135.line.0.part.4",
+      "text": "Considérations juridiques"
+    },
+    {
+      "id": "block.135.line.1.part.0",
+      "text": "Litiges de bornage"
+    },
+    {
+      "id": "block.135.line.1.part.2",
+      "text": "Conflits concernant les limites de la propriété."
+    },
+    {
+      "id": "block.135.line.1.part.4",
+      "text": "Il est essentiel de disposer d'une documentation précise et, si nécessaire, de recourir à la médiation."
+    },
+    {
+      "id": "block.135.line.2.part.0",
+      "text": "Droits de passage"
+    },
+    {
+      "id": "block.135.line.2.part.2",
+      "text": "Droits de passage permettant l'accès à des propriétés voisines."
+    },
+    {
+      "id": "block.135.line.2.part.4",
+      "text": "Ils doivent être clairement définis et enregistrés."
+    },
+    {
+      "id": "block.135.line.3.part.0",
+      "text": "Responsabilités envers les voisins"
+    },
+    {
+      "id": "block.135.line.3.part.2",
+      "text": "Responsabilité pour les dommages ou troubles causés aux voisins."
+    },
+    {
+      "id": "block.135.line.3.part.4",
+      "text": "Il est important de maintenir de bonnes relations et de résoudre les questions rapidement."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Comprendre ces lois aide à mieux gérer la propriété au Portugal."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Déménagement et adaptation au nouveau logement"
+    },
+    {
+      "id": "block.140.text",
+      "text": "Avec le nouveau logement, il est temps de vous préparer au déménagement. Faire de cet espace le vôtre peut être un défi, mais avec les bons préparatifs, cela devient plus facile. Le déménagement au Portugal peut être complexe, mais avec une bonne planification, vous vous adapterez bien."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Préparatifs du déménagement"
+    },
+    {
+      "id": "block.142.text",
+      "text": "Les préparatifs commencent bien avant le déménagement. Planifiez à l'avance, en commençant à organiser cartons et affaires. Établissez une liste de tout ce qui doit être emballé et commencez tôt pour éviter la précipitation."
+    },
+    {
+      "id": "block.143.text",
+      "text": "Envisagez de faire appel à des services de déménagement professionnels. Ils peuvent vous aider à emballer, transporter et déballer, ce qui rend l'ensemble moins stressant."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Comment adapter l'espace à vos besoins"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Une fois installé dans le nouveau logement, il est temps de l'adapter. Réfléchissez à la manière dont vous souhaitez utiliser chaque pièce et effectuez les ajustements nécessaires. Cela peut inclure des travaux, de la décoration ou la réorganisation de l'agencement."
+    },
+    {
+      "id": "block.146.text",
+      "text": "Ajoutez des éléments qui rendront l'espace plus accueillant et fonctionnel. Il peut s'agir d'étagères, du choix des couleurs des murs ou de l'ajout d'éclairage."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Communication avec les voisins et la communauté"
+    },
+    {
+      "id": "block.148.text",
+      "text": "S'intégrer à la communauté locale est essentiel. Cherchez à connaître vos voisins et participez aux activités communautaires. Cela crée un réseau de soutien et fait ressentir la maison davantage comme un foyer."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Se renseigner sur les services et ressources locaux est également utile. Cela inclut les écoles, les supermarchés et les services de santé, ce qui facilite la vie dans votre nouveau lieu de résidence."
+    },
+    {
+      "id": "block.150.text",
+      "text": "Conclusion et prochaines étapes"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Ce guide vous a aidé à comprendre comment acheter votre premier logement au Portugal. Acheter un logement exige de la planification et une bonne connaissance des étapes, telles que le financement et le crédit."
+    },
+    {
+      "id": "block.152.text",
+      "text": "Revoir les informations essentielles"
+    },
+    {
+      "id": "block.153.text",
+      "text": "Il est très important de revoir les informations avant de décider. Réfléchissez au budget, à l'emplacement et aux types de biens immobiliers. Il est également essentiel de bien comprendre le financement et les documents nécessaires."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Plénitude dans la décision d'achat"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Lorsque vous décidez d'acheter votre premier logement, vous devez vous sentir en confiance. Cela signifie choisir le bien immobilier adapté et comprendre les lois et les impôts, tels que l'impôt municipal sur les transmissions et l'impôt du timbre (Imposto de Selo)."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Ressources complémentaires pour les acheteurs"
+    },
+    {
+      "id": "block.157.text",
+      "text": "Pour faciliter l'achat de votre premier logement, n'hésitez pas à chercher un accompagnement supplémentaire. Envisagez de faire appel à un conseil financier et immobilier. Il est également utile de disposer d'un médiateur immobilier de confiance et d'explorer les options de financement."
+    },
+    {
+      "id": "block.158.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.159.text",
+      "text": "Quelles sont les principales étapes pour acheter son premier logement au Portugal ?"
+    },
+    {
+      "id": "block.160.text",
+      "text": "Tout d'abord, préparez votre dossier de crédit. Ensuite, étudiez le marché. Visitez les biens et évaluez-les. Enfin, négociez le prix et passez l'acte authentique."
+    },
+    {
+      "id": "block.161.text",
+      "text": "Comment puis-je financer l'achat de mon premier logement au Portugal ?"
+    },
+    {
+      "id": "block.162.text",
+      "text": "Il existe plusieurs prêts pour financer votre logement. Les conditions varient d'une banque à l'autre. Comparez bien les offres."
+    },
+    {
+      "id": "block.163.text",
+      "text": "Quels sont les impôts applicables à l'achat d'un bien immobilier au Portugal ?"
+    },
+    {
+      "id": "block.164.text",
+      "text": "Vous paierez l'impôt municipal sur les transmissions (Imposto Municipal sobre Transmissões) et l'impôt du timbre (Imposto de Selo). Explorez les déductions fiscales afin de réduire vos impôts."
+    },
+    {
+      "id": "block.165.text",
+      "text": "Quel est le rôle du médiateur immobilier dans le processus d'achat d'un logement ?"
+    },
+    {
+      "id": "block.166.text",
+      "text": "Le médiateur vous aide à trouver le logement idéal et négocie le prix. Il est essentiel de choisir un médiateur de confiance."
+    },
+    {
+      "id": "block.167.text",
+      "text": "Comment puis-je évaluer la valeur marchande d'un bien immobilier ?"
+    },
+    {
+      "id": "block.168.text",
+      "text": "L'évaluation des biens immobiliers repose sur des méthodes spécifiques. Un expert immobilier professionnel fournit une estimation précise de la valeur."
+    },
+    {
+      "id": "block.169.text",
+      "text": "Quelles sont les considérations juridiques importantes en matière de propriété immobilière ?"
+    },
+    {
+      "id": "block.170.text",
+      "text": "Renseignez-vous sur la protection des consommateurs ainsi que sur les droits et devoirs du propriétaire. Évitez les problèmes juridiques."
+    },
+    {
+      "id": "block.171.text",
+      "text": "Que dois-je prendre en compte lors d'un déménagement dans un nouveau logement ?"
+    },
+    {
+      "id": "block.172.text",
+      "text": "Préparez le déménagement. Adaptez l'espace à vos besoins. Échangez avec vos voisins et intégrez-vous à la communauté."
+    },
+    {
+      "id": "block.173.text",
+      "text": "Quels sont les avantages d'acheter un logement au Portugal ?"
+    },
+    {
+      "id": "block.174.text",
+      "text": "Être propriétaire est précieux. Investir à long terme apporte sécurité et stabilité à la famille."
+    },
+    {
+      "id": "block.175.text",
+      "text": "Comment puis-je préparer les documents nécessaires à l'achat d'un logement ?"
+    },
+    {
+      "id": "block.176.text",
+      "text": "Rassemblez les documents personnels et ceux relatifs au bien immobilier. Les certificats et les licences sont indispensables."
+    }
+  ]
+}

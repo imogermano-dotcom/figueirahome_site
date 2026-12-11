@@ -1,0 +1,203 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "f8f452e8effe3844a35c43f4490a8343133bd7d63202f83e27a50893f683393d",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Vendre"
+    },
+    {
+      "id": "meta.title",
+      "text": "Les questions à poser avant de confier votre bien à une agence immobilière"
+    },
+    {
+      "id": "meta.description",
+      "text": "Vendre un logement est un processus passionnant, mais il peut aussi être difficile et prendre énormément de temps."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "9 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Les questions à poser avant de confier votre bien à une agence immobilière"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Vendre un logement est un processus passionnant, mais il peut aussi être difficile et prendre énormément de temps. La plupart des ventes sont réalisées par une agence immobilière, et il est courant que les propriétaires choisissent de travailler avec une agence immobilière pour les aider à vendre leur logement (même s'ils ne commencent pas dès le départ par tenter une vente entre particuliers). Toutefois, avant de confier la vente de votre logement à un agent immobilier, il est important de poser quelques questions afin de vous assurer que vous choisissez le bon professionnel pour cette mission. Expérience sur le marché ? Sur les marques dites internationales, il est courant que ce soit l'agent immobilier qui assume l'ensemble de l'investissement marketing pour vendre votre logement. Si l'agent immobilier a peu d'expérience, il risque non seulement de ne pas commercialiser votre bien de la meilleure façon, mais aussi de ne pas disposer des moyens financiers nécessaires pour investir dans des photographes, des campagnes marketing, etc. Posez les questions suivantes à l'agent immobilier :"
+    },
+    {
+      "id": "block.1.item.0",
+      "text": "Quelle est votre expérience sur le marché immobilier ?"
+    },
+    {
+      "id": "block.1.item.1",
+      "text": "Travaillez-vous à temps plein dans cette activité ?"
+    },
+    {
+      "id": "block.1.item.2",
+      "text": "Depuis combien de temps travaillez-vous dans ce domaine ?"
+    },
+    {
+      "id": "block.1.item.3",
+      "text": "Quel est votre taux de réussite en matière de ventes ? Combien de biens avez-vous vendus l'année dernière ? Disposer d'un agent expérimenté est important, car cela signifie qu'il possède des connaissances dans le secteur, qu'il connaît le marché et ses tendances, et qu'il maîtrise bien le processus de vente."
+    },
+    {
+      "id": "block.2.text",
+      "text": "Quelle est la stratégie marketing ?"
+    },
+    {
+      "id": "block.3.text",
+      "text": "Interrogez l'agence sur sa stratégie marketing pour la vente de votre logement. Comment prévoyez-vous de annoncer votre logement ? Quels sont vos projets pour attirer des acquéreurs ? Les bons agents immobiliers disposent d'une stratégie marketing solide qui permet de garantir que votre logement soit vu par le plus grand nombre possible d'acquéreurs. Voici quelques éléments qui doivent être mis en œuvre pour assurer une bonne stratégie marketing :"
+    },
+    {
+      "id": "block.4.item.0",
+      "text": "Marketing en ligne : le marketing en ligne est l'un des moyens les plus efficaces pour promouvoir un bien. Les réseaux sociaux, les sites d'annonces, les portails immobiliers et Google Ads sont quelques-uns des outils qui peuvent être utilisés pour toucher un public plus large."
+    },
+    {
+      "id": "block.4.item.1",
+      "text": "Photos et vidéos professionnelles : la réalisation de photos et de vidéos professionnelles peut constituer une stratégie marketing importante pour vendre un bien au Portugal. La qualité des images est essentielle pour attirer l'attention des acquéreurs potentiels et mettre en valeur les meilleures caractéristiques du bien. Un professionnel sait réaliser des photographies de haute qualité, qui montrent le meilleur du bien et mettent en avant ses atouts uniques. De plus, un professionnel a accès à des équipements et à des techniques avancées, comme les drones, pour capturer des images aériennes ou panoramiques du bien."
+    },
+    {
+      "id": "block.4.item.2",
+      "text": "Annonces imprimées : les annonces imprimées restent une stratégie marketing utilisée par la plupart des agences au Portugal, mais elles ont de moins en moins d'impact et génèrent de moins en moins de contacts d'acquéreurs. Cependant, les panneaux installés sur des emplacements stratégiques et les flyers distribués dans le voisinage du bien peuvent contribuer à susciter un certain intérêt."
+    },
+    {
+      "id": "block.4.item.3",
+      "text": "Home staging : le home staging est une technique marketing qui consiste à préparer le bien pour la vente. L'idée est de créer un environnement attrayant et accueillant, qui aide les acquéreurs à se projeter dans leur future maison. Le home staging comprend le rangement, l'organisation et la décoration du bien, afin qu'il puisse être présenté de manière plus attrayante."
+    },
+    {
+      "id": "block.4.item.4",
+      "text": "Visites virtuelles à 360 degrés : il s'agit d'un outil puissant et utile pour visiter un bien à distance. Il permet aux acquéreurs potentiels d'explorer le bien en détail, de gagner du temps et de l'argent, et de filtrer les acquéreurs potentiels. C'est un moyen efficace de présenter un bien à des acquéreurs situés n'importe où dans le monde, en mettant en valeur ses caractéristiques et ses atouts de manière réaliste et attrayante."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Dans notre agence, en plus de ce qui est inclus ci-dessus, nous allons encore plus loin de la manière suivante :"
+    },
+    {
+      "id": "block.6.item.0",
+      "text": "Planification et mise en œuvre de campagnes de marketing digital, incluant la production et le montage vidéo pour les réseaux sociaux et Google."
+    },
+    {
+      "id": "block.6.item.1",
+      "text": "Vidéo professionnelle présentée par un consultant"
+    },
+    {
+      "id": "block.6.item.2",
+      "text": "Email marketing : envoi du bien à une base de données segmentée de clients"
+    },
+    {
+      "id": "block.6.item.3",
+      "text": "Production et montage de vidéo professionnelle, avec recours à un drone pour la captation d'images et de vidéos panoramiques (aériennes) du bien"
+    },
+    {
+      "id": "block.6.item.4",
+      "text": "Réalisation d'une visite 3D pour découvrir le bien en perspective, permettant au client d'effectuer une visite (presque) réelle à distance (le client bénéficie d'une visite virtuelle beaucoup plus réaliste que la visite à 360 degrés)"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Quel est le montant de la commission ?"
+    },
+    {
+      "id": "block.8.text",
+      "text": "Interrogez l'agent immobilier sur sa commission et sur ses honoraires. Quel est son taux de commission et comment est-il calculé ? Quelle est la durée du mandat ? Une exclusivité est-elle obligatoire ou non ? Il est important de connaître les frais liés à la vente de votre logement et le montant que l'agent immobilier espère recevoir en rémunération de son travail."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Quelle est la valeur correcte du bien ?"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Évaluer correctement la valeur d'un bien est essentiel pour une vente rapide et réussie. Une étude de marché approfondie est indispensable pour garantir que le prix du bien soit en phase avec les prix du marché actuels et reflète de manière appropriée les caractéristiques, les atouts et la localisation du bien."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Malheureusement, il est toutefois fréquent que certains conseillers immobiliers proposent un prix d'estimation plus élevé, afin d'impressionner le client et de gagner sa confiance, même si cela peut conduire à un prix surévalué et à une vente plus lente, voire infructueuse. Ensuite, ces conseillers exercent une forte pression pour faire baisser le prix, ce qui peut entraîner pour le propriétaire une perte financière considérable."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Il est important de rappeler qu'un prix surévalué peut éloigner les acheteurs potentiels, et qu'un prix trop bas peut laisser penser qu'il y a un problème avec le bien. Une étude de marché approfondie et une évaluation appropriée de la valeur du bien peuvent aider à fixer un prix juste et compétitif, qui attire les acheteurs et contribue à garantir une vente rapide et réussie. Demandez plusieurs études de marché et ne vous laissez pas séduire par la meilleure estimation, faites preuve d'esprit critique."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Comment allez-vous présenter ma maison aux acheteurs ?"
+    },
+    {
+      "id": "block.14.text",
+      "text": "Demandez à l'agent immobilier quelle est son idée sur la manière dont il va convaincre les acheteurs d'acquérir votre maison. Quels sont les meilleurs atouts de votre maison ? L'agent doit avoir des idées claires et des stratégies pour présenter votre maison aux acheteurs, afin qu'ils puissent comprendre le potentiel de votre maison."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Quelle est votre disponibilité ?"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Interrogez l'agent immobilier sur sa disponibilité et ses horaires de travail. Il est important de savoir quand il est disponible pour faire visiter votre maison aux acheteurs et pour répondre à toutes les questions qui pourraient se poser tout au long du processus de vente. Certains ne sont pas prêts à sacrifier les jours fériés, les week-ends et les soirées, et d'autres ne travaillent même qu'à temps partiel. Ce n'est pas ce dont vous avez besoin pour vendre votre bien."
+    },
+    {
+      "id": "block.17.text",
+      "text": "Avez-vous des références d'autres clients ?"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Demandez à l'agent immobilier s'il dispose de références d'autres clients qui ont travaillé avec lui par le passé. Il est important de savoir ce que pensent les autres clients de l'agent et de son travail. Cela peut vous aider à évaluer si l'agent est la bonne personne pour vendre votre maison."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Conditions de partage de la transaction avec d'autres agences"
+    },
+    {
+      "id": "block.20.text",
+      "text": "Outre le choix d'un agent expérimenté et fiable, il est important de comprendre les conditions dans lesquelles la vente sera partagée avec d'autres agences immobilières."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Certaines agences immobilières ne partagent la vente qu'avec d'autres agences de leur propre réseau, tandis que d'autres peuvent être disposées à partager la vente avec des agences extérieures à leur réseau. D'autres encore ne procèdent pas de manière habituelle (50 %/50 %), mais appliquent un pourcentage moindre lorsque l'acheteur est présenté par une agence extérieure au réseau. En général, il est courant que les agents immobiliers reçoivent la moitié de la commission totale lorsqu'ils partagent un"
+    },
+    {
+      "id": "block.22.text",
+      "text": "transaction avec une autre agence, mais il existe des cas où une agence n'est pas disposée à verser la moitié de la commission, ce qui peut conduire l'agent à rechercher une autre affaire plus rentable, renonçant ainsi à la vente de votre bien."
+    },
+    {
+      "id": "block.23.text",
+      "text": "En conclusion, il est important de prendre en compte les politiques de partage des ventes lorsque vous choisissez un agent immobilier. Il est essentiel de demander quelles sont les politiques de partage des ventes de l'agent, y compris avec quelles agences il partage la transaction et dans quelles conditions. En comprenant ces éléments, les propriétaires peuvent prendre des décisions éclairées et choisir l'agent adéquat pour les aider à vendre leur bien avec succès."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Garantie"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Certaines agences immobilières au Portugal offrent une garantie et un droit de résiliation du contrat si le plan de marketing convenu n'est pas respecté. Cette garantie apporte aux propriétaires davantage de sécurité lorsqu'ils font appel à une agence, en leur permettant de résilier le contrat si l'agence ne remplit pas ses obligations."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Cela peut être particulièrement utile lorsque le plan de marketing convenu est déterminant pour la vente du bien, ou lorsque le non-respect de ce plan risque d'entraîner une perte financière ou des retards importants dans le processus de vente. La garantie et le droit de résiliation du contrat donnent aux propriétaires davantage de pouvoir et de contrôle sur le processus de vente, en veillant à ce que le plan de marketing convenu soit respecté et que les objectifs de vente soient atteints."
+    },
+    {
+      "id": "block.27.text",
+      "text": "Il est toutefois important de vérifier les conditions de la garantie et du droit de résiliation du contrat avant de faire appel à une agence immobilière. Certaines agences peuvent prévoir des clauses spécifiques qui limitent l'application de la garantie ou exigent que les propriétaires remplissent certaines obligations avant de résilier le contrat. Il est essentiel de lire et de bien comprendre les termes du contrat avant de le signer, afin de s'assurer que l'accord est équitable et adapté à vos besoins."
+    },
+    {
+      "id": "block.28.text",
+      "text": "En conclusion, la garantie et le droit de résiliation du contrat peuvent offrir aux propriétaires davantage de sécurité et de contrôle dans le processus de vente de leur bien immobilier. En veillant à ce que l'agence immobilière respecte le plan de marketing convenu, les propriétaires renforcent leur capacité à mener une vente réussie et évitent les pertes financières ou les retards dans le processus de vente. Il est néanmoins important de lire et de bien comprendre les conditions de la garantie et du droit de résiliation du contrat avant de signer le mandat avec une agence immobilière."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Conclusion"
+    },
+    {
+      "id": "block.30.text",
+      "text": "En somme, avant de mettre votre maison en vente, il est important de effectuer des recherches et de choisir un agent immobilier fiable et expérimenté. En posant des questions pertinentes et en obtenant des réponses claires, les propriétaires peuvent mieux se faire une idée de ce qu'ils doivent attendre du processus de vente et avoir davantage confiance dans les décisions qu'ils prennent."
+    },
+    {
+      "id": "block.31.text",
+      "text": "Outre les questions mentionnées précédemment, il est toujours judicieux de demander quelle stratégie de marketing l'agent utilisera pour promouvoir le bien, ainsi que le rôle que jouera le propriétaire dans le processus de vente. Il est également important de se renseigner sur le montant de la commission, les politiques de partage de la transaction et les frais liés à la vente."
+    },
+    {
+      "id": "block.32.text",
+      "text": "En définitive, l'objectif est de trouver un agent immobilier qui comprenne vos besoins et qui s'engage à vous aider à obtenir le meilleur prix et les conditions de vente les plus favorables pour votre bien (et non uniquement à percevoir sa commission). En posant les bonnes questions, les propriétaires peuvent prendre des décisions éclairées et vivre une expérience de vente plus positive et plus réussie."
+    }
+  ]
+}

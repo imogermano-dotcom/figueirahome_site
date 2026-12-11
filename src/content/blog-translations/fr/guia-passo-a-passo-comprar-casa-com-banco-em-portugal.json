@@ -1,0 +1,1055 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "cb988b789b6f31312f3c27b074984a9d02add6223994ab75d2994ae7e012c2c5",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Acheter"
+    },
+    {
+      "id": "meta.title",
+      "text": "Guide pas à pas : acheter une maison avec un prêt bancaire au Portugal"
+    },
+    {
+      "id": "meta.description",
+      "text": "Acheter une maison est un processus complexe. Il commence par la définition du budget et se termine par l'obtention d'un crédit immobilier. Au Portugal, de nombreuses personnes ont recours aux banques pour financer l'achat."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "17 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Guide pas à pas : acheter une maison avec un prêt bancaire au Portugal"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Acheter une maison est un processus complexe. Il commence par la définition du budget et se termine par l'obtention d'un crédit immobilier. Au Portugal, de nombreuses personnes ont recours aux banques pour financer l'achat. Dans ce guide, vous allez découvrir les étapes d'un financement immobilier adapté à vos besoins. Il est essentiel de comprendre les exigences et les conditions des établissements financiers. Choisir la bonne banque et savoir comment fonctionne le financement immobilier est crucial. Cela peut faire toute la différence pour l'achat de votre maison."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Qu'est-ce qu'un crédit immobilier ?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Comprendre le crédit immobilier est essentiel pour quiconque souhaite acheter une maison. Ce prêt est destiné à acquérir un bien immobilier."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Définition du crédit immobilier"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Le crédit immobilier est un prêt à long terme. Il est accordé par des établissements financiers pour acheter une maison. Le logement acquis sert de garantie au prêt. Il est important de noter que ce crédit ne se limite pas aux logements neufs. Il peut également servir à acheter des terrains ou à réaliser des travaux sur des biens immobiliers."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Types de crédit immobilier"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Sur le marché portugais, il existe plusieurs types de crédit immobilier. Les principaux sont :"
+    },
+    {
+      "id": "block.7.item.0",
+      "text": "Crédit immobilier à taux fixe : le taux d'intérêt ne change pas pendant toute la durée du prêt."
+    },
+    {
+      "id": "block.7.item.1",
+      "text": "Crédit immobilier à taux variable : le taux d'intérêt peut évoluer dans le temps, en suivant des indices de référence."
+    },
+    {
+      "id": "block.7.item.2",
+      "text": "Crédit immobilier mixte : combine un taux fixe et un taux variable."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Avantages de recourir à une banque"
+    },
+    {
+      "id": "block.9.text",
+      "text": "Recourir à une banque pour un crédit immobilier présente des avantages. Parmi eux :"
+    },
+    {
+      "id": "block.10.item.0",
+      "text": "Taux d'intérêt compétitifs : les banques proposent des taux attractifs, en particulier pour les personnes ayant un bon historique de crédit."
+    },
+    {
+      "id": "block.10.item.1",
+      "text": "Souplesse des durées de remboursement : les banques permettent de choisir des durées de remboursement adaptées à vos besoins financiers."
+    },
+    {
+      "id": "block.10.item.2",
+      "text": "Service de conseil : les banques disposent de professionnels pour vous aider à choisir le meilleur crédit immobilier."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Lorsque vous envisagez un crédit immobilier, il est crucial d'analyser les conditions proposées par la banque. Comparez différentes options afin de trouver celle qui vous convient le mieux."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Comment choisir la bonne banque ?"
+    },
+    {
+      "id": "block.13.text",
+      "text": "Choisir la bonne banque est très important lorsque l'on demande un crédit pour acheter une maison. Le marché propose de nombreuses options. Il est essentiel de comparer les offres et les services des banques."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Comparaison des offres de différentes banques"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Lorsque vous comparez les offres bancaires, examinez plusieurs éléments. Cela inclut les taux d'intérêt, les commissions et les conditions de paiement. Établir un tableau comparatif permet de visualiser les différences."
+    },
+    {
+      "id": "block.16.line.0.part.0",
+      "text": "Banque"
+    },
+    {
+      "id": "block.16.line.0.part.2",
+      "text": "Taux d'intérêt"
+    },
+    {
+      "id": "block.16.line.0.part.4",
+      "text": "Commissions"
+    },
+    {
+      "id": "block.16.line.0.part.6",
+      "text": "Conditions de remboursement"
+    },
+    {
+      "id": "block.16.line.1.part.0",
+      "text": "Banque A"
+    },
+    {
+      "id": "block.16.line.1.part.2",
+      "text": "2,5 %"
+    },
+    {
+      "id": "block.16.line.1.part.4",
+      "text": "1 %"
+    },
+    {
+      "id": "block.16.line.1.part.6",
+      "text": "Jusqu'à 30 ans"
+    },
+    {
+      "id": "block.16.line.2.part.0",
+      "text": "Banque B"
+    },
+    {
+      "id": "block.16.line.2.part.2",
+      "text": "2,2 %"
+    },
+    {
+      "id": "block.16.line.2.part.4",
+      "text": "0,5 %"
+    },
+    {
+      "id": "block.16.line.2.part.6",
+      "text": "Jusqu'à 25 ans"
+    },
+    {
+      "id": "block.16.line.3.part.0",
+      "text": "Banque C"
+    },
+    {
+      "id": "block.16.line.3.part.2",
+      "text": "2,8 %"
+    },
+    {
+      "id": "block.16.line.3.part.4",
+      "text": "1,2 %"
+    },
+    {
+      "id": "block.16.line.3.part.6",
+      "text": "Jusqu'à 35 ans"
+    },
+    {
+      "id": "block.17.text",
+      "text": "Analyse des taux d'intérêt"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Les taux d'intérêt sont très importants. Un taux plus bas peut vous faire économiser beaucoup d'argent. Il est important de savoir si le taux est fixe ou variable et comment cela affecte le montant de vos mensualités."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Importance du service client"
+    },
+    {
+      "id": "block.20.text",
+      "text": "Le service client est très important. Une banque offrant un bon service vous aide beaucoup, surtout en cas de problème. Recherchez des banques proposant plusieurs canaux de communication."
+    },
+    {
+      "id": "block.21.text",
+      "text": "En tenant compte de ces points et en comparant les offres, vous ferez un meilleur choix. Vous obtiendrez ainsi un crédit immobilier avantageux."
+    },
+    {
+      "id": "block.22.text",
+      "text": "Documents nécessaires pour demander un crédit"
+    },
+    {
+      "id": "block.23.text",
+      "text": "Pour demander un crédit afin d'acheter un logement, il est essentiel de disposer de tous les documents requis. Les banques demandent plusieurs documents pour analyser votre demande."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Identification personnelle et justificatifs"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Tout d'abord, vous devez présenter des documents attestant de votre identité. Il s'agit notamment de la carte d'identité ou du passeport. Il est également nécessaire de justifier de votre domicile, par exemple avec une facture d'eau ou d'électricité."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Documents relatifs à l'origine des revenus"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Pour démontrer que vous êtes en mesure de rembourser le crédit, vous devez justifier de vos revenus. Cela peut se faire avec des bulletins de salaire, des déclarations de revenus (IRS) et d'autres documents financiers."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Informations sur le bien immobilier"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Enfin, vous devez fournir des détails sur le logement que vous souhaitez acheter. Cela comprend le contrat de vente et les autres documents relatifs à la transaction immobilière."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Voici un récapitulatif des documents nécessaires :"
+    },
+    {
+      "id": "block.31.line.0.part.0",
+      "text": "Type de document"
+    },
+    {
+      "id": "block.31.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.31.line.0.part.4",
+      "text": "Exemples"
+    },
+    {
+      "id": "block.31.line.1.part.0",
+      "text": "Identification personnelle"
+    },
+    {
+      "id": "block.31.line.1.part.2",
+      "text": "Documents attestant de l'identité du demandeur"
+    },
+    {
+      "id": "block.31.line.1.part.4",
+      "text": "Carte d'identité, Passeport"
+    },
+    {
+      "id": "block.31.line.2.part.0",
+      "text": "Justificatifs de revenus"
+    },
+    {
+      "id": "block.31.line.2.part.2",
+      "text": "Documents attestant les revenus du demandeur"
+    },
+    {
+      "id": "block.31.line.2.part.4",
+      "text": "Bulletins de salaire, déclarations d'IRS"
+    },
+    {
+      "id": "block.31.line.3.part.0",
+      "text": "Informations relatives au bien immobilier"
+    },
+    {
+      "id": "block.31.line.3.part.2",
+      "text": "Documents relatifs à l'achat du bien immobilier"
+    },
+    {
+      "id": "block.31.line.3.part.4",
+      "text": "Contrat de promesse d'achat et de vente"
+    },
+    {
+      "id": "block.34.text",
+      "text": "Compréhension des coûts associés"
+    },
+    {
+      "id": "block.35.text",
+      "text": "Acheter un logement implique plus que le prix initial. Il est essentiel de comprendre l'ensemble des coûts engagés. Ainsi, vous évitez les mauvaises surprises lors de l'achat."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Taux d'intérêt et spread"
+    },
+    {
+      "id": "block.37.text",
+      "text": "Les taux d'intérêt constituent un coût important lors du financement d'un logement. Ils peuvent être fixes ou variables. Il est crucial de savoir comment ils affectent votre prêt. Le spread est un montant supplémentaire qui varie selon la banque et les conditions du prêt."
+    },
+    {
+      "id": "block.38.item.0",
+      "text": "Taux d'intérêt fixe : reste le même pendant une certaine période."
+    },
+    {
+      "id": "block.38.item.1",
+      "text": "Taux d'intérêt variable : évolue avec le marché."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Commissions et frais d'ouverture"
+    },
+    {
+      "id": "block.40.text",
+      "text": "Il existe également des commissions et des frais en plus des taux d'intérêt. Les commissions d'ouverture sont versées à la banque pour le traitement du prêt. Elles peuvent varier fortement d'une banque à l'autre."
+    },
+    {
+      "id": "block.41.text",
+      "text": "1 Commission d'ouverture : versée au début du prêt."
+    },
+    {
+      "id": "block.42.text",
+      "text": "2 Commission de gestion de compte : versée régulièrement pour maintenir le compte."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Impôts liés à l'achat d'un bien immobilier"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Les impôts liés à l'achat d'un bien immobilier constituent un autre coût important. Au Portugal, vous devez prendre en compte l'impôt municipal sur les transmissions onéreuses (IMT) et les frais notariés."
+    },
+    {
+      "id": "block.45.item.0",
+      "text": "IMT : impôt calculé sur la base de la valeur de la transaction."
+    },
+    {
+      "id": "block.45.item.1",
+      "text": "Frais notariés : coûts de l'acte authentique d'achat."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Le processus d'approbation du crédit immobilier"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Comprendre le processus d'approbation du crédit immobilier aide à l'achat de votre logement. Ce processus comprend plusieurs étapes importantes. Elles déterminent si vous pouvez obtenir un prêt pour acheter un bien immobilier."
+    },
+    {
+      "id": "block.48.text",
+      "text": "Analyse de crédit par la banque"
+    },
+    {
+      "id": "block.49.text",
+      "text": "L'analyse de crédit est essentielle dans le processus. La banque vérifie si vous pouvez rembourser le prêt. Elle examine vos revenus, votre historique de crédit et vos dettes. Cela permet de décider si vous êtes un bon candidat au crédit."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Délai moyen d'instruction"
+    },
+    {
+      "id": "block.51.text",
+      "text": "Le délai d'approbation varie d'une banque à l'autre. Il faut généralement de 15 à 30 jours pour obtenir la décision. Toutefois, des facteurs tels que votre situation financière et l'efficacité de la banque peuvent influer sur ce délai."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Motifs possibles de refus"
+    },
+    {
+      "id": "block.53.text",
+      "text": "Une banque peut refuser votre demande pour plusieurs raisons. Un historique de crédit négatif, des revenus insuffisants pour le prêt et des dettes sont fréquents. Connaître ces motifs aide à améliorer vos chances. Comprendre le processus d'approbation du crédit immobilier vous prépare mieux. Cela augmente vos chances de réussite dans la demande de crédit."
+    },
+    {
+      "id": "block.54.text",
+      "text": "L'importance de l'évaluation du bien immobilier"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Évaluer un bien immobilier est essentiel pour savoir quel montant de crédit vous pouvez demander. Lorsque vous souhaitez obtenir un crédit pour acheter une maison, la banque veut s'assurer que le bien vaut suffisamment pour le montant du prêt."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Qu'est-ce qu'une évaluation ?"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Une évaluation immobilière consiste pour un expert à estimer la valeur du bien sur le marché. Il examine l'emplacement, l'état de conservation et les caractéristiques du bien."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Comment l'évaluation est-elle déterminée ?"
+    },
+    {
+      "id": "block.59.text",
+      "text": "Pour déterminer la valeur du bien, les experts prennent en compte plusieurs facteurs. Ils considèrent la superficie, le nombre de chambres et de salles de bains, l'âge du bien et les conditions du marché. Ils comparent également le bien avec d'autres biens vendus récemment dans le secteur."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Incidence de l'évaluation sur le crédit"
+    },
+    {
+      "id": "block.61.text",
+      "text": "La valeur de l'évaluation influe sur le crédit que vous pouvez obtenir. Si le bien est évalué à un montant inférieur à celui que vous avez payé, la banque peut ne pas accorder la totalité du crédit. Elle peut aussi en accorder un montant moindre. Comprendre le fonctionnement de l'évaluation est essentiel pour obtenir le crédit nécessaire à l'achat d'une maison."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Comprendre l'évaluation du bien vous aide à acheter une maison avec un crédit au Portugal. Vous serez mieux préparé à la procédure."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Le rôle du notaire dans l'achat"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Lorsqu'on achète une maison, le notaire est indispensable. Il valide la transaction et protège les intérêts des parties. Le notaire veille à ce que tout soit réalisé conformément à la loi."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Fonction du notaire"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Le notaire vérifie la légalité des documents. Il s'assure également que les parties connaissent leurs droits et obligations."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Documentation nécessaire à l'acte authentique"
+    },
+    {
+      "id": "block.68.text",
+      "text": "La documentation nécessaire comprend :"
+    },
+    {
+      "id": "block.69.item.0",
+      "text": "Identification des parties concernées (acheteur et vendeur)"
+    },
+    {
+      "id": "block.69.item.1",
+      "text": "Documents relatifs au bien (extrait du registre foncier, etc.)"
+    },
+    {
+      "id": "block.69.item.2",
+      "text": "Justificatif de paiement de l'impôt dû"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Une documentation précise évite les retards et les problèmes."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Coûts liés au notaire"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Les coûts varient selon la valeur de la transaction. Ils comprennent :"
+    },
+    {
+      "id": "block.73.line.0.part.0",
+      "text": "Description"
+    },
+    {
+      "id": "block.73.line.0.part.2",
+      "text": "Coût approximatif"
+    },
+    {
+      "id": "block.73.line.1.part.0",
+      "text": "Honoraires du notaire"
+    },
+    {
+      "id": "block.73.line.1.part.2",
+      "text": "0,5 % de la valeur de la transaction"
+    },
+    {
+      "id": "block.73.line.2.part.0",
+      "text": "Frais d'acte"
+    },
+    {
+      "id": "block.73.line.2.part.2",
+      "text": "200 ­ 500"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Accords et contrats : ce qu'il faut savoir"
+    },
+    {
+      "id": "block.75.text",
+      "text": "Il est essentiel de bien lire les contrats lorsqu'on achète une maison. Les contrats de crédit immobilier sont complexes. Ils définissent les conditions du prêt accordé par la banque."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Lecture attentive des contrats"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Signer un contrat de crédit immobilier est une étape importante. Vous vous engagez sur les conditions du contrat. Il est donc important de lire chaque clause avec attention. N'hésitez pas à demander des éclaircissements à la banque ou à un conseiller financier si une clause ne vous semble pas totalement claire."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Clauses importantes à prendre en compte"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Certaines clauses sont particulièrement importantes. Elles doivent être examinées avec une attention toute particulière :"
+    },
+    {
+      "id": "block.80.item.0",
+      "text": "Taux d'intérêt : Vérifiez si le taux est fixe, variable ou mixte et comment il peut affecter vos mensualités."
+    },
+    {
+      "id": "block.80.item.1",
+      "text": "Conditions de remboursement : Renseignez-vous sur la manière et le moment où le prêt doit être remboursé."
+    },
+    {
+      "id": "block.80.item.2",
+      "text": "Pénalités de retard : Informez-vous sur les pénalités applicables en cas de retard de paiement."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Propriété du bien et conditions de paiement"
+    },
+    {
+      "id": "block.82.text",
+      "text": "La propriété du bien dépend du paiement conformément au contrat. Il est essentiel de bien comprendre l'échéancier des paiements. Ainsi que les conséquences des retards. Bien comprendre les accords et les contrats permet d'éviter les mauvaises surprises. Ainsi, l'achat de votre logement se déroulera sereinement et en toute sécurité."
+    },
+    {
+      "id": "block.83.text",
+      "text": "L'importance de l'assurance-vie"
+    },
+    {
+      "id": "block.84.text",
+      "text": "L'assurance-vie est essentielle pour protéger votre famille. Elle est importante lorsque vous achetez un logement avec un financement. Comprendre l'assurance vous aide à assurer votre sécurité financière."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Qu'est-ce qu'une assurance-vie ?"
+    },
+    {
+      "id": "block.86.text",
+      "text": "Une assurance-vie est un contrat conclu entre vous et la compagnie d'assurance. Vous versez des primes. Si vous décédez, la compagnie d'assurance verse une somme d'argent à votre famille."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Avantages d'une assurance"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Souscrire une assurance-vie apporte de nombreux avantages. Par exemple :"
+    },
+    {
+      "id": "block.89.item.0",
+      "text": "Protection financière : Elle préserve le niveau de vie de votre famille."
+    },
+    {
+      "id": "block.89.item.1",
+      "text": "Remboursement des dettes : Elle peut permettre de rembourser le prêt immobilier, évitant ainsi une perte."
+    },
+    {
+      "id": "block.89.item.2",
+      "text": "Couverture des frais : Elle aide à faire face aux frais d'obsèques et à d'autres dépenses urgentes."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Coûts associés à l'assurance-vie"
+    },
+    {
+      "id": "block.91.text",
+      "text": "Le coût de l'assurance-vie varie selon l'âge, l'état de santé et le montant assuré. Il est essentiel de :"
+    },
+    {
+      "id": "block.92.item.0",
+      "text": "Comparer les offres : Recherchez les meilleures options proposées par les différentes compagnies d'assurance."
+    },
+    {
+      "id": "block.92.item.1",
+      "text": "Bien comprendre les conditions : Lisez attentivement le contrat afin de savoir ce qui est couvert et ce qui ne l'est pas."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Avec une assurance-vie, votre famille sera financièrement protégée. Cela vous apporte la tranquillité d'esprit pendant le remboursement de votre prêt immobilier."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Conséquences du retard de paiement"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Lorsque vous ne payez pas les mensualités de votre crédit immobilier dans les délais, cela peut entraîner des difficultés financières. Il est essentiel de bien comprendre les risques afin d'éviter des problèmes."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Pénalités et intérêts de retard"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Si vous êtes en retard de paiement, la banque peut appliquer des intérêts et des pénalités. Ces frais peuvent rendre le crédit beaucoup plus coûteux."
+    },
+    {
+      "id": "block.98.text",
+      "text": "Un retard d'une seule semaine peut augmenter le montant de la mensualité. Il est important de connaître ces frais afin d'éviter toute mauvaise surprise."
+    },
+    {
+      "id": "block.99.line.0.part.0",
+      "text": "Type de pénalité"
+    },
+    {
+      "id": "block.99.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.99.line.0.part.4",
+      "text": "Montant approximatif"
+    },
+    {
+      "id": "block.99.line.1.part.0",
+      "text": "Intérêts de retard"
+    },
+    {
+      "id": "block.99.line.1.part.2",
+      "text": "5 % par an"
+    },
+    {
+      "id": "block.99.line.2.part.0",
+      "text": "Pénalité de retard"
+    },
+    {
+      "id": "block.99.line.2.part.2",
+      "text": "Intérêts appliqués sur le montant de la"
+    },
+    {
+      "id": "block.99.line.2.part.4",
+      "text": "2 % du montant de l'échéance"
+    },
+    {
+      "id": "block.99.line.3.part.0",
+      "text": "Commission de recouvrement"
+    },
+    {
+      "id": "block.99.line.3.part.2",
+      "text": "échéance en retard"
+    },
+    {
+      "id": "block.99.line.3.part.4",
+      "text": "50 par échéance"
+    },
+    {
+      "id": "block.100.line.0.part.2",
+      "text": "Pénalité appliquée sur le montant de la"
+    },
+    {
+      "id": "block.100.line.1.part.2",
+      "text": "échéance"
+    },
+    {
+      "id": "block.101.line.0.part.2",
+      "text": "Commission perçue par la banque pour chaque"
+    },
+    {
+      "id": "block.101.line.1.part.2",
+      "text": "échéance en retard"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Incidence sur la cote de crédit"
+    },
+    {
+      "id": "block.103.text",
+      "text": "Un retard de paiement peut nuire à votre cote de crédit. Une mauvaise cote peut rendre difficile l'obtention d'un crédit à l'avenir."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Une mauvaise cote peut également entraîner une hausse des taux d'intérêt des futurs prêts. Cela peut rendre le crédit plus coûteux."
+    },
+    {
+      "id": "block.105.text",
+      "text": "Options en cas de difficultés financières"
+    },
+    {
+      "id": "block.106.text",
+      "text": "Si vous rencontrez des difficultés financières et ne pouvez pas rembourser votre crédit, contactez rapidement la banque. Bien souvent, elle peut vous aider à trouver des solutions. Les banques peuvent proposer une restructuration du crédit ou une période de différé. Il est important de consulter la banque afin d'examiner les options disponibles."
+    },
+    {
+      "id": "block.107.item.0",
+      "text": "Contactez la banque pour discuter de vos options."
+    },
+    {
+      "id": "block.107.item.1",
+      "text": "Envisagez une restructuration de votre crédit."
+    },
+    {
+      "id": "block.107.item.2",
+      "text": "Évaluez la possibilité de regrouper vos dettes."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Que faire après l'achat du logement ?"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Acheter un bien immobilier est une étape importante. Il est essentiel de suivre certaines démarches clés. Cela garantit que tout se déroule correctement et que vous vous sentez en sécurité en tant que propriétaire."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Enregistrement du bien immobilier"
+    },
+    {
+      "id": "block.111.text",
+      "text": "L'enregistrement du bien immobilier est essentiel. Il officialise le transfert de propriété à votre nom. Pour cela, vous devez présenter la documentation appropriée au Registre des biens immobiliers. Enregistrer le bien est crucial pour prouver que vous en êtes le propriétaire. Cette formalité est également nécessaire pour obtenir l'inscription au registre foncier et pour les transactions futures."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Responsabilités du propriétaire"
+    },
+    {
+      "id": "block.113.text",
+      "text": "En tant que propriétaire d'un logement, vous avez plusieurs responsabilités. L'entretien du bien en bon état en fait partie. Cela permet d'éviter les problèmes et de préserver la sécurité et le confort. Vous devez également payer les impôts et taxes, comme l'IMI (impôt municipal sur les biens immobiliers). Connaître ces obligations permet d'éviter des surprises désagréables."
+    },
+    {
+      "id": "block.114.line.0.part.0",
+      "text": "Responsabilité"
+    },
+    {
+      "id": "block.114.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.114.line.1.part.0",
+      "text": "Entretien du bien immobilier"
+    },
+    {
+      "id": "block.114.line.1.part.2",
+      "text": "Effectuer des réparations et des travaux d'entretien réguliers afin de maintenir le bien immobilier en bon état."
+    },
+    {
+      "id": "block.114.line.2.part.0",
+      "text": "Paiement des impôts"
+    },
+    {
+      "id": "block.114.line.2.part.2",
+      "text": "Payer les impôts et taxes liés au bien, comme la taxe foncière (IMI)."
+    },
+    {
+      "id": "block.114.line.3.part.0",
+      "text": "Assurance du bien immobilier"
+    },
+    {
+      "id": "block.114.line.3.part.2",
+      "text": "Souscrire une assurance pour protéger le bien immobilier contre les dommages ou les pertes."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Entretien et préservation du bien immobilier"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Maintenir le bien immobilier en bon état est essentiel. Cela préserve sa valeur et garantit la sécurité. Effectuer des inspections, des réparations et maintenir les parties communes propres sont des aspects importants."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Il est également important de rester attentif aux mises à jour et aux modernisations. Par exemple, remplacer les équipements anciens ou réaliser des travaux pour améliorer l'efficacité énergétique."
+    },
+    {
+      "id": "block.119.text",
+      "text": "Suivre ces étapes et bien comprendre vos responsabilités en tant que propriétaire vous apporte sécurité et tranquillité pour votre nouvelle maison."
+    },
+    {
+      "id": "block.120.text",
+      "text": "Considérations finales sur l'achat d'une maison"
+    },
+    {
+      "id": "block.121.text",
+      "text": "Acheter une maison est une grande décision financière. Il est essentiel de disposer d'un plan financier solide. Une planification adéquate peut faire toute la différence."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Planification financière à long terme"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Une planification financière à long terme est cruciale. Elle permet de gérer le coût de l'achat, y compris le crédit immobilier et les taux d'intérêt. Il est important de savoir si vous pouvez payer et de comprendre comment le marché peut affecter vos finances."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Pour une planification financière efficace, suivez ces conseils :"
+    },
+    {
+      "id": "block.125.item.0",
+      "text": "Définissez un budget réaliste pour l'achat et l'entretien de la maison."
+    },
+    {
+      "id": "block.125.item.1",
+      "text": "Prenez en compte les taux d'intérêt et la manière dont ils peuvent évoluer dans le temps."
+    },
+    {
+      "id": "block.125.item.2",
+      "text": "Prévoyez des imprévus et des changements sur le marché."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Tendances du marché immobilier"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Comprendre les tendances du marché immobilier est important. Le marché peut évoluer en raison de facteurs économiques, politiques et sociaux."
+    },
+    {
+      "id": "block.128.line.0.part.0",
+      "text": "Facteur"
+    },
+    {
+      "id": "block.128.line.0.part.2",
+      "text": "Impact sur le marché"
+    },
+    {
+      "id": "block.128.line.1.part.0",
+      "text": "Taux d'intérêt"
+    },
+    {
+      "id": "block.128.line.1.part.2",
+      "text": "Influencent le coût du crédit immobilier"
+    },
+    {
+      "id": "block.128.line.2.part.0",
+      "text": "Conditions économiques"
+    },
+    {
+      "id": "block.128.line.2.part.2",
+      "text": "Affectent l'offre et la demande de biens immobiliers"
+    },
+    {
+      "id": "block.128.line.3.part.0",
+      "text": "Politiques gouvernementales"
+    },
+    {
+      "id": "block.128.line.3.part.2",
+      "text": "Peuvent encourager ou restreindre l'achat de biens immobiliers"
+    },
+    {
+      "id": "block.129.text",
+      "text": "Conseils pour les nouveaux propriétaires"
+    },
+    {
+      "id": "block.130.text",
+      "text": "En tant que nouveau propriétaire, il est important d'être préparé. Voici quelques conseils :"
+    },
+    {
+      "id": "block.131.item.0",
+      "text": "Réalisez une inspection détaillée du bien immobilier avant de finaliser l'achat."
+    },
+    {
+      "id": "block.131.item.1",
+      "text": "Prenez en compte l'emplacement et les commodités environnantes."
+    },
+    {
+      "id": "block.131.item.2",
+      "text": "Prévoyez un entretien régulier et des réparations."
+    },
+    {
+      "id": "block.132.text",
+      "text": "En suivant ces conseils, vous serez mieux préparé pour acheter une maison. Ainsi, vous profiterez pleinement de votre nouveau bien immobilier."
+    },
+    {
+      "id": "block.133.text",
+      "text": "Questions fréquentes sur le crédit immobilier"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Acheter une maison est une étape importante. Bien comprendre le crédit immobilier est essentiel. De nombreuses personnes ont des questions sur le processus, de l'amortissement à la possibilité de transférer le crédit."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Comment fonctionne l'amortissement du prêt ?"
+    },
+    {
+      "id": "block.136.text",
+      "text": "L'amortissement du prêt consiste à rembourser le crédit au fil du temps. Il s'effectue au moyen de mensualités. Ces mensualités comprennent des intérêts et une part du capital emprunté."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Il existe différentes manières d'amortir le prêt, notamment l'amortissement constant ou la mensualité fixe."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Avec l'amortissement constant, le montant de la mensualité diminue au fil du temps. En effet, les intérêts sont calculés sur le capital restant dû. En revanche, la mensualité fixe reste identique pendant toute la durée du prêt."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Que faire si vous n'obtenez pas l'accord de crédit ?"
+    },
+    {
+      "id": "block.140.text",
+      "text": "Si vous n'obtenez pas l'approbation du crédit, il est important d'en comprendre les raisons. Les banques analysent votre capacité de remboursement, votre historique de crédit et le rapport entre le montant du prêt et la valeur du bien immobilier."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Si le refus est dû à une mauvaise cote de crédit, vous pouvez améliorer votre score. Pour cela, vous pouvez rembourser les dettes en cours et éviter de contracter de nouveaux crédits inutiles. En outre, le recours à une caution ou la proposition de garanties supplémentaires peut contribuer à obtenir l'approbation."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Peut-on transférer le crédit immobilier vers une autre banque ?"
+    },
+    {
+      "id": "block.143.text",
+      "text": "Oui, il est possible de transférer le crédit immobilier vers une autre banque. Ce processus est appelé « transfert de crédit immobilier ». Cela peut être avantageux si vous trouvez de meilleures conditions auprès d'un autre établissement."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Il est toutefois important d'évaluer les coûts du transfert. Ceux-ci comprennent les commissions et les frais de clôture du contrat avec la banque actuelle. Il est recommandé de procéder à une analyse détaillée afin de vous assurer que le transfert vous est bénéfique."
+    },
+    {
+      "id": "block.145.text",
+      "text": "Avantages du recours à un conseiller immobilier"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Lorsque vous envisagez d'acheter une maison, il est essentiel de connaître les avantages d'un conseiller immobilier. Il vous apporte des conseils précieux tout au long du processus."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Avantages d'un conseiller"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Faire appel à un conseiller immobilier présente plusieurs avantages :"
+    },
+    {
+      "id": "block.149.item.0",
+      "text": "Connaissance du marché : il connaît bien le marché immobilier. Cela permet de trouver le logement idéal."
+    },
+    {
+      "id": "block.149.item.1",
+      "text": "Négociation : il peut négocier à votre place. Vous obtenez ainsi un bon prix."
+    },
+    {
+      "id": "block.149.item.2",
+      "text": "Accompagnement personnalisé : il vous propose des conseils adaptés à vos besoins et à vos objectifs."
+    },
+    {
+      "id": "block.150.text",
+      "text": "Comment choisir un bon conseiller"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Pour choisir un bon conseiller immobilier, tenez compte des points suivants : 1 Expérience : recherchez une personne ayant une solide expérience du marché. 2 Réputation : vérifiez ce que d'autres clients ont dit à son sujet. 3 Spécialisation : assurez-vous que le conseiller maîtrise ce dont vous avez besoin."
+    },
+    {
+      "id": "block.152.text",
+      "text": "Coûts liés au conseil immobilier"
+    },
+    {
+      "id": "block.153.text",
+      "text": "Les coûts d'un conseiller immobilier peuvent varier. Il est important de :"
+    },
+    {
+      "id": "block.154.item.0",
+      "text": "Comprendre les honoraires qu'il pratique."
+    },
+    {
+      "id": "block.154.item.1",
+      "text": "Comparer ces coûts aux avantages que vous pouvez en tirer."
+    },
+    {
+      "id": "block.155.text",
+      "text": "Compte tenu de ces points, vous pourrez mieux décider si vous souhaitez faire appel à un conseiller immobilier. Ainsi, vous profiterez de tous les avantages qu'il peut vous offrir."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Dernières étapes avant la finalisation de l'achat"
+    },
+    {
+      "id": "block.157.text",
+      "text": "L'achat d'une maison est un processus complexe. Il comporte plusieurs étapes importantes. Vous êtes maintenant sur le point de finaliser votre achat. Il est essentiel de vérifier certains aspects cruciaux."
+    },
+    {
+      "id": "block.158.text",
+      "text": "Vérification de la qualité du bien immobilier"
+    },
+    {
+      "id": "block.159.text",
+      "text": "Vérifiez que le bien immobilier est en bon état avant de finaliser l'achat. Il est important de vérifier s'il est nécessaire d'effectuer des réparations ou des travaux d'entretien."
+    },
+    {
+      "id": "block.160.text",
+      "text": "Documents finaux et livraisons"
+    },
+    {
+      "id": "block.161.text",
+      "text": "Assurez-vous que tous les documents nécessaires sont en règle. Cela comprend l'acte authentique, le certificat du registre foncier et les autres documents pertinents."
+    },
+    {
+      "id": "block.162.text",
+      "text": "Signature de l'acte authentique et entrée dans le bien immobilier"
+    },
+    {
+      "id": "block.163.text",
+      "text": "La signature de l'acte authentique est la dernière étape formelle. Après la signature, vous pourrez prendre possession du bien immobilier. Assurez-vous que toutes les conditions sont remplies avant de conclure la transaction. En suivant ces dernières étapes, vous serez prêt à finaliser l'achat de votre maison en toute confiance."
+    },
+    {
+      "id": "block.164.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.165.text",
+      "text": "Comment fonctionne l'amortissement du prêt ?"
+    },
+    {
+      "id": "block.166.text",
+      "text": "L'amortissement du prêt est le processus de remboursement du crédit. Il s'effectue au moyen de mensualités. Ces mensualités comprennent des intérêts et du capital."
+    },
+    {
+      "id": "block.167.text",
+      "text": "Que faire si le crédit immobilier n'est pas approuvé ?"
+    },
+    {
+      "id": "block.168.text",
+      "text": "Si le crédit n'est pas approuvé, analysez les raisons. Améliorez votre situation financière ou votre dossier. Vous pouvez vous adresser à une autre banque ou revoir les conditions."
+    },
+    {
+      "id": "block.169.text",
+      "text": "Est-il possible de transférer le crédit immobilier vers une autre banque ?"
+    },
+    {
+      "id": "block.170.text",
+      "text": "Oui, il est possible de changer de banque. Cela implique de transférer le solde vers un autre établissement. Cela peut être avantageux si la nouvelle banque propose de meilleures conditions."
+    },
+    {
+      "id": "block.171.text",
+      "text": "Quels sont les documents nécessaires pour demander un crédit immobilier ?"
+    },
+    {
+      "id": "block.172.text",
+      "text": "Vous avez besoin d'une pièce d'identité et de justificatifs de revenus. Des informations sur le bien immobilier et sur votre situation financière sont également nécessaires."
+    },
+    {
+      "id": "block.173.text",
+      "text": "Comment est déterminée l'évaluation du bien immobilier ?"
+    },
+    {
+      "id": "block.174.text",
+      "text": "Un expert de la banque procède à l'évaluation. Il prend en compte l'emplacement, l'état du bien immobilier et ses caractéristiques."
+    },
+    {
+      "id": "block.175.text",
+      "text": "Quelles sont les conséquences d'un retard de paiement du crédit immobilier ?"
+    },
+    {
+      "id": "block.176.text",
+      "text": "Les retards peuvent entraîner des pénalités et des intérêts de retard. Ils affectent votre cote de crédit. Il est essentiel de contacter la banque si vous rencontrez des difficultés."
+    },
+    {
+      "id": "block.177.text",
+      "text": "Quelle est l'importance de l'assurance-vie dans le cadre du crédit immobilier ?"
+    },
+    {
+      "id": "block.178.text",
+      "text": "L'assurance-vie est essentielle. Elle protège le crédit immobilier en cas de décès. Ainsi, les héritiers ne restent pas redevables de dettes."
+    },
+    {
+      "id": "block.179.text",
+      "text": "Que dois-je faire après l'achat de la maison ?"
+    },
+    {
+      "id": "block.180.text",
+      "text": "Faites enregistrer le bien immobilier et prenez connaissance de vos responsabilités. Maintenez le bien immobilier en bon état. Il est essentiel de rembourser le crédit à temps."
+    }
+  ]
+}

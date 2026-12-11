@@ -1,0 +1,763 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "42009f307399c4dbc5531414205ea6abe725e2a9b26b3caa5aa637870e1345ff",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Acheter"
+    },
+    {
+      "id": "meta.title",
+      "text": "Hausse de l'IMT pour les non-résidents : impacts et réactions du marché immobilier"
+    },
+    {
+      "id": "meta.description",
+      "text": "Vous êtes-vous informé des dernières nouveautés du marché immobilier portugais ? La hausse de l'IMT pour les non-résidents suscite un grand débat. Le Portugal a besoin de 150 à 200 000 logements, en raison du manque d'habitations."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Hausse de l'IMT pour les non-résidents : impacts et réactions du marché immobilier"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Vous êtes-vous informé des dernières nouveautés du marché immobilier portugais ? La hausse de l'IMT pour les non-résidents suscite un grand débat. Le Portugal a besoin de 150 à 200 000 logements, en raison du manque d'habitations. Ce déficit de logements exerce une pression sur le secteur de la construction. De nombreux promoteurs immobiliers affirment opérer « à la limite ». Ces changements ont un fort impact sur le marché. Lorsque nous analyserons les effets de ces changements, vous comprendrez mieux. L'impôt sur l'achat d'un logement fait évoluer le marché immobilier."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Qu'est-ce que l'IMT et comment il affecte les non-résidents"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Acheter un bien au Portugal implique de comprendre l'IMT. L'IMT, ou Imposto Municipal sobre as Transmissões (impôt municipal sur les transmissions), est perçu sur la vente de biens immobiliers. Il est essentiel pour les personnes qui ne résident pas au Portugal. Cet impôt peut considérablement modifier le prix d'une propriété. Il est indispensable de savoir comment il fonctionne et comment il affecte les non-résidents."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Définition de l'IMT"
+    },
+    {
+      "id": "block.4.text",
+      "text": "L'IMT est un impôt sur la vente de biens immobiliers. Pour les personnes qui ne résident pas au Portugal, il est calculé sur la valeur du bien. Les taux de l'IMT évoluent avec la loi et peuvent varier fortement."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Importance de l'IMT pour le marché immobilier"
+    },
+    {
+      "id": "block.6.text",
+      "text": "L'IMT est déterminant pour les transactions immobilières au Portugal. Pour les personnes qui ne vivent pas dans le pays, bien comprendre l'IMT permet de prendre de meilleures décisions d'investissement."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Voici quelques points importants concernant l'IMT :"
+    },
+    {
+      "id": "block.8.item.0",
+      "text": "Il influence le coût total d'acquisition d'un bien."
+    },
+    {
+      "id": "block.8.item.1",
+      "text": "Il peut affecter la rentabilité d'un investissement immobilier."
+    },
+    {
+      "id": "block.8.item.2",
+      "text": "C'est un facteur à prendre en compte dans le choix entre différentes options d'investissement. L'IMT aide également les municipalités à se développer. Il contribue au développement local et aux infrastructures."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Modifications récentes de l'IMT pour les non-résidents"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Les nouvelles règles de l'IMT pour les non-résidents ont été introduites récemment. Elles s'inscrivent dans une réforme plus large du secteur du logement. Ces changements ont suscité des critiques de la part du secteur immobilier."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Les investisseurs non-résidents souhaitant acquérir des biens au Portugal sont concernés. Ils estiment que les nouvelles règles sont difficiles à accepter."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Contexte des changements"
+    },
+    {
+      "id": "block.13.text",
+      "text": "Le gouvernement portugais affirme que ces changements visent à réguler le marché immobilier. Il souhaite donner la priorité aux résidents dans l'achat de logements. Cependant, beaucoup soutiennent que cela pourrait décourager les investissements étrangers."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Les modifications de l'IMT ont été annoncées dans le cadre d'un ensemble de mesures pour le secteur du logement. L'objectif est de rendre le marché plus accessible aux résidents. Toutefois, cela suscite des inquiétudes chez les investisseurs étrangers."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Règles et taux mis à jour"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Les nouvelles règles de l'IMT pour les non-résidents prévoient des taux plus élevés. Voici les principales modifications présentées dans le tableau ci-dessous :"
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Type d'acquisition"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Taux précédent"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Taux actuel"
+    },
+    {
+      "id": "block.17.line.1.part.0",
+      "text": "Acquisition d'un bien immobilier urbain"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "6 %"
+    },
+    {
+      "id": "block.17.line.1.part.4",
+      "text": "8 %"
+    },
+    {
+      "id": "block.17.line.2.part.0",
+      "text": "Acquisition d'un bien rural"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "5%"
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "7%"
+    },
+    {
+      "id": "block.17.line.3.part.0",
+      "text": "Acquisition d'un bien à usage de résidence principale"
+    },
+    {
+      "id": "block.17.line.3.part.2",
+      "text": "2%"
+    },
+    {
+      "id": "block.17.line.3.part.4",
+      "text": "3%"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Ces modifications augmentent fortement les coûts d'achat pour les non-résidents. Cela peut modifier les décisions d'investissement sur le marché immobilier portugais."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Implications financières pour les non-résidents lors de l'achat d'un logement"
+    },
+    {
+      "id": "block.20.text",
+      "text": "La hausse de l'IMT pour les non-résidents modifie sensiblement l'achat de biens immobiliers au Portugal. Cette hausse fait augmenter les coûts d'acquisition. Elle rend l'achat de propriétés plus difficile pour les investisseurs étrangers."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Hausse des coûts d'acquisition"
+    },
+    {
+      "id": "block.22.text",
+      "text": "Avec le nouvel IMT, les non-résidents paient désormais davantage. Cela peut modifier la décision d'investir au Portugal, surtout pour ceux qui ne connaissent pas bien les nouveaux taux. Par exemple, un non-résident qui achète un logement de 500 000 euros paiera nettement plus d'IMT. Cette hausse peut fortement influencer le choix du lieu et du type d'investissement."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Comparaison avec l'IMT pour les résidents"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Il est essentiel de comparer les taux d'IMT applicables aux résidents et aux non-résidents. Les résidents au Portugal peuvent bénéficier d'exonérations ou de taux réduits dans certaines situations, par exemple lors de l'achat de leur résidence habituelle. En revanche, les non-résidents paient davantage. Cela peut affecter l'attractivité du marché immobilier portugais pour les investisseurs étrangers. L'écart des taux peut modifier les schémas d'investissement. Lorsque l'on envisage l'achat d'un bien au Portugal, il est crucial de prendre en compte ces différences. Et de bien planifier ses finances. Cela est particulièrement important si vous envisagez le régime de la résidence non habituelle."
+    },
+    {
+      "id": "block.25.text",
+      "text": "Réactions du marché immobilier portugais"
+    },
+    {
+      "id": "block.26.text",
+      "text": "La hausse de l'IMT pour les non-résidents transforme sensiblement le marché immobilier au Portugal. Les agents immobiliers et les investisseurs étrangers ont des opinions importantes. Elles montrent comment ces changements affectent le secteur."
+    },
+    {
+      "id": "block.27.text",
+      "text": "Avis des agents immobiliers"
+    },
+    {
+      "id": "block.28.text",
+      "text": "Les agents immobiliers se montrent préoccupés par le nouvel IMT. Beaucoup ont constaté une diminution des demandes de renseignements de la part de non-résidents intéressés par l'achat de biens au Portugal."
+    },
+    {
+      "id": "block.29.item.0",
+      "text": "Recul des ventes : de nombreux agents signalent une baisse des ventes à des non-résidents."
+    },
+    {
+      "id": "block.29.item.1",
+      "text": "Évolution des profils d'acquéreurs : certains agents ont remarqué que les rares non-résidents qui achètent encore se concentrent davantage sur des investissements de luxe."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Un agent immobilier expérimenté a déclaré : « Les nouvelles règles de l'IMT éloignent de nombreux acquéreurs non-résidents. C'est regrettable, car le Portugal était une destination très attractive pour les investissements immobiliers. »"
+    },
+    {
+      "id": "block.31.text",
+      "text": "Perspectives des investisseurs étrangers"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Les investisseurs étrangers ont également été touchés par les modifications de l'IMT. Beaucoup reconsidèrent leur stratégie d'investissement au Portugal en raison de la hausse des coûts. 1 Réévaluation des investissements : certains investisseurs réexaminent s'il vaut toujours la peine de continuer à"
+    },
+    {
+      "id": "block.33.text",
+      "text": "investir au Portugal. 2 Recherche d'alternatives : d'autres explorent des marchés immobiliers alternatifs dans d'autres"
+    },
+    {
+      "id": "block.34.text",
+      "text": "pays. Un investisseur étranger a affirmé : « La hausse de l'IMT rend le Portugal moins compétitif par rapport à d'autres destinations européennes. Nous devrons revoir nos priorités. » En résumé, les réactions à l'alourdissement de l'IMT pour les non-résidents traduisent à la fois une adaptation et une inquiétude sur le marché immobilier portugais. Il est essentiel pour les agents et les investisseurs de suivre ces évolutions et d'ajuster leurs stratégies si nécessaire."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Analyse du comportement des acquéreurs non-résidents"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Les tendances d'investissement immobilier des non-résidents ont sensiblement évolué avec la hausse de l'IMT. Ce changement reflète les nouvelles politiques fiscales et les stratégies d'investissement des acquéreurs."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Tendances d'achat avant et après l'alourdissement"
+    },
+    {
+      "id": "block.38.text",
+      "text": "Avant la hausse de l'IMT, les non-résidents étaient attirés par le marché immobilier portugais. Les prix étaient compétitifs et le climat favorable. Mais, avec l'augmentation de l'impôt, la demande a diminué, en particulier chez ceux qui recherchent un rendement plus élevé."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Aujourd'hui, les acquéreurs non-résidents sont plus prudents. Ils recherchent des investissements offrant de bons rendements à long terme."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Évolution du profil d'investissement"
+    },
+    {
+      "id": "block.41.text",
+      "text": "La hausse de l'IMT a modifié le profil d'investissement des non-résidents. Ceux-ci privilégient désormais les zones touristiques, où la location saisonnière est la plus recherchée. Les investisseurs accordent aussi davantage d'importance à la rentabilité et à la valorisation du bien à long terme. Ils ne se concentrent plus seulement sur l'achat d'une résidence au Portugal."
+    },
+    {
+      "id": "block.42.item.0",
+      "text": "Demande de biens immobiliers dans les zones touristiques"
+    },
+    {
+      "id": "block.42.item.1",
+      "text": "Investissement dans des projets de rénovation urbaine"
+    },
+    {
+      "id": "block.42.item.2",
+      "text": "Recentrage sur la rentabilité à long terme La critique du secteur immobilier montre la nécessité d'une adaptation aux nouvelles conditions. Les agents immobiliers et les promoteurs doivent répondre aux attentes des acheteurs non-résidents."
+    },
+    {
+      "id": "block.43.text",
+      "text": "L'impact sur le secteur du tourisme"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Les changements de l'IMT pour les non-résidents affectent fortement le tourisme au Portugal. Si vous êtes investisseur ou touriste, vous vous demandez peut-être comment ces changements transforment le marché immobilier touristique."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Lien entre tourisme et marché immobilier"
+    },
+    {
+      "id": "block.46.text",
+      "text": "Le lien entre tourisme et marché immobilier est complexe. De nombreux touristes achètent des biens au Portugal. Il peut s'agir de vacances ou d'un investissement, avec une mise en location auprès d'autres touristes. Cette dynamique contribue largement à l'économie locale. Avec les nouvelles règles de l'IMT, les non-résidents peuvent payer davantage pour acquérir des biens. Cela peut modifier la décision d'investir sur le marché immobilier touristique."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Effets à long terme des nouvelles règles"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Les nouvelles règles de l'IMT ont des effets profonds sur le tourisme. Parmi les effets importants figurent :"
+    },
+    {
+      "id": "block.49.item.0",
+      "text": "Baisse de la demande de biens immobiliers de la part des non-résidents, en raison de la hausse des coûts."
+    },
+    {
+      "id": "block.49.item.1",
+      "text": "Évolution des modes d'investissement sur le marché immobilier touristique."
+    },
+    {
+      "id": "block.49.item.2",
+      "text": "Impact sur l'économie locale, en particulier dans les zones fortement dépendantes du tourisme."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Il est essentiel de comprendre ces effets pour prendre des décisions éclairées en matière d'investissement sur le marché immobilier touristique au Portugal. Les autorités portugaises suivent ces évolutions. Elles peuvent prendre des mesures pour atténuer les effets négatifs sur le tourisme."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Questions juridiques et administratives pour les non-résidents"
+    },
+    {
+      "id": "block.52.text",
+      "text": "Lorsque vous envisagez d'acheter un bien au Portugal, les non-résidents sont confrontés à plusieurs questions juridiques et administratives. Il est essentiel de bien comprendre ces points pour réaliser une transaction fluide et réussie."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Si vous êtes non-résident, il est important de savoir quels documents sont nécessaires pour acheter un bien au Portugal. Cela comprend :"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Documents requis"
+    },
+    {
+      "id": "block.55.item.0",
+      "text": "NIF (Número de Identificação Fiscal, numéro d'identification fiscale) – indispensable à toute transaction financière au Portugal."
+    },
+    {
+      "id": "block.55.item.1",
+      "text": "Justificatif de domicile – il peut s'agir d'une facture de services publics ou d'un relevé bancaire."
+    },
+    {
+      "id": "block.55.item.2",
+      "text": "Pièces d'identité – passeport ou carte de citoyen."
+    },
+    {
+      "id": "block.55.item.3",
+      "text": "Justificatif de capacité financière – relevés bancaires ou autres documents attestant de votre capacité à réaliser l'achat."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Il est également crucial de comprendre les implications du régime de résidence non habituelle et la manière dont il peut affecter votre situation fiscale au Portugal."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Difficultés courantes rencontrées"
+    },
+    {
+      "id": "block.58.text",
+      "text": "Les non-résidents se heurtent souvent aux difficultés de la bureaucratie portugaise. Parmi ces difficultés figurent :"
+    },
+    {
+      "id": "block.59.item.0",
+      "text": "Comprendre et respecter les exigences légales spécifiques aux non-résidents."
+    },
+    {
+      "id": "block.59.item.1",
+      "text": "Naviguer dans le système fiscal portugais et comprendre les implications de l'IMT (Imposto Municipal sobre as Transmissões, taxe municipale sur les transmissions)."
+    },
+    {
+      "id": "block.59.item.2",
+      "text": "Bénéficier d'avantages fiscaux, comme l'exonération d'IMT dans certains cas."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Avec les bonnes informations et une bonne préparation, vous pouvez surmonter ces obstacles et réaliser votre achat de manière efficace."
+    },
+    {
+      "id": "block.61.text",
+      "text": "Alternatives pour les non-résidents sur le marché immobilier"
+    },
+    {
+      "id": "block.62.text",
+      "text": "Les non-résidents disposent de plusieurs options pour investir au Portugal. Le marché immobilier offre de nombreuses opportunités. Celles-ci peuvent répondre aux besoins et aux objectifs des investisseurs internationaux."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Autres options d'investissement au Portugal"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Les non-résidents peuvent investir dans des fonds immobiliers. Cela permet de diversifier le portefeuille sans gérer de biens. La rénovation urbaine et les projets de réhabilitation sont également de bonnes options. Ils sont soutenus par des incitations gouvernementales. Une autre option consiste à investir dans des biens touristiques. Cela comprend les hôtels ou les hébergements de courte durée. Ces biens peuvent être rentables avec la hausse du tourisme au Portugal. Les non-résidents peuvent également investir dans la location de longue durée. Cela offre une source de revenus stable."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Comparaisons avec les marchés internationaux"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Il est important de comparer les opportunités et les défis du Portugal avec ceux d'autres marchés. Des pays comme l'Espagne et l'Italie présentent des conditions similaires. Cependant, chaque marché a ses propres dynamiques et politiques d'incitation. La stabilité politique et économique du Portugal est un atout majeur. Le régime de résidence par investissement est également attractif pour les investisseurs non-résidents. Mais il est crucial de comprendre les différences en matière d'IMT sur l'achat d'un logement ainsi que les autres coûts. En résumé, les non-résidents disposent de plusieurs options pour investir au Portugal, des fonds immobiliers aux biens touristiques. Comparer ces options avec les marchés internationaux aide à prendre des décisions éclairées. Cela peut maximiser les rendements."
+    },
+    {
+      "id": "block.67.text",
+      "text": "L'avis des experts sur les évolutions de l'IMT"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Des experts du secteur immobilier et des économistes ont partagé leurs points de vue sur les évolutions de l'IMT. Leurs analyses aident à comprendre comment ces changements affectent le marché immobilier au Portugal."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Commentaires des économistes"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Les économistes ont critiqué les changements de l'IMT. Ils estiment que ces changements pourraient ralentir le marché immobilier. La hausse des coûts pour les non-résidents pourrait rendre le Portugal moins attractif pour les investissements immobiliers."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Certains économistes pensent également que ces changements pourraient avoir un impact négatif sur l'économie portugaise. Le secteur immobilier joue un rôle très important dans le PIB."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Analyses des experts du secteur immobilier"
+    },
+    {
+      "id": "block.73.text",
+      "text": "Les experts du secteur immobilier s'accordent à dire que les changements de l'IMT modifieront le comportement des acheteurs non-résidents. Ils estiment que les investisseurs se tourneront vers d'autres options sur d'autres marchés européens."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Certains experts pensent également que ces changements pourraient profiter au marché de la location. En effet, les propriétaires pourraient préférer louer leurs biens plutôt que de les vendre."
+    },
+    {
+      "id": "block.75.text",
+      "text": "L'analyse des experts est essentielle pour comprendre les évolutions de l'IMT. Alors que le marché s'adapte aux nouvelles règles, il est important de suivre de près les développements. Et d'ajuster les stratégies si nécessaire."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Effets dans les zones urbaines et rurales"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Les changements de l'IMT affectent les zones urbaines et rurales de manières différentes. Que vous soyez investisseur ou acheteur, il est important de comprendre ces différences. Cela vous aide à prendre des décisions plus éclairées."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Les biens situés dans les zones urbaines, comme Lisbonne et Porto, sont très recherchés. Les investisseurs et les habitants souhaitent vivre à proximité des services et des emplois. En revanche, les zones rurales sont moins recherchées, mais offrent tranquillité et espace."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Différences dans la demande immobilière"
+    },
+    {
+      "id": "block.80.text",
+      "text": "La demande de biens immobiliers dans les villes est élevée. Cela s'explique par la proximité des services et des emplois. En revanche, les zones rurales sont moins recherchées, mais ont leur charme."
+    },
+    {
+      "id": "block.81.text",
+      "text": "La législation fiscale actuelle influence la demande de biens immobiliers. Dans les villes, la forte demande maintient les prix stables. En revanche, dans les zones rurales, les prix sont plus accessibles."
+    },
+    {
+      "id": "block.82.text",
+      "text": "L'évolution des prix par région"
+    },
+    {
+      "id": "block.83.text",
+      "text": "Les prix évoluent différemment selon les régions. Dans les villes, les prix ont tendance à augmenter avec la forte demande. En revanche, dans les zones rurales, la variation des prix est plus lente."
+    },
+    {
+      "id": "block.84.text",
+      "text": "Il est essentiel de prendre en compte ces différences lors de la planification de votre investissement immobilier. Connaître la législation fiscale et son effet sur les différentes régions peut augmenter vos gains."
+    },
+    {
+      "id": "block.85.text",
+      "text": "La perspective du gouvernement et les politiques futures"
+    },
+    {
+      "id": "block.86.text",
+      "text": "Vous vous demandez peut-être comment les nouvelles politiques gouvernementales affecteront le marché immobilier. Le gouvernement portugais travaille sur des mesures visant à résoudre la crise du logement. Il est crucial de comprendre comment ces politiques peuvent influencer vos décisions d'investissement."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Mesures à adopter"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Le gouvernement envisage plusieurs actions pour améliorer le logement. Cela comprend des programmes de subventions pour les jeunes et les familles à faibles revenus. Des incitations existent également pour la réhabilitation des bâtiments anciens."
+    },
+    {
+      "id": "block.89.text",
+      "text": "En outre, le gouvernement souhaite augmenter l'offre de logements. Cela pourrait se faire par la création de nouveaux lotissements et la requalification des zones urbaines."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Modifications législatives possibles"
+    },
+    {
+      "id": "block.91.text",
+      "text": "Le régime de la résidence non habituelle est actuellement en cours de révision. Ce régime constitue un puissant facteur d'attractivité pour les investisseurs étrangers. Des modifications de ce régime pourraient considérablement influer sur l'attrait du Portugal pour ces investisseurs."
+    },
+    {
+      "id": "block.92.text",
+      "text": "L'exonération de l'IMT pour certaines catégories de biens est également à l'étude. Si elle était mise en œuvre, cette mesure pourrait encourager l'acquisition de biens spécifiques, par exemple ceux destinés à la réhabilitation ou au logement social."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Comprendre les politiques gouvernementales et les éventuelles évolutions législatives vous aide à prendre de meilleures décisions. Vous pouvez ainsi mieux investir sur le marché immobilier portugais."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Questions fréquentes sur l'IMT pour les non-résidents"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Comprendre l'IMT est essentiel pour quiconque ne réside pas au Portugal et souhaite acquérir un bien immobilier. De nombreuses questions se posent au cours de la procédure. Il est essentiel de les clarifier afin de prendre des décisions éclairées."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Principales questions courantes"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Les non-résidents se demandent souvent quels sont les taux de l'IMT, comment le déclarer et quels avantages fiscaux peuvent être envisagés. L'IMT est calculé sur la valeur du bien acquis."
+    },
+    {
+      "id": "block.98.item.0",
+      "text": "Taux de l'IMT : Les taux varient selon la localisation et le type de bien."
+    },
+    {
+      "id": "block.98.item.1",
+      "text": "Déclaration de l'IMT : Il faut effectuer une déclaration auprès de l'administration fiscale portugaise."
+    },
+    {
+      "id": "block.98.item.2",
+      "text": "Avantages fiscaux : Certains non-résidents peuvent avoir droit à des avantages fiscaux spécifiques."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Réponses claires et précises"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Lorsqu'on envisage d'acheter un logement au Portugal, il est essentiel de disposer de réponses claires à ses questions. L'IMT pour les non-résidents peut sembler complexe. Mais en comprendre les nuances est indispensable."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Il est recommandé de consulter un spécialiste en fiscalité. Celui-ci pourra vous donner des conseils personnalisés et vous assurer que vous respectez bien les règles."
+    },
+    {
+      "id": "block.102.line.0.part.0",
+      "text": "Questions"
+    },
+    {
+      "id": "block.102.line.0.part.2",
+      "text": "Réponses"
+    },
+    {
+      "id": "block.102.line.1.part.0",
+      "text": "Quel est le taux de l'IMT pour les non-résidents ?"
+    },
+    {
+      "id": "block.102.line.1.part.2",
+      "text": "Le taux varie selon la région et la valeur du bien."
+    },
+    {
+      "id": "block.102.line.2.part.0",
+      "text": "Comment déclarer l'IMT ?"
+    },
+    {
+      "id": "block.102.line.2.part.2",
+      "text": "Il faut présenter une déclaration auprès de l'administration fiscale portugaise."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Clarifier vos questions relatives à l'IMT vous aide à naviguer sur le marché immobilier portugais en toute confiance."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Opinions publiques et réactions sur les réseaux sociaux"
+    },
+    {
+      "id": "block.105.text",
+      "text": "Avez-vous déjà entendu parler des changements concernant l'IMT ? Les réseaux sociaux regorgent de débats à ce sujet. Ils font apparaître de nombreuses opinions et réactions différentes."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Débat en ligne sur l'alourdissement"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Le débat en ligne sur l'IMT est très intense. Les internautes s'inquiètent des effets de ces changements. Certains estiment que la hausse de l'IMT éloignera les investisseurs étrangers. D'autres pensent que cette mesure est nécessaire pour contrôler la spéculation immobilière."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Les avis sur le marché immobilier sont partagés. Certains experts pensent que la hausse de l'IMT réduira la demande de biens immobiliers. D'autres estiment en revanche que le marché immobilier portugais reste une excellente opportunité d'investissement."
+    },
+    {
+      "id": "block.109.text",
+      "text": "Influence de l'opinion publique sur les décisions"
+    },
+    {
+      "id": "block.110.text",
+      "text": "L'opinion publique influence fortement les décisions gouvernementales. Les réseaux sociaux permettent de comprendre ce que pensent les citoyens et les investisseurs. Cela aide les responsables politiques à connaître les attentes de la population."
+    },
+    {
+      "id": "block.111.line.0.part.0",
+      "text": "Plateforme"
+    },
+    {
+      "id": "block.111.line.0.part.2",
+      "text": "Opinion publique"
+    },
+    {
+      "id": "block.111.line.0.part.4",
+      "text": "Influence"
+    },
+    {
+      "id": "block.111.line.1.part.0",
+      "text": "Twitter"
+    },
+    {
+      "id": "block.111.line.1.part.2",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.111.line.2.part.0",
+      "text": "Facebook"
+    },
+    {
+      "id": "block.111.line.2.part.2",
+      "text": "Discussion intense sur l'IMT"
+    },
+    {
+      "id": "block.111.line.2.part.4",
+      "text": "Moyenne"
+    },
+    {
+      "id": "block.112.line.0.part.0",
+      "text": "Instagram"
+    },
+    {
+      "id": "block.112.line.0.part.2",
+      "text": "Groupes de discussion sur le marché"
+    },
+    {
+      "id": "block.112.line.0.part.4",
+      "text": "Faible"
+    },
+    {
+      "id": "block.112.line.1.part.2",
+      "text": "immobilier"
+    },
+    {
+      "id": "block.113.line.0.part.2",
+      "text": "Publications d'experts et"
+    },
+    {
+      "id": "block.113.line.1.part.2",
+      "text": "d'influenceurs"
+    },
+    {
+      "id": "block.114.text",
+      "text": "La critique du secteur immobilier est également courante sur les réseaux sociaux. Beaucoup remettent en question les politiques gouvernementales et leurs effets futurs. Il est important que les responsables lisent ces opinions lorsqu'ils élaborent de nouvelles politiques."
+    },
+    {
+      "id": "block.115.text",
+      "text": "Conclusion : L'avenir de l'IMT et du marché immobilier"
+    },
+    {
+      "id": "block.116.text",
+      "text": "La hausse de l'IMT pour les non-résidents affecte fortement le marché immobilier au Portugal. Cela influence à la fois les investisseurs étrangers et le secteur lui-même."
+    },
+    {
+      "id": "block.117.text",
+      "text": "Considérations finales sur l'investissement immobilier"
+    },
+    {
+      "id": "block.118.text",
+      "text": "La législation fiscale est très importante pour les décisions d'investissement immobilier. Les récentes modifications de l'IMT montrent la nécessité d'attirer les investissements étrangers et d'assurer la soutenabilité fiscale."
+    },
+    {
+      "id": "block.119.text",
+      "text": "Pronostics pour le secteur immobilier au Portugal"
+    },
+    {
+      "id": "block.120.text",
+      "text": "L'avenir du marché immobilier au Portugal dépend de nombreux facteurs. Cela inclut les politiques gouvernementales et les tendances d'investissement. Les investisseurs étrangers resteront importants, mais avec davantage de prudence en raison des changements législatifs."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Il est essentiel de suivre les évolutions de la législation fiscale et des tendances d'investissement. Cela permettra de comprendre comment le marché immobilier au Portugal va évoluer."
+    },
+    {
+      "id": "block.122.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Qu'est-ce que l'IMT et comment affecte-t-il les non-résidents ?"
+    },
+    {
+      "id": "block.124.text",
+      "text": "L'IMT est un impôt sur l'achat de biens immobiliers au Portugal. Pour les non-résidents, l'IMT est plus élevé. Cela rend l'achat de biens immobiliers plus coûteux."
+    },
+    {
+      "id": "block.125.text",
+      "text": "Quelles sont les implications financières pour les non-résidents qui achètent un logement au Portugal ?"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Les non-résidents paient davantage d'IMT. Cela rend l'achat de biens immobiliers plus coûteux."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Comment le marché immobilier portugais a-t-il réagi aux modifications de l'IMT ?"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Le marché immobilier a critiqué les modifications de l'IMT. Les agents immobiliers et les investisseurs étrangers s'inquiètent de leur impact."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Quelles sont les tendances d'investissement des non-résidents au Portugal après l'alourdissement de l'IMT ?"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Les tendances d'investissement ont changé. La demande de biens immobiliers pourrait diminuer en raison de la hausse de l'IMT."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Comment les modifications de l'IMT affectent-elles le secteur du tourisme au Portugal ?"
+    },
+    {
+      "id": "block.132.text",
+      "text": "Le tourisme pourrait être affecté. La hausse de l'IMT pourrait réduire le nombre de biens immobiliers disponibles pour les touristes."
+    },
+    {
+      "id": "block.133.text",
+      "text": "Quelles sont les questions juridiques et administratives auxquelles les non-résidents sont confrontés lorsqu'ils investissent dans l'immobilier au Portugal ?"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Les non-résidents sont confrontés à de nombreuses questions juridiques. Ils doivent fournir une documentation spécifique et peuvent rencontrer des difficultés lors de l'achat."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Existe-t-il des alternatives pour les non-résidents sur le marché immobilier portugais ?"
+    },
+    {
+      "id": "block.136.text",
+      "text": "Oui, d'autres options d'investissement existent au Portugal. Les non-résidents peuvent comparer le marché portugais à d'autres marchés afin de prendre leurs décisions."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Quelle est la position du gouvernement concernant les évolutions de l'IMT et les politiques futures ?"
+    },
+    {
+      "id": "block.138.text",
+      "text": "La position du gouvernement est importante. Les changements de législation peuvent avoir un impact considérable sur les investisseurs."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Comment les évolutions de l'IMT affectent-elles les zones urbaines par rapport aux zones rurales ?"
+    },
+    {
+      "id": "block.140.text",
+      "text": "Les évolutions de l'IMT affectent différemment les zones urbaines et rurales. On observe des variations de la demande et des prix."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Quel est l'impact de l'opinion publique sur les décisions du gouvernement concernant l'IMT ?"
+    },
+    {
+      "id": "block.142.text",
+      "text": "L'opinion publique influence les décisions gouvernementales. Les réseaux sociaux reflètent la diversité des opinions sur l'IMT."
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "604cec88d9f6eec474be5117fc0d08b1482d43814c478e03af0d0f4158234ae1",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Selling"
+    },
+    {
+      "id": "meta.title",
+      "text": "Precautions When Selling Your Home Without an Agency in Portugal"
+    },
+    {
+      "id": "meta.description",
+      "text": "If you are considering selling your property privately, it is essential to know how to proceed. In Portugal, selling without an agency is possible, but it requires knowledge and preparation."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "17 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: Precautions When Selling Your Home Without an Agency in Portugal"
+    },
+    {
+      "id": "block.0.text",
+      "text": "If you are considering selling your property privately, it is essential to know how to proceed. In Portugal, selling without an agency is possible, but it requires knowledge and preparation. When you decide to sell your home on your own, you will have to take care of everything. This includes valuing the property and speaking with buyers. Although it is a challenge, with the right information you can be successful. This guide will show you the main precautions and steps to sell your home without an agency in Portugal."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Introduction to Selling Property Without Intermediation"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Many people in Portugal want to sell their homes without estate agencies. This helps to save on commissions. However, it is important to be aware of the challenges this brings. Selling without an agency is growing, thanks to the high commissions charged by agencies. But it is crucial to fully understand the implications of this choice."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Advantages of Selling Without an Agency"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Selling without an agency has advantages. The main one is the saving on commissions, which can reach 5% of the sale value. The owner also has complete control over the sale. They can set the price, negotiate directly and choose who buys."
+    },
+    {
+      "id": "block.5.item.0",
+      "text": "Reduced costs from commissions"
+    },
+    {
+      "id": "block.5.item.1",
+      "text": "Complete control over the sales process"
+    },
+    {
+      "id": "block.5.item.2",
+      "text": "Flexibility to negotiate directly with buyers"
+    },
+    {
+      "id": "block.6.line.0.part.0",
+      "text": "Advantages"
+    },
+    {
+      "id": "block.6.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.6.line.1.part.0",
+      "text": "Savings on Commissions"
+    },
+    {
+      "id": "block.6.line.1.part.2",
+      "text": "Avoids paying commissions to estate agencies"
+    },
+    {
+      "id": "block.6.line.2.part.0",
+      "text": "Full Control"
+    },
+    {
+      "id": "block.6.line.2.part.2",
+      "text": "Allows the owner to control the entire sales process"
+    },
+    {
+      "id": "block.6.line.3.part.0",
+      "text": "Flexibility"
+    },
+    {
+      "id": "block.6.line.3.part.2",
+      "text": "Direct negotiation with buyers"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Disadvantages of Selling Without an Agency"
+    },
+    {
+      "id": "block.8.text",
+      "text": "Selling without an agency has advantages, but also disadvantages. A major disadvantage is the lack of sales experience. This can lead to costly mistakes. In addition, the property may not be seen by many buyers, which makes the sale slower."
+    },
+    {
+      "id": "block.9.text",
+      "text": "1 Lack of experience in sales processes"
+    },
+    {
+      "id": "block.10.text",
+      "text": "2 Limited exposure of the property"
+    },
+    {
+      "id": "block.11.text",
+      "text": "3 Possibility of costly mistakes"
+    },
+    {
+      "id": "block.12.text",
+      "text": "Before selling without an agency, it is important to carefully weigh up the advantages and disadvantages. Although saving money is a major advantage, the lack of experience and visibility can complicate the sale."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Property Valuation"
+    },
+    {
+      "id": "block.14.text",
+      "text": "To sell your home without an agency, it is essential to start with an accurate valuation of its worth. This process helps to set a competitive sale price. It also prepares you for well-informed negotiations with potential buyers."
+    },
+    {
+      "id": "block.15.text",
+      "text": "How to Carry Out an Accurate Valuation"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Valuing your property can be done in several ways. One approach is to search online for the prices of similar houses in your area. In addition, asking neighbours or friends who have recently sold properties can provide valuable insights."
+    },
+    {
+      "id": "block.17.text",
+      "text": "Another way to value your property is to consider the unique features and improvements that add to its worth. For example, recent renovations, a prime location, or features such as a pleasant view may justify a higher price."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Using Professional Valuation Services"
+    },
+    {
+      "id": "block.19.text",
+      "text": "For a more accurate and impartial valuation, consider hiring a professional valuation service. These specialists have access to up-to-date market data. They can provide a detailed estimate of your property's value."
+    },
+    {
+      "id": "block.20.text",
+      "text": "The table below compares the main characteristics of a valuation carried out by yourself versus a professional valuation:"
+    },
+    {
+      "id": "block.21.line.0.part.0",
+      "text": "Characteristic"
+    },
+    {
+      "id": "block.21.line.0.part.2",
+      "text": "DIY Valuation"
+    },
+    {
+      "id": "block.21.line.0.part.4",
+      "text": "Professional Valuation"
+    },
+    {
+      "id": "block.21.line.1.part.0",
+      "text": "Cost"
+    },
+    {
+      "id": "block.21.line.1.part.2",
+      "text": "Free, but time-consuming"
+    },
+    {
+      "id": "block.21.line.2.part.0",
+      "text": "Accuracy"
+    },
+    {
+      "id": "block.21.line.2.part.2",
+      "text": "Can be subjective and inaccurate"
+    },
+    {
+      "id": "block.21.line.2.part.4",
+      "text": "Cost associated with the service"
+    },
+    {
+      "id": "block.22.line.0.part.2",
+      "text": "Based on market data"
+    },
+    {
+      "id": "block.22.line.1.part.2",
+      "text": "up to date"
+    },
+    {
+      "id": "block.23.line.0.part.0",
+      "text": "Characteristic"
+    },
+    {
+      "id": "block.23.line.0.part.2",
+      "text": "DIY Valuation"
+    },
+    {
+      "id": "block.23.line.0.part.4",
+      "text": "Professional Valuation"
+    },
+    {
+      "id": "block.23.line.1.part.0",
+      "text": "Market Knowledge"
+    },
+    {
+      "id": "block.23.line.1.part.2",
+      "text": "Limited to what you research"
+    },
+    {
+      "id": "block.23.line.2.part.2",
+      "text": "Access to exclusive data and trends"
+    },
+    {
+      "id": "block.23.line.3.part.2",
+      "text": "of the market"
+    },
+    {
+      "id": "block.24.text",
+      "text": "By opting for a professional valuation, you can be confident that your property's asking price is fair and competitive. This increases the chances of a successful sale without the need for an estate agency."
+    },
+    {
+      "id": "block.25.text",
+      "text": "Preparing the House for Sale"
+    },
+    {
+      "id": "block.26.text",
+      "text": "Preparing your house for sale can increase the chances of attracting buyers. A well-kept house can make the difference to achieving a fair price. This is especially true when you decide to sell a house without an estate agent."
+    },
+    {
+      "id": "block.27.text",
+      "text": "It is time to repair cupboard doors and clear out the storage areas. If necessary, repaint the walls or modernise the house. These improvements show that the house is well cared for and can increase its value."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Improvements That Add Value"
+    },
+    {
+      "id": "block.29.text",
+      "text": "A few simple changes can make a big difference. Here are some suggestions:"
+    },
+    {
+      "id": "block.30.item.0",
+      "text": "Repair visible damage or defects"
+    },
+    {
+      "id": "block.30.item.1",
+      "text": "Paint the walls in neutral colours"
+    },
+    {
+      "id": "block.30.item.2",
+      "text": "Modernise the kitchen and bathrooms"
+    },
+    {
+      "id": "block.30.item.3",
+      "text": "Improve lighting and ventilation"
+    },
+    {
+      "id": "block.31.line.0.part.0",
+      "text": "Improvement"
+    },
+    {
+      "id": "block.31.line.0.part.2",
+      "text": "Impact"
+    },
+    {
+      "id": "block.31.line.1.part.0",
+      "text": "Fresh paint"
+    },
+    {
+      "id": "block.31.line.1.part.2",
+      "text": "Renews the home's appearance"
+    },
+    {
+      "id": "block.31.line.2.part.0",
+      "text": "Repairs to doors and windows"
+    },
+    {
+      "id": "block.31.line.2.part.2",
+      "text": "Improves security and energy efficiency"
+    },
+    {
+      "id": "block.31.line.3.part.0",
+      "text": "Kitchen modernisation"
+    },
+    {
+      "id": "block.31.line.3.part.2",
+      "text": "Increases appeal for buyers who value kitchens"
+    },
+    {
+      "id": "block.31.line.4.part.2",
+      "text": "modern"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Home Staging: What It Is and How to Apply It"
+    },
+    {
+      "id": "block.33.text",
+      "text": "Home staging is the art of preparing a home for sale. It makes the property attractive and welcoming to buyers. This involves arranging the spaces to create a pleasant atmosphere."
+    },
+    {
+      "id": "block.34.text",
+      "text": "To carry out a successful home staging, follow these steps:"
+    },
+    {
+      "id": "block.35.item.0",
+      "text": "Depersonalise the spaces"
+    },
+    {
+      "id": "block.35.item.1",
+      "text": "Arrange the furniture harmoniously"
+    },
+    {
+      "id": "block.35.item.2",
+      "text": "Add decorative elements that create a welcoming atmosphere. By following these tips, you will be prepared for a successful direct property sale. Presentation is crucial to attracting buyers and obtaining a good price."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Required Documentation"
+    },
+    {
+      "id": "block.37.text",
+      "text": "When you decide to sell your home without an agency, it is essential to have the right documentation. This makes the sale easier and avoids legal problems. Gathering all the important documents is crucial. You will need the Caderneta Predial (property tax record), the Permanent Land Registry Certificate and the Licence of Use or Habitation Licence."
+    },
+    {
+      "id": "block.38.text",
+      "text": "Certidão de Teor and Certidão Predial"
+    },
+    {
+      "id": "block.39.text",
+      "text": "The Certidão de Teor and the Certidão Predial are essential documents. They prove ownership and describe the property. The Certidão de Teor shows the property's history. The Certidão Predial provides data on the property and its encumbrances. It is vital to keep these certificates up to date. This demonstrates the legitimacy of the sale and avoids problems."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Licensing and Service Records"
+    },
+    {
+      "id": "block.41.text",
+      "text": "The Licence of Use or Habitation Licence is crucial. It confirms that the property meets construction and habitation standards. Make sure these licences are up to date and available for the buyer. It is also good to have records of services or improvements carried out on the property. This increases the buyer's confidence and the value of the property. With all the documentation in order, you will be ready for an efficient and secure sale. This minimises risks and maximises the value of the transaction."
+    },
+    {
+      "id": "block.42.text",
+      "text": "Marketing Strategies"
+    },
+    {
+      "id": "block.43.text",
+      "text": "To sell your home without an estate agent, it is essential to have a good marketing strategy. You need to know how to reach potential buyers effectively. Social media is an excellent strategy. Facebook and Instagram allow you to advertise your property to many people. This helps reach a diverse audience."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Use of Social Media"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Social media is very powerful for selling property. You can create adverts that reach people who are genuinely interested. This is done through people's location and interests. Advantages of using social media:"
+    },
+    {
+      "id": "block.46.item.0",
+      "text": "Broad and diverse reach"
+    },
+    {
+      "id": "block.46.item.1",
+      "text": "Possibility of audience targeting"
+    },
+    {
+      "id": "block.46.item.2",
+      "text": "Cost-effectiveness"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Online Advertising and Potential Platforms"
+    },
+    {
+      "id": "block.48.text",
+      "text": "In addition to social networks, there are other online platforms for advertising your property. Sites such as OLX and Imovirtual are excellent for getting started."
+    },
+    {
+      "id": "block.49.line.0.part.0",
+      "text": "Platform"
+    },
+    {
+      "id": "block.49.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.49.line.0.part.4",
+      "text": "Cost"
+    },
+    {
+      "id": "block.49.line.1.part.0",
+      "text": "OLX"
+    },
+    {
+      "id": "block.49.line.1.part.2",
+      "text": "Popular platform for selling a wide range of goods, including property."
+    },
+    {
+      "id": "block.49.line.1.part.4",
+      "text": "Free for basic listings"
+    },
+    {
+      "id": "block.49.line.2.part.0",
+      "text": "Imovirtual"
+    },
+    {
+      "id": "block.49.line.2.part.2",
+      "text": "Specialises in property listings."
+    },
+    {
+      "id": "block.49.line.2.part.4",
+      "text": "Varies depending on the type of listing"
+    },
+    {
+      "id": "block.49.line.3.part.0",
+      "text": "Facebook Marketplace"
+    },
+    {
+      "id": "block.49.line.3.part.2",
+      "text": "Marketplace platform integrated with Facebook."
+    },
+    {
+      "id": "block.49.line.3.part.4",
+      "text": "Free"
+    },
+    {
+      "id": "block.52.text",
+      "text": "By using these strategies, you can significantly increase your chances of selling your home without the help of an estate agency."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Negotiating with Buyers"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Selling your home without an agency requires negotiating skill. It is crucial to be well prepared to negotiate effectively. In this way, you can obtain the best price for your property."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Tactics for Negotiating Effectively"
+    },
+    {
+      "id": "block.56.text",
+      "text": "To negotiate well, it is essential to know the value of your property. It is also important to know what you are willing to accept. Here are some useful tips:"
+    },
+    {
+      "id": "block.57.item.0",
+      "text": "Know your market: Understand the trends in the property market in your area."
+    },
+    {
+      "id": "block.57.item.1",
+      "text": "Be flexible: Be open to negotiation and consider offers with an open mind."
+    },
+    {
+      "id": "block.57.item.2",
+      "text": "Keep calm: Negotiations can be stressful. Keeping calm helps you make better decisions."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Knowing When to Reduce the Price"
+    },
+    {
+      "id": "block.59.text",
+      "text": "Knowing when to reduce the price is crucial to closing a deal. If your property has been on the market for a long time, it may be time to reconsider the price. In addition, adjust the price in line with market conditions."
+    },
+    {
+      "id": "block.60.text",
+      "text": "When arranging viewings, screen those who are genuinely interested. Always have someone nearby when receiving strangers to ensure your safety."
+    },
+    {
+      "id": "block.61.text",
+      "text": "Important tip: Keeping a record of all interactions with potential buyers helps you better understand their needs and preferences."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Managing Viewings"
+    },
+    {
+      "id": "block.63.text",
+      "text": "Managing viewings is essential when selling a home without an agency. When receiving buyers, you can present your home in an attractive way. It is also an opportunity to answer their questions."
+    },
+    {
+      "id": "block.64.text",
+      "text": "Preparing to Receive Buyers"
+    },
+    {
+      "id": "block.65.text",
+      "text": "Before viewings, prepare your home to make a good impression. Clean and tidy all spaces. Carry out minor repairs and, if you can, repaint."
+    },
+    {
+      "id": "block.66.text",
+      "text": "Remove personal items so that buyers can see the home as their own. Prepare yourself to answer common questions. These include the reasons for the sale and the maintenance history."
+    },
+    {
+      "id": "block.67.text",
+      "text": "The Importance of Property Presentation"
+    },
+    {
+      "id": "block.68.text",
+      "text": "A good presentation of the property is crucial to attracting buyers. A well-kept home can increase interest and perceived value. Here are some tips for improving presentation:"
+    },
+    {
+      "id": "block.69.item.0",
+      "text": "Adequate lighting in all rooms"
+    },
+    {
+      "id": "block.69.item.1",
+      "text": "Impeccable organisation and cleanliness"
+    },
+    {
+      "id": "block.69.item.2",
+      "text": "Use of decorative elements to create a welcoming atmosphere"
+    },
+    {
+      "id": "block.69.item.3",
+      "text": "Highlighting the architectural features and improvements made"
+    },
+    {
+      "id": "block.70.line.0.part.0",
+      "text": "Tips for Improving Presentation"
+    },
+    {
+      "id": "block.70.line.0.part.2",
+      "text": "Benefits"
+    },
+    {
+      "id": "block.70.line.1.part.0",
+      "text": "Adequate Lighting"
+    },
+    {
+      "id": "block.70.line.2.part.2",
+      "text": "Creates a welcoming atmosphere and highlights the features"
+    },
+    {
+      "id": "block.70.line.3.part.0",
+      "text": "Organisation and Cleanliness"
+    },
+    {
+      "id": "block.70.line.3.part.2",
+      "text": "of the property"
+    },
+    {
+      "id": "block.70.line.4.part.0",
+      "text": "Decorative Elements"
+    },
+    {
+      "id": "block.70.line.5.part.2",
+      "text": "Gives an impression of care and upkeep of the property"
+    },
+    {
+      "id": "block.71.line.0.part.2",
+      "text": "Helps buyers picture the property as their"
+    },
+    {
+      "id": "block.71.line.1.part.2",
+      "text": "future home"
+    },
+    {
+      "id": "block.72.text",
+      "text": "By following these tips and preparing for viewings, you will be closer to selling your home without an estate agent. In this way, you will carry out an efficient and secure sale."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Security in the Transaction"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Selling your home without an agency requires special care. It is essential to protect both yourself and the buyer. This involves several important steps."
+    },
+    {
+      "id": "block.75.text",
+      "text": "A sale without intermediaries can be complex. However, with the appropriate precautions, you can reduce the risks. It is crucial to be alert to fraud and scams that may arise."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Avoiding Fraud and Scams"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Verifying the buyer's identity and financial capacity is essential. Confirm that the buyer is serious and has the funds for the purchase."
+    },
+    {
+      "id": "block.78.item.0",
+      "text": "Check the buyer's documentation."
+    },
+    {
+      "id": "block.78.item.1",
+      "text": "Confirm the authenticity of cheques and transfers."
+    },
+    {
+      "id": "block.78.item.2",
+      "text": "Use secure payment platforms. Be alert to common scams. For example, quick offers or requests for confidential information."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Engaging a Solicitor to Review Documents"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Engaging a solicitor to review documents is crucial. The solicitor can identify legal problems and ensure a fair contract. The review includes the contract of purchase and sale and other documents. A qualified professional avoids disputes and protects your rights. By following these tips, you will have a secure transaction when selling your home without an agency."
+    },
+    {
+      "id": "block.81.text",
+      "text": "The Importance of the Contract of Promise of Purchase and Sale"
+    },
+    {
+      "id": "block.82.text",
+      "text": "Understanding the Contract of Promise of Purchase and Sale is essential for a secure sale. This legal document establishes the terms of the sale. It protects both the buyer and the seller."
+    },
+    {
+      "id": "block.83.text",
+      "text": "What to Include in the Contract"
+    },
+    {
+      "id": "block.84.text",
+      "text": "The Contract for Promissory Purchase and Sale (CPCV) should include crucial details. Here are some key points to consider:"
+    },
+    {
+      "id": "block.85.item.0",
+      "text": "Identification of the Parties: Full name and contact details of the buyer and the seller."
+    },
+    {
+      "id": "block.85.item.1",
+      "text": "Description of the Property: Full address, detailed description and characteristics of the property."
+    },
+    {
+      "id": "block.85.item.2",
+      "text": "Sale Price: The agreed value for the sale of the property."
+    },
+    {
+      "id": "block.85.item.3",
+      "text": "Payment Terms: Details on how and when payment will be made."
+    },
+    {
+      "id": "block.85.item.4",
+      "text": "Deadlines and Conditions: Deadlines for completing the sale and any suspensive or resolutive conditions."
+    },
+    {
+      "id": "block.86.text",
+      "text": "By including these elements, the contract becomes more robust. This minimises misunderstandings."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Important Clauses to Consider"
+    },
+    {
+      "id": "block.88.text",
+      "text": "There are important clauses to consider when drafting the Contract for Promissory Purchase and Sale. Some of them include: 1 Reservation of Title Clause: Establishes that the property remains in the name of the"
+    },
+    {
+      "id": "block.89.text",
+      "text": "seller until full payment is made. 2 Penalty Clause: Defines penalties for non-compliance with the agreed conditions."
+    },
+    {
+      "id": "block.90.text",
+      "text": "3 Refund Clause: Specifies the conditions under which a refund may be requested."
+    },
+    {
+      "id": "block.91.text",
+      "text": "It is advisable for a specialised lawyer to review the contract. This ensures that all clauses are fair and legally binding. By giving careful attention to the Contract for Promissory Purchase and Sale, you can ensure a secure property transaction. This is achievable without the need for estate agencies."
+    },
+    {
+      "id": "block.92.text",
+      "text": "Openness to Financing"
+    },
+    {
+      "id": "block.93.text",
+      "text": "It is crucial to understand the types of financing available when selling your home without intermediaries. When selling directly, you will face buyers with different forms of financing."
+    },
+    {
+      "id": "block.94.text",
+      "text": "How to Deal with Financed Buyers"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Financed buyers may delay the sale. Prepare for possible delays and have a plan B. Effective communication is essential. Keep in constant contact with the buyer and their financial institution. This way, you will understand how the financing is progressing and resolve issues quickly."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Understanding Common Types of Financing"
+    },
+    {
+      "id": "block.97.text",
+      "text": "There are several types of financing. Knowing these types helps you understand the buyer's needs. This makes the sales process easier."
+    },
+    {
+      "id": "block.98.item.0",
+      "text": "Crédito Habitação: One of the most common options for buying a home."
+    },
+    {
+      "id": "block.98.item.1",
+      "text": "Mortgage-Secured Financing: Provides an additional guarantee for the financial institution."
+    },
+    {
+      "id": "block.98.item.2",
+      "text": "Fixed or Variable Interest Rate Financing: Interest rates influence the amount of the monthly instalments."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Understanding these options allows you to discuss the best solutions with the buyer. This way, you can reach an agreement that is advantageous for both parties."
+    },
+    {
+      "id": "block.100.text",
+      "text": "Handover of Keys and Formalities"
+    },
+    {
+      "id": "block.101.text",
+      "text": "The handover of the keys is an important final step in the direct sale of property. It is essential to ensure that all formalities are completed to avoid problems in the future."
+    },
+    {
+      "id": "block.102.text",
+      "text": "Handover Procedures"
+    },
+    {
+      "id": "block.103.text",
+      "text": "For the handover of the keys, it is important to follow a few steps. First, confirm that the Contract for Promissory Purchase and Sale (CPCV) has been signed and that all conditions have been met. It is also advisable to carry out a final inspection of the property. This ensures that it is in the agreed condition. This avoids future disputes over damage or deterioration."
+    },
+    {
+      "id": "block.104.item.0",
+      "text": "Check that all utility accounts (water, electricity, gas) are paid up to the date of handover."
+    },
+    {
+      "id": "block.104.item.1",
+      "text": "Make sure the buyer has received all keys and remote control devices."
+    },
+    {
+      "id": "block.104.item.2",
+      "text": "Document the condition of the property with photos or videos."
+    },
+    {
+      "id": "block.105.text",
+      "text": "Importance of Post-Sale Follow-Up"
+    },
+    {
+      "id": "block.106.text",
+      "text": "After the keys have been handed over, it is crucial to maintain post-sale follow-up. This may include checking whether the buyer has registered the property correctly and whether all tax obligations have been met. Keeping a record of all documentation and correspondence relating to the sale is useful. This may be necessary for future reference or to resolve any disputes that may arise. Remember that selling a house without an agency requires care and attention to detail at every stage, including the handover of the keys."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Taxes and Fees on the Sale"
+    },
+    {
+      "id": "block.108.text",
+      "text": "When selling your house without an agency in Portugal, it is essential to know about taxes and fees. This helps you avoid surprises and plan the sale more effectively."
+    },
+    {
+      "id": "block.109.text",
+      "text": "Capital Gains Tax"
+    },
+    {
+      "id": "block.110.text",
+      "text": "Capital gains tax is charged on the profit from the sale of the property. If the sale price is higher than the price you paid, the difference is a capital gain, and this is subject to tax. To work out the tax, you need to:"
+    },
+    {
+      "id": "block.111.item.0",
+      "text": "Know the purchase price;"
+    },
+    {
+      "id": "block.111.item.1",
+      "text": "Know the sale price;"
+    },
+    {
+      "id": "block.111.item.2",
+      "text": "Take into account expenses incurred on the property. Example: If the house cost 150,000 and sold for 200,000, the profit is 50,000. After deducting the expenses, the tax is charged on this amount."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Notary Fees and Other Costs"
+    },
+    {
+      "id": "block.113.text",
+      "text": "In addition to capital gains tax, there are other fees and costs. These include: 1 Notary fees for the deed; 2 Notarial costs; 3 Land registry registration fee."
+    },
+    {
+      "id": "block.114.text",
+      "text": "These costs affect the net proceeds of the sale. For example, notary fees vary with the value of the transaction."
+    },
+    {
+      "id": "block.115.text",
+      "text": "Understanding and planning for these costs gives you a clearer view of the sale. This way, you avoid unpleasant surprises."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Final Considerations"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Selling a house without an agency requires knowledge and strategy. It is essential to be well prepared for this process."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Preparing for the Sales Process"
+    },
+    {
+      "id": "block.119.text",
+      "text": "To sell your house without an agency, start by preparing the property. Make improvements that increase its value, and carry out effective home staging. Here are some practical tips:"
+    },
+    {
+      "id": "block.120.item.0",
+      "text": "Repair any visible damage."
+    },
+    {
+      "id": "block.120.item.1",
+      "text": "Declutter and depersonalise the spaces."
+    },
+    {
+      "id": "block.120.item.2",
+      "text": "Use suitable lighting to highlight the features of the house."
+    },
+    {
+      "id": "block.121.line.0.part.0",
+      "text": "Tips"
+    },
+    {
+      "id": "block.121.line.0.part.2",
+      "text": "Benefits"
+    },
+    {
+      "id": "block.121.line.1.part.0",
+      "text": "Repair visible damage"
+    },
+    {
+      "id": "block.121.line.1.part.2",
+      "text": "Increases the appeal of the property"
+    },
+    {
+      "id": "block.121.line.2.part.0",
+      "text": "Declutter and depersonalise"
+    },
+    {
+      "id": "block.121.line.2.part.2",
+      "text": "Makes the property easier for buyers to visualise"
+    },
+    {
+      "id": "block.121.line.3.part.0",
+      "text": "Suitable lighting"
+    },
+    {
+      "id": "block.121.line.3.part.2",
+      "text": "Highlights the positive features of the house"
+    },
+    {
+      "id": "block.122.text",
+      "text": "Reflecting on the Selling Experience"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Selling your house without an agency requires preparation for every stage, from the initial valuation through to the handover of the keys. Staying organised and well informed is crucial."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Reflecting on the experience is important. Identify what went well and what could be improved for future transactions."
+    },
+    {
+      "id": "block.125.text",
+      "text": "Final Advice"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Selling properties directly requires market knowledge and a good network of contacts. You will meet many people, such as buyers and industry professionals."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Network of Contacts: The Importance of References"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Having a good network of contacts is essential for obtaining references and for the future. Maintaining good relationships with buyers and professionals can open doors to new transactions."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Building an effective network of contacts means always being ready to help and share information. This can range from recommending other professionals to giving advice on the property market."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Preparing for Future Steps After the Sale"
+    },
+    {
+      "id": "block.131.text",
+      "text": "After selling your home, it is crucial to be prepared for what comes next. This can range from buying a new home to managing your finances after the sale. Planning ahead helps to avoid unpleasant surprises and to stay one step ahead. Consider speaking with a financial planner for personalised guidance. By following this advice, you will be better prepared for the challenges and opportunities that arise when selling your home without an estate agent. The key to success is preparation and the ability to adapt."
+    },
+    {
+      "id": "block.132.text",
+      "text": "Useful Resources and Links"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Selling your home without an estate agent requires reliable resources and information. This helps make the process smoother and more successful. Here are some useful resources for this journey."
+    },
+    {
+      "id": "block.134.text",
+      "text": "Related Blogs and Websites"
+    },
+    {
+      "id": "block.135.text",
+      "text": "There are many blogs and websites about selling property without intermediaries. They offer valuable tips and up-to-date information. Some examples are:"
+    },
+    {
+      "id": "block.136.item.0",
+      "text": "Property Blogs: Websites specialising in property publish articles about selling without an estate agent."
+    },
+    {
+      "id": "block.136.item.1",
+      "text": "Discussion Forums: Platforms for interacting with other owners in similar situations."
+    },
+    {
+      "id": "block.136.item.2",
+      "text": "Property Selling Guides: Online resources with step-by-step instructions for selling properties."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Contacts of Industry Professionals"
+    },
+    {
+      "id": "block.138.text",
+      "text": "Having access to property sector professionals is very useful. This includes:"
+    },
+    {
+      "id": "block.139.item.0",
+      "text": "Specialist Lawyers: Professionals who help with the legal side of the sale."
+    },
+    {
+      "id": "block.139.item.1",
+      "text": "Property Valuers: Experts who assess the value of your property."
+    },
+    {
+      "id": "block.139.item.2",
+      "text": "Property Consultants: Although they are not estate agents, they offer valuable advice."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Using these resources, you will be better prepared to sell your home without an estate agent. This will allow you to make more informed decisions throughout the process."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Conclusion"
+    },
+    {
+      "id": "block.142.text",
+      "text": "Selling a home without an estate agent requires care and attention. By following the right strategies, you save money. And you have more control over the sale."
+    },
+    {
+      "id": "block.143.text",
+      "text": "Summary of Precautions When Selling"
+    },
+    {
+      "id": "block.144.text",
+      "text": "To sell without estate agents, it is essential to properly assess the property. Prepare it for sale and use effective marketing. Manage viewings, negotiate with buyers and protect the transaction."
+    },
+    {
+      "id": "block.145.text",
+      "text": "Encouragement for Direct Property Sales"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Selling without commission increases your profits. And it provides a more personalised experience. With the right tips, you will successfully navigate the sale without estate agents. With this information, you are ready to sell your home without commission. Start your direct property sale journey now."
+    },
+    {
+      "id": "block.147.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.148.text",
+      "text": "What are the main advantages of selling a home without an estate agent?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Selling without an estate agent saves a great deal on commissions. You also have more control over the sale."
+    },
+    {
+      "id": "block.150.text",
+      "text": "How can I assess the value of my home accurately?"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Use professional valuation services or carry out a market analysis. Consider factors such as location and the condition of the property."
+    },
+    {
+      "id": "block.152.text",
+      "text": "What documents are required to sell a home?"
+    },
+    {
+      "id": "block.153.text",
+      "text": "You will need a land registry extract (certidão de teor), a property certificate (certidão predial) and licences. They prove ownership and the state of the property."
+    },
+    {
+      "id": "block.154.text",
+      "text": "How can I prepare my home to attract buyers?"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Carry out improvements that increase its value. Use home staging to make the property more appealing. Cleaning, organisation and decoration are essential."
+    },
+    {
+      "id": "block.156.text",
+      "text": "What are the best marketing strategies for selling a home without an agency?"
+    },
+    {
+      "id": "block.157.text",
+      "text": "Use social media and online platforms for advertising. Create appealing listings with important details."
+    },
+    {
+      "id": "block.158.text",
+      "text": "How should I deal with buyers who are relying on financing?"
+    },
+    {
+      "id": "block.159.text",
+      "text": "Understand the types of financing available. Prepare for the requirements and deadlines. A solicitor can be of great help."
+    },
+    {
+      "id": "block.160.text",
+      "text": "What taxes and fees are involved in selling a home?"
+    },
+    {
+      "id": "block.161.text",
+      "text": "Consider capital gains tax and notary and registry fees. A professional can help you understand the tax obligations."
+    },
+    {
+      "id": "block.162.text",
+      "text": "How can I ensure the security of the transaction?"
+    },
+    {
+      "id": "block.163.text",
+      "text": "Keep your documents in order and carry out a legal review. Be alert to fraud. A well-drafted contract is essential."
+    },
+    {
+      "id": "block.164.text",
+      "text": "What should be included in the contract for promissory sale and purchase (contrato-promessa de compra e venda)?"
+    },
+    {
+      "id": "block.165.text",
+      "text": "The contract should set out the price, payment terms and deadlines. Include clauses that protect both parties."
+    },
+    {
+      "id": "block.166.text",
+      "text": "How should I proceed with handing over the keys and the post-sale formalities?"
+    },
+    {
+      "id": "block.167.text",
+      "text": "Have a plan for handing over the keys. Follow up after the sale to ensure the formalities are correctly completed."
+    }
+  ]
+}

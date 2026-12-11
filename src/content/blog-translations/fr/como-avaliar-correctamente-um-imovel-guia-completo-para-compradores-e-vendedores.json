@@ -1,0 +1,1295 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "ed607f52c25b068b5d125d3b77fc408be78af25b2aa7b6f239571b0030d12ccc",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Acheter"
+    },
+    {
+      "id": "meta.title",
+      "text": "Comment évaluer correctement un bien immobilier : guide complet pour acheteurs et vendeurs"
+    },
+    {
+      "id": "meta.description",
+      "text": "Évaluer un bien immobilier avec soin est essentiel. Cela aide aussi bien les acheteurs que les vendeurs à prendre des décisions avisées. Connaître la valeur d'un bien est la clé pour évoluer en toute sécurité sur le marché immobilier."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "18 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Comment évaluer correctement un bien immobilier : guide complet pour acheteurs et vendeurs"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Évaluer un bien immobilier avec soin est essentiel. Cela aide aussi bien les acheteurs que les vendeurs à prendre des décisions avisées. Connaître la valeur d'un bien est la clé pour évoluer en toute sécurité sur le marché immobilier. Acheter ou vendre une maison implique de nombreux facteurs. Chacun de ces éléments influence le prix. Il est essentiel de connaître ces aspects pour fixer un prix juste et compétitif. Ce guide va t'apprendre à évaluer un bien immobilier avec précision. Nous allons explorer les principaux aspects qui affectent sa valeur."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Importance de l'évaluation immobilière"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Évaluer des biens immobiliers est essentiel pour les acheteurs comme pour les vendeurs. Elle définit la juste valeur du bien. Elle influence également les décisions d'investissement sur le marché immobilier."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Pourquoi évaluer un bien immobilier ?"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Évaluer un bien immobilier est crucial pour plusieurs raisons. Cela aide à établir un prix juste et compétitif sur le marché. Une évaluation précise peut influencer positivement les négociations, qu'il s'agisse d'un achat ou d'une vente."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Avantages pour les acheteurs et les vendeurs"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Les avantages de l'évaluation immobilière sont mutuels. Pour les acheteurs, elle permet de garantir que le prix payé est juste. Pour les vendeurs, elle assure que le bien est correctement valorisé, maximisant le retour sur investissement."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Impact sur le marché immobilier"
+    },
+    {
+      "id": "block.8.text",
+      "text": "L'évaluation immobilière a un impact significatif sur le marché immobilier. Elle contribue à la stabilité du marché en évitant les fluctuations brutales des prix. Des évaluations précises aident à prévenir les bulles immobilières, favorisant une croissance durable."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Méthodes d'évaluation immobilière"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Il est très important de connaître les méthodes d'évaluation immobilière. Cela permet de connaître la juste valeur d'un bien. Ces méthodes peuvent servir à acheter, à vendre ou à d'autres fins."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Évaluation comparative de marché"
+    },
+    {
+      "id": "block.12.text",
+      "text": "L'évaluation comparative de marché est une méthode très utilisée. Elle consiste à comparer le bien avec d'autres biens similaires vendus récemment dans le même secteur."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Avantages : donne une vision réelle du marché, en tenant compte des conditions actuelles."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Inconvénients : il peut être difficile de trouver des comparables parfaits, notamment sur les marchés où les ventes sont peu nombreuses."
+    },
+    {
+      "id": "block.15.line.0.part.0",
+      "text": "Méthode"
+    },
+    {
+      "id": "block.15.line.0.part.2",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.15.line.0.part.4",
+      "text": "Inconvénients"
+    },
+    {
+      "id": "block.15.line.1.part.0",
+      "text": "Évaluation comparative de marché"
+    },
+    {
+      "id": "block.15.line.1.part.2",
+      "text": "Vision réaliste du marché"
+    },
+    {
+      "id": "block.15.line.1.part.4",
+      "text": "Difficulté à trouver des comparables"
+    },
+    {
+      "id": "block.15.line.2.part.0",
+      "text": "Méthode du coût"
+    },
+    {
+      "id": "block.15.line.2.part.2",
+      "text": "Utile pour les constructions neuves"
+    },
+    {
+      "id": "block.15.line.2.part.4",
+      "text": "Ne tient pas compte de la valeur de marché"
+    },
+    {
+      "id": "block.15.line.3.part.0",
+      "text": "Méthode du rendement"
+    },
+    {
+      "id": "block.15.line.3.part.2",
+      "text": "Prend en compte le potentiel de revenus"
+    },
+    {
+      "id": "block.15.line.3.part.4",
+      "text": "Dépend des taux d'occupation et"
+    },
+    {
+      "id": "block.15.line.4.part.2",
+      "text": "location"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Méthode du coût"
+    },
+    {
+      "id": "block.17.text",
+      "text": "La méthode du coût estime la valeur d'un bien immobilier à partir du coût de sa reconstruction ou de son remplacement. Elle tient compte de la dépréciation."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Application : elle est utile pour évaluer des constructions neuves ou des biens immobiliers uniques."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Méthode du rendement"
+    },
+    {
+      "id": "block.20.text",
+      "text": "La méthode du rendement évalue le bien immobilier en fonction du revenu qu'il peut générer. Ce revenu peut provenir de locations ou d'autres formes de revenus."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Considérations : il est essentiel de prendre en compte les taux d'occupation, les prix de location et les dépenses."
+    },
+    {
+      "id": "block.22.text",
+      "text": "Facteurs influençant la valorisation"
+    },
+    {
+      "id": "block.23.text",
+      "text": "Pour déterminer le juste prix d'un bien immobilier, il faut analyser plusieurs aspects. Ces aspects sont essentiels pour comprendre le marché immobilier. Ils aident à comprendre comment les prix sont fixés."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Localisation du bien"
+    },
+    {
+      "id": "block.25.text",
+      "text": "La localisation est très importante pour la valeur d'un bien. Être à proximité de services, de transports, d'écoles et de loisirs peut fortement augmenter le prix."
+    },
+    {
+      "id": "block.26.text",
+      "text": "En outre, la sécurité et la qualité de l'environnement comptent également. Un lieu sûr et bien entretenu est davantage valorisé."
+    },
+    {
+      "id": "block.27.text",
+      "text": "Caractéristiques structurelles"
+    },
+    {
+      "id": "block.28.text",
+      "text": "Les caractéristiques du bien, telles que l'état de conservation, l'âge, la taille et la disposition des espaces, sont importantes. Les biens bien entretenus et dotés de finitions de qualité ont davantage de valeur."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Des caractéristiques telles que l'orientation solaire et la ventilation naturelle constituent également des atouts. Elles peuvent augmenter la valeur du bien."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Conditions économiques"
+    },
+    {
+      "id": "block.31.text",
+      "text": "Les conditions économiques, telles que les taux d'intérêt, l'inflation et le marché de l'emploi, influencent la valeur des biens immobiliers. En période de croissance économique, avec des taux d'intérêt bas, les prix ont tendance à augmenter."
+    },
+    {
+      "id": "block.32.line.0.part.0",
+      "text": "Facteur"
+    },
+    {
+      "id": "block.32.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.32.line.0.part.4",
+      "text": "Impact sur la valorisation"
+    },
+    {
+      "id": "block.32.line.1.part.0",
+      "text": "Localisation"
+    },
+    {
+      "id": "block.32.line.1.part.2",
+      "text": "Proximité des services et des infrastructures"
+    },
+    {
+      "id": "block.32.line.1.part.4",
+      "text": "Élevé"
+    },
+    {
+      "id": "block.32.line.2.part.0",
+      "text": "Caractéristiques structurelles"
+    },
+    {
+      "id": "block.32.line.2.part.2",
+      "text": "État de conservation et finitions"
+    },
+    {
+      "id": "block.32.line.2.part.4",
+      "text": "Moyen/Élevé"
+    },
+    {
+      "id": "block.32.line.3.part.0",
+      "text": "Conditions économiques"
+    },
+    {
+      "id": "block.32.line.3.part.2",
+      "text": "Taux d'intérêt et croissance économique"
+    },
+    {
+      "id": "block.32.line.3.part.4",
+      "text": "Haute"
+    },
+    {
+      "id": "block.34.text",
+      "text": "En tenant compte de ces facteurs, acheteurs et vendeurs peuvent prendre de meilleures décisions. Ils peuvent ainsi parvenir à un prix juste pour le bien immobilier."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Comment déterminer le prix de votre maison"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Pour vendre votre maison avec succès, il est essentiel de fixer un prix juste. Ce processus comporte plusieurs étapes importantes."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Analyse des prix de biens immobiliers similaires"
+    },
+    {
+      "id": "block.38.text",
+      "text": "Une méthode efficace pour déterminer le prix consiste à le comparer au marché. Il est nécessaire de rechercher les prix de maisons similaires dans votre secteur. Ces maisons doivent avoir été vendues récemment. Étapes d'une analyse comparative :"
+    },
+    {
+      "id": "block.39.item.0",
+      "text": "Trouvez des maisons semblables à la vôtre en termes de caractéristiques et de localisation."
+    },
+    {
+      "id": "block.39.item.1",
+      "text": "Vérifiez les prix de vente de ces maisons."
+    },
+    {
+      "id": "block.39.item.2",
+      "text": "Ajustez les prix en tenant compte des différences avec votre maison."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Évaluation des améliorations réalisées"
+    },
+    {
+      "id": "block.41.text",
+      "text": "Les améliorations apportées à votre maison peuvent augmenter sa valeur. Il est essentiel d'évaluer ces améliorations et de les prendre en compte dans le prix."
+    },
+    {
+      "id": "block.42.line.0.part.0",
+      "text": "Type d'amélioration"
+    },
+    {
+      "id": "block.42.line.0.part.2",
+      "text": "Impact sur la valeur"
+    },
+    {
+      "id": "block.42.line.1.part.0",
+      "text": "Rénovation de la cuisine"
+    },
+    {
+      "id": "block.42.line.1.part.2",
+      "text": "Augmente la valeur jusqu'à 10 %"
+    },
+    {
+      "id": "block.43.line.0.part.0",
+      "text": "Type d'amélioration"
+    },
+    {
+      "id": "block.43.line.0.part.2",
+      "text": "Impact sur la valeur"
+    },
+    {
+      "id": "block.43.line.1.part.0",
+      "text": "Rénovation de la salle de bains"
+    },
+    {
+      "id": "block.43.line.1.part.2",
+      "text": "Augmente la valeur jusqu'à 8 %"
+    },
+    {
+      "id": "block.43.line.2.part.0",
+      "text": "Peinture neuve"
+    },
+    {
+      "id": "block.43.line.2.part.2",
+      "text": "Augmente la valeur jusqu'à 3 %"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Considérations relatives au financement"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Les conditions de financement sont essentielles pour déterminer le prix de la maison. Les taux d'intérêt et les options de financement influencent le prix que les acheteurs sont prêts à payer."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Il est indispensable de se tenir informé des tendances du marché et des conditions économiques actuelles afin de fixer un prix compétitif."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Erreurs courantes dans l'évaluation immobilière"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Lors de l'évaluation d'un bien immobilier, il est essentiel d'éviter les erreurs courantes. Elles peuvent modifier considérablement la valeur de marché. Une évaluation précise aide les acheteurs et les vendeurs à prendre de meilleures décisions."
+    },
+    {
+      "id": "block.49.text",
+      "text": "Sous-estimer la valeur de marché"
+    },
+    {
+      "id": "block.50.text",
+      "text": "Une erreur courante consiste à sous-estimer la valeur de marché d'un bien immobilier. Cela peut arriver par manque de connaissance du marché local, ou parce que l'on ne prend pas en compte des facteurs importants tels que la localisation et l'état du bien. Pour éviter cela, il est recommandé de réaliser une analyse comparative du marché. Consultez les prix de biens similaires situés dans le même secteur."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Ignorer les coûts supplémentaires"
+    },
+    {
+      "id": "block.52.text",
+      "text": "Une autre erreur courante consiste à ignorer les coûts supplémentaires liés à l'achat ou à la vente d'un bien immobilier. Il s'agit notamment des frais d'entretien, des impôts et des frais de transaction."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Lorsque vous évaluez un bien immobilier, il est important de prendre en compte l'ensemble de ces coûts. Vous disposerez ainsi d'une vision claire de l'investissement total."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Ne pas tenir compte des tendances du marché"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Les tendances du marché immobilier influencent fortement la valeur d'un bien. Ignorer ces tendances peut conduire à des évaluations imprécises. Se tenir informé du marché actuel et des prévisions futures est utile. Vous réalisez ainsi une évaluation plus précise. En évitant ces erreurs courantes, vous garantissez une évaluation précise de votre bien. Cela facilite la prise de décisions éclairées à l'achat ou à la vente."
+    },
+    {
+      "id": "block.56.text",
+      "text": "L'importance d'un professionnel dans l'évaluation"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Faire appel à un professionnel qualifié est essentiel pour obtenir une évaluation précise. Le marché immobilier est complexe. Il est donc nécessaire de disposer de connaissances spécialisées pour connaître la valeur réelle d'un bien."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Quand faire appel à un expert immobilier ?"
+    },
+    {
+      "id": "block.59.text",
+      "text": "Il est important de faire appel à un expert immobilier dans plusieurs situations. Cela concerne notamment l'achat ou la vente d'un bien. C'est particulièrement vrai pour les transactions de grande valeur ou si vous ne connaissez pas bien le marché. Un expert peut également intervenir en cas de litige ou lorsque vous avez besoin d'une évaluation pour un financement. Il fournit un avis objectif et bien argumenté. En outre, il est recommandé de faire appel à un expert avant d'engager de grands travaux d'amélioration du bien. Cela permet de savoir si l'investissement sera rentable."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Que attendre d'un expert immobilier ?"
+    },
+    {
+      "id": "block.61.text",
+      "text": "Un bon expert immobilier fournit une évaluation détaillée et objective. Il prend en compte des facteurs tels que la localisation, l'état du bien et les tendances économiques. Vous pouvez vous attendre à un rapport complet comprenant :"
+    },
+    {
+      "id": "block.62.item.0",
+      "text": "Description détaillée du bien"
+    },
+    {
+      "id": "block.62.item.1",
+      "text": "Analyse du marché local"
+    },
+    {
+      "id": "block.62.item.2",
+      "text": "Comparaison avec des biens similaires"
+    },
+    {
+      "id": "block.62.item.3",
+      "text": "Prévision de valorisation ou de dévalorisation"
+    },
+    {
+      "id": "block.63.text",
+      "text": "Comparaison entre les experts"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Choisir un expert immobilier demande de l'attention. Il est important de vérifier son expérience, ses qualifications et sa réputation. Recherchez des professionnels certifiés et bien évalués. Demandez des références et comparez les services de différents experts. Vous faites ainsi un choix éclairé. Et vous garantissez une évaluation précise et fiable."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Documentation nécessaire à l'évaluation"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Pour réaliser une évaluation immobilière bien conduite, il est important de rassembler tous les documents nécessaires. Cela permet de connaître la valeur du bien avec exactitude."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Actes et registres de propriété"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Les documents qui prouvent qui est le propriétaire du bien sont essentiels. Assurez-vous qu'ils sont à jour et exacts."
+    },
+    {
+      "id": "block.69.item.0",
+      "text": "Acte authentique de vente"
+    },
+    {
+      "id": "block.69.item.1",
+      "text": "Inscription de propriété au Registo Predial"
+    },
+    {
+      "id": "block.69.item.2",
+      "text": "Extrait intégral de la Conservatória do Registo Predial"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Certificats d'inscription"
+    },
+    {
+      "id": "block.71.text",
+      "text": "Les certificats d'inscription démontrent que le bien respecte la réglementation locale. Ils comprennent : 1 Certificat d'inscription foncière 2 Licence d'habitation 3 Certificat de sécurité incendie"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Permis de construire et d'entretien"
+    },
+    {
+      "id": "block.73.text",
+      "text": "Les permis de construire et d'entretien sont très importants. Ils démontrent que les travaux ont été réalisés correctement. Cela peut inclure :"
+    },
+    {
+      "id": "block.74.item.0",
+      "text": "Permis de construire"
+    },
+    {
+      "id": "block.74.item.1",
+      "text": "Permis de modification"
+    },
+    {
+      "id": "block.74.item.2",
+      "text": "Certificat d'achèvement des travaux Avec l'ensemble de ces documents, vous serez prêt pour une évaluation précise de votre bien. Cela permet de fixer les prix immobiliers de manière équitable."
+    },
+    {
+      "id": "block.75.text",
+      "text": "Le rôle de l'État dans la valorisation immobilière"
+    },
+    {
+      "id": "block.76.text",
+      "text": "La valorisation immobilière est fortement influencée par l’État. Cela inclut la fiscalité et les infrastructures. Il est important de comprendre comment ces actions affectent le marché immobilier afin de prendre des décisions éclairées."
+    },
+    {
+      "id": "block.77.text",
+      "text": "Fiscalité et réglementations"
+    },
+    {
+      "id": "block.78.text",
+      "text": "La fiscalité sur la propriété et les réglementations gouvernementales sont très importantes. Une fiscalité plus élevée peut décourager l’achat de biens immobiliers. En revanche, des réglementations strictes peuvent limiter l’offre de nouvelles constructions. Les politiques fiscales varient fortement d’une région à l’autre. Cela affecte l’attractivité des différentes zones pour l’investissement."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Programmes d’incitation à la réhabilitation"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Les programmes d’incitation à la réhabilitation urbaine constituent un outil de l’État. Ces programmes offrent des subventions ou des avantages fiscaux à ceux qui rénovent ou réhabilitent leurs biens."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Ces initiatives améliorent l’esthétique et la fonctionnalité des biens immobiliers. Elles peuvent également augmenter la valeur du bien et revitaliser les zones urbaines en déclin."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Infrastructures publiques"
+    },
+    {
+      "id": "block.83.text",
+      "text": "L’investissement dans les infrastructures publiques est crucial pour la valorisation immobilière. La présence de bonnes infrastructures accroît l’attractivité d’une zone. Cela rend la zone plus désirable pour y vivre et y travailler."
+    },
+    {
+      "id": "block.84.line.0.part.0",
+      "text": "Facteur"
+    },
+    {
+      "id": "block.84.line.0.part.2",
+      "text": "Impact sur la valorisation immobilière"
+    },
+    {
+      "id": "block.84.line.0.part.4",
+      "text": "Exemples"
+    },
+    {
+      "id": "block.84.line.1.part.0",
+      "text": "Fiscalité"
+    },
+    {
+      "id": "block.84.line.1.part.2",
+      "text": "Influence le coût de détention"
+    },
+    {
+      "id": "block.84.line.2.part.0",
+      "text": "Réglementations"
+    },
+    {
+      "id": "block.84.line.2.part.2",
+      "text": "Affecte l’offre de nouvelles constructions"
+    },
+    {
+      "id": "block.84.line.2.part.4",
+      "text": "Impôt sur la propriété, taxes"
+    },
+    {
+      "id": "block.84.line.3.part.0",
+      "text": "Programmes de réhabilitation"
+    },
+    {
+      "id": "block.84.line.3.part.2",
+      "text": "Améliore la qualité des biens"
+    },
+    {
+      "id": "block.84.line.3.part.4",
+      "text": "municipales"
+    },
+    {
+      "id": "block.84.line.4.part.0",
+      "text": "Infrastructures publiques"
+    },
+    {
+      "id": "block.84.line.4.part.2",
+      "text": "Augmente l’attractivité de la zone"
+    },
+    {
+      "id": "block.84.line.5.part.2",
+      "text": "Lois de zonage, codes de"
+    },
+    {
+      "id": "block.84.line.6.part.2",
+      "text": "construction"
+    },
+    {
+      "id": "block.85.line.0.part.2",
+      "text": "Subventions pour la rénovation, avantages"
+    },
+    {
+      "id": "block.85.line.1.part.2",
+      "text": "fiscaux"
+    },
+    {
+      "id": "block.86.line.0.part.2",
+      "text": "Transports publics, écoles, hôpitaux"
+    },
+    {
+      "id": "block.87.text",
+      "text": "Techniques d’évaluation des biens immobiliers commerciaux"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Évaluer des biens commerciaux est très différent d’évaluer des maisons. En effet, les biens commerciaux sont considérés comme des investissements. Ils sont évalués en fonction de ce qu’ils peuvent générer comme revenus."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Différences entre biens immobiliers résidentiels et commerciaux"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Les biens résidentiels sont comparés à d’autres biens similaires. En revanche, les biens commerciaux sont évalués en fonction de ce qu’ils peuvent générer comme revenus. Caractéristiques uniques des biens commerciaux :"
+    },
+    {
+      "id": "block.91.item.0",
+      "text": "Emplacement stratégique"
+    },
+    {
+      "id": "block.91.item.1",
+      "text": "Potentiel de génération de revenus"
+    },
+    {
+      "id": "block.91.item.2",
+      "text": "Conditions physiques et état de conservation"
+    },
+    {
+      "id": "block.92.text",
+      "text": "Aspects à prendre en compte dans l'évaluation"
+    },
+    {
+      "id": "block.93.text",
+      "text": "Pour évaluer un local commercial, il est important de considérer l'emplacement, l'état du bien et le marché local."
+    },
+    {
+      "id": "block.94.text",
+      "text": "L'emplacement est essentiel. Il influe fortement sur les revenus que le bien peut générer."
+    },
+    {
+      "id": "block.95.line.0.part.0",
+      "text": "Aspect"
+    },
+    {
+      "id": "block.95.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.95.line.0.part.4",
+      "text": "Impact sur l'évaluation"
+    },
+    {
+      "id": "block.95.line.1.part.0",
+      "text": "Emplacement"
+    },
+    {
+      "id": "block.95.line.1.part.2",
+      "text": "Accessibilité et visibilité"
+    },
+    {
+      "id": "block.95.line.1.part.4",
+      "text": "Élevé"
+    },
+    {
+      "id": "block.95.line.2.part.0",
+      "text": "État du bien"
+    },
+    {
+      "id": "block.95.line.2.part.2",
+      "text": "Conditions physiques et nécessité de travaux de remise en état"
+    },
+    {
+      "id": "block.95.line.2.part.4",
+      "text": "Moyen"
+    },
+    {
+      "id": "block.95.line.3.part.0",
+      "text": "Conditions de marché"
+    },
+    {
+      "id": "block.95.line.3.part.2",
+      "text": "Demande et offre de locaux commerciaux"
+    },
+    {
+      "id": "block.95.line.3.part.4",
+      "text": "Élevé"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Rendement et retour sur investissement"
+    },
+    {
+      "id": "block.99.text",
+      "text": "Le niveau de revenus que peut générer un bien est très important. Les investisseurs recherchent un bon retour sur investissement."
+    },
+    {
+      "id": "block.100.text",
+      "text": "Lorsque vous évaluez un bien, pensez au retour sur investissement. Il est essentiel d'examiner le taux de capitalisation et le potentiel de valorisation."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Pour déterminer le juste prix du bien, il est nécessaire d'analyser attentivement les revenus attendus et les risques."
+    },
+    {
+      "id": "block.102.text",
+      "text": "Influence de l'économie sur la valorisation immobilière"
+    },
+    {
+      "id": "block.103.text",
+      "text": "Vous êtes-vous déjà demandé comment les conditions économiques affectent le marché immobilier ? L'économie joue un rôle crucial dans la valorisation des biens. Elle influence directement les prix et l'activité du marché."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Taux d'intérêt"
+    },
+    {
+      "id": "block.105.text",
+      "text": "Les taux d'intérêt sont l'un des principaux facteurs économiques. Lorsque les taux d'intérêt sont bas, le crédit devient plus accessible. Cela encourage l'achat de biens immobiliers, ce qui fait augmenter la demande et les prix."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Le tableau ci-dessous montre comment les taux d'intérêt affectent la capacité d'achat :"
+    },
+    {
+      "id": "block.107.line.0.part.0",
+      "text": "Taux d'intérêt"
+    },
+    {
+      "id": "block.107.line.0.part.2",
+      "text": "Mensualité"
+    },
+    {
+      "id": "block.107.line.0.part.4",
+      "text": "Capacité d'achat"
+    },
+    {
+      "id": "block.107.line.1.part.0",
+      "text": "2 %"
+    },
+    {
+      "id": "block.107.line.1.part.2",
+      "text": "800"
+    },
+    {
+      "id": "block.107.line.1.part.4",
+      "text": "200,000"
+    },
+    {
+      "id": "block.107.line.2.part.0",
+      "text": "4 %"
+    },
+    {
+      "id": "block.107.line.2.part.2",
+      "text": "1,000"
+    },
+    {
+      "id": "block.107.line.2.part.4",
+      "text": "180,000"
+    },
+    {
+      "id": "block.107.line.3.part.0",
+      "text": "6 %"
+    },
+    {
+      "id": "block.107.line.3.part.2",
+      "text": "1,200"
+    },
+    {
+      "id": "block.107.line.3.part.4",
+      "text": "150,000"
+    },
+    {
+      "id": "block.108.text",
+      "text": "Chômage et revenu des ménages"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Le niveau de chômage et le revenu des ménages sont essentiels. Un faible taux de chômage et une hausse des revenus des ménages stimulent la demande de biens immobiliers. En effet, les particuliers ont davantage confiance dans leur capacité de paiement."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Politique monétaire"
+    },
+    {
+      "id": "block.111.text",
+      "text": "La politique monétaire de la banque centrale joue également un rôle important. Les politiques expansionnistes peuvent stimuler l'économie. Cela accroît la valorisation immobilière. En revanche, les politiques restrictives peuvent avoir des effets inverses. Comprendre ces facteurs est essentiel pour prendre des décisions éclairées sur le marché immobilier."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Évaluation des biens immobiliers en zones urbaines vs. rurales"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Les propriétés urbaines et rurales présentent des caractéristiques uniques. Cela affecte leur évaluation sur le marché immobilier. Il est essentiel de prendre en compte ces différences pour obtenir une estimation précise."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Caractéristiques des biens immobiliers urbains"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Les biens immobiliers urbains gagnent en valeur grâce à leur proximité des services et des transports publics. La demande de logements est élevée, ce qui influence les prix. Les infrastructures, comme les écoles et les hôpitaux, sont également importantes. Toutefois, la densité de population et la concurrence peuvent influer sur l'évaluation."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Valorisation dans les zones rurales"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Les zones rurales sont valorisées pour leur tranquillité et leur contact avec la nature. L'évaluation tient compte de la superficie de la propriété et du potentiel agricole. La qualité des terres et la disponibilité des ressources en eau sont des facteurs importants. Le potentiel pour les activités de plein air influence également l'évaluation."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Attractivité pour les acheteurs selon les zones"
+    },
+    {
+      "id": "block.119.text",
+      "text": "L'attractivité pour les acheteurs varie entre zones urbaines et rurales. Des facteurs tels que le mode de vie et les besoins familiaux sont importants. Les acheteurs qui privilégient la commodité et la vie sociale préfèrent les zones urbaines."
+    },
+    {
+      "id": "block.120.line.0.part.0",
+      "text": "Caractéristiques"
+    },
+    {
+      "id": "block.120.line.0.part.2",
+      "text": "Zones urbaines"
+    },
+    {
+      "id": "block.120.line.0.part.4",
+      "text": "Zones rurales"
+    },
+    {
+      "id": "block.120.line.1.part.0",
+      "text": "Proximité des services"
+    },
+    {
+      "id": "block.120.line.1.part.2",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.120.line.1.part.4",
+      "text": "Faible"
+    },
+    {
+      "id": "block.120.line.2.part.0",
+      "text": "Densité de population"
+    },
+    {
+      "id": "block.120.line.2.part.2",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.120.line.2.part.4",
+      "text": "Faible"
+    },
+    {
+      "id": "block.120.line.3.part.0",
+      "text": "Potentiel agricole"
+    },
+    {
+      "id": "block.120.line.3.part.2",
+      "text": "Faible"
+    },
+    {
+      "id": "block.120.line.3.part.4",
+      "text": "Élevé"
+    },
+    {
+      "id": "block.121.text",
+      "text": "Comprendre ces différences vous aide à évaluer les biens de manière efficace. Cela vaut aussi bien pour les zones urbaines que pour les zones rurales. Vous pouvez ainsi prendre des décisions éclairées sur le marché immobilier."
+    },
+    {
+      "id": "block.122.text",
+      "text": "L'avenir de l'expertise immobilière"
+    },
+    {
+      "id": "block.123.text",
+      "text": "L'évaluation immobilière est sur le point de changer profondément. Cela se produira grâce aux nouvelles technologies et à l'accent mis sur la durabilité. Ces évolutions transformeront la manière dont nous évaluons, achetons et vendons les biens immobiliers."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Technologies émergentes"
+    },
+    {
+      "id": "block.125.text",
+      "text": "La technologie transforme fortement l'évaluation immobilière. On voit la réalité augmentée et l'intelligence artificielle être utilisées. Cela permet une analyse plus détaillée et plus précise des biens."
+    },
+    {
+      "id": "block.126.item.0",
+      "text": "Utilisation de drones pour des inspections détaillées"
+    },
+    {
+      "id": "block.126.item.1",
+      "text": "Application d'algorithmes de machine learning pour prévoir les tendances du marché"
+    },
+    {
+      "id": "block.126.item.2",
+      "text": "Intégration de données de marché en temps réel"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Évaluation fondée sur les données et les algorithmes"
+    },
+    {
+      "id": "block.128.text",
+      "text": "L'utilisation des données pour évaluer les biens immobiliers devient courante. Des algorithmes avancés aident à analyser de grandes quantités de données. Ainsi, nous pouvons déterminer la valeur d'un bien avec davantage de précision."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Avantages de l'évaluation fondée sur les données :"
+    },
+    {
+      "id": "block.130.text",
+      "text": "1 Précision accrue de l'évaluation"
+    },
+    {
+      "id": "block.131.text",
+      "text": "2 Réduction du temps nécessaire à l'évaluation"
+    },
+    {
+      "id": "block.132.text",
+      "text": "3 Capacité à prévoir les tendances du marché"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Durabilité et plus-values futures"
+    },
+    {
+      "id": "block.134.text",
+      "text": "La durabilité devient très importante dans l'évaluation des biens immobiliers. Les biens présentant des caractéristiques durables, comme l'efficacité énergétique, sont plus attractifs pour les acheteurs."
+    },
+    {
+      "id": "block.135.text",
+      "text": "L'importance de la durabilité :"
+    },
+    {
+      "id": "block.136.item.0",
+      "text": "Réduction des coûts d'exploitation"
+    },
+    {
+      "id": "block.136.item.1",
+      "text": "Augmentation de la valeur du bien"
+    },
+    {
+      "id": "block.136.item.2",
+      "text": "Attrait pour les acheteurs soucieux de l'environnement"
+    },
+    {
+      "id": "block.137.text",
+      "text": "Conseils pour les vendeurs"
+    },
+    {
+      "id": "block.138.text",
+      "text": "Lorsque vous vendez votre maison, une bonne présentation et un bon marketing sont essentiels. Cela aide à attirer des acheteurs et à obtenir un meilleur prix. Une bonne présentation peut faire la différence sur le marché immobilier concurrentiel."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Présentation du bien"
+    },
+    {
+      "id": "block.140.text",
+      "text": "La première impression est très importante. Assurez-vous que votre maison soit propre, bien rangée et bien éclairée. Pensez à :"
+    },
+    {
+      "id": "block.141.item.0",
+      "text": "Réparer les dommages ou défauts visibles"
+    },
+    {
+      "id": "block.141.item.1",
+      "text": "Organiser les espaces pour les faire paraître plus grands"
+    },
+    {
+      "id": "block.141.item.2",
+      "text": "Utiliser l'éclairage pour mettre en valeur les plus beaux atouts de la maison"
+    },
+    {
+      "id": "block.142.text",
+      "text": "Marketing et publicité efficaces"
+    },
+    {
+      "id": "block.143.text",
+      "text": "Un bon plan de marketing est essentiel pour attirer les acheteurs. Cela peut inclure : 1 Publier des annonces attrayantes accompagnées de photos de qualité 2 Utiliser les réseaux sociaux pour promouvoir votre maison 3 Publier des annonces sur les sites immobiliers et dans les journaux locaux"
+    },
+    {
+      "id": "block.144.text",
+      "text": "Lorsque vous fixez le prix de votre maison, il est important de tenir compte des retours des acheteurs. Ajustez votre stratégie de marketing si nécessaire."
+    },
+    {
+      "id": "block.145.text",
+      "text": "Suivi des visites"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Il est très important d'assurer le suivi des visites. Cela permet de comprendre ce que recherchent les acheteurs et comment améliorer votre maison. Tenez un registre des visites et des retours afin d'ajuster votre stratégie."
+    },
+    {
+      "id": "block.147.line.0.part.0",
+      "text": "Conseils pour les vendeurs"
+    },
+    {
+      "id": "block.147.line.0.part.2",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.147.line.1.part.0",
+      "text": "Présentation soignée"
+    },
+    {
+      "id": "block.147.line.1.part.2",
+      "text": "Première impression positive"
+    },
+    {
+      "id": "block.147.line.2.part.0",
+      "text": "Marketing efficace"
+    },
+    {
+      "id": "block.147.line.2.part.2",
+      "text": "Toucher davantage d'acheteurs"
+    },
+    {
+      "id": "block.147.line.3.part.0",
+      "text": "Suivi des visites"
+    },
+    {
+      "id": "block.147.line.3.part.2",
+      "text": "Retours précieux pour des ajustements"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Conseils pour les acheteurs"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Lorsque vous envisagez d'acheter un bien immobilier, il est essentiel de savoir comment se déroule l'évaluation du bien. Cela vous aide à prendre une meilleure décision et à éviter des problèmes financiers."
+    },
+    {
+      "id": "block.150.text",
+      "text": "Ce qu'il faut vérifier avant l'achat"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Avant de faire une offre, il est important d'examiner plusieurs aspects du bien. Cela comprend :"
+    },
+    {
+      "id": "block.152.item.0",
+      "text": "Vérifier l'historique de propriété et d'éventuels litiges juridiques."
+    },
+    {
+      "id": "block.152.item.1",
+      "text": "Évaluer l'état de conservation et les éventuels travaux de réparation nécessaires."
+    },
+    {
+      "id": "block.152.item.2",
+      "text": "Se renseigner sur la localisation et les services disponibles à proximité."
+    },
+    {
+      "id": "block.153.text",
+      "text": "Voici un tableau récapitulant les principaux aspects à prendre en compte :"
+    },
+    {
+      "id": "block.154.line.0.part.0",
+      "text": "Aspect"
+    },
+    {
+      "id": "block.154.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.154.line.0.part.4",
+      "text": "Importance"
+    },
+    {
+      "id": "block.154.line.1.part.0",
+      "text": "Historique de propriété"
+    },
+    {
+      "id": "block.154.line.1.part.2",
+      "text": "Vérifier s'il existe des litiges ou des charges grevant le bien."
+    },
+    {
+      "id": "block.154.line.1.part.4",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.154.line.2.part.0",
+      "text": "État de conservation"
+    },
+    {
+      "id": "block.154.line.2.part.2",
+      "text": "Évaluer si le bien nécessite des travaux de réparation importants."
+    },
+    {
+      "id": "block.154.line.2.part.4",
+      "text": "Moyenne/Élevée"
+    },
+    {
+      "id": "block.154.line.3.part.0",
+      "text": "Emplacement"
+    },
+    {
+      "id": "block.154.line.3.part.2",
+      "text": "Prendre en compte la proximité des services et des infrastructures."
+    },
+    {
+      "id": "block.154.line.3.part.4",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.157.text",
+      "text": "Comment négocier le prix"
+    },
+    {
+      "id": "block.158.text",
+      "text": "Négocier le prix d'un bien immobilier peut être un défi. Mais avec les bonnes stratégies, vous pouvez obtenir un prix juste. Il est important de :"
+    },
+    {
+      "id": "block.159.item.0",
+      "text": "Étudier le marché afin de comprendre les prix de biens immobiliers similaires."
+    },
+    {
+      "id": "block.159.item.1",
+      "text": "Utiliser l'évaluation du bien comme base de votre offre."
+    },
+    {
+      "id": "block.159.item.2",
+      "text": "Être prêt à négocier et disposer d'une limite claire."
+    },
+    {
+      "id": "block.160.text",
+      "text": "Quand faire une offre"
+    },
+    {
+      "id": "block.161.text",
+      "text": "Savoir quand faire une offre est essentiel. Il convient de prendre en compte :"
+    },
+    {
+      "id": "block.162.item.0",
+      "text": "L'état du marché et la demande actuelle."
+    },
+    {
+      "id": "block.162.item.1",
+      "text": "Votre capacité financière et vos limites de prix."
+    },
+    {
+      "id": "block.162.item.2",
+      "text": "L'urgence de l'achat et les alternatives possibles."
+    },
+    {
+      "id": "block.163.text",
+      "text": "En suivant ces conseils, vous serez mieux équipé pour évaluer le bien et négocier un prix juste. Vous garantirez ainsi un achat éclairé et satisfaisant."
+    },
+    {
+      "id": "block.164.text",
+      "text": "Conclusion : l'évaluation, un outil essentiel"
+    },
+    {
+      "id": "block.165.text",
+      "text": "L'évaluation immobilière revêt une grande importance sur le marché immobilier portugais. Dans ce guide, nous avons abordé la manière d'évaluer un bien, les facteurs qui influencent sa valeur et des conseils à l'intention des acheteurs et des vendeurs."
+    },
+    {
+      "id": "block.166.text",
+      "text": "Récapitulatif des points importants"
+    },
+    {
+      "id": "block.167.text",
+      "text": "Pour évaluer correctement un bien, il faut examiner son emplacement, sa structure et la conjoncture économique. Il est également essentiel de connaître les méthodes d'évaluation. Cela permet de déterminer le juste prix d'un bien."
+    },
+    {
+      "id": "block.168.text",
+      "text": "Prochaines étapes pour les acheteurs et les vendeurs"
+    },
+    {
+      "id": "block.169.text",
+      "text": "Avec cette nouvelle compréhension de l'évaluation immobilière, il est temps de mettre vos connaissances en pratique. Si vous êtes en train d'acheter ou de vendre, il est important d'être bien informé. Cela comprend la connaissance du processus d'évaluation et des éléments qui influencent le prix."
+    },
+    {
+      "id": "block.170.text",
+      "text": "L'importance de la connaissance dans le processus immobilier"
+    },
+    {
+      "id": "block.171.text",
+      "text": "La connaissance, c'est le pouvoir dans le monde immobilier. Savoir évaluer un bien permet de prendre de bonnes décisions et d'éviter des erreurs coûteuses. Au Portugal, le marché immobilier évolue fortement. Il est donc crucial de se tenir informé des tendances et des lois pour réussir."
+    },
+    {
+      "id": "block.172.text",
+      "text": "Vous voulez savoir combien vaut réellement votre bien ?"
+    },
+    {
+      "id": "block.173.text",
+      "text": "Après avoir compris l'ensemble des facteurs qui influencent la valeur d'un bien — emplacement, état de conservation, marché, demande et tendances —, une conclusion s'impose : chaque bien est unique et doit être analysé de manière personnalisée. C'est pourquoi, dans la pratique, les estimations génériques ou les « valeurs au jugé » reflètent rarement la véritable valeur de marché."
+    },
+    {
+      "id": "block.174.text",
+      "text": "Étude de marché immobilier gratuite"
+    },
+    {
+      "id": "block.175.text",
+      "text": "Si vous envisagez de vendre (ou si vous souhaitez simplement mesurer le potentiel de votre bien), notre agence met à votre disposition une étude de marché entièrement gratuite et sans engagement. Cette étude comprend :"
+    },
+    {
+      "id": "block.176.item.0",
+      "text": "Analyse comparative avec les biens à vendre et vendus dans votre secteur"
+    },
+    {
+      "id": "block.176.item.1",
+      "text": "Évaluation réaliste du prix au m², ajustée aux caractéristiques de votre bien"
+    },
+    {
+      "id": "block.176.item.2",
+      "text": "Identification des points forts et des aspects à améliorer afin de maximiser la valeur"
+    },
+    {
+      "id": "block.176.item.3",
+      "text": "Définition d'une stratégie de prix adaptée à votre objectif (vente rapide ou maximisation de la valeur) Le tout fondé sur des données réelles du marché et sur notre expérience pratique sur le terrain, et non sur des estimations automatiques."
+    },
+    {
+      "id": "block.177.text",
+      "text": "Si vous souhaitez prendre des décisions éclairées et éviter des erreurs qui peuvent vous coûter des mois sur le marché ou des milliers d'euros, demandez votre étude de marché gratuite. C'est la première étape pour vendre en toute sécurité, avec stratégie et confiance."
+    },
+    {
+      "id": "block.178.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.179.text",
+      "text": "Qu'est-ce que l'évaluation immobilière et pourquoi est-elle importante ?"
+    },
+    {
+      "id": "block.180.text",
+      "text": "L'évaluation immobilière détermine la valeur d'un bien. Elle est essentielle pour que les acquéreurs et les vendeurs fassent de bons choix. Elle garantit également des transactions équitables sur le marché immobilier."
+    },
+    {
+      "id": "block.181.text",
+      "text": "Quelles sont les principales méthodes d'évaluation immobilière ?"
+    },
+    {
+      "id": "block.182.text",
+      "text": "Il existe trois méthodes principales : l'évaluation comparative, la méthode du coût et la méthode du rendement. Chacune est importante pour déterminer la valeur d'un bien."
+    },
+    {
+      "id": "block.183.text",
+      "text": "Comment la localisation influence-t-elle la valeur d'un bien ?"
+    },
+    {
+      "id": "block.184.text",
+      "text": "La localisation est cruciale pour la valeur d'un bien. Les zones dotées de bonnes infrastructures et d'une bonne sécurité présentent des biens davantage valorisés."
+    },
+    {
+      "id": "block.185.text",
+      "text": "Quelles sont les erreurs courantes dans l'évaluation immobilière ?"
+    },
+    {
+      "id": "block.186.text",
+      "text": "Les erreurs courantes consistent à sous-estimer la valeur de marché et à ignorer les coûts supplémentaires. Il est également fréquent de ne pas prendre en compte les tendances du marché. Éviter ces erreurs est essentiel pour une évaluation précise."
+    },
+    {
+      "id": "block.187.text",
+      "text": "Pourquoi est-il important de faire appel à un expert immobilier professionnel ?"
+    },
+    {
+      "id": "block.188.text",
+      "text": "Un expert immobilier professionnel fournit une évaluation impartiale et précise. Il prend en compte tous les facteurs pertinents. Cela est crucial pour les transactions complexes ou de forte valeur."
+    },
+    {
+      "id": "block.189.text",
+      "text": "Quelle documentation est nécessaire pour l'évaluation d'un bien immobilier ?"
+    },
+    {
+      "id": "block.190.text",
+      "text": "Pour évaluer un bien, il est nécessaire de disposer des actes notariés et des registres de propriété. Les certificats d'inscription ainsi que les autorisations de construction et d'entretien sont également requis."
+    },
+    {
+      "id": "block.191.text",
+      "text": "Comment les conditions économiques influencent-elles la valorisation immobilière ?"
+    },
+    {
+      "id": "block.192.text",
+      "text": "Les conditions économiques, telles que les taux d'intérêt et le chômage, affectent la valeur des biens immobiliers. Un environnement économique stable soutient le marché immobilier."
+    },
+    {
+      "id": "block.193.text",
+      "text": "Quelles sont les différences dans l'évaluation des biens immobiliers urbains et ruraux ?"
+    },
+    {
+      "id": "block.194.text",
+      "text": "Les biens urbains et ruraux présentent des caractéristiques uniques. Les biens urbains sont davantage valorisés en raison de leur proximité des services. En revanche, les biens ruraux sont valorisés pour leur tranquillité et leur espace."
+    },
+    {
+      "id": "block.195.text",
+      "text": "Comment puis-je déterminer le juste prix de mon bien ?"
+    },
+    {
+      "id": "block.196.text",
+      "text": "Pour connaître le juste prix, réalisez une analyse comparative du marché. Prenez en compte les améliorations apportées au bien ainsi que les conditions de financement."
+    },
+    {
+      "id": "block.197.text",
+      "text": "Quelles sont les tendances futures de l'évaluation immobilière ?"
+    },
+    {
+      "id": "block.198.text",
+      "text": "Les tendances futures comprennent la technologie, comme l'évaluation fondée sur les données et les algorithmes. L'accent sera davantage mis sur la durabilité et sur les valorisations futures."
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "69e3c4bb8fc94d35f3bb3f5339bb3189b2d46daad2040b5ef6ac9848785ce56e",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Rent"
+    },
+    {
+      "id": "meta.title",
+      "text": "EIB Credit Line for Public Housing: Construction of 12,000 Affordable Rental Homes"
+    },
+    {
+      "id": "meta.description",
+      "text": "Building 12,000 affordable rental homes is essential to resolving the housing crisis in Portugal. You will discover how the EIB Credit Line will drive this project forward."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "15 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: EIB Credit Line for Public Housing: Construction of 12,000 Affordable Rental Homes"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Building 12,000 affordable rental homes is essential to resolving the housing crisis in Portugal. You will discover how the EIB Credit Line will drive this project forward. Housing policy in Portugal faces major challenges. With the EIB Credit Line, the government is taking an important step. This aims to increase the supply of affordable housing. You will understand how this credit line fits into the country's housing policies. The construction of these homes will help solve the housing problem. In addition, it will have a positive impact on the economy."
+    },
+    {
+      "id": "block.1.text",
+      "text": "What is Public Housing?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Public housing is an essential right for everyone. It guarantees a decent home for every citizen. It involves government policies and programmes to build and manage affordable housing."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Definition and Importance"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Public housing is when the government helps those who cannot afford a home on the market. It helps combat poverty and social exclusion."
+    },
+    {
+      "id": "block.5.text",
+      "text": "This support is crucial for improving the lives of the most vulnerable communities. It also helps strengthen social cohesion."
+    },
+    {
+      "id": "block.6.text",
+      "text": "Types of Public Housing"
+    },
+    {
+      "id": "block.7.text",
+      "text": "There are several types of public housing. For example:"
+    },
+    {
+      "id": "block.8.item.0",
+      "text": "Social housing: for low-income families."
+    },
+    {
+      "id": "block.8.item.1",
+      "text": "Housing for older people: with specific needs."
+    },
+    {
+      "id": "block.8.item.2",
+      "text": "Housing for people with disabilities: with accessibility."
+    },
+    {
+      "id": "block.9.text",
+      "text": "The Role of the State in Public Housing"
+    },
+    {
+      "id": "block.10.text",
+      "text": "The State plays a key role in public housing. It sets policies, finances and manages housing."
+    },
+    {
+      "id": "block.11.text",
+      "text": "The State also works with municipalities and NGOs. This helps implement effective housing programmes."
+    },
+    {
+      "id": "block.12.line.0.part.0",
+      "text": "Housing Type"
+    },
+    {
+      "id": "block.12.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.12.line.0.part.4",
+      "text": "Target Group"
+    },
+    {
+      "id": "block.13.line.0.part.0",
+      "text": "Social Housing"
+    },
+    {
+      "id": "block.13.line.0.part.2",
+      "text": "Affordable homes for"
+    },
+    {
+      "id": "block.13.line.0.part.4",
+      "text": "Households with incomes up to a certain"
+    },
+    {
+      "id": "block.13.line.1.part.2",
+      "text": "low-income families."
+    },
+    {
+      "id": "block.13.line.1.part.4",
+      "text": "limit."
+    },
+    {
+      "id": "block.14.line.0.part.0",
+      "text": "Housing for Older People"
+    },
+    {
+      "id": "block.14.line.0.part.2",
+      "text": "Housing units designed for"
+    },
+    {
+      "id": "block.14.line.0.part.4",
+      "text": "Older people aged over 65."
+    },
+    {
+      "id": "block.14.line.1.part.2",
+      "text": "for older people, with accessibility and"
+    },
+    {
+      "id": "block.14.line.2.part.2",
+      "text": "support services."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Housing for Persons with Disabilities Homes adapted to provide Persons with physical disabilities or"
+    },
+    {
+      "id": "block.16.line.0.part.2",
+      "text": "accessibility and comfort."
+    },
+    {
+      "id": "block.16.line.0.part.4",
+      "text": "reduced mobility."
+    },
+    {
+      "id": "block.17.text",
+      "text": "In short, public housing is essential for a decent home for everyone. The State and other bodies have a vital role to play in this."
+    },
+    {
+      "id": "block.18.text",
+      "text": "The EIB and its Role in Housing"
+    },
+    {
+      "id": "block.19.text",
+      "text": "The European Investment Bank (EIB) plays an essential role in financing public housing in Portugal. It supports projects that promote sustainable development and social cohesion. The EIB is therefore fundamental to housing policies."
+    },
+    {
+      "id": "block.20.text",
+      "text": "What is the EIB?"
+    },
+    {
+      "id": "block.21.text",
+      "text": "The EIB is a financial institution of the European Union. It finances projects that help the economic and social development of Member States. EIB credit helps finance infrastructure projects, such as public housing."
+    },
+    {
+      "id": "block.22.text",
+      "text": "The EIB follows principles of sustainability and responsibility. It ensures that the projects it finances are viable in the long term. And that they benefit local communities."
+    },
+    {
+      "id": "block.23.text",
+      "text": "EIB Objectives in Housing"
+    },
+    {
+      "id": "block.24.text",
+      "text": "The EIB's objectives in housing include the construction of affordable homes. Also the renovation of old buildings and the promotion of sustainable construction. The EIB aims to help reduce the housing deficit and improve the lives of vulnerable populations."
+    },
+    {
+      "id": "block.25.text",
+      "text": "With EIB financing, municipalities and entities can access resources for public housing projects. In this way, they meet the needs of their communities."
+    },
+    {
+      "id": "block.26.text",
+      "text": "EIB Partnerships"
+    },
+    {
+      "id": "block.27.text",
+      "text": "The EIB forms partnerships with municipalities, property developers and not-for-profit organisations. These partnerships are essential to maximise the impact of investments. They ensure that projects are adapted to local needs."
+    },
+    {
+      "id": "block.28.line.0.part.0",
+      "text": "Partner"
+    },
+    {
+      "id": "block.28.line.0.part.2",
+      "text": "Project"
+    },
+    {
+      "id": "block.28.line.0.part.4",
+      "text": "Funding Amount"
+    },
+    {
+      "id": "block.28.line.1.part.0",
+      "text": "Município de Lisboa"
+    },
+    {
+      "id": "block.28.line.1.part.2",
+      "text": "Construction of 500 affordable homes"
+    },
+    {
+      "id": "block.28.line.1.part.4",
+      "text": "100 million euros"
+    },
+    {
+      "id": "block.28.line.2.part.0",
+      "text": "Promotor Imobiliário XYZ"
+    },
+    {
+      "id": "block.28.line.2.part.2",
+      "text": "Renovation of old buildings"
+    },
+    {
+      "id": "block.28.line.2.part.4",
+      "text": "50 million euros"
+    },
+    {
+      "id": "block.29.text",
+      "text": "The EIB Credit Line"
+    },
+    {
+      "id": "block.30.text",
+      "text": "Municipalities can finance affordable housing projects with the EIB Credit Line. This line helps build affordable rental homes. In this way, it addresses housing problems in Portugal."
+    },
+    {
+      "id": "block.31.text",
+      "text": "How Does the Credit Line Work?"
+    },
+    {
+      "id": "block.32.text",
+      "text": "The EIB Credit Line is a source of financing for municipalities. They can apply for funds to build public housing. In this way, they help resolve the shortage of homes."
+    },
+    {
+      "id": "block.33.text",
+      "text": "To apply, municipalities must submit an application. The EIB reviews it and, if approved, the funds can be used for their projects."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Access Conditions"
+    },
+    {
+      "id": "block.35.text",
+      "text": "To use the EIB Credit Line, municipalities must meet certain conditions. They must have a viable project and demonstrate that they are able to manage it. They must also follow the EIB's guidelines."
+    },
+    {
+      "id": "block.36.text",
+      "text": "In addition, projects must meet the needs of the local population. And they must help to resolve housing problems."
+    },
+    {
+      "id": "block.37.line.0.part.0",
+      "text": "Condition"
+    },
+    {
+      "id": "block.37.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.37.line.1.part.0",
+      "text": "Viable Project"
+    },
+    {
+      "id": "block.37.line.1.part.2",
+      "text": "Submission of a public housing project with a clear implementation plan."
+    },
+    {
+      "id": "block.37.line.2.part.0",
+      "text": "Management Capacity"
+    },
+    {
+      "id": "block.37.line.2.part.2",
+      "text": "Demonstration of technical and financial capacity to manage the project."
+    },
+    {
+      "id": "block.37.line.3.part.0",
+      "text": "EIB Guidelines"
+    },
+    {
+      "id": "block.37.line.3.part.2",
+      "text": "Commitment to follow the guidelines and regulations established by the EIB."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Benefits for Municipalities"
+    },
+    {
+      "id": "block.41.text",
+      "text": "The EIB Credit Line offers benefits for municipalities. It provides financing at competitive rates. In this way, municipalities can carry out housing projects without spending heavily."
+    },
+    {
+      "id": "block.42.text",
+      "text": "The EIB's technical support improves the quality of projects. And it ensures that they are well implemented."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Taking part in the EIB Credit Line brings a strategic partnership. It not only finances projects, but also supports the sustainable development of communities."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Impact of the 12,000 Rental Homes"
+    },
+    {
+      "id": "block.45.text",
+      "text": "The government has launched the 12,000 homes initiative to ease the housing crisis. It also aims to improve citizens' quality of life. This measure shows a commitment to public housing and promises to change communities for good."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Benefits for the Community"
+    },
+    {
+      "id": "block.47.text",
+      "text": "The construction of 12,000 affordable homes will bring many benefits. Firstly, it will provide homes at low prices for those most in need. This will help reduce the number of people without a home. These homes will also have community spaces. They help to bring people together and improve residents' well-being."
+    },
+    {
+      "id": "block.48.text",
+      "text": "Citizen Involvement"
+    },
+    {
+      "id": "block.49.text",
+      "text": "Citizen participation is essential for success. The community should help to plan and develop these homes. In this way, local needs will be met. This makes the community feel more responsible. It also increases pride and unity among people."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Easing the Housing Crisis"
+    },
+    {
+      "id": "block.51.text",
+      "text": "The housing crisis in Portugal is a major challenge. It greatly affects citizens' lives. The 12,000 affordable rental homes are a response to this crisis. It is expected to reduce house prices. And also to increase the supply of affordable homes. This will help to make society fairer."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Eligibility Criteria"
+    },
+    {
+      "id": "block.53.text",
+      "text": "To join the public housing programme, it is essential to know the eligibility criteria. These criteria help to ensure that the programme supports those who need it most."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Who Can Benefit?"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Those who can benefit include low-income families, people with disabilities and older people. They face difficulties in paying rent or buying a home."
+    },
+    {
+      "id": "block.56.text",
+      "text": "The programme also gives priority to those living in precarious conditions. This includes people who have been displaced by natural disasters or evictions."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Necessary Requirements"
+    },
+    {
+      "id": "block.58.text",
+      "text": "To be eligible, it is necessary to meet certain requirements. They are:"
+    },
+    {
+      "id": "block.59.item.0",
+      "text": "Household income within the programme's limits;"
+    },
+    {
+      "id": "block.59.item.1",
+      "text": "Not owning a property that meets the needs;"
+    },
+    {
+      "id": "block.59.item.2",
+      "text": "Having a permanent residence or having been displaced for legitimate reasons."
+    },
+    {
+      "id": "block.60.text",
+      "text": "The table below summarises the main requirements and eligibility criteria:"
+    },
+    {
+      "id": "block.61.line.0.part.0",
+      "text": "Requirement"
+    },
+    {
+      "id": "block.61.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.61.line.0.part.4",
+      "text": "Notes"
+    },
+    {
+      "id": "block.61.line.1.part.0",
+      "text": "Household Income"
+    },
+    {
+      "id": "block.61.line.1.part.2",
+      "text": "Within the established limits"
+    },
+    {
+      "id": "block.61.line.1.part.4",
+      "text": "Check the current limits"
+    },
+    {
+      "id": "block.61.line.2.part.0",
+      "text": "Real Estate Property"
+    },
+    {
+      "id": "block.61.line.2.part.2",
+      "text": "Not owning a property that meets the needs"
+    },
+    {
+      "id": "block.61.line.2.part.4",
+      "text": "Assess each applicant's situation"
+    },
+    {
+      "id": "block.61.line.3.part.0",
+      "text": "Permanent Residence"
+    },
+    {
+      "id": "block.61.line.3.part.2",
+      "text": "Having a permanent residence or having been displaced"
+    },
+    {
+      "id": "block.61.line.3.part.4",
+      "text": "Required supporting documentation"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Understanding and meeting these criteria helps you apply for the programme. This way, you can benefit from one of the 12,000 affordable rental homes."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Application Process"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Are you ready to start your application for public housing? We will show you how, step by step."
+    },
+    {
+      "id": "block.67.text",
+      "text": "How to Submit an Application"
+    },
+    {
+      "id": "block.68.text",
+      "text": "First, go to the online portal of the public housing programme. Check that you have all the necessary documents before you begin."
+    },
+    {
+      "id": "block.69.text",
+      "text": "In the application, provide accurate details about yourself and your family. Be honest and detailed to avoid delays in your application."
+    },
+    {
+      "id": "block.70.text",
+      "text": "Application Deadlines"
+    },
+    {
+      "id": "block.71.text",
+      "text": "The deadline for submitting applications is very important. Check the official website for the dates so you do not miss the opportunity."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Deadlines are generally announced in advance. This helps interested parties prepare."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Required Documentation"
+    },
+    {
+      "id": "block.74.text",
+      "text": "For your application, you will need some documents. Check that they are all up to date and correct."
+    },
+    {
+      "id": "block.75.item.0",
+      "text": "Proof of residence"
+    },
+    {
+      "id": "block.75.item.1",
+      "text": "Identification documents (BI, Cartão de Cidadão)"
+    },
+    {
+      "id": "block.75.item.2",
+      "text": "Proof of income"
+    },
+    {
+      "id": "block.75.item.3",
+      "text": "Other specific documents required by the programme. By following these steps and gathering the documentation, you will be ready to submit your application successfully."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Examples of Ongoing Projects"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Many public housing projects are under way, thanks to the EIB Credit Line. These projects aim to increase affordable housing and improve the lives of communities."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Participating Municipalities"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Several municipalities in Portugal are benefiting from the EIB Credit Line. The most notable are:"
+    },
+    {
+      "id": "block.80.item.0",
+      "text": "Lisbon"
+    },
+    {
+      "id": "block.80.item.1",
+      "text": "Porto"
+    },
+    {
+      "id": "block.80.item.2",
+      "text": "Coimbra"
+    },
+    {
+      "id": "block.80.item.3",
+      "text": "Faro"
+    },
+    {
+      "id": "block.81.text",
+      "text": "These municipalities use the Credit Line to build new housing. They also use it to rehabilitate existing buildings."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Types of Projects"
+    },
+    {
+      "id": "block.83.text",
+      "text": "Projects vary considerably. They range from one-bedroom apartments to family homes. See the table below for more details:"
+    },
+    {
+      "id": "block.84.line.0.part.0",
+      "text": "Municipality"
+    },
+    {
+      "id": "block.84.line.0.part.2",
+      "text": "Type of Project"
+    },
+    {
+      "id": "block.84.line.0.part.4",
+      "text": "Number of Dwellings"
+    },
+    {
+      "id": "block.84.line.1.part.0",
+      "text": "Lisbon"
+    },
+    {
+      "id": "block.84.line.1.part.2",
+      "text": "Rehabilitation of Buildings"
+    },
+    {
+      "id": "block.84.line.1.part.4",
+      "text": "150"
+    },
+    {
+      "id": "block.84.line.2.part.0",
+      "text": "Porto"
+    },
+    {
+      "id": "block.84.line.2.part.2",
+      "text": "Construction of New Housing"
+    },
+    {
+      "id": "block.84.line.2.part.4",
+      "text": "200"
+    },
+    {
+      "id": "block.84.line.3.part.0",
+      "text": "Coimbra"
+    },
+    {
+      "id": "block.84.line.3.part.2",
+      "text": "Mix of Rehabilitation and Construction"
+    },
+    {
+      "id": "block.84.line.3.part.4",
+      "text": "120"
+    },
+    {
+      "id": "block.85.text",
+      "text": "These projects help to address the housing crisis. They also promote urban regeneration and community development."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Investing in public housing is essential. The EIB is making a significant contribution to the well-being of local populations, and also to the sustainable growth of cities."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Sustainability in Construction"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Building sustainably helps to reduce environmental impact. Choosing the right materials and ecological practices is essential. This helps to use fewer natural resources."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Using sustainable materials is crucial. For example, certified timber, unfired earth bricks and coconut fibre insulation are good choices. They help to protect the environment. In addition, recycling construction materials is also very important."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Sustainable Materials"
+    },
+    {
+      "id": "block.91.text",
+      "text": "Choosing sustainable materials is essential for building affordable homes. Some examples are:"
+    },
+    {
+      "id": "block.92.item.0",
+      "text": "Certified timber"
+    },
+    {
+      "id": "block.92.item.1",
+      "text": "Unfired earth bricks"
+    },
+    {
+      "id": "block.92.item.2",
+      "text": "Coconut fibre insulation"
+    },
+    {
+      "id": "block.92.item.3",
+      "text": "Reuse of construction materials These materials help to protect the environment. They may also become more economical in the future."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Eco-Friendly Construction Practices"
+    },
+    {
+      "id": "block.94.text",
+      "text": "Eco-friendly construction practices are very important. They include using techniques to save energy. For example, orienting homes towards the sun, using efficient insulation and rainwater harvesting systems."
+    },
+    {
+      "id": "block.95.line.0.part.0",
+      "text": "Practice"
+    },
+    {
+      "id": "block.95.line.0.part.2",
+      "text": "Benefit"
+    },
+    {
+      "id": "block.95.line.1.part.0",
+      "text": "Appropriate solar orientation"
+    },
+    {
+      "id": "block.95.line.1.part.2",
+      "text": "Reduction in energy consumption for heating and"
+    },
+    {
+      "id": "block.95.line.2.part.2",
+      "text": "cooling"
+    },
+    {
+      "id": "block.95.line.3.part.0",
+      "text": "Efficient thermal insulation"
+    },
+    {
+      "id": "block.95.line.3.part.2",
+      "text": "Maintenance of comfortable indoor temperatures"
+    },
+    {
+      "id": "block.95.line.4.part.0",
+      "text": "Rainwater harvesting systems"
+    },
+    {
+      "id": "block.95.line.4.part.2",
+      "text": "Reduction in consumption of drinking water"
+    },
+    {
+      "id": "block.96.text",
+      "text": "Using these sustainable practices and materials improves the environment. They also make homes healthier and more economical for those who live in them."
+    },
+    {
+      "id": "block.97.text",
+      "text": "The Role of Private Investors"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Private investors are essential for the development of public housing. The partnership between the public and private sectors helps to build more affordable homes. Investing in public housing helps to resolve the housing crisis. Investors may also benefit from tax incentives and good financial returns."
+    },
+    {
+      "id": "block.99.text",
+      "text": "How Investors Can Participate"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Private investors can get involved in several ways. For example:"
+    },
+    {
+      "id": "block.101.item.0",
+      "text": "Investing directly in public housing projects;"
+    },
+    {
+      "id": "block.101.item.1",
+      "text": "Forming partnerships with municipalities and governments;"
+    },
+    {
+      "id": "block.101.item.2",
+      "text": "Purchasing bonds to finance these projects."
+    },
+    {
+      "id": "block.102.text",
+      "text": "These options allow investors to choose the best path for them."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Benefits for Investors"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Investing in public housing brings several benefits. For example:"
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "Tax incentives, such as tax exemptions;"
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "Stable financial returns, such as rental income or loan repayments;"
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "The opportunity to contribute to sustainable development and social responsibility."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Moreover, diversifying investments in public housing can reduce risks and increase the security of investments. Considering the EIB Credit Line for Public Housing, private investors play a crucial role. They help build a more sustainable and affordable future for communities."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Challenges of Public Housing"
+    },
+    {
+      "id": "block.108.text",
+      "text": "To understand the challenges of public housing, it is crucial to examine the barriers to implementation and public opinion. Public housing involves not only the construction of affordable homes. It is also essential to create sustainable communities."
+    },
+    {
+      "id": "block.109.text",
+      "text": "Barriers to Implementation"
+    },
+    {
+      "id": "block.110.text",
+      "text": "The implementation of public housing programmes faces several barriers. A lack of adequate funding and excessive bureaucracy are major obstacles. In addition, finding suitable sites for construction is a challenge. A lack of coordination between the different levels of government and the absence of long-term policies also hinder progress. This makes the execution of public housing projects more complicated."
+    },
+    {
+      "id": "block.111.item.0",
+      "text": "Lack of adequate funding"
+    },
+    {
+      "id": "block.111.item.1",
+      "text": "Excessive bureaucracy"
+    },
+    {
+      "id": "block.111.item.2",
+      "text": "Difficulty in finding suitable sites"
+    },
+    {
+      "id": "block.111.item.3",
+      "text": "Lack of coordination between levels of government"
+    },
+    {
+      "id": "block.111.item.4",
+      "text": "Absence of long-term policies"
+    },
+    {
+      "id": "block.112.text",
+      "text": "Public Opinion"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Public opinion is crucial to the success of public housing projects. Acceptance or rejection by the community can determine the success or failure of an initiative. It is essential to involve the community in the planning and implementation process. This ensures that its needs and concerns are heard and addressed. By understanding and addressing the challenges of public housing, we can work towards creating more opportunities for affordable housing. This improves the quality of life of communities."
+    },
+    {
+      "id": "block.114.text",
+      "text": "The Future of Public Housing in Portugal"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Public housing in Portugal is about to enter a new era. This new era brings very positive growth prospects. Current actions promise a better future for affordable housing in the country."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Growth Prospects"
+    },
+    {
+      "id": "block.117.text",
+      "text": "The prospects for public housing in Portugal are very good. With the support of the EIB, which will build 12,000 affordable homes, there is a major investment. This shows the commitment to public housing."
+    },
+    {
+      "id": "block.118.item.0",
+      "text": "Increased supply of affordable housing"
+    },
+    {
+      "id": "block.118.item.1",
+      "text": "Improved living conditions for citizens"
+    },
+    {
+      "id": "block.118.item.2",
+      "text": "Stimulus for local economic development"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Future Policies"
+    },
+    {
+      "id": "block.120.text",
+      "text": "Future policies for public housing in Portugal are very important. They will define the success of current actions. Policies should focus on: 1 Increasing efficiency in the use of resources 2 Fostering collaboration between the public and private sectors 3 Ensuring the sustainability of housing solutions The future of public housing in Portugal is complex. But with the right policies and commitment, public housing will continue to improve."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Success Stories"
+    },
+    {
+      "id": "block.122.text",
+      "text": "The success stories in public housing in Portugal are very inspiring. These projects not only offer affordable homes. They also help develop communities."
+    },
+    {
+      "id": "block.123.text",
+      "text": "Inspiring Projects in Portugal"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Portugal has seen many inspiring public housing projects. Some notable examples include:"
+    },
+    {
+      "id": "block.125.item.0",
+      "text": "Rehabilitation projects of historic buildings for affordable housing."
+    },
+    {
+      "id": "block.125.item.1",
+      "text": "Initiatives to construct new sustainable homes."
+    },
+    {
+      "id": "block.125.item.2",
+      "text": "Affordable rental programmes for young people and low-income families. These projects demonstrate innovation and commitment to public housing in Portugal."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Lessons Learned"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Successful projects have taught important lessons. 1 The importance of collaboration between the public and private sectors. 2 The need for stable, long-term housing policies. 3 The value of community participation in the planning and execution of projects."
+    },
+    {
+      "id": "block.128.text",
+      "text": "These lessons are essential for the success of future public housing initiatives."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Conclusion"
+    },
+    {
+      "id": "block.130.text",
+      "text": "The EIB Credit Line for Public Housing is a major step towards resolving the housing crisis in Portugal. It will build 12,000 affordable homes for rent. This helps those who are struggling to find a decent place to live and also supports the local economy."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Benefits of the Initiative"
+    },
+    {
+      "id": "block.132.text",
+      "text": "This Credit Line provides good conditions for municipalities. They can carry out public housing projects in a way that lasts longer. This creates more cohesive communities and reduces the housing deficit."
+    },
+    {
+      "id": "block.133.text",
+      "text": "Citizen Participation"
+    },
+    {
+      "id": "block.134.text",
+      "text": "It is essential that people take part in and support these actions. Government, the private sector and civil society need to work together. You can help by finding out about the opportunities offered by the Credit Line and by supporting public housing policies. Finally, we highlight the importance of concluding this stage with a summary of the benefits and a call to action. In this way, we can together resolve the housing crisis."
+    },
+    {
+      "id": "block.135.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.136.text",
+      "text": "What is the EIB Credit Line for Public Housing?"
+    },
+    {
+      "id": "block.137.text",
+      "text": "The EIB Credit Line for Public Housing helps to build affordable homes in Portugal. It aims to resolve the housing crisis."
+    },
+    {
+      "id": "block.138.text",
+      "text": "What are the EIB's objectives in the area of housing?"
+    },
+    {
+      "id": "block.139.text",
+      "text": "The EIB wants to support the construction of affordable homes. This improves people's lives and helps to resolve the housing crisis."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Who can benefit from the public housing programme?"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Municipalities, public housing entities and people who need an affordable home can benefit."
+    },
+    {
+      "id": "block.142.text",
+      "text": "What are the eligibility criteria for the public housing programme?"
+    },
+    {
+      "id": "block.143.text",
+      "text": "To qualify, applicants must need an affordable home. The municipality or managing entity must also have the capacity to manage. And they must follow the country's housing policies."
+    },
+    {
+      "id": "block.144.text",
+      "text": "How can I submit an application for the public housing programme?"
+    },
+    {
+      "id": "block.145.text",
+      "text": "To apply, a public housing project must be submitted. It is necessary to meet the requirements and follow the EIB's process."
+    },
+    {
+      "id": "block.146.text",
+      "text": "What is the role of private investors in financing public housing projects?"
+    },
+    {
+      "id": "block.147.text",
+      "text": "Private investors help to finance public housing projects. They contribute to the construction of affordable homes and may earn financial benefits."
+    },
+    {
+      "id": "block.148.text",
+      "text": "What are the benefits of sustainability in the construction of affordable rental homes?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Building affordable homes sustainably reduces environmental impact. It improves people's lives and helps to resolve the housing crisis."
+    },
+    {
+      "id": "block.150.text",
+      "text": "What challenges does public housing face in Portugal?"
+    },
+    {
+      "id": "block.151.text",
+      "text": "The challenges include barriers to implementation and public opinion. Effective policies are also needed to resolve the housing crisis."
+    },
+    {
+      "id": "block.152.text",
+      "text": "What is the future of public housing in Portugal?"
+    },
+    {
+      "id": "block.153.text",
+      "text": "The future of public housing in Portugal depends on future policies and current initiatives. These can shape the future of housing and help to resolve the housing crisis."
+    },
+    {
+      "id": "block.154.text",
+      "text": "How can I support public housing initiatives?"
+    },
+    {
+      "id": "block.155.text",
+      "text": "You can support them by taking part in the application process. You can also collaborate with municipalities and responsible entities, and advocate for public housing policies."
+    }
+  ]
+}

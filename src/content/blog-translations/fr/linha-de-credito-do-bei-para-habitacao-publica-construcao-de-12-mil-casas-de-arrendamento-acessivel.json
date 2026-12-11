@@ -1,0 +1,959 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "69e3c4bb8fc94d35f3bb3f5339bb3189b2d46daad2040b5ef6ac9848785ce56e",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Louer"
+    },
+    {
+      "id": "meta.title",
+      "text": "Ligne de crédit de la BEI pour le logement public : construction de 12 000 logements locatifs abordables"
+    },
+    {
+      "id": "meta.description",
+      "text": "La construction de 12 000 logements locatifs abordables est essentielle pour résoudre la crise du logement au Portugal. Vous découvrirez comment la ligne de crédit de la BEI va stimuler ce projet."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "15 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Ligne de crédit de la BEI pour le logement public : construction de 12 000 logements locatifs abordables"
+    },
+    {
+      "id": "block.0.text",
+      "text": "La construction de 12 000 logements locatifs abordables est essentielle pour résoudre la crise du logement au Portugal. Vous découvrirez comment la ligne de crédit de la BEI va stimuler ce projet. La politique du logement au Portugal fait face à de grands défis. Avec la ligne de crédit de la BEI, le gouvernement prend une mesure importante. Cela vise à augmenter l'offre de logements abordables. Vous comprendrez comment cette ligne de crédit s'inscrit dans les politiques du logement du pays. La construction de ces logements contribuera à résoudre le problème du logement. De plus, elle aura un impact positif sur l'économie."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Qu'est-ce que le logement public ?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Le logement public est un droit essentiel pour tous. Il garantit un foyer digne à chaque citoyen. Il implique des politiques publiques et des programmes visant à construire et gérer des logements abordables."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Définition et importance"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Le logement public désigne la situation dans laquelle l'État aide ceux qui ne peuvent pas payer un logement sur le marché. Il contribue à lutter contre la pauvreté et l'exclusion sociale."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Cette aide est cruciale pour améliorer la vie des communautés les plus vulnérables. Elle contribue également à renforcer la cohésion sociale."
+    },
+    {
+      "id": "block.6.text",
+      "text": "Types de logement public"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Il existe plusieurs types de logement public. Par exemple :"
+    },
+    {
+      "id": "block.8.item.0",
+      "text": "Logement social : destiné aux familles à faibles revenus."
+    },
+    {
+      "id": "block.8.item.1",
+      "text": "Logement pour personnes âgées : répondant à des besoins spécifiques."
+    },
+    {
+      "id": "block.8.item.2",
+      "text": "Logement pour personnes handicapées : accessible."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Rôle de l'État dans le logement public"
+    },
+    {
+      "id": "block.10.text",
+      "text": "L'État joue un rôle clé dans le logement public. Il définit les politiques, finance et gère les logements."
+    },
+    {
+      "id": "block.11.text",
+      "text": "L'État travaille aussi avec les municipalités et les ONG. Cela contribue à mettre en œuvre des programmes de logement efficaces."
+    },
+    {
+      "id": "block.12.line.0.part.0",
+      "text": "Type de logement"
+    },
+    {
+      "id": "block.12.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.12.line.0.part.4",
+      "text": "Public cible"
+    },
+    {
+      "id": "block.13.line.0.part.0",
+      "text": "Logement social"
+    },
+    {
+      "id": "block.13.line.0.part.2",
+      "text": "Logements abordables destinés aux ménages à"
+    },
+    {
+      "id": "block.13.line.0.part.4",
+      "text": "Ménages dont le revenu ne dépasse pas un"
+    },
+    {
+      "id": "block.13.line.1.part.2",
+      "text": "faibles revenus."
+    },
+    {
+      "id": "block.13.line.1.part.4",
+      "text": "certain seuil."
+    },
+    {
+      "id": "block.14.line.0.part.0",
+      "text": "Logement pour personnes âgées"
+    },
+    {
+      "id": "block.14.line.0.part.2",
+      "text": "Logements conçus pour"
+    },
+    {
+      "id": "block.14.line.0.part.4",
+      "text": "Personnes âgées de plus de 65 ans."
+    },
+    {
+      "id": "block.14.line.1.part.2",
+      "text": "personnes âgées, avec accessibilité et services de"
+    },
+    {
+      "id": "block.14.line.2.part.2",
+      "text": "soutien."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Logement pour personnes en situation de handicap Logements adaptés pour offrir aux personnes présentant un handicap physique ou"
+    },
+    {
+      "id": "block.16.line.0.part.2",
+      "text": "accessibilité et confort."
+    },
+    {
+      "id": "block.16.line.0.part.4",
+      "text": "mobilité réduite."
+    },
+    {
+      "id": "block.17.text",
+      "text": "En résumé, le logement public est essentiel à un foyer digne pour tous. L'État et d'autres entités y jouent un rôle vital."
+    },
+    {
+      "id": "block.18.text",
+      "text": "La BEI et son rôle dans le logement"
+    },
+    {
+      "id": "block.19.text",
+      "text": "La Banque européenne d'investissement (BEI) joue un rôle essentiel dans le financement du logement public au Portugal. Elle soutient des projets qui favorisent le développement durable et la cohésion sociale. Ainsi, la BEI est essentielle aux politiques du logement."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Qu'est-ce que la BEI ?"
+    },
+    {
+      "id": "block.21.text",
+      "text": "La BEI est une institution financière de l'Union européenne. Elle finance des projets qui contribuent au développement économique et social des États membres. Le crédit BEI aide à financer des projets d'infrastructure, tels que le logement public."
+    },
+    {
+      "id": "block.22.text",
+      "text": "La BEI applique des principes de durabilité et de responsabilité. Elle veille à ce que les projets financés soient viables à long terme. Et qu'ils profitent aux communautés locales."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Objectifs de la BEI en matière de logement"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Les objectifs de la BEI en matière de logement comprennent la construction de logements abordables. Ils incluent également la rénovation de bâtiments anciens et la promotion de la construction durable. La BEI souhaite contribuer à réduire le déficit de logements et à améliorer la vie des populations vulnérables."
+    },
+    {
+      "id": "block.25.text",
+      "text": "Grâce au financement BEI, les municipalités et les entités peuvent accéder à des ressources pour des projets de logement public. Ainsi, elles répondent aux besoins de leurs communautés."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Partenariats de la BEI"
+    },
+    {
+      "id": "block.27.text",
+      "text": "La BEI conclut des partenariats avec des municipalités, des promoteurs immobiliers et des organisations à but non lucratif. Ces partenariats sont essentiels pour maximiser l'impact des investissements. Ils garantissent que les projets soient adaptés aux besoins locaux."
+    },
+    {
+      "id": "block.28.line.0.part.0",
+      "text": "Partenaire"
+    },
+    {
+      "id": "block.28.line.0.part.2",
+      "text": "Projet"
+    },
+    {
+      "id": "block.28.line.0.part.4",
+      "text": "Montant du financement"
+    },
+    {
+      "id": "block.28.line.1.part.0",
+      "text": "Municipalité de Lisbonne"
+    },
+    {
+      "id": "block.28.line.1.part.2",
+      "text": "Construction de 500 logements abordables"
+    },
+    {
+      "id": "block.28.line.1.part.4",
+      "text": "100 millions d'euros"
+    },
+    {
+      "id": "block.28.line.2.part.0",
+      "text": "Promoteur immobilier XYZ"
+    },
+    {
+      "id": "block.28.line.2.part.2",
+      "text": "Rénovation de bâtiments anciens"
+    },
+    {
+      "id": "block.28.line.2.part.4",
+      "text": "50 millions d'euros"
+    },
+    {
+      "id": "block.29.text",
+      "text": "La ligne de crédit de la BEI"
+    },
+    {
+      "id": "block.30.text",
+      "text": "Les municipalités peuvent financer des projets de logement abordable grâce à la ligne de crédit de la BEI. Cette ligne aide à construire des logements locatifs abordables. Ainsi, elle permet de résoudre les problèmes de logement au Portugal."
+    },
+    {
+      "id": "block.31.text",
+      "text": "Comment fonctionne la ligne de crédit ?"
+    },
+    {
+      "id": "block.32.text",
+      "text": "La ligne de crédit de la BEI est un financement destiné aux municipalités. Elles peuvent demander des fonds pour construire des logements publics. Ainsi, elles contribuent à résoudre le manque de logements."
+    },
+    {
+      "id": "block.33.text",
+      "text": "Pour faire une demande, les municipalités doivent envoyer une candidature. La BEI analyse la demande et, si elle est approuvée, elles peuvent utiliser les fonds pour leurs projets."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Conditions d'accès"
+    },
+    {
+      "id": "block.35.text",
+      "text": "Pour bénéficier de la ligne de crédit de la BEI, les communes doivent remplir certaines conditions. Elles doivent disposer d'un projet viable et démontrer qu'elles sont en mesure de le gérer. Elles doivent également respecter les directives de la BEI."
+    },
+    {
+      "id": "block.36.text",
+      "text": "En outre, les projets doivent répondre aux besoins de la population locale. Et contribuer à résoudre les problèmes de logement."
+    },
+    {
+      "id": "block.37.line.0.part.0",
+      "text": "Condition"
+    },
+    {
+      "id": "block.37.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.37.line.1.part.0",
+      "text": "Projet viable"
+    },
+    {
+      "id": "block.37.line.1.part.2",
+      "text": "Présentation d'un projet de logements publics assorti d'un plan d'exécution clair."
+    },
+    {
+      "id": "block.37.line.2.part.0",
+      "text": "Capacité de gestion"
+    },
+    {
+      "id": "block.37.line.2.part.2",
+      "text": "Démonstration de la capacité technique et financière à gérer le projet."
+    },
+    {
+      "id": "block.37.line.3.part.0",
+      "text": "Directives de la BEI"
+    },
+    {
+      "id": "block.37.line.3.part.2",
+      "text": "Engagement à respecter les directives et règlements établis par la BEI."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Avantages pour les communes"
+    },
+    {
+      "id": "block.41.text",
+      "text": "La ligne de crédit de la BEI présente des avantages pour les communes. Elle offre un financement à des taux compétitifs. Ainsi, les communes peuvent réaliser des projets de logement sans dépenser beaucoup."
+    },
+    {
+      "id": "block.42.text",
+      "text": "L'appui technique de la BEI améliore la qualité des projets. Et garantit leur bonne mise en œuvre."
+    },
+    {
+      "id": "block.43.text",
+      "text": "Participer à la ligne de crédit de la BEI constitue un partenariat stratégique. Elle ne se limite pas à financer les projets, mais contribue aussi au développement durable des communautés."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Impact des 12 000 logements locatifs"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Le gouvernement a lancé l'initiative des 12 000 logements afin d'atténuer la crise du logement. Il souhaite également améliorer la vie des citoyens. Cette mesure témoigne de l'engagement en faveur du logement public et promet de transformer les communautés à jamais."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Avantages pour la communauté"
+    },
+    {
+      "id": "block.47.text",
+      "text": "La construction de 12 000 logements abordables apportera de nombreux avantages. Tout d'abord, elle permettra de loger à bas prix les personnes qui en ont le plus besoin. Cela contribuera à réduire le nombre de personnes sans domicile. Ces logements disposeront également d'espaces communautaires. Ceux-ci favorisent le rapprochement des personnes et améliorent le bien-être des habitants."
+    },
+    {
+      "id": "block.48.text",
+      "text": "Implication des citoyens"
+    },
+    {
+      "id": "block.49.text",
+      "text": "La participation des citoyens est essentielle à la réussite du projet. La communauté doit contribuer à la planification et au développement de ces logements. Ainsi, les besoins locaux seront satisfaits. Cela renforce le sentiment de responsabilité de la communauté. Il accroît également la fierté et la cohésion entre les personnes."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Réduction de la crise du logement"
+    },
+    {
+      "id": "block.51.text",
+      "text": "La crise du logement au Portugal constitue un défi majeur. Elle affecte fortement la vie des citoyens. Les 12 000 logements locatifs abordables représentent une réponse à cette crise. On espère que cela fera baisser les prix des logements. Et augmentera aussi l'offre de logements abordables. Cela contribuera à rendre la société plus juste."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Critères d'éligibilité"
+    },
+    {
+      "id": "block.53.text",
+      "text": "Pour accéder au programme de logement public, il est essentiel de connaître les critères d'éligibilité. Ces critères permettent de garantir que le programme profite à ceux qui en ont le plus besoin."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Qui peut en bénéficier ?"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Les personnes susceptibles d'en bénéficier comprennent les familles à faibles revenus, les personnes handicapées et les personnes âgées. Elles rencontrent des difficultés pour payer un loyer ou acheter un logement."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Le programme accorde également la priorité aux personnes vivant dans des conditions précaires. Cela inclut celles qui ont été expulsées de leur logement à la suite de catastrophes naturelles ou d'expulsions."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Exigences requises"
+    },
+    {
+      "id": "block.58.text",
+      "text": "Pour être éligible, il faut satisfaire à certaines exigences. Celles-ci sont les suivantes :"
+    },
+    {
+      "id": "block.59.item.0",
+      "text": "Revenus du foyer dans les limites du programme ;"
+    },
+    {
+      "id": "block.59.item.1",
+      "text": "Ne pas posséder de bien immobilier répondant aux besoins ;"
+    },
+    {
+      "id": "block.59.item.2",
+      "text": "Disposer d'une résidence fixe ou avoir été déplacé pour des motifs légitimes."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Vous trouverez ci-dessous un tableau récapitulant les principales conditions et critères d'éligibilité :"
+    },
+    {
+      "id": "block.61.line.0.part.0",
+      "text": "Condition"
+    },
+    {
+      "id": "block.61.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.61.line.0.part.4",
+      "text": "Observations"
+    },
+    {
+      "id": "block.61.line.1.part.0",
+      "text": "Revenus du foyer"
+    },
+    {
+      "id": "block.61.line.1.part.2",
+      "text": "Dans les limites établies"
+    },
+    {
+      "id": "block.61.line.1.part.4",
+      "text": "Vérifier les plafonds en vigueur"
+    },
+    {
+      "id": "block.61.line.2.part.0",
+      "text": "Bien immobilier"
+    },
+    {
+      "id": "block.61.line.2.part.2",
+      "text": "Ne pas posséder de bien répondant aux besoins"
+    },
+    {
+      "id": "block.61.line.2.part.4",
+      "text": "Évaluer la situation de chaque candidat"
+    },
+    {
+      "id": "block.61.line.3.part.0",
+      "text": "Résidence fixe"
+    },
+    {
+      "id": "block.61.line.3.part.2",
+      "text": "Disposer d'une résidence fixe ou avoir été déplacé"
+    },
+    {
+      "id": "block.61.line.3.part.4",
+      "text": "Documentation justificative nécessaire"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Comprendre et respecter ces critères vous aidera à présenter votre candidature au programme. Vous pourrez ainsi bénéficier de l'un des 12 000 logements à loyer abordable."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Procédure de candidature"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Êtes-vous prêt à commencer votre candidature à un logement public ? Nous vous expliquons la marche à suivre étape par étape."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Comment soumettre une candidature"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Commencez par vous rendre sur le portail en ligne du programme de logement public. Vérifiez que vous disposez de tous les documents nécessaires avant de commencer."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Dans le formulaire de candidature, renseignez des données précises concernant vous et votre famille. Soyez honnête et détaillé afin d'éviter tout retard dans le traitement de votre candidature."
+    },
+    {
+      "id": "block.70.text",
+      "text": "Délai de dépôt des candidatures"
+    },
+    {
+      "id": "block.71.text",
+      "text": "Le délai de dépôt des candidatures est très important. Consultez le site officiel pour connaître les dates et ne laissez pas passer cette occasion."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Les délais sont généralement annoncés à l'avance afin de permettre aux personnes intéressées de se préparer."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Documents requis"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Pour votre candidature, vous aurez besoin de plusieurs documents. Veuillez vérifier qu'ils sont tous à jour et exacts."
+    },
+    {
+      "id": "block.75.item.0",
+      "text": "Justificatif de domicile"
+    },
+    {
+      "id": "block.75.item.1",
+      "text": "Documents d'identité (BI, Cartão de Cidadão)"
+    },
+    {
+      "id": "block.75.item.2",
+      "text": "Justificatif de revenus"
+    },
+    {
+      "id": "block.75.item.3",
+      "text": "Autres documents spécifiques exigés par le programme. En suivant ces étapes et en rassemblant les documents, vous serez prêt à soumettre votre candidature avec succès."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Exemples de projets en cours"
+    },
+    {
+      "id": "block.77.text",
+      "text": "De nombreux projets de logements publics sont en cours, grâce à la Ligne de crédit de la BEI. Ces projets visent à accroître l'offre de logements abordables et à améliorer la vie des communautés."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Municipalités concernées"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Plusieurs municipalités du Portugal bénéficient de la Ligne de crédit de la BEI. Se distinguent :"
+    },
+    {
+      "id": "block.80.item.0",
+      "text": "Lisboa"
+    },
+    {
+      "id": "block.80.item.1",
+      "text": "Porto"
+    },
+    {
+      "id": "block.80.item.2",
+      "text": "Coimbra"
+    },
+    {
+      "id": "block.80.item.3",
+      "text": "Faro"
+    },
+    {
+      "id": "block.81.text",
+      "text": "Ces municipalités utilisent la Ligne de crédit pour construire de nouveaux logements, mais aussi pour réhabiliter des bâtiments existants."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Types de projets"
+    },
+    {
+      "id": "block.83.text",
+      "text": "Les projets varient beaucoup. Ils vont des appartements d'une chambre aux maisons familiales. Consultez le tableau ci-dessous pour plus de détails :"
+    },
+    {
+      "id": "block.84.line.0.part.0",
+      "text": "Municipalité"
+    },
+    {
+      "id": "block.84.line.0.part.2",
+      "text": "Type de projet"
+    },
+    {
+      "id": "block.84.line.0.part.4",
+      "text": "Nombre de logements"
+    },
+    {
+      "id": "block.84.line.1.part.0",
+      "text": "Lisboa"
+    },
+    {
+      "id": "block.84.line.1.part.2",
+      "text": "Réhabilitation de bâtiments"
+    },
+    {
+      "id": "block.84.line.1.part.4",
+      "text": "150"
+    },
+    {
+      "id": "block.84.line.2.part.0",
+      "text": "Porto"
+    },
+    {
+      "id": "block.84.line.2.part.2",
+      "text": "Construction de nouveaux logements"
+    },
+    {
+      "id": "block.84.line.2.part.4",
+      "text": "200"
+    },
+    {
+      "id": "block.84.line.3.part.0",
+      "text": "Coimbra"
+    },
+    {
+      "id": "block.84.line.3.part.2",
+      "text": "Combinaison de réhabilitation et de construction"
+    },
+    {
+      "id": "block.84.line.3.part.4",
+      "text": "120"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Ces projets contribuent à résoudre la crise du logement. Ils favorisent également la revitalisation urbaine et le développement communautaire."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Investir dans le logement public est essentiel. La BEI contribue fortement au bien-être des populations ainsi qu'à la croissance durable des villes."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Durabilité dans la construction"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Construire de manière durable permet de réduire l'impact environnemental. Le choix des matériaux adaptés et des pratiques écologiques est essentiel. Cela permet d'utiliser moins de ressources naturelles."
+    },
+    {
+      "id": "block.89.text",
+      "text": "L'utilisation de matériaux durables est cruciale. Par exemple, le bois certifié, les briques en terre crue et les isolants en fibre de coco sont de bons choix. Ils contribuent à protéger l'environnement. En outre, le recyclage des matériaux de construction est également très important."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Matériaux durables"
+    },
+    {
+      "id": "block.91.text",
+      "text": "Choisir des matériaux durables est essentiel pour construire des maisons abordables. Voici quelques exemples :"
+    },
+    {
+      "id": "block.92.item.0",
+      "text": "Bois certifié"
+    },
+    {
+      "id": "block.92.item.1",
+      "text": "Briques en terre crue"
+    },
+    {
+      "id": "block.92.item.2",
+      "text": "Isolants en fibre de coco"
+    },
+    {
+      "id": "block.92.item.3",
+      "text": "Réutilisation de matériaux de construction Ces matériaux aident à protéger l'environnement. Ils peuvent aussi devenir plus économiques à l'avenir."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Pratiques de construction écologique"
+    },
+    {
+      "id": "block.94.text",
+      "text": "Les pratiques de construction écologique sont très importantes. Elles incluent l'utilisation de techniques permettant d'économiser l'énergie. Par exemple, orienter les maisons vers le soleil, utiliser une isolation efficace et des systèmes de récupération des eaux de pluie."
+    },
+    {
+      "id": "block.95.line.0.part.0",
+      "text": "Pratique"
+    },
+    {
+      "id": "block.95.line.0.part.2",
+      "text": "Bénéfice"
+    },
+    {
+      "id": "block.95.line.1.part.0",
+      "text": "Orientation solaire adaptée"
+    },
+    {
+      "id": "block.95.line.1.part.2",
+      "text": "Réduction de la consommation d'énergie pour le chauffage et"
+    },
+    {
+      "id": "block.95.line.2.part.2",
+      "text": "le refroidissement"
+    },
+    {
+      "id": "block.95.line.3.part.0",
+      "text": "Isolation thermique efficace"
+    },
+    {
+      "id": "block.95.line.3.part.2",
+      "text": "Maintien de températures intérieures confortables"
+    },
+    {
+      "id": "block.95.line.4.part.0",
+      "text": "Systèmes de récupération des eaux pluviales"
+    },
+    {
+      "id": "block.95.line.4.part.2",
+      "text": "Réduction de la consommation d'eau potable"
+    },
+    {
+      "id": "block.96.text",
+      "text": "Utiliser ces pratiques et matériaux durables améliore l'environnement. Cela rend aussi les maisons plus saines et plus économiques pour ceux qui y vivent."
+    },
+    {
+      "id": "block.97.text",
+      "text": "Le rôle des investisseurs privés"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Les investisseurs privés sont essentiels au développement des logements publics. L'union entre le secteur public et le secteur privé contribue à construire davantage de maisons abordables. Investir dans le logement public aide à résoudre la crise du logement. Les investisseurs peuvent également bénéficier d'incitations fiscales et de bons rendements financiers."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Comment les investisseurs peuvent participer"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Les investisseurs privés peuvent s'impliquer de plusieurs manières. Par exemple :"
+    },
+    {
+      "id": "block.101.item.0",
+      "text": "Investir directement dans des projets de logement public ;"
+    },
+    {
+      "id": "block.101.item.1",
+      "text": "Nouer des partenariats avec des municipalités et des gouvernements ;"
+    },
+    {
+      "id": "block.101.item.2",
+      "text": "Acheter des obligations pour financer ces projets."
+    },
+    {
+      "id": "block.102.text",
+      "text": "Ces options permettent aux investisseurs de choisir la voie qui leur convient le mieux."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Avantages pour les investisseurs"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Investir dans le logement public apporte plusieurs avantages. Par exemple :"
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "Incitations fiscales, telles que des exonérations d'impôts ;"
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "Rendements financiers stables, tels que des loyers ou le remboursement de prêts ;"
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "La possibilité de contribuer au développement durable et à la responsabilité sociale."
+    },
+    {
+      "id": "block.106.text",
+      "text": "En outre, diversifier les investissements dans le logement public peut réduire les risques et renforcer la sécurité des investissements. Dans le cadre de la ligne de crédit de la BEI pour le logement public, les investisseurs privés jouent un rôle crucial. Ils contribuent à construire un avenir plus durable et plus accessible pour les communautés."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Les défis du logement public"
+    },
+    {
+      "id": "block.108.text",
+      "text": "Pour comprendre les défis du logement public, il est essentiel d'examiner les obstacles à sa mise en œuvre et l'opinion publique. Le logement public ne se limite pas à la construction de logements abordables. Il est également essentiel de créer des communautés durables."
+    },
+    {
+      "id": "block.109.text",
+      "text": "Obstacles à la mise en œuvre"
+    },
+    {
+      "id": "block.110.text",
+      "text": "La mise en œuvre des programmes de logement public se heurte à plusieurs obstacles. Le manque de financement adéquat et une bureaucratie excessive constituent de grands freins. En outre, trouver des emplacements appropriés pour la construction représente un défi. Le manque de coordination entre les différents niveaux de gouvernement et l'absence de politiques à long terme compliquent également la situation. Cela rend la réalisation des projets de logement public plus complexe."
+    },
+    {
+      "id": "block.111.item.0",
+      "text": "Manque de financement adéquat"
+    },
+    {
+      "id": "block.111.item.1",
+      "text": "Bureaucratie excessive"
+    },
+    {
+      "id": "block.111.item.2",
+      "text": "Difficulté à trouver des emplacements appropriés"
+    },
+    {
+      "id": "block.111.item.3",
+      "text": "Manque de coordination entre les niveaux de gouvernement"
+    },
+    {
+      "id": "block.111.item.4",
+      "text": "Absence de politiques à long terme"
+    },
+    {
+      "id": "block.112.text",
+      "text": "Opinion publique"
+    },
+    {
+      "id": "block.113.text",
+      "text": "L'opinion publique est cruciale pour le succès des projets de logement public. L'acceptation ou le rejet par la communauté peut déterminer la réussite ou l'échec d'une initiative. Il est essentiel d'associer la communauté au processus de planification et de mise en œuvre. Cela garantit que ses besoins et ses préoccupations soient entendus et pris en compte. En comprenant et en relevant les défis du logement public, nous pouvons œuvrer à la création de davantage d'opportunités de logement abordable. Cela améliore la qualité de vie des communautés."
+    },
+    {
+      "id": "block.114.text",
+      "text": "L'avenir du logement public au Portugal"
+    },
+    {
+      "id": "block.115.text",
+      "text": "Le logement public au Portugal est sur le point d'entrer dans une nouvelle ère. Cette nouvelle ère ouvre des perspectives de croissance très positives. Les actions actuelles promettent un avenir meilleur pour le logement abordable dans le pays."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Perspectives de croissance"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Les perspectives du logement public au Portugal sont très bonnes. Avec le soutien de la BEI, qui va construire 12 000 logements abordables, un investissement important est en cours. Cela témoigne de l'engagement envers le logement public."
+    },
+    {
+      "id": "block.118.item.0",
+      "text": "Augmentation de l'offre de logements abordables"
+    },
+    {
+      "id": "block.118.item.1",
+      "text": "Amélioration des conditions de vie des citoyens"
+    },
+    {
+      "id": "block.118.item.2",
+      "text": "Stimulation du développement économique local"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Politiques futures"
+    },
+    {
+      "id": "block.120.text",
+      "text": "Les politiques futures en matière de logement public au Portugal sont très importantes. Elles détermineront le succès des actions actuelles. Les politiques doivent viser : 1 À accroître l'efficacité de l'utilisation des ressources 2 À favoriser la collaboration entre les secteurs public et privé 3 À garantir la durabilité des solutions de logement L'avenir du logement public au Portugal est complexe. Mais avec les bonnes politiques et l'engagement de tous, le logement public continuera de s'améliorer."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Réussites exemplaires"
+    },
+    {
+      "id": "block.122.text",
+      "text": "Les réussites en matière de logement public au Portugal sont très inspirantes. Ces projets ne se contentent pas d'offrir des logements abordables. Ils contribuent également au développement des communautés."
+    },
+    {
+      "id": "block.123.text",
+      "text": "Projets inspirants au Portugal"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Le Portugal a vu naître de nombreux projets inspirants de logement public. Parmi les exemples remarquables figurent :"
+    },
+    {
+      "id": "block.125.item.0",
+      "text": "Projets de réhabilitation de bâtiments historiques en logements abordables."
+    },
+    {
+      "id": "block.125.item.1",
+      "text": "Initiatives de construction de nouveaux logements durables."
+    },
+    {
+      "id": "block.125.item.2",
+      "text": "Programmes de location abordable destinés aux jeunes et aux familles à faibles revenus. Ces projets témoignent de l'innovation et de l'engagement en faveur du logement public au Portugal."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Enseignements tirés"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Les projets réussis ont permis de tirer des enseignements importants. 1 L'importance de la collaboration entre le secteur public et le secteur privé. 2 La nécessité de politiques de logement stables et à long terme. 3 La valeur de la participation communautaire à la planification et à la mise en œuvre des projets."
+    },
+    {
+      "id": "block.128.text",
+      "text": "Ces enseignements sont essentiels pour la réussite des futures initiatives de logement public."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Conclusion"
+    },
+    {
+      "id": "block.130.text",
+      "text": "La ligne de crédit de la BEI pour le logement public constitue une avancée majeure pour résoudre la crise du logement au Portugal. Elle permettra de construire 12 000 logements abordables à la location. Cela aide les personnes qui peinent à trouver un lieu de vie décent et soutient également l'économie locale."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Avantages de l'initiative"
+    },
+    {
+      "id": "block.132.text",
+      "text": "Cette ligne de crédit offre des conditions favorables aux municipalités. Elles peuvent mener des projets de logement public de manière à ce qu'ils perdurent. Cela crée des communautés plus solidaires et réduit le déficit de logements."
+    },
+    {
+      "id": "block.133.text",
+      "text": "Participation citoyenne"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Il est essentiel que les citoyens participent à ces actions et les soutiennent. L'État, le secteur privé et la société civile doivent travailler ensemble. Vous pouvez contribuer en vous informant sur les opportunités offertes par la ligne de crédit et en soutenant les politiques de logement public. Enfin, nous soulignons l'importance de conclure cette étape par un résumé des avantages et un appel à l'action. Ainsi, nous pourrons ensemble résoudre la crise du logement."
+    },
+    {
+      "id": "block.135.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.136.text",
+      "text": "Qu'est-ce que la ligne de crédit de la BEI pour le logement public ?"
+    },
+    {
+      "id": "block.137.text",
+      "text": "La ligne de crédit de la BEI pour le logement public aide à construire des logements abordables au Portugal. Elle vise à résoudre la crise du logement."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Quels sont les objectifs de la BEI dans le domaine du logement ?"
+    },
+    {
+      "id": "block.139.text",
+      "text": "La BEI souhaite soutenir la construction de logements abordables. Cela améliore la vie des personnes et contribue à résoudre la crise du logement."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Qui peut bénéficier du programme de logement public ?"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Les municipalités, les entités de logement public et les personnes ayant besoin d'un logement abordable peuvent en bénéficier."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Quels sont les critères d'éligibilité au programme de logement public ?"
+    },
+    {
+      "id": "block.143.text",
+      "text": "Pour être éligible, il faut avoir besoin d'un logement abordable. Il est également nécessaire que la municipalité ou l'entité gestionnaire dispose de capacités de gestion. Et qu'elles respectent les politiques du pays en matière de logement."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Comment puis-je soumettre une candidature au programme de logement public ?"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Pour postuler, il faut présenter un projet de logement public. Il est nécessaire de respecter les exigences et de suivre la procédure de la BEI."
+    },
+    {
+      "id": "block.146.text",
+      "text": "Quel est le rôle des investisseurs privés dans le financement des projets de logement public ?"
+    },
+    {
+      "id": "block.147.text",
+      "text": "Les investisseurs privés contribuent au financement des projets de logement public. Ils participent à la construction de logements abordables et peuvent en retirer des avantages financiers."
+    },
+    {
+      "id": "block.148.text",
+      "text": "Quels sont les avantages de la durabilité dans la construction de logements locatifs abordables ?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Construire des logements abordables de manière durable réduit l'impact environnemental. Cela améliore la vie des personnes et contribue à résoudre la crise du logement."
+    },
+    {
+      "id": "block.150.text",
+      "text": "Quels sont les défis auxquels le logement public est confronté au Portugal ?"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Les défis incluent les obstacles à la mise en œuvre et l'opinion publique. Il est également nécessaire de disposer de politiques efficaces pour résoudre la crise du logement."
+    },
+    {
+      "id": "block.152.text",
+      "text": "Quel est l'avenir du logement public au Portugal ?"
+    },
+    {
+      "id": "block.153.text",
+      "text": "L'avenir du logement public au Portugal dépend des politiques futures et des initiatives actuelles. Celles-ci peuvent façonner l'avenir du logement et contribuer à résoudre la crise du logement."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Comment puis-je soutenir les initiatives de logement public ?"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Vous pouvez apporter votre soutien en participant au processus de candidature. Vous pouvez également collaborer avec les municipalités et les entités responsables, et défendre les politiques de logement public."
+    }
+  ]
+}

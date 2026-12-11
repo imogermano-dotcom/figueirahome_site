@@ -1,0 +1,1119 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "b8836b9766dd1f4c690167f60920f96774ad4554e5fe02ee0b9ef6be04dd7e33",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Tout ce que vous devez savoir sur les héritages au Portugal"
+    },
+    {
+      "id": "meta.description",
+      "text": "Lorsque l'on évoque la succession au Portugal, il est essentiel de savoir comment elle fonctionne. Cela inclut les règles juridiques et fiscales. Au Portugal, l'héritage obéit à des règles claires. Elles figurent dans le Code civil et dans les réglementations notariales."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "18 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Tout ce que vous devez savoir sur les héritages au Portugal"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Lorsque l'on parle de succession au Portugal, il est essentiel de savoir comment elle fonctionne. Cela comprend les règles juridiques et fiscales. Au Portugal, l'héritage obéit à des règles claires. Elles figurent dans le Code civil et dans les réglementations notariales. Cet article vous donne un aperçu général des héritages. Nous explorerons ce qu'est un héritage, jusqu'aux étapes juridiques et fiscales. Comprendre le fonctionnement des héritages vous aide beaucoup. Ainsi, vous serez prêt à faire face aux questions successorales."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Qu'est-ce qu'un héritage ?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Comprendre le concept d'héritage est essentiel pour toute personne possédant des biens au Portugal. L'héritage implique le transfert de biens et de droits d'une personne décédée à ses héritiers."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Définition de l'héritage"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Les articles 2024 à 2334 du Code civil portugais régissent l'héritage. Ils traitent de l'ouverture de la succession, de l'acceptation, de la renonciation et du partage. La succession désigne la transmission de biens et de droits par décès."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Types d'héritages"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Il existe plusieurs formes d'héritage. L'héritage légitime suit les règles de la loi. L'héritage testamentaire, en revanche, repose sur le testament du défunt. Le partage des biens est essentiel dans les deux cas, en garantissant la répartition conformément à la loi ou à la volonté du testateur."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Importance de l'héritage"
+    },
+    {
+      "id": "block.8.text",
+      "text": "L'héritage ne se limite pas à recevoir des biens. Il implique également des droits et des obligations légales. Comprendre l'héritage est essentiel pour gérer ses attentes et prendre des décisions éclairées concernant le partage des biens et les autres aspects de la succession."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Législation portugaise sur les héritages"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Le Code civil portugais est essentiel pour les règles successorales. Il définit la manière dont la succession et le partage des biens doivent se dérouler. Les lois fixent les orientations relatives à l'ouverture de la succession, à l'acceptation, à la renonciation et au partage des biens."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Code civil et héritages"
+    },
+    {
+      "id": "block.12.text",
+      "text": "Le Code civil établit les règles de base du droit successoral au Portugal. Il précise qui sont les héritiers légitimes et comment les biens sont répartis. Il explique également les démarches pour accepter ou renoncer à la succession."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Principales dispositions du Code civil relatives à l'héritage :"
+    },
+    {
+      "id": "block.14.item.0",
+      "text": "Définition des héritiers légitimes et de leur ordre de priorité."
+    },
+    {
+      "id": "block.14.item.1",
+      "text": "Règles relatives à l'acceptation et à la renonciation à l'héritage."
+    },
+    {
+      "id": "block.14.item.2",
+      "text": "Procédures de partage des biens."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Modifications récentes de la législation"
+    },
+    {
+      "id": "block.16.text",
+      "text": "La législation sur les héritages au Portugal a évolué au fil des années. Ces modifications visent à répondre aux besoins sociaux et économiques. Récemment, des changements importants ont été apportés, affectant le droit successoral."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Année"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Modification"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.17.line.1.part.0",
+      "text": "2022"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "Révision du Code civil pour inclure"
+    },
+    {
+      "id": "block.17.line.1.part.4",
+      "text": "Simplification des procédures de"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "de nouvelles dispositions relatives aux héritages."
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "succession."
+    },
+    {
+      "id": "block.18.line.0.part.0",
+      "text": "2020"
+    },
+    {
+      "id": "block.18.line.0.part.2",
+      "text": "Modifications des règles d'impôt sur"
+    },
+    {
+      "id": "block.18.line.0.part.4",
+      "text": "Réduction d'impôts pour les héritiers"
+    },
+    {
+      "id": "block.19.line.0.part.2",
+      "text": "les héritages."
+    },
+    {
+      "id": "block.19.line.0.part.4",
+      "text": "directs."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Il est important de se tenir informé de ces changements. Ainsi, nous pouvons garantir que les droits des héritiers soient protégés. Et que les procédures de succession soient efficaces."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Qui a Droit à l'Héritage ?"
+    },
+    {
+      "id": "block.22.text",
+      "text": "La loi portugaise définit qui hérite d'un patrimoine. Au Portugal, l'héritage obéit à des règles légales. Ces règles précisent qui sont les héritiers légitimes."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Héritiers Légaux"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Les héritiers légaux comprennent le conjoint, les descendants et les ascendants. Ils suivent un ordre précis. Connaître cet ordre permet de comprendre qui hérite de quoi."
+    },
+    {
+      "id": "block.25.item.0",
+      "text": "Le conjoint survivant a droit à l'héritage, selon le régime matrimonial."
+    },
+    {
+      "id": "block.25.item.1",
+      "text": "Les descendants, tels que les enfants et les petits-enfants, sont considérés comme des héritiers légaux."
+    },
+    {
+      "id": "block.25.item.2",
+      "text": "En l'absence de descendants, les ascendants, tels que les parents et les grands-parents, entrent dans l'ordre de succession."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Héritiers Testamentaires"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Outre les héritiers légaux, il existe les héritiers testamentaires. Ils sont désignés par le défunt dans un testament valable. Le testament permet à la personne de décider de la répartition de ses biens après son décès. Il est important de noter que le testament doit respecter les formalités légales pour être considéré comme valable."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Droits des Conjoints"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Les conjoints disposent de droits spécifiques en matière d'héritage. Le conjoint survivant peut avoir droit à une partie de l'héritage. Cela dépend du régime matrimonial et des dispositions testamentaires. 1 Le régime matrimonial influence le partage de l'héritage. 2 Le conjoint peut être héritier légal ou testamentaire, ou les deux. Comprendre ces droits est essentiel pour gérer l'héritage de manière efficace."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Comment Calculer l'Héritage ?"
+    },
+    {
+      "id": "block.31.text",
+      "text": "Pour connaître la valeur de l'héritage, il est nécessaire de procéder à une évaluation détaillée. Il est important de prendre en compte les biens, les dettes et les passifs. Ce processus permet de déterminer ce qui peut être partagé entre les héritiers."
+    },
+    {
+      "id": "block.32.text",
+      "text": "Évaluation des Biens"
+    },
+    {
+      "id": "block.33.text",
+      "text": "L'évaluation des biens est une étape essentielle. Il s'agit d'identifier et de valoriser l'ensemble des actifs du défunt. Cela comprend les propriétés, les comptes bancaires, les investissements, les véhicules et les autres biens personnels. Il est crucial de réaliser cette évaluation avec précision et équité afin que l'héritage soit partagé de manière juste. Pour les biens de grande valeur ou en cas de désaccord, il est préférable de recourir à des experts indépendants."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Dettes et Passifs"
+    },
+    {
+      "id": "block.35.text",
+      "text": "Il est tout aussi important de prendre en compte les dettes et les passifs du défunt. Cela inclut les emprunts, les dettes envers des tiers, les impôts et autres obligations financières. Il est essentiel de déduire ces dettes de la valeur des biens afin de connaître la valeur nette de l'héritage."
+    },
+    {
+      "id": "block.36.item.0",
+      "text": "Identifier l'ensemble des dettes et des passifs ;"
+    },
+    {
+      "id": "block.36.item.1",
+      "text": "Vérifier la validité des dettes ;"
+    },
+    {
+      "id": "block.36.item.2",
+      "text": "Déduire le total des dettes de la valeur des biens. En suivant ces étapes, vous aurez une idée claire de la valeur de l'héritage. Ainsi, la répartition sera effectuée conformément à la loi et à la volonté du défunt."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Testament : Ce Que Vous Devez Savoir"
+    },
+    {
+      "id": "block.38.text",
+      "text": "Un testament est essentiel pour que vos souhaits soient respectés après votre décès. En rédigeant un testament, vous décidez qui recevra vos biens. Cela apporte la tranquillité d'esprit à vous-même et à votre famille."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Types de testaments"
+    },
+    {
+      "id": "block.40.text",
+      "text": "Le Portugal reconnaît plusieurs types de testaments. Le plus connu est le testament public, établi devant notaire. Le testament privé est écrit par le testateur, mais il doit être signé en présence de témoins pour être valable."
+    },
+    {
+      "id": "block.41.text",
+      "text": "Le choix du type de testament dépend de vos besoins. Il est essentiel de bien comprendre les lois afin de faire le meilleur choix."
+    },
+    {
+      "id": "block.42.line.0.part.0",
+      "text": "Type de testament"
+    },
+    {
+      "id": "block.42.line.0.part.2",
+      "text": "Caractéristiques"
+    },
+    {
+      "id": "block.42.line.0.part.4",
+      "text": "Validation"
+    },
+    {
+      "id": "block.42.line.1.part.0",
+      "text": "Testament public"
+    },
+    {
+      "id": "block.42.line.1.part.2",
+      "text": "Établi devant notaire, enregistré dans un acte notarié"
+    },
+    {
+      "id": "block.42.line.1.part.4",
+      "text": "Ne nécessite pas de témoins supplémentaires"
+    },
+    {
+      "id": "block.42.line.2.part.0",
+      "text": "Testament privé"
+    },
+    {
+      "id": "block.42.line.2.part.2",
+      "text": "Écrit et signé par le testateur"
+    },
+    {
+      "id": "block.42.line.2.part.4",
+      "text": "Nécessite l'intervention de témoins"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Validité du testament"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Un testament valable doit respecter la loi. Cela implique notamment que le testateur soit mentalement apte et qu'il n'ait pas été contraint."
+    },
+    {
+      "id": "block.46.text",
+      "text": "La validité d'un testament est essentielle pour que vos volontés soient respectées. Des erreurs lors de la rédaction ou de la validation peuvent entraîner des litiges juridiques."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Comprendre les types de testaments et leurs exigences vous aide à prendre des décisions éclairées. Vous vous assurez ainsi que votre volonté sera respectée après votre décès."
+    },
+    {
+      "id": "block.48.text",
+      "text": "Le processus d'acceptation de la succession"
+    },
+    {
+      "id": "block.49.text",
+      "text": "Recevoir une succession implique un processus d'acceptation. Ce processus est essentiel pour comprendre comment gérer le patrimoine hérité."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Acceptation expresse ou tacite"
+    },
+    {
+      "id": "block.51.text",
+      "text": "L'acceptation de la succession peut se faire de deux manières : expresse ou tacite. L'acceptation expresse consiste à déclarer que vous souhaitez la succession. L'acceptation tacite, quant à elle, consiste à agir comme si vous acceptiez, par exemple en veillant sur les biens."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Le choix entre acceptation expresse ou tacite dépend de vos intentions. Toutefois, l'acceptation tacite peut susciter des doutes juridiques en cas de litige."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Conséquences de la renonciation"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Renoncer à la succession a des conséquences juridiques. En le faisant, vous perdez tous vos droits sur la succession. Cela inclut les biens ainsi que les responsabilités qui y sont attachées."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Les conséquences comprennent :"
+    },
+    {
+      "id": "block.56.item.0",
+      "text": "Perte de droits sur les biens hérités"
+    },
+    {
+      "id": "block.56.item.1",
+      "text": "Transfert des responsabilités financières aux autres héritiers"
+    },
+    {
+      "id": "block.56.item.2",
+      "text": "Éventuelles implications fiscales liées au transfert des responsabilités"
+    },
+    {
+      "id": "block.57.line.0.part.0",
+      "text": "Mode d'acceptation"
+    },
+    {
+      "id": "block.57.line.0.part.2",
+      "text": "Caractéristiques"
+    },
+    {
+      "id": "block.57.line.0.part.4",
+      "text": "Implications juridiques"
+    },
+    {
+      "id": "block.57.line.1.part.0",
+      "text": "Acceptation expresse"
+    },
+    {
+      "id": "block.57.line.1.part.2",
+      "text": "Déclaration explicite d'accepter la succession"
+    },
+    {
+      "id": "block.57.line.1.part.4",
+      "text": "Clarté juridique, moins de litiges"
+    },
+    {
+      "id": "block.57.line.2.part.0",
+      "text": "Acceptation tacite"
+    },
+    {
+      "id": "block.57.line.2.part.2",
+      "text": "Actes manifestant l'intention d'accepter"
+    },
+    {
+      "id": "block.57.line.2.part.4",
+      "text": "Peut donner lieu à des litiges juridiques"
+    },
+    {
+      "id": "block.57.line.3.part.0",
+      "text": "Renonciation"
+    },
+    {
+      "id": "block.57.line.3.part.2",
+      "text": "Renonciation aux droits sur la succession"
+    },
+    {
+      "id": "block.57.line.3.part.4",
+      "text": "Perte de droits et transfert de responsabilités"
+    },
+    {
+      "id": "block.60.text",
+      "text": "Comprendre les formes d'acceptation et les conséquences de la renonciation permet de prendre des décisions éclairées. Ainsi, vous pouvez mieux gérer la succession reçue."
+    },
+    {
+      "id": "block.61.text",
+      "text": "Impôts liés à la succession"
+    },
+    {
+      "id": "block.62.text",
+      "text": "Il est essentiel de connaître les impôts liés à la succession au Portugal. Lorsque vous recevez une succession, il est important de savoir comment ces impôts affectent la valeur reçue."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Les impôts liés à la succession peuvent être complexes et variés. Au Portugal, l'Imposto do Selo est l'un des plus importants."
+    },
+    {
+      "id": "block.64.text",
+      "text": "Imposto do Selo"
+    },
+    {
+      "id": "block.65.text",
+      "text": "L'Imposto do Selo s'applique aux actes et documents, tels que la transmission de biens par succession. Le taux varie selon le bien transmis et le lien de parenté avec le défunt."
+    },
+    {
+      "id": "block.66.text",
+      "text": "Voici un tableau des taux de l'Imposto do Selo applicables aux successions :"
+    },
+    {
+      "id": "block.67.line.0.part.0",
+      "text": "Degré de parenté"
+    },
+    {
+      "id": "block.67.line.0.part.2",
+      "text": "Taux de l'Imposto do Selo"
+    },
+    {
+      "id": "block.67.line.1.part.0",
+      "text": "Conjoint ou union de fait"
+    },
+    {
+      "id": "block.67.line.1.part.2",
+      "text": "0%"
+    },
+    {
+      "id": "block.67.line.2.part.0",
+      "text": "Descendants ou ascendants"
+    },
+    {
+      "id": "block.67.line.2.part.2",
+      "text": "0%"
+    },
+    {
+      "id": "block.67.line.3.part.0",
+      "text": "Autres héritiers"
+    },
+    {
+      "id": "block.67.line.3.part.2",
+      "text": "10%"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Exonérations et réductions fiscales"
+    },
+    {
+      "id": "block.69.text",
+      "text": "Il existe des exonérations et des réductions fiscales pour les successions au Portugal. Par exemple, la transmission entre conjoints ou descendants est exonérée de l'Imposto do Selo."
+    },
+    {
+      "id": "block.70.text",
+      "text": "Par ailleurs, d'autres réductions fiscales sont possibles. Il est recommandé de consulter un professionnel pour comprendre les options."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Comprendre les impôts liés à la succession aide à prendre de meilleures décisions. Ainsi, cela permet d'éviter des mauvaises surprises."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Partage de la succession"
+    },
+    {
+      "id": "block.73.text",
+      "text": "Le partage de la succession répartit les biens du défunt entre les héritiers. Il peut être réalisé à l'amiable ou par voie judiciaire. Cela se produit lorsqu'il existe un désaccord ou des litiges."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Processus de partage"
+    },
+    {
+      "id": "block.75.text",
+      "text": "Le processus commence par l'identification des biens de la succession. Cela comprend les biens immobiliers, les comptes bancaires et les placements. Ensuite, on évalue la valeur de chaque bien en vue du partage."
+    },
+    {
+      "id": "block.76.text",
+      "text": "L'évaluation des biens est cruciale. Elle peut être réalisée par des experts ou par d'autres méthodes légales. Il est essentiel que tous les intéressés soient d'accord sur la méthode d'évaluation."
+    },
+    {
+      "id": "block.77.line.0.part.0",
+      "text": "Étape"
+    },
+    {
+      "id": "block.77.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.77.line.1.part.0",
+      "text": "1. Identification des biens"
+    },
+    {
+      "id": "block.77.line.1.part.2",
+      "text": "Lister tous les biens et droits de la succession."
+    },
+    {
+      "id": "block.77.line.2.part.0",
+      "text": "2. Évaluation des biens"
+    },
+    {
+      "id": "block.77.line.2.part.2",
+      "text": "Évaluer la valeur de chaque bien en vue du partage."
+    },
+    {
+      "id": "block.77.line.3.part.0",
+      "text": "3. Répartition des biens"
+    },
+    {
+      "id": "block.77.line.3.part.2",
+      "text": "Répartir les biens entre les héritiers conformément à la loi ou"
+    },
+    {
+      "id": "block.77.line.4.part.2",
+      "text": "au testament."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Accord entre héritiers"
+    },
+    {
+      "id": "block.79.text",
+      "text": "Lorsque la succession est partagée à l'amiable, il est crucial que tous les héritiers soient d'accord. Cet accord doit être établi par écrit. Il doit être signé par tous et homologué par un notaire."
+    },
+    {
+      "id": "block.80.text",
+      "text": "L'accord doit détailler la manière dont les biens seront répartis. Cela garantit le respect des droits de chacun. En cas de désaccord, il peut être nécessaire de recourir à la justice."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Comprendre le processus de partage et l'importance d'un accord aide à naviguer dans cette question complexe. Ainsi, vous pouvez agir de manière plus éclairée et plus sûre."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Droits et devoirs des héritiers"
+    },
+    {
+      "id": "block.83.text",
+      "text": "Comprendre les droits et devoirs des héritiers est essentiel au Portugal. Les héritiers disposent de droits et de devoirs légaux à l'égard de la succession. Cela est fondamental pour mener efficacement la procédure successorale."
+    },
+    {
+      "id": "block.84.text",
+      "text": "Droits des héritiers"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Les héritiers au Portugal disposent de droits importants. L'un des principaux est la participation à la succession. Ils peuvent accepter ou refuser la succession. En outre, ils ont droit à une part de la succession, conformément à la loi ou au testament."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Un autre droit essentiel est celui de demander le partage de la succession. Cela permet aux héritiers de réclamer la répartition des biens hérités conformément à leurs droits."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Devoirs légaux"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Outre leurs droits, les héritiers ont des devoirs légaux à remplir. L'un des principaux est la responsabilité des dettes du défunt. Cela signifie qu'ils peuvent être appelés à payer les dettes de la succession à l'aide des biens hérités."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Un autre devoir important est celui de collaborer à la procédure de partage. Ils doivent travailler en concertation avec les autres héritiers et les professionnels. Cela garantit que le partage est réalisé de manière équitable et légale."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Comprendre et respecter ces droits et devoirs aide les héritiers à mener la procédure successorale sereinement et efficacement."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Successions en cas de divorce"
+    },
+    {
+      "id": "block.92.text",
+      "text": "La succession en cas de divorce est un sujet complexe. Elle implique des questions juridiques et patrimoniales délicates. Lorsqu'un mariage prend fin par divorce, les conséquences sur la succession peuvent être importantes."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Vous devez comprendre comment le divorce peut affecter la succession. Cela inclut la répartition des biens et les questions patrimoniales. Il est important de prendre en compte les effets du divorce sur la distribution de la succession et sur les droits des héritiers."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Effets du divorce sur la succession"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Le divorce peut modifier de manière significative la façon dont la succession est répartie. Au Portugal, la législation établit des règles claires pour la répartition des biens en cas de divorce. Cela peut avoir un impact direct sur la succession."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Par exemple, les biens acquis pendant le mariage sont considérés comme des biens communs. Ils sont partagés à parts égales entre les époux en cas de divorce. Cela peut inclure des propriétés, des comptes bancaires et d'autres actifs pouvant être considérés comme faisant partie de la succession."
+    },
+    {
+      "id": "block.97.text",
+      "text": "Questions patrimoniales"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Les questions patrimoniales sont au cœur des discussions lorsqu'il est question de succession et de divorce. Le partage des biens patrimoniaux, tels que les biens immobiliers et les placements, doit être effectué conformément à la loi portugaise."
+    },
+    {
+      "id": "block.99.line.0.part.0",
+      "text": "Type de bien"
+    },
+    {
+      "id": "block.99.line.0.part.2",
+      "text": "Partage en cas de divorce"
+    },
+    {
+      "id": "block.99.line.0.part.4",
+      "text": "Impact sur la succession"
+    },
+    {
+      "id": "block.99.line.1.part.0",
+      "text": "Biens communs"
+    },
+    {
+      "id": "block.99.line.1.part.2",
+      "text": "Partage égal entre les époux"
+    },
+    {
+      "id": "block.99.line.1.part.4",
+      "text": "Réduction de la succession pour les héritiers"
+    },
+    {
+      "id": "block.99.line.2.part.0",
+      "text": "Biens propres"
+    },
+    {
+      "id": "block.99.line.2.part.2",
+      "text": "Ne sont pas partagés"
+    },
+    {
+      "id": "block.99.line.2.part.4",
+      "text": "N'affectent pas directement la succession"
+    },
+    {
+      "id": "block.99.line.3.part.0",
+      "text": "Dettes"
+    },
+    {
+      "id": "block.99.line.3.part.2",
+      "text": "Partage des dettes communes"
+    },
+    {
+      "id": "block.99.line.3.part.4",
+      "text": "Peut réduire la valeur de la succession"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Il est essentiel que vous, en tant qu'héritier ou conjoint, compreniez ces notions. Vous pourrez ainsi vous repérer dans les complexités de la succession en cas de divorce."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Comment gérer les conflits successoraux"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Les conflits successoraux peuvent survenir pour diverses raisons. Il est essentiel de trouver une solution efficace. Si vous rencontrez des difficultés concernant la succession d'un proche, les désaccords peuvent se compliquer. Il existe des méthodes pour résoudre ces conflits de manière équitable. La médiation familiale et les procédures judiciaires sont des options disponibles."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Médiation familiale"
+    },
+    {
+      "id": "block.104.text",
+      "text": "La médiation familiale vise à résoudre les conflits de manière amiable. Cette méthode est utile lorsque les héritiers entretiennent une relation étroite. Ils recherchent une solution consensuelle."
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "Elle permet une communication ouverte entre les héritiers."
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "Elle aide à trouver des solutions répondant aux besoins de chacun."
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "C'est une option moins coûteuse que les procédures judiciaires. Un médiateur professionnel peut apporter son aide. Il facilitera les échanges et recherchera un consensus."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Procédures judiciaires"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Lorsque les conflits sont complexes ou que les héritiers ne parviennent pas à s'accorder, les procédures judiciaires s'imposent. Cette voie doit être envisagée en cas de litiges portant sur le partage des biens ou de soupçons d'irrégularités. 1 La procédure commence par le dépôt d'une requête introductive d'instance. 2 Vient ensuite la phase d'instruction, au cours de laquelle les preuves sont recueillies. 3 Le tribunal rend le jugement final. Bien que les procédures judiciaires soient plus longues et plus coûteuses, elles offrent une solution définitive."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Successions et étrangers au Portugal"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Les étrangers titulaires de biens au Portugal doivent connaître leurs droits et obligations en matière de succession."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Droits des étrangers"
+    },
+    {
+      "id": "block.111.text",
+      "text": "Les étrangers bénéficient des mêmes droits que les citoyens portugais en matière de succession. Cela vaut à condition qu'ils respectent les lois portugaises. Ils ont le droit d'accepter ou de refuser une succession. Si vous êtes étranger et titulaire de biens au Portugal, il est essentiel de savoir que la loi portugaise s'applique à la succession de ces biens. Cela peut inclure des propriétés, des comptes bancaires et d'autres actifs. La loi portugaise permet aux étrangers d'hériter de biens. Mais il est crucial de bien comprendre les implications fiscales et juridiques qui en découlent."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Impôts pour les non-résidents"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Les étrangers qui héritent de biens au Portugal peuvent être soumis à l'impôt sur les successions. Cet impôt est calculé sur la valeur des biens hérités."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Il est important de savoir que les non-résidents peuvent être soumis à des taux d'imposition différents de ceux des résidents. En outre, des exonérations ou des réductions fiscales peuvent s'appliquer."
+    },
+    {
+      "id": "block.115.line.0.part.0",
+      "text": "Catégorie"
+    },
+    {
+      "id": "block.115.line.0.part.2",
+      "text": "Taux d'imposition pour les résidents"
+    },
+    {
+      "id": "block.115.line.0.part.4",
+      "text": "Taux d'imposition pour les non-résidents"
+    },
+    {
+      "id": "block.115.line.1.part.0",
+      "text": "Succession jusqu'à 100 000 €"
+    },
+    {
+      "id": "block.115.line.1.part.2",
+      "text": "10 %"
+    },
+    {
+      "id": "block.115.line.1.part.4",
+      "text": "15 %"
+    },
+    {
+      "id": "block.115.line.2.part.0",
+      "text": "Succession comprise entre 100 001 € et 500 000 €"
+    },
+    {
+      "id": "block.115.line.2.part.2",
+      "text": "15 %"
+    },
+    {
+      "id": "block.115.line.2.part.4",
+      "text": "20 %"
+    },
+    {
+      "id": "block.115.line.3.part.0",
+      "text": "Succession supérieure à 500 000 €"
+    },
+    {
+      "id": "block.115.line.3.part.2",
+      "text": "20 %"
+    },
+    {
+      "id": "block.115.line.3.part.4",
+      "text": "25 %"
+    },
+    {
+      "id": "block.116.text",
+      "text": "Le rôle des avocats en matière de successions"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Les avocats spécialisés en successions jouent un rôle très important dans le processus successoral. Ils apportent une aide en matière de conseil juridique et de représentation. Ils sont spécialistes des questions successorales complexes et protègent les droits des héritiers."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Conseil juridique"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Le conseil juridique est essentiel pour comprendre les droits et obligations liés à la succession. Les avocats proposent un accompagnement personnalisé dans plusieurs domaines :"
+    },
+    {
+      "id": "block.120.item.0",
+      "text": "Interprétation du testament et de la législation applicable"
+    },
+    {
+      "id": "block.120.item.1",
+      "text": "Évaluation des biens et des passifs"
+    },
+    {
+      "id": "block.120.item.2",
+      "text": "Implications fiscales de la succession. Avec un avocat spécialisé, vous faites des choix éclairés concernant votre héritage. Cela permet d'éviter les litiges juridiques."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Représentation juridique"
+    },
+    {
+      "id": "block.122.text",
+      "text": "Les avocats spécialisés en successions représentent également leurs clients dans les procédures judiciaires. Cela comprend : 1 la représentation devant les tribunaux pour les litiges successoraux 2 la négociation avec les autres héritiers et les parties intéressées 3 la rédaction de documents juridiques, tels que les accords de partage"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Une représentation juridique efficace permet de résoudre rapidement les conflits. Cela réduit le stress et les coûts de longues batailles judiciaires."
+    },
+    {
+      "id": "block.124.text",
+      "text": "En conclusion, les avocats spécialisés en successions sont essentiels au processus successoral. Ils offrent conseil et représentation juridique. Avec un avocat spécialisé, vous êtes bien protégé et la procédure successorale est plus efficace."
+    },
+    {
+      "id": "block.125.text",
+      "text": "Planification successorale"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Planifier sa succession est essentiel pour garantir que vos biens soient répartis comme vous le souhaitez. Ce processus implique plusieurs considérations importantes."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Importance de la planification"
+    },
+    {
+      "id": "block.128.text",
+      "text": "La planification successorale est cruciale. Elle vous permet de contrôler la répartition de votre patrimoine. Sans plan, des tiers peuvent décider à votre place, ce qui peut ne pas correspondre à vos souhaits. Une planification adéquate aide également à :"
+    },
+    {
+      "id": "block.129.item.0",
+      "text": "Réduire les conflits entre les héritiers;"
+    },
+    {
+      "id": "block.129.item.1",
+      "text": "Minimiser les impôts liés à la succession ;"
+    },
+    {
+      "id": "block.129.item.2",
+      "text": "Garantir une prise en charge de vos personnes à charge."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Outils de planification"
+    },
+    {
+      "id": "block.131.text",
+      "text": "Plusieurs outils sont disponibles pour planifier votre succession. Parmi eux : 1 Testament : Un document juridique qui définit la manière dont vous souhaitez que vos biens soient"
+    },
+    {
+      "id": "block.132.text",
+      "text": "répartis. 2 Contrats d'assurance-vie : Utilisés pour garantir le financement de vos personnes à charge après"
+    },
+    {
+      "id": "block.133.text",
+      "text": "votre décès. 3 Donations de votre vivant : Permettent de transférer des biens à des héritiers de votre vivant, avec des avantages fiscaux."
+    },
+    {
+      "id": "block.134.text",
+      "text": "Il est essentiel de consulter un professionnel du droit pour trouver la meilleure stratégie pour vous."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Successions et biens immobiliers"
+    },
+    {
+      "id": "block.136.text",
+      "text": "Saviez-vous qu'hériter de biens immobiliers peut entraîner d'importantes conséquences fiscales ? Il est essentiel de comprendre les processus juridiques et fiscaux. Cela permet d'éviter de mauvaises surprises lors de la transition."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Transfert de biens immobiliers"
+    },
+    {
+      "id": "block.138.text",
+      "text": "Le transfert de biens immobiliers hérités implique le changement de propriété. Ce processus est complexe et dépend de plusieurs facteurs. Il comprend la validation du testament, l'identification des héritiers et l'évaluation du bien immobilier."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Évaluation du bien immobilier : L'évaluation du bien immobilier est l'une des premières étapes. Elle détermine la valeur servant à la répartition entre les héritiers et au calcul des impôts."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Conséquences fiscales"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Hériter de biens immobiliers entraîne d'importantes conséquences fiscales. Les héritiers doivent connaître les impôts applicables."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Impôt municipal sur les transmissions onéreuses de biens immobiliers (IMT) : La succession ne donne pas lieu directement au paiement de l'IMT. Toutefois, d'autres taxes et impôts sont applicables."
+    },
+    {
+      "id": "block.143.line.0.part.0",
+      "text": "Type d'impôt"
+    },
+    {
+      "id": "block.143.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.143.line.0.part.4",
+      "text": "Taux applicable"
+    },
+    {
+      "id": "block.143.line.1.part.0",
+      "text": "IMT"
+    },
+    {
+      "id": "block.143.line.1.part.2",
+      "text": "Impôt municipal sur les transmissions onéreuses de biens immobiliers"
+    },
+    {
+      "id": "block.143.line.1.part.4",
+      "text": "Variable"
+    },
+    {
+      "id": "block.143.line.2.part.0",
+      "text": "Imposto de Selo (droit de timbre)"
+    },
+    {
+      "id": "block.143.line.2.part.2",
+      "text": "Impôt appliqué à certains actes juridiques"
+    },
+    {
+      "id": "block.143.line.2.part.4",
+      "text": "0,8 %"
+    },
+    {
+      "id": "block.143.line.3.part.0",
+      "text": "IRS/IRC"
+    },
+    {
+      "id": "block.143.line.3.part.2",
+      "text": "Impôt sur le revenu des personnes physiques/morales"
+    },
+    {
+      "id": "block.143.line.3.part.4",
+      "text": "Variable"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Il est crucial de consulter un professionnel pour comprendre les implications fiscales. Cela garantit le respect de toutes les obligations fiscales."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Conclusion : se préparer à l'avenir"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Ce parcours à travers les successions au Portugal montre l'importance de se préparer à l'avenir. Les successions comportent des enjeux juridiques, émotionnels et financiers. Il est essentiel d'en prendre conscience."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Réflexions finales"
+    },
+    {
+      "id": "block.150.text",
+      "text": "Il est essentiel d’être bien informé sur les lois successorales au Portugal. Cela comprend la connaissance des droits et des devoirs des héritiers. Il est également important de comprendre la procédure de partage et les implications fiscales. L’information juridique est essentielle pour prendre des décisions éclairées. Ainsi, on évite les problèmes futurs."
+    },
+    {
+      "id": "block.151.text",
+      "text": "L’importance de l’information juridique"
+    },
+    {
+      "id": "block.152.text",
+      "text": "Avoir accès à des informations précises et à jour sur les successions est très important. Cela garantit que les volontés du défunt soient respectées. Et que les héritiers reçoivent ce qui leur revient de droit."
+    },
+    {
+      "id": "block.153.item.0",
+      "text": "Comprendre les droits successoraux"
+    },
+    {
+      "id": "block.153.item.1",
+      "text": "Connaître la procédure de partage"
+    },
+    {
+      "id": "block.153.item.2",
+      "text": "Être conscient des implications fiscales En résumé, être préparé et informé est la clé pour gérer efficacement une succession. Rechercher des conseils juridiques et financiers est essentiel. Ainsi, tous les aspects sont pris en compte."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Ressources supplémentaires"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Ceux qui souhaitent en savoir plus sur les successions au Portugal disposent de plusieurs sources d’aide. Il est essentiel d’avoir accès à ces ressources pour mieux comprendre les procédures et les droits en jeu."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Où trouver davantage d’informations"
+    },
+    {
+      "id": "block.157.text",
+      "text": "Pour en savoir plus, consultez les sites officiels du gouvernement portugais. Le ministère de la Justice et l’Autorité fiscale portugaise sont d’excellents points de départ. Des organisations comme l’Ordre des avocats et l’Association portugaise de droit intellectuel proposent également des informations précieuses."
+    },
+    {
+      "id": "block.158.text",
+      "text": "Contacts utiles au Portugal"
+    },
+    {
+      "id": "block.159.text",
+      "text": "Pour une aide personnalisée, adressez-vous à des avocats spécialisés en droit des successions. Ils peuvent donner des orientations spécifiques sur les successions et aider à résoudre les problèmes complexes. Les services de consultation de l’Autorité fiscale portugaise peuvent également répondre à vos questions sur les impôts liés à la succession. En utilisant ces ressources et contacts, vous serez mieux préparé pour gérer les questions successorales au Portugal. Ainsi, vous pourrez agir de manière éclairée et efficace."
+    },
+    {
+      "id": "block.160.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.161.text",
+      "text": "Qu’est-ce qu’une succession ?"
+    },
+    {
+      "id": "block.162.text",
+      "text": "Une succession regroupe les biens, droits et obligations qui sont transmis aux héritiers après le décès d’une personne."
+    },
+    {
+      "id": "block.163.text",
+      "text": "Qui sont les héritiers légaux au Portugal ?"
+    },
+    {
+      "id": "block.164.text",
+      "text": "Au Portugal, les héritiers légaux comprennent les conjoints, les descendants, les ascendants et les proches parents. Ceci est défini par le Code civil."
+    },
+    {
+      "id": "block.165.text",
+      "text": "Comment calcule-t-on la succession ?"
+    },
+    {
+      "id": "block.166.text",
+      "text": "La succession est calculée en évaluant les biens et en tenant compte des dettes du défunt. L’inventaire est essentiel pour connaître la valeur de la succession."
+    },
+    {
+      "id": "block.167.text",
+      "text": "Qu’est-ce qu’un testament et pourquoi est-il important ?"
+    },
+    {
+      "id": "block.168.text",
+      "text": "Un testament est un document qui indique comment le testateur souhaite que ses biens soient répartis après son décès. Il est important pour respecter les volontés du défunt."
+    },
+    {
+      "id": "block.169.text",
+      "text": "Quels sont les impôts associés aux successions au Portugal ?"
+    },
+    {
+      "id": "block.170.text",
+      "text": "Au Portugal, les successions sont soumises à l’impôt du timbre. Toutefois, des exonérations et réductions fiscales existent dans certains cas."
+    },
+    {
+      "id": "block.171.text",
+      "text": "Comment se déroule le partage de la succession ?"
+    },
+    {
+      "id": "block.172.text",
+      "text": "Le partage de la succession répartit les biens entre les héritiers. Il peut se faire à l’amiable ou par décision judiciaire."
+    },
+    {
+      "id": "block.173.text",
+      "text": "Quels sont les droits et devoirs des héritiers ?"
+    },
+    {
+      "id": "block.174.text",
+      "text": "Les héritiers ont le droit de recevoir leur part de la succession. Mais ils doivent aussi respecter leurs obligations légales, comme payer les dettes et les impôts."
+    },
+    {
+      "id": "block.175.text",
+      "text": "Comment le divorce affecte-t-il la succession ?"
+    },
+    {
+      "id": "block.176.text",
+      "text": "Le divorce peut modifier la succession, notamment en ce qui concerne les questions patrimoniales et les droits des époux."
+    },
+    {
+      "id": "block.177.text",
+      "text": "Comment gérer les conflits liés à l'héritage ?"
+    },
+    {
+      "id": "block.178.text",
+      "text": "Les conflits successoraux peuvent être résolus par la médiation familiale ou par des procédures judiciaires. Cela dépend de la gravité du conflit."
+    },
+    {
+      "id": "block.179.text",
+      "text": "Quels sont les droits des étrangers en matière d'héritage au Portugal ?"
+    },
+    {
+      "id": "block.180.text",
+      "text": "Les étrangers ont des droits en matière d'héritage au Portugal. Mais ils ont également des obligations fiscales et d'autres implications juridiques."
+    },
+    {
+      "id": "block.181.text",
+      "text": "Pourquoi la planification successorale est-elle importante ?"
+    },
+    {
+      "id": "block.182.text",
+      "text": "La planification successorale est essentielle pour que l'héritage soit réparti conformément à la volonté du défunt. Elle permet également d'éviter les conflits et les conséquences fiscales."
+    },
+    {
+      "id": "block.183.text",
+      "text": "Quel est le rôle des avocats spécialisés en successions ?"
+    },
+    {
+      "id": "block.184.text",
+      "text": "Les avocats spécialisés en successions proposent conseil et représentation juridique. Ils aident à comprendre les complexités du droit successoral."
+    }
+  ]
+}

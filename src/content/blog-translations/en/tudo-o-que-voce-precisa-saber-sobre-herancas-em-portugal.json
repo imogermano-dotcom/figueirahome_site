@@ -1,0 +1,1119 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "b8836b9766dd1f4c690167f60920f96774ad4554e5fe02ee0b9ef6be04dd7e33",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Property Market"
+    },
+    {
+      "id": "meta.title",
+      "text": "Everything You Need to Know About Inheritance in Portugal"
+    },
+    {
+      "id": "meta.description",
+      "text": "When we talk about inheritance in Portugal, it is essential to know how it works. This includes the legal and tax rules. In Portugal, inheritance follows clear rules. They are set out in the Civil Code and in notarial regulations."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "18 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: Everything You Need to Know About Inheritance in Portugal"
+    },
+    {
+      "id": "block.0.text",
+      "text": "When we talk about inheritance in Portugal, it is essential to know how it works. This includes the legal and tax rules. In Portugal, inheritance follows clear rules. They are set out in the Civil Code and in notarial regulations. This article will give you an overview of inheritance. We will explore everything from what an inheritance is to the legal and tax steps involved. Understanding how inheritance works will help you a great deal. That way, you will be ready to deal with succession matters."
+    },
+    {
+      "id": "block.1.text",
+      "text": "What Is Inheritance?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Understanding the concept of inheritance is crucial for anyone who owns assets in Portugal. Inheritance involves the transfer of assets and rights from a deceased person to their heirs."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Definition of Inheritance"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Articles 2024 to 2334 of the Portuguese Civil Code govern inheritance. They cover the opening of the succession, acceptance, renunciation and division of the estate. Succession refers to the transfer of assets and rights upon death."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Types of Inheritance"
+    },
+    {
+      "id": "block.6.text",
+      "text": "There are several forms of inheritance. Statutory inheritance follows the rules of the law. Testamentary inheritance, by contrast, is based on the deceased's will. The division of assets is essential in both, ensuring distribution in accordance with the law or the testator's wishes."
+    },
+    {
+      "id": "block.7.text",
+      "text": "The Importance of Inheritance"
+    },
+    {
+      "id": "block.8.text",
+      "text": "Inheritance is not just about receiving assets. It also involves legal rights and obligations. Understanding inheritance is vital for managing expectations and making informed decisions about the division of assets and other aspects of succession."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Portuguese Legislation on Inheritance"
+    },
+    {
+      "id": "block.10.text",
+      "text": "The Portuguese Civil Code is essential for inheritance rules. It defines how succession and the division of assets must take place. The laws set out the guidelines for opening the succession, acceptance, renunciation and division of assets."
+    },
+    {
+      "id": "block.11.text",
+      "text": "The Civil Code and Inheritance"
+    },
+    {
+      "id": "block.12.text",
+      "text": "The Civil Code establishes the basic rules of succession law in Portugal. It sets out who the legal heirs are and how assets are divided. It also explains the steps for accepting or renouncing an inheritance."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Key provisions of the Civil Code relating to inheritance:"
+    },
+    {
+      "id": "block.14.item.0",
+      "text": "Definition of the legal heirs and their order of priority."
+    },
+    {
+      "id": "block.14.item.1",
+      "text": "Rules for accepting and renouncing an inheritance."
+    },
+    {
+      "id": "block.14.item.2",
+      "text": "Procedures for dividing the assets."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Recent Changes in the Legislation"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Inheritance legislation in Portugal has changed over the years. These changes aim to meet social and economic needs. Recently, there have been important amendments that affect succession law."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Year"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Change"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.17.line.1.part.0",
+      "text": "2022"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "Revision of the Civil Code to include"
+    },
+    {
+      "id": "block.17.line.1.part.4",
+      "text": "Simplification of the processes for"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "new provisions on inheritances."
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "succession."
+    },
+    {
+      "id": "block.18.line.0.part.0",
+      "text": "2020"
+    },
+    {
+      "id": "block.18.line.0.part.2",
+      "text": "Changes to the rules on tax on"
+    },
+    {
+      "id": "block.18.line.0.part.4",
+      "text": "Tax reductions for direct heirs"
+    },
+    {
+      "id": "block.19.line.0.part.2",
+      "text": "inheritances."
+    },
+    {
+      "id": "block.19.line.0.part.4",
+      "text": "direct heirs."
+    },
+    {
+      "id": "block.20.text",
+      "text": "It is important to keep up to date with these changes. In this way, we can ensure that the rights of heirs are protected and that succession proceedings are efficient."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Who Is Entitled to the Inheritance?"
+    },
+    {
+      "id": "block.22.text",
+      "text": "Portuguese law defines who inherits an estate. In Portugal, inheritance follows legal rules. These rules set out who the legitimate heirs are."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Statutory Heirs"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Statutory heirs include the surviving spouse, descendants and ascendants. They follow a specific order. Knowing this order helps to understand who inherits what."
+    },
+    {
+      "id": "block.25.item.0",
+      "text": "The surviving spouse is entitled to inherit, depending on the matrimonial property regime."
+    },
+    {
+      "id": "block.25.item.1",
+      "text": "Descendants, such as children and grandchildren, are considered statutory heirs."
+    },
+    {
+      "id": "block.25.item.2",
+      "text": "In the absence of descendants, ascendants, such as parents and grandparents, enter the line of succession."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Testamentary Heirs"
+    },
+    {
+      "id": "block.27.text",
+      "text": "In addition to statutory heirs, there are testamentary heirs. They are chosen by the deceased in a valid will. The will allows the individual to decide how their assets will be distributed after their death. It is important to note that the will must comply with the legal formalities in order to be considered valid."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Rights of Spouses"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Spouses have specific rights in relation to the inheritance. The surviving spouse may be entitled to a share of the inheritance. This depends on the matrimonial property regime and on the provisions of the will. 1 The matrimonial property regime influences the division of the inheritance. 2 The spouse may be a statutory heir, a testamentary heir, or both. Understanding these rights is essential for dealing with the inheritance effectively."
+    },
+    {
+      "id": "block.30.text",
+      "text": "How Is the Inheritance Calculated?"
+    },
+    {
+      "id": "block.31.text",
+      "text": "To find out the value of the inheritance, a detailed valuation is required. It is important to consider the assets, debts and liabilities. This process helps to understand what can be divided among the heirs."
+    },
+    {
+      "id": "block.32.text",
+      "text": "Valuation of Assets"
+    },
+    {
+      "id": "block.33.text",
+      "text": "Valuing the assets is an essential step. This means identifying and valuing all of the deceased's assets. This includes property, bank accounts, investments, vehicles and other personal belongings. It is crucial to carry out this valuation accurately and fairly so that the inheritance is divided equitably. For assets of high value or where there is disagreement, it is best to use independent experts."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Debts and Liabilities"
+    },
+    {
+      "id": "block.35.text",
+      "text": "It is equally important to consider the deceased's debts and liabilities. These include loans, debts owed to third parties, taxes and other financial obligations. It is essential to deduct these debts from the value of the assets in order to determine the net value of the inheritance."
+    },
+    {
+      "id": "block.36.item.0",
+      "text": "Identify all debts and liabilities;"
+    },
+    {
+      "id": "block.36.item.1",
+      "text": "Verify the validity of the debts;"
+    },
+    {
+      "id": "block.36.item.2",
+      "text": "Deduct the total of the debts from the value of the assets. By following these steps, you will have a clear idea of the value of the inheritance. In this way, distribution will be carried out in accordance with the law and the wishes of the deceased."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Will: What You Need to Know"
+    },
+    {
+      "id": "block.38.text",
+      "text": "A will is essential to ensure that your wishes are carried out after your death. When you make a will, you decide who receives your assets. This brings peace of mind to you and your family."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Types of Wills"
+    },
+    {
+      "id": "block.40.text",
+      "text": "Portugal recognises several types of wills. The best known is the public will, made before a notary. The private will is written by the testator, but it requires witnesses to be valid."
+    },
+    {
+      "id": "block.41.text",
+      "text": "Choosing the type of will depends on your needs. It is crucial to understand the law in order to make the best choice."
+    },
+    {
+      "id": "block.42.line.0.part.0",
+      "text": "Type of Will"
+    },
+    {
+      "id": "block.42.line.0.part.2",
+      "text": "Characteristics"
+    },
+    {
+      "id": "block.42.line.0.part.4",
+      "text": "Validation"
+    },
+    {
+      "id": "block.42.line.1.part.0",
+      "text": "Public Will"
+    },
+    {
+      "id": "block.42.line.1.part.2",
+      "text": "Made before a notary and recorded in a notarial record"
+    },
+    {
+      "id": "block.42.line.1.part.4",
+      "text": "Does not require additional witnesses"
+    },
+    {
+      "id": "block.42.line.2.part.0",
+      "text": "Private Will"
+    },
+    {
+      "id": "block.42.line.2.part.2",
+      "text": "Written and signed by the testator"
+    },
+    {
+      "id": "block.42.line.2.part.4",
+      "text": "Requires the involvement of witnesses"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Validity of the Will"
+    },
+    {
+      "id": "block.45.text",
+      "text": "A valid will must comply with the law. This includes the testator being mentally fit and not having been coerced."
+    },
+    {
+      "id": "block.46.text",
+      "text": "The validity of a will is crucial for one's wishes to be respected. Errors in drafting or validation can lead to legal disputes."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Understanding the types of wills and their requirements helps you make informed decisions. In this way, you ensure that your wishes are respected after your death."
+    },
+    {
+      "id": "block.48.text",
+      "text": "The Process of Accepting an Inheritance"
+    },
+    {
+      "id": "block.49.text",
+      "text": "Receiving an inheritance brings with it the process of acceptance. This process is crucial for understanding how to manage the estate inherited."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Express or Tacit Acceptance"
+    },
+    {
+      "id": "block.51.text",
+      "text": "Acceptance of an inheritance may be made in one of two ways: express or tacit. Express acceptance is when you declare that you wish to accept the inheritance. Tacit acceptance, on the other hand, is when you act as though you are accepting it, such as looking after the assets."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Choosing between express or tacit acceptance depends on your intentions. However, tacit acceptance may give rise to legal doubts if disputes arise."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Consequences of Refusal"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Refusing an inheritance has legal consequences. By doing so, you lose all rights to the inheritance. This includes the assets and the responsibilities that come with it."
+    },
+    {
+      "id": "block.55.text",
+      "text": "The consequences include:"
+    },
+    {
+      "id": "block.56.item.0",
+      "text": "Loss of rights over the inherited assets"
+    },
+    {
+      "id": "block.56.item.1",
+      "text": "Financial responsibilities pass to other heirs"
+    },
+    {
+      "id": "block.56.item.2",
+      "text": "Possible tax implications arising from the transfer of responsibilities"
+    },
+    {
+      "id": "block.57.line.0.part.0",
+      "text": "Form of Acceptance"
+    },
+    {
+      "id": "block.57.line.0.part.2",
+      "text": "Characteristics"
+    },
+    {
+      "id": "block.57.line.0.part.4",
+      "text": "Legal Implications"
+    },
+    {
+      "id": "block.57.line.1.part.0",
+      "text": "Express Acceptance"
+    },
+    {
+      "id": "block.57.line.1.part.2",
+      "text": "Explicit declaration of accepting the inheritance"
+    },
+    {
+      "id": "block.57.line.1.part.4",
+      "text": "Legal clarity, fewer disputes"
+    },
+    {
+      "id": "block.57.line.2.part.0",
+      "text": "Tacit Acceptance"
+    },
+    {
+      "id": "block.57.line.2.part.2",
+      "text": "Actions that demonstrate the intention to accept"
+    },
+    {
+      "id": "block.57.line.2.part.4",
+      "text": "May lead to legal disputes"
+    },
+    {
+      "id": "block.57.line.3.part.0",
+      "text": "Renunciation"
+    },
+    {
+      "id": "block.57.line.3.part.2",
+      "text": "Waiving rights to the inheritance"
+    },
+    {
+      "id": "block.57.line.3.part.4",
+      "text": "Loss of rights and transfer of responsibilities"
+    },
+    {
+      "id": "block.60.text",
+      "text": "Understanding the forms of acceptance and the consequences of renunciation helps you make informed decisions. In this way, you can manage the inheritance you receive more effectively."
+    },
+    {
+      "id": "block.61.text",
+      "text": "Taxes Associated with Inheritance"
+    },
+    {
+      "id": "block.62.text",
+      "text": "It is essential to know about inheritance taxes in Portugal. When you receive an inheritance, it is important to understand how these taxes affect the amount you receive."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Inheritance taxes can be complex and varied. In Portugal, the Imposto do Selo is one of the most important."
+    },
+    {
+      "id": "block.64.text",
+      "text": "Imposto do Selo"
+    },
+    {
+      "id": "block.65.text",
+      "text": "The Imposto do Selo applies to acts and documents, such as the transfer of assets by inheritance. The rate varies according to the asset transferred and the degree of kinship with the deceased."
+    },
+    {
+      "id": "block.66.text",
+      "text": "Here is a table with the Imposto do Selo rates for inheritances:"
+    },
+    {
+      "id": "block.67.line.0.part.0",
+      "text": "Degree of Kinship"
+    },
+    {
+      "id": "block.67.line.0.part.2",
+      "text": "Imposto do Selo Rate"
+    },
+    {
+      "id": "block.67.line.1.part.0",
+      "text": "Spouse or de facto partner"
+    },
+    {
+      "id": "block.67.line.1.part.2",
+      "text": "0%"
+    },
+    {
+      "id": "block.67.line.2.part.0",
+      "text": "Descendants or ascendants"
+    },
+    {
+      "id": "block.67.line.2.part.2",
+      "text": "0%"
+    },
+    {
+      "id": "block.67.line.3.part.0",
+      "text": "Other heirs"
+    },
+    {
+      "id": "block.67.line.3.part.2",
+      "text": "10%"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Exemptions and Tax Reliefs"
+    },
+    {
+      "id": "block.69.text",
+      "text": "There are exemptions and tax reliefs for inheritances in Portugal. For example, transfers between spouses or descendants are exempt from the Imposto do Selo."
+    },
+    {
+      "id": "block.70.text",
+      "text": "In addition, other possible tax reliefs exist. It is advisable to consult a professional to understand the options."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Understanding inheritance taxes helps you make better decisions. In this way, you avoid unpleasant surprises."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Division of the Inheritance"
+    },
+    {
+      "id": "block.73.text",
+      "text": "The division of the inheritance distributes the deceased's assets among the heirs. It may be carried out amicably or through the courts. This happens when there is disagreement or disputes."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Estate Division Process"
+    },
+    {
+      "id": "block.75.text",
+      "text": "The process begins with identifying the assets of the estate. This includes property, bank accounts and investments. Then, the value of each asset is assessed for division."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Assessing the assets is crucial. It can be carried out by experts or by other lawful methods. It is essential that everyone agrees on the valuation method."
+    },
+    {
+      "id": "block.77.line.0.part.0",
+      "text": "Stage"
+    },
+    {
+      "id": "block.77.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.77.line.1.part.0",
+      "text": "1. Identification of Assets"
+    },
+    {
+      "id": "block.77.line.1.part.2",
+      "text": "List all assets and rights of the estate."
+    },
+    {
+      "id": "block.77.line.2.part.0",
+      "text": "2. Valuation of Assets"
+    },
+    {
+      "id": "block.77.line.2.part.2",
+      "text": "Assess the value of each asset for division."
+    },
+    {
+      "id": "block.77.line.3.part.0",
+      "text": "3. Division of Assets"
+    },
+    {
+      "id": "block.77.line.3.part.2",
+      "text": "Divide the assets among the heirs in accordance with the law or"
+    },
+    {
+      "id": "block.77.line.4.part.2",
+      "text": "the will."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Agreement Between Heirs"
+    },
+    {
+      "id": "block.79.text",
+      "text": "When the estate is divided amicably, it is crucial that everyone agrees. This should be done through a written agreement. This agreement must be signed by all parties and ratified by a notary."
+    },
+    {
+      "id": "block.80.text",
+      "text": "The agreement should set out in detail how the assets will be divided. This ensures that everyone's rights are respected. In the event of disagreement, it may be necessary to resort to the courts."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Understanding the division process and the importance of an agreement helps you navigate this complex matter. In this way, you can proceed in a more informed and secure manner."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Rights and Duties of Heirs"
+    },
+    {
+      "id": "block.83.text",
+      "text": "Understanding the rights and duties of heirs is essential in Portugal. Heirs have legal rights and duties in relation to the estate. This is fundamental to navigating the inheritance process effectively."
+    },
+    {
+      "id": "block.84.text",
+      "text": "Rights of Heirs"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Heirs in Portugal have important rights. One of the main ones is participation in the estate. They may accept or reject the inheritance. In addition, they are entitled to a share of the estate, in accordance with the law or the will."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Another crucial right is that of requesting the division of the estate. This allows heirs to ask for the inherited assets to be divided in accordance with their entitlements."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Legal Duties"
+    },
+    {
+      "id": "block.88.text",
+      "text": "In addition to their rights, heirs have legal duties to fulfil. One of the main ones is responsibility for the debts of the deceased. This means they may be called upon to pay the debts of the estate with the inherited assets."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Another important duty is to cooperate in the division process. They must work together with the other heirs and professionals. This ensures that the division is carried out fairly and lawfully."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Understanding and fulfilling these rights and duties helps heirs navigate the inheritance process smoothly and effectively."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Inheritance in Cases of Divorce"
+    },
+    {
+      "id": "block.92.text",
+      "text": "Inheritance in cases of divorce is a complex subject. It involves delicate legal and patrimonial issues. When a marriage ends in divorce, the implications for inheritance can be significant."
+    },
+    {
+      "id": "block.93.text",
+      "text": "You need to understand how divorce may affect inheritance. This includes the division of assets and patrimonial matters. It is important to consider the effects of divorce on the distribution of the estate and on the rights of heirs."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Effects of Divorce on Inheritance"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Divorce can significantly alter the way an estate is distributed. In Portugal, the legislation sets out clear rules for the division of assets in the event of divorce. This may have a direct impact on inheritance."
+    },
+    {
+      "id": "block.96.text",
+      "text": "For example, assets acquired during the marriage are considered common property. They are divided equally between the spouses in the event of divorce. This may include properties, bank accounts, and other assets that may be considered part of the inheritance."
+    },
+    {
+      "id": "block.97.text",
+      "text": "Property Matters"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Property matters are central when discussing inheritance and divorce. The division of property assets, such as real estate and investments, must be carried out in accordance with Portuguese law."
+    },
+    {
+      "id": "block.99.line.0.part.0",
+      "text": "Type of Asset"
+    },
+    {
+      "id": "block.99.line.0.part.2",
+      "text": "Division in the Event of Divorce"
+    },
+    {
+      "id": "block.99.line.0.part.4",
+      "text": "Impact on Inheritance"
+    },
+    {
+      "id": "block.99.line.1.part.0",
+      "text": "Common Property"
+    },
+    {
+      "id": "block.99.line.1.part.2",
+      "text": "Equal division between spouses"
+    },
+    {
+      "id": "block.99.line.1.part.4",
+      "text": "Reduction of the inheritance for the heirs"
+    },
+    {
+      "id": "block.99.line.2.part.0",
+      "text": "Separate Property"
+    },
+    {
+      "id": "block.99.line.2.part.2",
+      "text": "Not divided"
+    },
+    {
+      "id": "block.99.line.2.part.4",
+      "text": "Does not directly affect the inheritance"
+    },
+    {
+      "id": "block.99.line.3.part.0",
+      "text": "Debts"
+    },
+    {
+      "id": "block.99.line.3.part.2",
+      "text": "Division of common debts"
+    },
+    {
+      "id": "block.99.line.3.part.4",
+      "text": "May reduce the value of the inheritance"
+    },
+    {
+      "id": "block.100.text",
+      "text": "It is crucial that you, as an heir or spouse, understand these concepts. This will enable you to navigate the complexities of inheritance in cases of divorce."
+    },
+    {
+      "id": "block.101.text",
+      "text": "How to Deal with Inheritance Disputes"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Disputes over inheritance may arise for various reasons. It is crucial to find an effective solution. If you are experiencing difficulties with the inheritance of a loved one, disagreements can become complicated. There are methods for resolving these disputes fairly. Family mediation and court proceedings are available options."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Family Mediation"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Family mediation seeks to resolve disputes in an amicable way. This method is useful when the heirs have a close relationship. They seek a consensual solution."
+    },
+    {
+      "id": "block.105.item.0",
+      "text": "It allows open communication between the heirs."
+    },
+    {
+      "id": "block.105.item.1",
+      "text": "It helps to find solutions that meet everyone's needs."
+    },
+    {
+      "id": "block.105.item.2",
+      "text": "It is a less costly option compared with court proceedings. A professional mediator can help. They will facilitate the discussions and seek a consensus."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Court Proceedings"
+    },
+    {
+      "id": "block.107.text",
+      "text": "When disputes are complex or the heirs do not agree, court proceedings are necessary. This route should be considered in disputes over the division of assets or suspicions of irregularities. 1 The process begins with the filing of an initial petition. 2 This is followed by the investigation phase, in which evidence is gathered. 3 The court delivers the final judgment. Although court proceedings are more time-consuming and expensive, they offer a definitive solution."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Inheritance and Foreigners in Portugal"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Foreigners with assets in Portugal should be aware of their rights and obligations in relation to inheritance."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Foreigners' Rights"
+    },
+    {
+      "id": "block.111.text",
+      "text": "Foreigners have the same inheritance rights as Portuguese citizens. This applies provided that they comply with Portuguese law. They have the right to accept or refuse an inheritance. If you are a foreigner with assets in Portugal, it is essential to know that Portuguese law applies to the inheritance of those assets. This may include properties, bank accounts, and other assets. Portuguese law allows foreigners to inherit assets. However, it is crucial to understand the tax and legal implications involved."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Taxes for Non-Residents"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Foreigners who inherit property in Portugal may be liable to pay inheritance tax. Inheritance tax is based on the value of the inherited property."
+    },
+    {
+      "id": "block.114.text",
+      "text": "It is important to note that non-residents may be subject to different tax rates from residents. In addition, exemptions or tax reductions may apply."
+    },
+    {
+      "id": "block.115.line.0.part.0",
+      "text": "Category"
+    },
+    {
+      "id": "block.115.line.0.part.2",
+      "text": "Tax Rate for Residents"
+    },
+    {
+      "id": "block.115.line.0.part.4",
+      "text": "Tax Rate for Non-Residents"
+    },
+    {
+      "id": "block.115.line.1.part.0",
+      "text": "Inheritance up to €100,000"
+    },
+    {
+      "id": "block.115.line.1.part.2",
+      "text": "10%"
+    },
+    {
+      "id": "block.115.line.1.part.4",
+      "text": "15%"
+    },
+    {
+      "id": "block.115.line.2.part.0",
+      "text": "Inheritance between €100,001 and €500,000"
+    },
+    {
+      "id": "block.115.line.2.part.2",
+      "text": "15%"
+    },
+    {
+      "id": "block.115.line.2.part.4",
+      "text": "20%"
+    },
+    {
+      "id": "block.115.line.3.part.0",
+      "text": "Inheritance above €500,000"
+    },
+    {
+      "id": "block.115.line.3.part.2",
+      "text": "20%"
+    },
+    {
+      "id": "block.115.line.3.part.4",
+      "text": "25%"
+    },
+    {
+      "id": "block.116.text",
+      "text": "The Role of Inheritance Lawyers"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Inheritance lawyers are very important in the succession process. They provide legal guidance and representation. They are specialists in complex inheritance matters, protecting the rights of heirs."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Legal Consultancy"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Legal consultancy is essential for understanding rights and obligations in succession. Lawyers offer personalised guidance in several areas:"
+    },
+    {
+      "id": "block.120.item.0",
+      "text": "Interpretation of the will and applicable legislation"
+    },
+    {
+      "id": "block.120.item.1",
+      "text": "Assessment of assets and liabilities"
+    },
+    {
+      "id": "block.120.item.2",
+      "text": "Tax implications of the inheritance. With a specialised lawyer, you make informed choices about your inheritance. This helps to avoid legal disputes."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Legal Representation"
+    },
+    {
+      "id": "block.122.text",
+      "text": "Inheritance lawyers also represent clients in court proceedings. This includes: 1 Representation in court for inheritance disputes 2 Negotiation with other heirs and interested parties 3 Drafting of legal documents, such as partition agreements"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Effective legal representation resolves conflicts quickly. This reduces the stress and costs of lengthy legal battles."
+    },
+    {
+      "id": "block.124.text",
+      "text": "In conclusion, inheritance lawyers are crucial to succession. They offer legal consultancy and representation. With a specialised lawyer, you are well protected and the inheritance process is more efficient."
+    },
+    {
+      "id": "block.125.text",
+      "text": "Succession Planning"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Planning your succession is essential to ensure that your assets are divided as you wish. This process involves several important considerations."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Importance of Planning"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Succession planning is crucial. It allows you to control the distribution of your inheritance. Without a plan, third parties may decide, which may not be what you want. Proper planning also helps to:"
+    },
+    {
+      "id": "block.129.item.0",
+      "text": "Reduce conflicts between heirs;"
+    },
+    {
+      "id": "block.129.item.1",
+      "text": "Minimise inheritance taxes;"
+    },
+    {
+      "id": "block.129.item.2",
+      "text": "Ensure care for your dependants."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Planning Tools"
+    },
+    {
+      "id": "block.131.text",
+      "text": "Several tools are available to plan your succession. These include: 1 Will: A legal document that sets out how you wish your assets to be"
+    },
+    {
+      "id": "block.132.text",
+      "text": "divided. 2 Life insurance policies: Used to secure financial provision for your dependants after"
+    },
+    {
+      "id": "block.133.text",
+      "text": "your death. 3 Lifetime gifts: Allow assets to be transferred to heirs during your lifetime, with tax benefits."
+    },
+    {
+      "id": "block.134.text",
+      "text": "Consulting a legal professional is essential to find the best strategy for you."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Inheritance and Real Estate Property"
+    },
+    {
+      "id": "block.136.text",
+      "text": "Did you know that inheriting property can have significant tax implications? It is essential to understand the legal and tax processes. This helps avoid unpleasant surprises during the transition."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Property Transfer"
+    },
+    {
+      "id": "block.138.text",
+      "text": "The transfer of inherited property involves changing ownership. This process is complex and depends on several factors. It includes validating the will, identifying the heirs and assessing the property."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Property Valuation: Valuing the property is one of the first steps. It determines the value for distribution among heirs and for taxation purposes."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Tax Implications"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Inheriting property carries important tax implications. Heirs should be aware of the taxes involved."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Municipal Tax on Onerous Property Transfers (IMT): Inheritance does not directly attract IMT. However, other fees and taxes may apply."
+    },
+    {
+      "id": "block.143.line.0.part.0",
+      "text": "Type of Tax"
+    },
+    {
+      "id": "block.143.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.143.line.0.part.4",
+      "text": "Applicable Rate"
+    },
+    {
+      "id": "block.143.line.1.part.0",
+      "text": "IMT"
+    },
+    {
+      "id": "block.143.line.1.part.2",
+      "text": "Municipal Tax on Onerous Property Transfers"
+    },
+    {
+      "id": "block.143.line.1.part.4",
+      "text": "Variable"
+    },
+    {
+      "id": "block.143.line.2.part.0",
+      "text": "Stamp Duty"
+    },
+    {
+      "id": "block.143.line.2.part.2",
+      "text": "Tax applied to certain legal acts"
+    },
+    {
+      "id": "block.143.line.2.part.4",
+      "text": "0.8%"
+    },
+    {
+      "id": "block.143.line.3.part.0",
+      "text": "IRS/IRC"
+    },
+    {
+      "id": "block.143.line.3.part.2",
+      "text": "Income tax on individuals/companies"
+    },
+    {
+      "id": "block.143.line.3.part.4",
+      "text": "Variable"
+    },
+    {
+      "id": "block.146.text",
+      "text": "It is crucial to consult a professional to understand the tax implications. This ensures that all tax obligations are met."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Conclusion: Preparing for the Future"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Having completed this overview of inheritance in Portugal shows the importance of preparing for the future. Inheritance involves legal, emotional and financial matters. It is essential to understand this."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Final Reflections"
+    },
+    {
+      "id": "block.150.text",
+      "text": "It is crucial to be well informed about inheritance law in Portugal. This includes knowing the rights and duties of heirs. It is also important to understand the division process and the tax implications. Legal information is crucial for making informed decisions. In this way, future problems are avoided."
+    },
+    {
+      "id": "block.151.text",
+      "text": "The Importance of Legal Information"
+    },
+    {
+      "id": "block.152.text",
+      "text": "Having access to accurate and up-to-date information about inheritances is very important. This ensures that the wishes of the deceased are respected. It also ensures that heirs receive what is rightfully theirs."
+    },
+    {
+      "id": "block.153.item.0",
+      "text": "Understanding succession rights"
+    },
+    {
+      "id": "block.153.item.1",
+      "text": "Knowing the division process"
+    },
+    {
+      "id": "block.153.item.2",
+      "text": "Being aware of the tax implications In summary, being prepared and informed is the key to handling inheritances effectively. Seeking legal and financial guidance is essential. In this way, all aspects are taken into account."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Additional Resources"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Anyone who wants to know more about inheritances in Portugal has several sources of help. It is essential to have access to these resources in order to better understand the processes and rights involved."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Where to Find More Information"
+    },
+    {
+      "id": "block.157.text",
+      "text": "To find out more, visit the official websites of the Portuguese government. The Ministério da Justiça and the Autoridade Tributária are excellent places to start. Organisations such as the Ordem dos Advogados and the Associação Portuguesa de Direito Intelectual also offer valuable information."
+    },
+    {
+      "id": "block.158.text",
+      "text": "Useful Contacts in Portugal"
+    },
+    {
+      "id": "block.159.text",
+      "text": "For personalised help, speak with lawyers specialising in succession law. They can provide specific guidance on inheritances and help resolve complex problems. The advisory services of the Autoridade Tributária can also clarify questions about inheritance taxes. By using these resources and contacts, you will be better prepared to deal with inheritance matters in Portugal. In this way, you can proceed in an informed and effective manner."
+    },
+    {
+      "id": "block.160.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.161.text",
+      "text": "What is an inheritance?"
+    },
+    {
+      "id": "block.162.text",
+      "text": "An inheritance consists of the assets, rights and obligations that pass to the heirs after a person's death."
+    },
+    {
+      "id": "block.163.text",
+      "text": "Who are the legal heirs in Portugal?"
+    },
+    {
+      "id": "block.164.text",
+      "text": "In Portugal, legal heirs include spouses, descendants, ascendants and close relatives. This is defined by the Civil Code."
+    },
+    {
+      "id": "block.165.text",
+      "text": "How is an inheritance calculated?"
+    },
+    {
+      "id": "block.166.text",
+      "text": "An inheritance is calculated by assessing the assets and taking into account the debts of the deceased. The inventory is essential for establishing the value of the inheritance."
+    },
+    {
+      "id": "block.167.text",
+      "text": "What is a will and why is it important?"
+    },
+    {
+      "id": "block.168.text",
+      "text": "A will is a document that sets out how the testator wishes their assets to be divided after their death. It is important for respecting the wishes of the deceased."
+    },
+    {
+      "id": "block.169.text",
+      "text": "What taxes are associated with inheritance in Portugal?"
+    },
+    {
+      "id": "block.170.text",
+      "text": "In Portugal, inheritances are subject to stamp duty. However, there are exemptions and tax reductions in some cases."
+    },
+    {
+      "id": "block.171.text",
+      "text": "How is the division of an inheritance carried out?"
+    },
+    {
+      "id": "block.172.text",
+      "text": "The division of an inheritance distributes the assets among the heirs. It may be carried out by agreement or by judicial decision."
+    },
+    {
+      "id": "block.173.text",
+      "text": "What are the rights and duties of heirs?"
+    },
+    {
+      "id": "block.174.text",
+      "text": "Heirs have the right to receive their share of the inheritance. However, they must also fulfil legal obligations, such as paying debts and taxes."
+    },
+    {
+      "id": "block.175.text",
+      "text": "How does divorce affect an inheritance?"
+    },
+    {
+      "id": "block.176.text",
+      "text": "Divorce may change an inheritance, particularly with regard to matrimonial property matters and the rights of spouses."
+    },
+    {
+      "id": "block.177.text",
+      "text": "How should inheritance-related disputes be handled?"
+    },
+    {
+      "id": "block.178.text",
+      "text": "Inheritance disputes can be resolved through family mediation or court proceedings. This depends on how serious the dispute is."
+    },
+    {
+      "id": "block.179.text",
+      "text": "What are the rights of foreigners regarding inheritance in Portugal?"
+    },
+    {
+      "id": "block.180.text",
+      "text": "Foreigners have inheritance rights in Portugal. However, they also have tax obligations and other legal implications."
+    },
+    {
+      "id": "block.181.text",
+      "text": "Why is succession planning important?"
+    },
+    {
+      "id": "block.182.text",
+      "text": "Succession planning is essential so that the estate is distributed in accordance with the wishes of the deceased. It also helps to avoid disputes and tax implications."
+    },
+    {
+      "id": "block.183.text",
+      "text": "What is the role of lawyers specialising in inheritance matters?"
+    },
+    {
+      "id": "block.184.text",
+      "text": "Lawyers specialising in inheritance matters offer legal advice and representation. They help to understand the complexities of succession law."
+    }
+  ]
+}

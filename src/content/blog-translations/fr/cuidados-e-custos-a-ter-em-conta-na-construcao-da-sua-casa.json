@@ -1,0 +1,1055 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "c9d157d6a4e07cdc535d4a0f6c7c3b7dde92361ca8d4fd6d9ad3f0dd5de56fc3",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Précautions et coûts à prendre en compte lors de la construction de votre maison"
+    },
+    {
+      "id": "meta.description",
+      "text": "Faire construire sa maison est un rêve pour beaucoup. Mais il s'agit d'un processus complexe comportant plusieurs étapes et des coûts importants. Il est essentiel de bien planifier pour éviter les mauvaises surprises."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Précautions et coûts à prendre en compte lors de la construction de votre maison"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Faire construire sa maison est un rêve pour beaucoup. Mais il s'agit d'un processus complexe comportant plusieurs étapes et des coûts importants. Il est essentiel de bien planifier pour éviter les mauvaises surprises. En envisageant la construction d'une maison durable, il est important de prendre en compte les principales précautions et les coûts associés. Cela va du choix du terrain jusqu'à la sélection des matériaux et des techniques de construction. Explorons ensemble les principaux aspects à considérer. Vous pourrez ainsi prendre des décisions éclairées. Et faire de votre rêve une réalité de manière efficace et économique."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Planification initiale du projet"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Avant de commencer à construire votre maison, une bonne planification initiale est essentielle. Ce processus comprend plusieurs étapes importantes. Elles détermineront la réussite de votre projet."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Définition du budget"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Définir un budget réaliste est la première étape. Vous devez prendre en compte tous les coûts, depuis l'achat du terrain jusqu'à l'achèvement des travaux. Cela comprend les matériaux, la main-d'œuvre, les licences et autres dépenses. Disposer d'une réserve financière pour les imprévus est indispensable. Des coûts inattendus peuvent survenir pendant la construction."
+    },
+    {
+      "id": "block.5.line.0.part.0",
+      "text": "Catégorie de coût"
+    },
+    {
+      "id": "block.5.line.0.part.2",
+      "text": "Estimation du coût ()"
+    },
+    {
+      "id": "block.5.line.0.part.4",
+      "text": "Pourcentage du budget total"
+    },
+    {
+      "id": "block.5.line.1.part.0",
+      "text": "Achat du terrain"
+    },
+    {
+      "id": "block.5.line.1.part.2",
+      "text": "50,000"
+    },
+    {
+      "id": "block.5.line.1.part.4",
+      "text": "20%"
+    },
+    {
+      "id": "block.5.line.2.part.0",
+      "text": "Matériaux de construction"
+    },
+    {
+      "id": "block.5.line.2.part.2",
+      "text": "80,000"
+    },
+    {
+      "id": "block.5.line.2.part.4",
+      "text": "32%"
+    },
+    {
+      "id": "block.5.line.3.part.0",
+      "text": "Main-d'œuvre"
+    },
+    {
+      "id": "block.5.line.3.part.2",
+      "text": "60,000"
+    },
+    {
+      "id": "block.5.line.3.part.4",
+      "text": "24%"
+    },
+    {
+      "id": "block.5.line.4.part.0",
+      "text": "Licences et taxes"
+    },
+    {
+      "id": "block.5.line.4.part.2",
+      "text": "10,000"
+    },
+    {
+      "id": "block.5.line.4.part.4",
+      "text": "4%"
+    },
+    {
+      "id": "block.5.line.5.part.0",
+      "text": "Autres dépenses"
+    },
+    {
+      "id": "block.5.line.5.part.2",
+      "text": "50,000"
+    },
+    {
+      "id": "block.5.line.5.part.4",
+      "text": "20%"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Choix du terrain"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Choisir le terrain est une étape cruciale. Vous devez prendre en compte l'emplacement, la taille et les caractéristiques du terrain. Un terrain à forte pente ou à sol instable peut augmenter sensiblement les coûts de construction."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Étude de faisabilité"
+    },
+    {
+      "id": "block.9.text",
+      "text": "Réaliser une étude de faisabilité est important. Elle permet de savoir si le projet est viable sur le plan financier et technique. Cette étude évalue le terrain, la réglementation et les ressources disponibles."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Une étude de faisabilité bien menée peut éviter des problèmes futurs, tels que des retards ou des coûts supplémentaires imprévus."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Matériaux de construction"
+    },
+    {
+      "id": "block.12.text",
+      "text": "Les matériaux de construction sont essentiels pour une maison durable. Ils influent sur la durabilité et l'efficacité énergétique. En outre, ils ont une incidence sur l'impact environnemental du projet."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Types de matériaux et coûts"
+    },
+    {
+      "id": "block.14.text",
+      "text": "Il existe de nombreux matériaux de construction, tels que les briques et le béton. Il existe également des options durables, comme le bois certifié et les matériaux recyclés. Le choix dépend du budget, du climat et des préférences personnelles."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Il est essentiel de prendre en compte les coûts à long terme. Les matériaux de haute qualité peuvent coûter plus cher au départ. Mais ils permettent de réaliser des économies d'argent et d'énergie au fil du temps."
+    },
+    {
+      "id": "block.16.text",
+      "text": "Durabilité dans le choix des matériaux"
+    },
+    {
+      "id": "block.17.text",
+      "text": "Choisir des matériaux durables est essentiel pour réduire l'impact environnemental. Les matériaux durables sont produits de manière responsable et ont un faible impact environnemental. Le bois certifié et les matériaux recyclés en sont des exemples."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Opter pour des matériaux durables profite à l'environnement. Cela améliore la qualité de l'air et l'efficacité énergétique. En outre, cela augmente la valeur du bien immobilier à long terme."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Pour une maison durable, veuillez considérer :"
+    },
+    {
+      "id": "block.20.item.0",
+      "text": "Bois certifié"
+    },
+    {
+      "id": "block.20.item.1",
+      "text": "Matériaux recyclés"
+    },
+    {
+      "id": "block.20.item.2",
+      "text": "Briques en terre crue"
+    },
+    {
+      "id": "block.20.item.3",
+      "text": "Revêtements naturels"
+    },
+    {
+      "id": "block.21.text",
+      "text": "Ces matériaux sont bons pour l'environnement. Ils donnent également une esthétique unique à la maison."
+    },
+    {
+      "id": "block.22.text",
+      "text": "Licences et autorisations"
+    },
+    {
+      "id": "block.23.text",
+      "text": "Pour construire votre maison sans difficulté, il est essentiel de bien comprendre les licences et autorisations nécessaires. Cette démarche est cruciale pour garantir que la construction soit réalisée conformément aux normes légales et aux réglementations locales."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Permis de construire"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Le permis de construire est une procédure obligatoire. Elle implique la présentation de plusieurs documents et projets à l'entité compétente."
+    },
+    {
+      "id": "block.26.item.0",
+      "text": "Projet d'architecture"
+    },
+    {
+      "id": "block.26.item.1",
+      "text": "Projet d'ingénierie"
+    },
+    {
+      "id": "block.26.item.2",
+      "text": "Plan de sécurité et de santé Il est important d'avoir tous les documents en règle. Cela permet d'éviter des retards dans la procédure."
+    },
+    {
+      "id": "block.27.text",
+      "text": "Autorisations environnementales"
+    },
+    {
+      "id": "block.28.text",
+      "text": "Les autorisations environnementales sont nécessaires pour garantir que la construction ne cause pas de dommages à l'environnement. Évaluation de l'impact environnemental Une évaluation de l'impact environnemental peut être nécessaire, selon le type et l'ampleur du projet. 1 Étude d'impact environnemental 2 Évaluation des alternatives 3 Plan d'atténuation"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Projet architectural"
+    },
+    {
+      "id": "block.30.text",
+      "text": "Le projet architectural est très important. Il détermine la réussite de votre maison. Un bon projet rend la maison belle, fonctionnelle et sûre."
+    },
+    {
+      "id": "block.31.text",
+      "text": "Importance d'un bon projet"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Un projet architectural bien conçu permet d'éviter des problèmes lors de la construction. Il aide à définir le budget et à organiser le chantier. Un bon projet prend également en compte la durabilité et l'efficacité énergétique. Cela peut permettre de réduire les coûts d'entretien à l'avenir."
+    },
+    {
+      "id": "block.33.text",
+      "text": "Choix de l'architecte"
+    },
+    {
+      "id": "block.34.text",
+      "text": "Choisir un architecte est une décision importante. Recherchez un professionnel ayant de l'expérience et des projets qui vous plaisent. Vérifiez ses qualifications et ses références avant de décider. L'architecte doit comprendre ce que vous souhaitez. Ainsi, le projet final sera exactement celui que vous désirez."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Coût du projet"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Le coût du projet architectural varie considérablement. Cela dépend de la complexité du projet et de l'expérience de l'architecte. Il est conseillé d'obtenir des devis de plusieurs architectes afin de comparer les prix. Un projet bien conçu peut permettre de réaliser des économies à l'avenir. Il évite les reprises de travaux et garantit que la construction soit réalisée correctement dès le départ."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Main-d'œuvre"
+    },
+    {
+      "id": "block.38.text",
+      "text": "La qualité de la main-d'œuvre est essentielle à la réussite de la construction de votre maison. Lors de la planification du chantier, il est important de réfléchir aux matériaux, au design et à l'équipe. Le choix de l'équipe est crucial."
+    },
+    {
+      "id": "block.39.text",
+      "text": "La main-d'œuvre est l'un des postes de dépenses les plus importants dans la construction d'une maison. Il est indispensable de faire appel à des professionnels expérimentés et spécialisés. Cela garantit la qualité des travaux. Des professionnels tels que maçons, charpentiers et électriciens sont nécessaires au projet."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Coût des professionnels"
+    },
+    {
+      "id": "block.41.text",
+      "text": "Le coût de la main-d'œuvre varie considérablement. Cela dépend de la région, de la complexité du projet et de l'expérience des professionnels. Il est important de demander des devis à plusieurs entreprises afin de comparer les prix et les prestations. Certains facteurs influencent le coût de la main-d'œuvre, notamment :"
+    },
+    {
+      "id": "block.42.item.0",
+      "text": "La complexité du projet de construction"
+    },
+    {
+      "id": "block.42.item.1",
+      "text": "La localisation du chantier"
+    },
+    {
+      "id": "block.42.item.2",
+      "text": "L'expérience et la qualification des professionnels"
+    },
+    {
+      "id": "block.42.item.3",
+      "text": "Le délai de livraison du projet"
+    },
+    {
+      "id": "block.43.text",
+      "text": "Importance de faire appel à des spécialistes"
+    },
+    {
+      "id": "block.44.text",
+      "text": "Faire appel à des spécialistes est essentiel pour la construction de votre maison. Ils garantissent que les travaux soient réalisés correctement et conformément aux normes de sécurité. Des professionnels expérimentés évitent les erreurs coûteuses et achèvent le chantier dans les délais."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Faire appel à des spécialistes peut également augmenter la valeur de votre bien. Cela améliore la durabilité et réduit les coûts d'entretien à long terme."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Système de financement"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Le financement est essentiel dans la construction d'une maison. Il permet d'explorer diverses options pour votre projet. Un plan de financement bien conçu peut être déterminant pour la réussite du chantier."
+    },
+    {
+      "id": "block.48.text",
+      "text": "Options de financement"
+    },
+    {
+      "id": "block.49.text",
+      "text": "Il est important d'analyser les différentes options de financement lors de la planification de la construction d'une maison. Les options comprennent :"
+    },
+    {
+      "id": "block.50.item.0",
+      "text": "Crédit immobilier : l'une des formes les plus courantes, il offre des taux d'intérêt compétitifs et des durées flexibles."
+    },
+    {
+      "id": "block.50.item.1",
+      "text": "Prêts personnels : généralement assortis de taux plus élevés, ils constituent une alternative pour ceux qui ne souhaitent pas hypothéquer leur bien."
+    },
+    {
+      "id": "block.50.item.2",
+      "text": "Financement gouvernemental : des programmes gouvernementaux offrent des conditions avantageuses pour la construction de logements."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Subventions et incitations"
+    },
+    {
+      "id": "block.52.text",
+      "text": "Il existe également des subventions et des incitations pour la construction de maisons. Celles-ci comprennent :"
+    },
+    {
+      "id": "block.53.item.0",
+      "text": "Incitations fiscales : les avantages fiscaux peuvent réduire la charge fiscale des propriétaires."
+    },
+    {
+      "id": "block.53.item.1",
+      "text": "Subventions pour les énergies renouvelables : les subventions destinées aux systèmes d'énergies renouvelables peuvent contribuer à couvrir les coûts initiaux."
+    },
+    {
+      "id": "block.53.item.2",
+      "text": "Programmes d'aide au logement : des programmes gouvernementaux offrent des subventions et un soutien pour le logement abordable."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Explorer ces options et comprendre les conditions et les avantages peut aider à prendre une décision éclairée. Vous pourrez ainsi trouver l'option la mieux adaptée à vos besoins et à vos objectifs financiers."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Coûts indirects"
+    },
+    {
+      "id": "block.56.text",
+      "text": "Lorsque vous prévoyez de construire votre maison, ne pensez pas uniquement aux coûts directs. Les coûts indirects sont également très importants. Ils comprennent des dépenses qui ne sont pas directes, mais qui sont essentielles à la réussite du projet."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Taxes et impôts"
+    },
+    {
+      "id": "block.58.text",
+      "text": "Les taxes et impôts constituent un coût indirect important. Cela comprend les taxes d'urbanisme, les impôts sur la propriété et d'autres frais administratifs. Il est très important de savoir quelles taxes s'appliquent dans votre région et de les intégrer au budget."
+    },
+    {
+      "id": "block.59.line.0.part.0",
+      "text": "Type de taxe"
+    },
+    {
+      "id": "block.59.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.59.line.0.part.4",
+      "text": "Estimation du coût"
+    },
+    {
+      "id": "block.59.line.1.part.0",
+      "text": "Taxe d'urbanisme"
+    },
+    {
+      "id": "block.59.line.1.part.2",
+      "text": "500 ­ 2,000"
+    },
+    {
+      "id": "block.59.line.2.part.0",
+      "text": "Impôt sur la propriété"
+    },
+    {
+      "id": "block.59.line.2.part.2",
+      "text": "Taxe perçue par les autorités pour"
+    },
+    {
+      "id": "block.59.line.2.part.4",
+      "text": "0.3% ­ 0.5% de la valeur du bien"
+    },
+    {
+      "id": "block.59.line.3.part.0",
+      "text": "Frais administratifs"
+    },
+    {
+      "id": "block.59.line.3.part.2",
+      "text": "autoriser la construction"
+    },
+    {
+      "id": "block.59.line.3.part.4",
+      "text": "200 ­ 1,000"
+    },
+    {
+      "id": "block.60.line.0.part.2",
+      "text": "Impôt annuel sur la valeur de la"
+    },
+    {
+      "id": "block.60.line.1.part.2",
+      "text": "propriété"
+    },
+    {
+      "id": "block.61.line.0.part.2",
+      "text": "Taxes pour les procédures administratives"
+    },
+    {
+      "id": "block.61.line.1.part.2",
+      "text": "liées à la construction"
+    },
+    {
+      "id": "block.62.text",
+      "text": "Coûts d'étude et de conception"
+    },
+    {
+      "id": "block.63.text",
+      "text": "Les coûts d'étude et de conception sont très importants. Ils comprennent les honoraires des architectes, des ingénieurs et d'autres professionnels. Bien investir dans la phase de planification permet d'éviter des dépenses élevées pendant la construction. En tenant compte des taxes, des impôts et des coûts d'étude, vous aurez une idée plus précise des coûts totaux. Cela permet d'éviter les mauvaises surprises financières et de mieux planifier le budget."
+    },
+    {
+      "id": "block.64.text",
+      "text": "Conformité aux normes"
+    },
+    {
+      "id": "block.65.text",
+      "text": "Respecter les normes de construction est essentiel pour une maison sûre et accessible. Lors de la construction, il est indispensable de connaître et de respecter la législation portugaise."
+    },
+    {
+      "id": "block.66.text",
+      "text": "Normes de construction au Portugal"
+    },
+    {
+      "id": "block.67.text",
+      "text": "Les normes au Portugal visent la qualité et la sécurité des constructions. Il est important de rester à jour concernant les nouvelles lois afin d'éviter les problèmes. Certaines normes comprennent :"
+    },
+    {
+      "id": "block.68.item.0",
+      "text": "Exigences de sécurité incendie"
+    },
+    {
+      "id": "block.68.item.1",
+      "text": "Normes d'accessibilité pour les personnes handicapées"
+    },
+    {
+      "id": "block.68.item.2",
+      "text": "Réglementations en matière d'efficacité énergétique"
+    },
+    {
+      "id": "block.69.text",
+      "text": "Sécurité et accessibilité"
+    },
+    {
+      "id": "block.70.text",
+      "text": "La sécurité et l'accessibilité sont très importantes dans la construction d'une maison. Une maison sûre et accessible améliore la vie des occupants et valorise le bien. L'accessibilité implique, par exemple :"
+    },
+    {
+      "id": "block.71.item.0",
+      "text": "Couloirs et portes suffisamment larges pour les fauteuils roulants"
+    },
+    {
+      "id": "block.71.item.1",
+      "text": "Sanitaires adaptés"
+    },
+    {
+      "id": "block.71.item.2",
+      "text": "Systèmes d'alarme et d'éclairage adaptés. Investir dans la sécurité et l'accessibilité rend votre maison plus fonctionnelle et plus confortable."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Calendrier de construction"
+    },
+    {
+      "id": "block.73.text",
+      "text": "Planifier la construction de votre maison nécessite un calendrier de construction efficace. Cela permet de gérer le temps et les ressources. Ainsi, cela évite les retards et les coûts supplémentaires."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Étapes du processus de construction"
+    },
+    {
+      "id": "block.75.text",
+      "text": "Le processus de construction comporte plusieurs étapes importantes. Tout d'abord, on réalise une étude de faisabilité et on obtient les autorisations nécessaires. Ensuite, on prépare le terrain, on construit les fondations et la structure, on procède aux installations, et enfin, on réalise les finitions. Chaque étape présente ses défis et ses délais. Par exemple, les fondations sont cruciales, car elles constituent la base de la construction. Un calendrier détaillé pour chaque étape est essentiel pour éviter les problèmes."
+    },
+    {
+      "id": "block.76.item.0",
+      "text": "Étude de faisabilité et autorisations"
+    },
+    {
+      "id": "block.76.item.1",
+      "text": "Préparation du terrain"
+    },
+    {
+      "id": "block.76.item.2",
+      "text": "Fondations et structure"
+    },
+    {
+      "id": "block.76.item.3",
+      "text": "Installations électriques et hydrauliques"
+    },
+    {
+      "id": "block.76.item.4",
+      "text": "Finitions et personnalisation"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Retards et leurs causes"
+    },
+    {
+      "id": "block.78.text",
+      "text": "Des retards peuvent survenir même avec un bon plan. Les causes courantes incluent les mauvaises conditions climatiques, les problèmes avec les fournisseurs et les difficultés techniques. Il est essentiel d'identifier rapidement ces causes et de les corriger pour ne pas affecter le calendrier. Bien gérer le calendrier de construction implique de planifier et de se préparer aux imprévus. Cela peut signifier réaffecter les ressources, modifier les délais avec les fournisseurs ou ajuster le calendrier. Comprendre le processus de construction et les causes des retards permet de prendre des mesures proactives. Ainsi, cela garantit que le projet soit achevé dans les délais et dans le respect du budget. Une gestion efficace des coûts de construction est la clé de la réussite."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Gestion des déchets"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Lorsque vous construisez une maison, la gestion des déchets est essentielle. La construction d'une maison comporte plusieurs étapes. Chacune génère des déchets, de la préparation du terrain jusqu'aux finitions. Bien gérer les déchets permet de maintenir le chantier organisé. Cela réduit également l'impact environnemental et peut permettre de réaliser des économies à long terme."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Importance de la gestion des déchets"
+    },
+    {
+      "id": "block.82.text",
+      "text": "La gestion des déchets est cruciale pour plusieurs raisons. Tout d'abord, elle contribue à réduire l'impact environnemental de la construction. La construction d'une maison génère beaucoup de déchets, tels que le béton, le bois et les métaux. Si ces déchets ne sont pas gérés correctement, ils peuvent polluer et épuiser les ressources naturelles. Ils peuvent finir dans des décharges."
+    },
+    {
+      "id": "block.83.item.0",
+      "text": "Réduction de l'impact environnemental"
+    },
+    {
+      "id": "block.83.item.1",
+      "text": "Économie des ressources naturelles"
+    },
+    {
+      "id": "block.83.item.2",
+      "text": "Réduction des coûts"
+    },
+    {
+      "id": "block.84.text",
+      "text": "Coûts liés à la gestion"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Les coûts de gestion des déchets comprennent la collecte, le transport et l'élimination finale. Les pratiques de recyclage et de réutilisation des matériaux ont également un impact positif sur les coûts. Pour réduire ces coûts, il est important de : 1 Disposer d'un plan de gestion des déchets dès le début 2 Trier les déchets par type pour le recyclage 3 Réutiliser les matériaux chaque fois que possible"
+    },
+    {
+      "id": "block.86.text",
+      "text": "Adopter des pratiques efficaces de gestion des déchets contribue à construire de manière durable. Cela permet également de réduire les coûts de gestion des déchets. Il est donc recommandé d'intégrer la gestion des déchets dès la phase de planification initiale de votre projet."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Finitions et personnalisation"
+    },
+    {
+      "id": "block.88.text",
+      "text": "Lorsque vous construisez votre maison, les finitions et la personnalisation sont très importantes. Elles expriment votre style et vos goûts. C'est ici que vous pouvez apporter ces touches particulières qui rendent votre maison unique."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Types de finitions"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Les finitions rendent votre maison plus belle, plus durable et plus pratique. Il existe de nombreux types à choisir :"
+    },
+    {
+      "id": "block.91.item.0",
+      "text": "Revêtements de sol : du bois au grès cérame, chaque matériau a ses caractéristiques et ses coûts."
+    },
+    {
+      "id": "block.91.item.1",
+      "text": "Peinture : le choix des couleurs et du type de peinture peut influencer de manière significative l'ambiance de chaque pièce."
+    },
+    {
+      "id": "block.91.item.2",
+      "text": "Revêtements muraux : carreaux, plâtre et autres matériaux peuvent être utilisés pour créer différents effets visuels et fonctionnels."
+    },
+    {
+      "id": "block.92.text",
+      "text": "Choisir les finitions adéquates dépend de vos goûts, du style de la maison et de votre budget. Il est recommandé de faire des recherches et de visiter des showrooms afin d'avoir une idée claire des options."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Coûts de personnalisation"
+    },
+    {
+      "id": "block.94.text",
+      "text": "La personnalisation de votre maison ne se limite pas aux finitions. Elle comprend également l'adaptation des espaces afin de répondre à vos besoins. Les coûts peuvent varier considérablement selon vos choix."
+    },
+    {
+      "id": "block.95.line.0.part.0",
+      "text": "Type de personnalisation"
+    },
+    {
+      "id": "block.95.line.0.part.2",
+      "text": "Coût estimé"
+    },
+    {
+      "id": "block.95.line.0.part.4",
+      "text": "Description"
+    },
+    {
+      "id": "block.95.line.1.part.0",
+      "text": "Modifications structurelles"
+    },
+    {
+      "id": "block.95.line.1.part.2",
+      "text": "5,000 ­ 20,000"
+    },
+    {
+      "id": "block.95.line.2.part.2",
+      "text": "Modifications de la structure de la maison, telles que"
+    },
+    {
+      "id": "block.95.line.3.part.0",
+      "text": "Installation de systèmes intelligents"
+    },
+    {
+      "id": "block.95.line.3.part.2",
+      "text": "2,000 ­ 10,000"
+    },
+    {
+      "id": "block.95.line.3.part.4",
+      "text": "retrait de murs ou ajout de cloisons."
+    },
+    {
+      "id": "block.96.line.0.part.0",
+      "text": "Finitions de luxe"
+    },
+    {
+      "id": "block.96.line.0.part.2",
+      "text": "3,000 ­ 15,000"
+    },
+    {
+      "id": "block.96.line.0.part.4",
+      "text": "Intégration de technologies pour"
+    },
+    {
+      "id": "block.96.line.1.part.2",
+      "text": "domotique, comme le contrôle"
+    },
+    {
+      "id": "block.96.line.2.part.2",
+      "text": "de l'éclairage et de la température."
+    },
+    {
+      "id": "block.97.line.0.part.2",
+      "text": "Matériaux de haute qualité et design"
+    },
+    {
+      "id": "block.97.line.1.part.2",
+      "text": "exclusif pour une esthétique haut de gamme."
+    },
+    {
+      "id": "block.98.text",
+      "text": "Disposer d'un budget clair est essentiel. Hiérarchisez les personnalisations qui comptent le plus pour vous. Consulter des professionnels peut vous aider à respecter votre budget."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Entretien de la maison"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Lorsque vous construisez votre maison, il est essentiel de penser à son entretien. Cela permet de prolonger sa durée de vie et de préserver sa valeur. Maintenir la maison en bon état évite les dépenses excessives et préserve la qualité de votre foyer."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Planification de l'entretien"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Pour entretenir la maison, il est important de disposer d'un plan. Cela comprend la réalisation d'inspections et de réparations à intervalles réguliers. Vérifiez régulièrement les installations électriques, hydrauliques et de chauffage. Il est également important de réaliser des entretiens préventifs sur les toitures, les murs et les sols."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Un bon plan permet de détecter les problèmes avant qu'ils ne deviennent importants. Cela permet de réaliser des économies à long terme et de garantir la sécurité de la maison."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Coûts d'entretien annuels"
+    },
+    {
+      "id": "block.105.text",
+      "text": "Les coûts d'entretien varient selon la taille de la maison et les matériaux utilisés. Il est recommandé de mettre de côté chaque année une enveloppe dédiée à l'entretien. Ce budget peut servir aux réparations, au remplacement de pièces et aux services de nettoyage."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Connaître ces coûts permet de mieux gérer le budget. Cela évite les mauvaises surprises."
+    },
+    {
+      "id": "block.107.text",
+      "text": "Considérer l'entretien comme une partie intégrante de la vie de votre maison est important. Ainsi, vous garantissez que votre foyer reste sûr, efficace et attractif pendant des années."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Impact climatique et efficacité énergétique"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Une maison bien construite contribue à réduire l'impact climatique. Elle améliore également l'efficacité énergétique. Vous participez ainsi à un avenir meilleur et réalisez des économies d'énergie."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Solutions durables"
+    },
+    {
+      "id": "block.111.text",
+      "text": "Recourir à des solutions durables est essentiel pour une maison efficace. Cela inclut des matériaux écologiques, comme le bois certifié. L'isolation haute performance ainsi que les fenêtres double ou triple vitrage sont également importants."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Exemples de solutions durables :"
+    },
+    {
+      "id": "block.113.item.0",
+      "text": "Matériaux recyclés ou recyclables"
+    },
+    {
+      "id": "block.113.item.1",
+      "text": "Systèmes d'énergie renouvelable, comme les panneaux solaires"
+    },
+    {
+      "id": "block.113.item.2",
+      "text": "Systèmes de captage et de réutilisation des eaux de pluie"
+    },
+    {
+      "id": "block.114.text",
+      "text": "Coûts des énergies renouvelables"
+    },
+    {
+      "id": "block.115.text",
+      "text": "L'installation de systèmes d'énergie renouvelable peut coûter plus cher au départ. Mais les avantages à long terme sont importants. Ces systèmes contribuent à réduire la dépendance aux énergies non renouvelables et à diminuer les factures d'énergie."
+    },
+    {
+      "id": "block.116.line.0.part.0",
+      "text": "Type de système"
+    },
+    {
+      "id": "block.116.line.0.part.2",
+      "text": "Coût initial"
+    },
+    {
+      "id": "block.116.line.0.part.4",
+      "text": "Économies annuelles"
+    },
+    {
+      "id": "block.116.line.0.part.6",
+      "text": "Retour sur investissement"
+    },
+    {
+      "id": "block.116.line.1.part.0",
+      "text": "Panneaux solaires"
+    },
+    {
+      "id": "block.116.line.1.part.2",
+      "text": "10 000 €"
+    },
+    {
+      "id": "block.116.line.1.part.4",
+      "text": "800 €"
+    },
+    {
+      "id": "block.116.line.1.part.6",
+      "text": "12 ans"
+    },
+    {
+      "id": "block.116.line.2.part.0",
+      "text": "Système de captage des eaux de pluie"
+    },
+    {
+      "id": "block.116.line.2.part.2",
+      "text": "3 000 €"
+    },
+    {
+      "id": "block.116.line.2.part.4",
+      "text": "200 €"
+    },
+    {
+      "id": "block.116.line.2.part.6",
+      "text": "15 ans"
+    },
+    {
+      "id": "block.118.text",
+      "text": "Prendre en compte l'impact climatique et l'efficacité énergétique de votre maison représente un investissement. Vous n'améliorez pas seulement votre bien, vous contribuez aussi à la protection de la planète."
+    },
+    {
+      "id": "block.119.text",
+      "text": "Assurances"
+    },
+    {
+      "id": "block.120.text",
+      "text": "Construire une maison impose de penser aux assurances. Elles protègent votre investissement contre les imprévus. Les assurances sont indispensables à la construction d'une maison."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Types d'assurances nécessaires"
+    },
+    {
+      "id": "block.122.text",
+      "text": "Plusieurs assurances importantes sont à prévoir lors de la construction d'une maison. Parmi elles :"
+    },
+    {
+      "id": "block.123.item.0",
+      "text": "Assurance construction : protège le chantier contre les dommages survenant pendant la construction."
+    },
+    {
+      "id": "block.123.item.1",
+      "text": "Assurance responsabilité civile : couvre les dommages causés à des tiers ou à leurs biens."
+    },
+    {
+      "id": "block.123.item.2",
+      "text": "Assurance accidents du travail : protège les travailleurs en cas d'accident."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Coûts des assurances à la construction"
+    },
+    {
+      "id": "block.125.text",
+      "text": "Les coûts d'assurance varient selon plusieurs facteurs. Intégrez ces coûts à votre budget initial. Vous éviterez ainsi des surprises désagréables. Les coûts d'assurance sont influencés par : 1 La valeur totale de la construction. 2 Le type de construction et les matériaux. 3 L'emplacement du chantier."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Comprendre les assurances et leurs coûts vous aide à protéger votre investissement. Vous pouvez prendre des mesures préventives."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Inspections et conformité"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Les inspections et la conformité sont essentielles à la construction d'une maison. Elles influencent les coûts et la qualité finale. Il est indispensable de comprendre leur importance et leurs coûts pour bien gérer le projet."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Importance des inspections"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Les inspections régulières garantissent que le projet respecte les normes locales. Elles permettent de détecter et de corriger les problèmes avant qu'ils ne deviennent plus coûteux. Avantages des inspections :"
+    },
+    {
+      "id": "block.131.item.0",
+      "text": "Identification précoce des problèmes de construction"
+    },
+    {
+      "id": "block.131.item.1",
+      "text": "Conformité aux normes de sécurité et de qualité"
+    },
+    {
+      "id": "block.131.item.2",
+      "text": "Réduction des coûts à long terme"
+    },
+    {
+      "id": "block.132.text",
+      "text": "Coûts associés"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Les coûts des inspections varient selon leur fréquence et leur type. Intégrer ces coûts au budget initial permet d'éviter les imprévus financiers."
+    },
+    {
+      "id": "block.134.line.0.part.0",
+      "text": "Type d'inspection"
+    },
+    {
+      "id": "block.134.line.0.part.2",
+      "text": "Coût moyen"
+    },
+    {
+      "id": "block.134.line.0.part.4",
+      "text": "Fréquence recommandée"
+    },
+    {
+      "id": "block.134.line.1.part.0",
+      "text": "Inspection des fondations"
+    },
+    {
+      "id": "block.134.line.1.part.2",
+      "text": "500"
+    },
+    {
+      "id": "block.134.line.1.part.4",
+      "text": "Début de la construction"
+    },
+    {
+      "id": "block.134.line.2.part.0",
+      "text": "Inspection de la structure"
+    },
+    {
+      "id": "block.134.line.2.part.2",
+      "text": "800"
+    },
+    {
+      "id": "block.134.line.2.part.4",
+      "text": "Après l'achèvement de la structure"
+    },
+    {
+      "id": "block.134.line.3.part.0",
+      "text": "Inspection finale"
+    },
+    {
+      "id": "block.134.line.3.part.2",
+      "text": "300"
+    },
+    {
+      "id": "block.134.line.3.part.4",
+      "text": "Avant la mise en occupation"
+    },
+    {
+      "id": "block.135.text",
+      "text": "Avec une planification et un budget adaptés aux inspections, votre maison sera sûre et de qualité. Vous évitez ainsi les dépenses supplémentaires et les problèmes futurs."
+    },
+    {
+      "id": "block.136.text",
+      "text": "Achèvement et transfert"
+    },
+    {
+      "id": "block.137.text",
+      "text": "L'achèvement et le transfert de propriété sont des étapes importantes de la construction de votre maison. Il est essentiel de bien comprendre les coûts et les démarches de transfert. Cela garantit un processus sans problèmes juridiques ni financiers."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Coûts d'achèvement"
+    },
+    {
+      "id": "block.139.text",
+      "text": "Les coûts d'achèvement comprennent les inspections finales, les ajustements et les certificats d'habitabilité. Il est important de budgéter ces dépenses pour éviter les mauvaises surprises."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Étapes du transfert de propriété"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Le transfert de propriété implique des étapes juridiques. Celles-ci comprennent les actes authentiques et l'inscription au Registo Predial (registre foncier). Il est conseillé de consulter un avocat spécialisé afin de suivre correctement les procédures."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Veiller à l'achèvement et au transfert de votre maison protège votre investissement. Et cela garantit la légalité de la transaction."
+    },
+    {
+      "id": "block.143.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.144.text",
+      "text": "Quels sont les principaux points de vigilance à prendre en compte lors de la construction d'une maison ?"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Lors de la construction d'une maison, il est essentiel de bien planifier. Choisissez des matériaux plus durables et respectueux de l'environnement. Il est également important d'obtenir les bonnes autorisations et de faire appel à des professionnels qualifiés."
+    },
+    {
+      "id": "block.146.text",
+      "text": "Comment définir un budget pour la construction de ma maison ?"
+    },
+    {
+      "id": "block.147.text",
+      "text": "Pour établir un budget, pensez à tous les coûts. Cela comprend le terrain, les matériaux, la main-d'œuvre et les autorisations nécessaires."
+    },
+    {
+      "id": "block.148.text",
+      "text": "Quels sont les coûts indirects à prendre en compte dans la construction d'une maison ?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Les coûts indirects sont les taxes, les impôts et les dépenses d'études. Ils ne relèvent pas directement de la construction, mais ils sont importants."
+    },
+    {
+      "id": "block.150.text",
+      "text": "Comment choisir les bons matériaux de construction pour ma maison ?"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Choisissez des matériaux respectueux de l'environnement et durables. Vérifiez qu'ils sont adaptés au climat et au terrain. Pensez également aux coûts d'entretien."
+    },
+    {
+      "id": "block.152.text",
+      "text": "Quelles sont les licences et autorisations nécessaires pour construire une maison ?"
+    },
+    {
+      "id": "block.153.text",
+      "text": "Vous aurez besoin d'un permis de construire et d'autorisations environnementales. Il est essentiel de bien comprendre les procédures et les coûts afin d'éviter les problèmes."
+    },
+    {
+      "id": "block.154.text",
+      "text": "Comment planifier l'entretien de ma maison ?"
+    },
+    {
+      "id": "block.155.text",
+      "text": "Pour entretenir la maison, identifiez les coûts et établissez un plan d'entretien. Cela permet de préserver la durabilité et la valeur de la maison."
+    },
+    {
+      "id": "block.156.text",
+      "text": "Quelles sont les solutions durables disponibles pour réduire l'impact climatique de ma maison ?"
+    },
+    {
+      "id": "block.157.text",
+      "text": "Il existe plusieurs options, comme l'utilisation d'énergies renouvelables et de matériaux durables. Il est également judicieux de disposer de systèmes économes en énergie."
+    },
+    {
+      "id": "block.158.text",
+      "text": "Quels types d'assurances sont nécessaires pour la construction de ma maison ?"
+    },
+    {
+      "id": "block.159.text",
+      "text": "Vous aurez besoin d'une assurance construction et d'autres assurances pour protéger le bien et vos investissements."
+    },
+    {
+      "id": "block.160.text",
+      "text": "Comment gérer le processus de construction de ma maison ?"
+    },
+    {
+      "id": "block.161.text",
+      "text": "Gérez la construction en établissant un planning. Comprenez chaque étape et les retards possibles. Et prenez des mesures pour éviter les problèmes."
+    },
+    {
+      "id": "block.162.text",
+      "text": "Quels sont les coûts de finalisation et les étapes du transfert de propriété ?"
+    },
+    {
+      "id": "block.163.text",
+      "text": "Les coûts de finalisation comprennent les dépenses liées à l'achèvement des travaux. Le transfert de propriété implique des inspections et le respect des normes."
+    }
+  ]
+}

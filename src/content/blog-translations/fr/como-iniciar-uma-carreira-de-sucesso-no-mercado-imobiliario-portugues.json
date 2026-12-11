@@ -1,0 +1,1019 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "46bfbd856f1fcb844990ac1ad290df459e041800e43af309537f8a6d20992216",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Comment démarrer une carrière réussie dans le marché immobilier portugais"
+    },
+    {
+      "id": "meta.description",
+      "text": "Se lancer dans une carrière dans le marché immobilier peut être une grande étape. Elle peut changer votre vie et vous aider à atteindre vos objectifs professionnels. Le secteur évolue constamment, avec de nouvelles technologies et de nouveaux modèles économiques."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Comment démarrer une carrière réussie dans le marché immobilier portugais"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Se lancer dans une carrière dans le marché immobilier peut être une grande étape. Elle peut changer votre vie et vous aider à atteindre vos objectifs professionnels. Le secteur évolue constamment, avec de nouvelles technologies et de nouveaux modèles économiques. Le marché immobilier au Portugal offre de nombreuses opportunités. Pour devenir un agent immobilier performant, il est essentiel de connaître les étapes à suivre et la formation nécessaire. Cet article présentera les principales étapes pour démarrer une carrière réussie. Il fournira des informations utiles à ceux qui souhaitent intégrer ce domaine."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Introduction au marché immobilier au Portugal"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Le secteur immobilier au Portugal est en pleine croissance. Il attire des investisseurs du monde entier. La demande de biens immobiliers destinés à l'habitation et à l'investissement est en forte hausse."
+    },
+    {
+      "id": "block.3.text",
+      "text": "La croissance du secteur immobilier"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Le marché immobilier au Portugal connaît une forte croissance. Lisbonne, Cascais et Oeiras sont des zones à forte demande. Cela tient à la recherche de logements de qualité et au tourisme. Principaux facteurs de croissance :"
+    },
+    {
+      "id": "block.5.item.0",
+      "text": "Demande de logements de qualité"
+    },
+    {
+      "id": "block.5.item.1",
+      "text": "Attractivité touristique"
+    },
+    {
+      "id": "block.5.item.2",
+      "text": "Investissements dans les infrastructures"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Opportunités dans différentes régions"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Le Portugal compte plusieurs régions offrant des opportunités sur le marché immobilier. Lisbonne, l'Algarve et Porto suscitent un intérêt croissant."
+    },
+    {
+      "id": "block.8.line.0.part.0",
+      "text": "Région"
+    },
+    {
+      "id": "block.8.line.0.part.2",
+      "text": "Opportunités"
+    },
+    {
+      "id": "block.8.line.0.part.4",
+      "text": "Demande"
+    },
+    {
+      "id": "block.8.line.1.part.0",
+      "text": "Lisbonne"
+    },
+    {
+      "id": "block.8.line.1.part.2",
+      "text": "Logements de luxe, location"
+    },
+    {
+      "id": "block.8.line.1.part.4",
+      "text": "Forte"
+    },
+    {
+      "id": "block.8.line.2.part.0",
+      "text": "Algarve"
+    },
+    {
+      "id": "block.8.line.2.part.2",
+      "text": "Tourisme, résidence secondaire"
+    },
+    {
+      "id": "block.8.line.2.part.4",
+      "text": "Modérée"
+    },
+    {
+      "id": "block.8.line.3.part.0",
+      "text": "Porto"
+    },
+    {
+      "id": "block.8.line.3.part.2",
+      "text": "Logements abordables, restauration"
+    },
+    {
+      "id": "block.8.line.3.part.4",
+      "text": "Croissante"
+    },
+    {
+      "id": "block.9.text",
+      "text": "Tendances actuelles du marché"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Aujourd'hui, les particuliers recherchent des biens immobiliers durables. Ils utilisent également la technologie pour gérer leurs propriétés. La durabilité et la technologie façonnent l'avenir du marché immobilier au Portugal."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Que fait un agent immobilier ?"
+    },
+    {
+      "id": "block.12.text",
+      "text": "Un agent immobilier est essentiel sur le marché immobilier. Il agit en tant qu'intermédiaire entre acheteurs et vendeurs. Pour devenir un agent immobilier efficace, il est crucial de bien comprendre ses responsabilités."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Responsabilités quotidiennes"
+    },
+    {
+      "id": "block.14.text",
+      "text": "Les tâches quotidiennes d'un agent immobilier sont variées :"
+    },
+    {
+      "id": "block.15.item.0",
+      "text": "Évaluer les biens afin de déterminer leur valeur de marché"
+    },
+    {
+      "id": "block.15.item.1",
+      "text": "Mettre en vente ou en location des biens immobiliers"
+    },
+    {
+      "id": "block.15.item.2",
+      "text": "Présenter les biens aux personnes intéressées"
+    },
+    {
+      "id": "block.15.item.3",
+      "text": "Négocier les prix et les conditions"
+    },
+    {
+      "id": "block.15.item.4",
+      "text": "Gérer les documents des transactions immobilières"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Compétences requises"
+    },
+    {
+      "id": "block.17.text",
+      "text": "Pour réussir, un agent immobilier doit disposer de plusieurs compétences :"
+    },
+    {
+      "id": "block.18.item.0",
+      "text": "Excellentes qualités de communication et compétences relationnelles"
+    },
+    {
+      "id": "block.18.item.1",
+      "text": "Capacité de négociation efficace"
+    },
+    {
+      "id": "block.18.item.2",
+      "text": "Connaissance approfondie du marché immobilier local"
+    },
+    {
+      "id": "block.18.item.3",
+      "text": "Compétences en marketing et en publicité"
+    },
+    {
+      "id": "block.18.item.4",
+      "text": "Organisation et gestion du temps"
+    },
+    {
+      "id": "block.19.text",
+      "text": "Un agent immobilier doit être communicatif, savoir écouter et posséder des compétences en négociation. Cela aide à répondre aux besoins des clients."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Avantages du métier d'agent immobilier"
+    },
+    {
+      "id": "block.21.text",
+      "text": "Exercer le métier d'agent immobilier présente plusieurs avantages :"
+    },
+    {
+      "id": "block.22.item.0",
+      "text": "Possibilité de travailler de manière indépendante ou en équipe"
+    },
+    {
+      "id": "block.22.item.1",
+      "text": "Flexibilité des horaires, favorisant un meilleur équilibre entre vie personnelle et vie professionnelle"
+    },
+    {
+      "id": "block.22.item.2",
+      "text": "Potentiel de revenus illimités en fonction des performances"
+    },
+    {
+      "id": "block.22.item.3",
+      "text": "Possibilité de constituer un réseau de contacts précieux"
+    },
+    {
+      "id": "block.22.item.4",
+      "text": "Satisfaction d'aider les clients à trouver le bien idéal"
+    },
+    {
+      "id": "block.23.text",
+      "text": "Comprendre les responsabilités et les avantages du métier d'agent immobilier vous aide à décider si cette carrière vous convient. Vous pouvez ainsi commencer à travailler vers votre objectif de devenir un agent immobilier accompli."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Comment devenir agent immobilier au Portugal"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Pour exercer le métier d'agent immobilier au Portugal, il faut suivre plusieurs étapes. Il est d'abord nécessaire d'obtenir la licence d'agent. Ensuite, il faut travailler sous la supervision d'un intermédiaire immobilier agréé. Ce parcours comporte plusieurs étapes importantes pour bien s'intégrer au marché immobilier."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Procédure de délivrance de la licence"
+    },
+    {
+      "id": "block.27.text",
+      "text": "La procédure de délivrance de la licence est essentielle pour devenir agent immobilier. Il n'est pas nécessaire de disposer de votre propre licence AMI. En revanche, il est obligatoire de travailler sous la supervision d'un intermédiaire immobilier agréé. Cela garantit que les transactions sont réalisées conformément à la loi."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Étapes de la délivrance de la licence :"
+    },
+    {
+      "id": "block.29.item.0",
+      "text": "Vérifier les exigences spécifiques à l'obtention de la licence ;"
+    },
+    {
+      "id": "block.29.item.1",
+      "text": "Choisir une médiatrice immobilière agréée avec laquelle travailler ;"
+    },
+    {
+      "id": "block.29.item.2",
+      "text": "Remplir les formalités documentaires requises pour l'inscription."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Documentation nécessaire"
+    },
+    {
+      "id": "block.31.text",
+      "text": "Disposer de la documentation appropriée est essentiel pour devenir agent immobilier. Les documents peuvent varier, mais comprennent généralement :"
+    },
+    {
+      "id": "block.32.line.0.part.0",
+      "text": "Document"
+    },
+    {
+      "id": "block.32.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.32.line.0.part.4",
+      "text": "Exigence"
+    },
+    {
+      "id": "block.32.line.1.part.0",
+      "text": "Pièce d'identité"
+    },
+    {
+      "id": "block.32.line.1.part.2",
+      "text": "Pièce d'identité valide"
+    },
+    {
+      "id": "block.32.line.1.part.4",
+      "text": "Obligatoire"
+    },
+    {
+      "id": "block.32.line.2.part.0",
+      "text": "Justificatif de domicile"
+    },
+    {
+      "id": "block.32.line.2.part.2",
+      "text": "Justificatif de domicile au Portugal"
+    },
+    {
+      "id": "block.32.line.2.part.4",
+      "text": "Obligatoire"
+    },
+    {
+      "id": "block.32.line.3.part.0",
+      "text": "Certificat de qualification"
+    },
+    {
+      "id": "block.32.line.3.part.2",
+      "text": "Certificat attestant la qualification requise"
+    },
+    {
+      "id": "block.32.line.3.part.4",
+      "text": "Obligatoire"
+    },
+    {
+      "id": "block.34.text",
+      "text": "Régime d'exercice des fonctions"
+    },
+    {
+      "id": "block.35.text",
+      "text": "Le régime d'exercice des fonctions définit les règles applicables à un agent immobilier. En travaillant avec une médiatrice immobilière agréée, vous suivez ses politiques. Il est très important de bien comprendre ces règles."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Avec ces exigences et la connaissance de ce régime, vous serez prêt à commencer votre carrière d'agent immobilier au Portugal."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Formation requise pour les agents immobiliers"
+    },
+    {
+      "id": "block.38.text",
+      "text": "Pour réussir sur le marché immobilier portugais, il est essentiel de disposer d'une formation adéquate. Se tenir à jour est crucial dans un marché qui évolue rapidement et qui est très concurrentiel."
+    },
+    {
+      "id": "block.39.text",
+      "text": "Formations recommandées"
+    },
+    {
+      "id": "block.40.text",
+      "text": "Certaines formations peuvent améliorer vos compétences pour réussir sur le marché immobilier. Parmi les formations recommandées figurent :"
+    },
+    {
+      "id": "block.41.item.0",
+      "text": "Formation en médiation immobilière"
+    },
+    {
+      "id": "block.41.item.1",
+      "text": "Formation en évaluation immobilière"
+    },
+    {
+      "id": "block.41.item.2",
+      "text": "Formation en marketing immobilier. Ces formations apportent des connaissances pratiques et théoriques essentielles pour les agents immobiliers."
+    },
+    {
+      "id": "block.42.text",
+      "text": "Certifications utiles"
+    },
+    {
+      "id": "block.43.text",
+      "text": "Obtenir des certifications utiles peut donner un élan à votre carrière. Parmi les certifications importantes figurent : 1 Certification en médiation immobilière 2 Certification en gestion immobilière. Ces certifications témoignent de votre engagement et de votre spécialisation dans la profession."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Formation continue et développement"
+    },
+    {
+      "id": "block.45.text",
+      "text": "La formation continue est essentielle pour progresser professionnellement. Participer à des ateliers, séminaires et conférences vous permet de rester informé des nouveautés du secteur immobilier."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Investir dans la formation est essentiel pour se démarquer et réussir dans la carrière immobilière."
+    },
+    {
+      "id": "block.47.text",
+      "text": "L'importance d'un réseau de contacts"
+    },
+    {
+      "id": "block.48.text",
+      "text": "Dans le secteur immobilier, disposer d'un bon réseau de contacts est indispensable. Des relations solides avec les courtiers, les avocats et les professionnels de la finance peuvent ouvrir des portes. Cela peut conduire à de nouvelles opportunités."
+    },
+    {
+      "id": "block.49.text",
+      "text": "Comment établir des relations dans le secteur"
+    },
+    {
+      "id": "block.50.text",
+      "text": "Pour commencer, participez à des événements tels que des salons et des conférences. Il est également important d'être actif sur les réseaux sociaux. Cela aide à entrer en contact avec d'autres professionnels et des clients."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Collaborer avec d'autres professionnels est une autre stratégie précieuse. Des partenariats peuvent être créés au bénéfice de tous. Cela peut inclure des ateliers ou des séminaires, ce qui accroît la visibilité de chacun."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Les avantages d'un réseautage efficace"
+    },
+    {
+      "id": "block.53.text",
+      "text": "Un réseautage bien conduit apporte de nombreux avantages. Vous avez accès à des opportunités d'affaires que vous ne connaissiez pas auparavant. Un bon réseau offre également un soutien et des conseils précieux."
+    },
+    {
+      "id": "block.54.line.0.part.0",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.54.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.54.line.1.part.0",
+      "text": "Opportunités d'affaires"
+    },
+    {
+      "id": "block.54.line.1.part.2",
+      "text": "Accès à de nouvelles affaires et à des partenariats"
+    },
+    {
+      "id": "block.54.line.2.part.0",
+      "text": "Soutien et accompagnement"
+    },
+    {
+      "id": "block.54.line.2.part.2",
+      "text": "Orientation de professionnels expérimentés"
+    },
+    {
+      "id": "block.54.line.3.part.0",
+      "text": "Visibilité et crédibilité"
+    },
+    {
+      "id": "block.54.line.3.part.2",
+      "text": "Renforcement de la réputation dans le secteur"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Investir du temps et des efforts dans la construction d'un bon réseau de contacts est essentiel. Vous serez ainsi mieux préparé à réussir sur le marché immobilier."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Outils et technologies pour les agents immobiliers"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Pour se démarquer dans le secteur immobilier, les agents ont besoin des meilleurs outils technologiques. Utiliser la technologie améliore l'efficacité et l'expérience des clients."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Plateformes de gestion immobilière"
+    },
+    {
+      "id": "block.59.text",
+      "text": "Les plateformes de gestion immobilière sont essentielles pour organiser les biens. Elles donnent accès à des informations à jour, facilitant la prise de décision."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Certaines fonctionnalités comprennent :"
+    },
+    {
+      "id": "block.61.item.0",
+      "text": "Gestion des annonces de biens"
+    },
+    {
+      "id": "block.61.item.1",
+      "text": "Suivi des visites et des rendez-vous"
+    },
+    {
+      "id": "block.61.item.2",
+      "text": "Organisation des documents et des contrats"
+    },
+    {
+      "id": "block.62.text",
+      "text": "Utilisation de logiciels de CRM"
+    },
+    {
+      "id": "block.63.text",
+      "text": "Les logiciels de CRM sont essentiels pour gérer les interactions avec les clients. Ils enregistrent les communications, les préférences et les besoins des clients."
+    },
+    {
+      "id": "block.64.text",
+      "text": "Les avantages sont les suivants : 1 Amélioration de la communication avec les clients 2 Personnalisation de l'accompagnement 3 Gain d'efficacité dans la gestion des prospects"
+    },
+    {
+      "id": "block.65.text",
+      "text": "Marketing digital et réseaux sociaux"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Le marketing digital et les réseaux sociaux sont des outils puissants. Ils aident les agents à toucher un plus grand nombre de personnes et à interagir efficacement avec des clients potentiels. Parmi les stratégies efficaces figurent :"
+    },
+    {
+      "id": "block.67.item.0",
+      "text": "Création de contenus pertinents et attractifs"
+    },
+    {
+      "id": "block.67.item.1",
+      "text": "Utilisation de publicités ciblées"
+    },
+    {
+      "id": "block.67.item.2",
+      "text": "Engagement actif sur les réseaux sociaux Le tableau ci-dessous résume les principaux outils et technologies à l'usage des agents immobiliers :"
+    },
+    {
+      "id": "block.68.line.0.part.0",
+      "text": "Outil/Technologie"
+    },
+    {
+      "id": "block.68.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.68.line.0.part.4",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.68.line.1.part.0",
+      "text": "Plateformes de gestion immobilière"
+    },
+    {
+      "id": "block.68.line.1.part.2",
+      "text": "Organisation et gestion des biens"
+    },
+    {
+      "id": "block.68.line.2.part.0",
+      "text": "Logiciels de CRM"
+    },
+    {
+      "id": "block.68.line.2.part.2",
+      "text": "Gestion des interactions avec les clients"
+    },
+    {
+      "id": "block.68.line.2.part.4",
+      "text": "Amélioration de l'efficacité opérationnelle,"
+    },
+    {
+      "id": "block.68.line.3.part.0",
+      "text": "Marketing digital et réseaux sociaux"
+    },
+    {
+      "id": "block.68.line.3.part.2",
+      "text": "Promotion des services immobiliers"
+    },
+    {
+      "id": "block.68.line.3.part.4",
+      "text": "meilleure gestion des biens"
+    },
+    {
+      "id": "block.69.line.0.part.2",
+      "text": "Amélioration de la communication,"
+    },
+    {
+      "id": "block.69.line.1.part.2",
+      "text": "personnalisation du service client"
+    },
+    {
+      "id": "block.70.line.0.part.2",
+      "text": "Portée accrue, engagement avec les"
+    },
+    {
+      "id": "block.70.line.1.part.2",
+      "text": "clients"
+    },
+    {
+      "id": "block.71.text",
+      "text": "Stratégies d'acquisition de clients"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Pour réussir en tant qu'agent immobilier, il est essentiel de disposer de stratégies efficaces pour attirer de nouveaux clients. Cela suppose des techniques de prospection, du marketing personnel, du branding et un service client de qualité."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Techniques de prospection"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Les techniques de prospection sont essentielles pour trouver et entrer en contact avec des clients potentiels. Le recours aux réseaux sociaux, au marketing ciblé et au networking constitue de bonnes stratégies. Il est indispensable d'adopter une approche personnalisée pour chacun, en montrant comment vous pouvez l'aider."
+    },
+    {
+      "id": "block.75.item.0",
+      "text": "Utiliser les réseaux sociaux pour présenter des biens et des services."
+    },
+    {
+      "id": "block.75.item.1",
+      "text": "Mener des campagnes de marketing ciblé afin de toucher les acquéreurs ou les vendeurs."
+    },
+    {
+      "id": "block.75.item.2",
+      "text": "Participer à des événements de networking pour nouer des contacts importants."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Marketing personnel et branding"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Le marketing personnel et le branding sont essentiels pour se démarquer. Il est crucial de construire une identité professionnelle forte et cohérente. Un bon branding renforce la confiance et la reconnaissance."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Pour développer un branding solide, procédez comme suit : 1 Définissez votre proposition de valeur en tant qu'agent immobilier."
+    },
+    {
+      "id": "block.79.text",
+      "text": "2 Créez des contenus de qualité qui mettent en valeur votre expertise et vos valeurs. 3 Maintenez une présence en ligne professionnelle."
+    },
+    {
+      "id": "block.80.text",
+      "text": "L'importance du service client"
+    },
+    {
+      "id": "block.81.text",
+      "text": "Le service client est essentiel pour attirer et fidéliser les clients. Il ne s'agit pas seulement de répondre à leurs besoins, mais de les dépasser. Un service de qualité génère des recommandations et une bonne réputation. Pour améliorer le service client, faites ceci :"
+    },
+    {
+      "id": "block.82.item.0",
+      "text": "Soyez proactif dans votre communication, en tenant les clients informés."
+    },
+    {
+      "id": "block.82.item.1",
+      "text": "Faites preuve d'empathie et de compréhension envers les besoins des clients."
+    },
+    {
+      "id": "block.82.item.2",
+      "text": "Proposez des solutions personnalisées à chaque client."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Comment estimer des biens immobiliers au Portugal"
+    },
+    {
+      "id": "block.84.text",
+      "text": "Estimer des biens immobiliers au Portugal exige de bien comprendre les méthodes d'évaluation et le marché. Pour les agents immobiliers, maîtriser ces éléments est essentiel. Ils doivent fournir des estimations précises afin d'aider leurs clients à bien choisir."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Méthodes d'évaluation utilisées"
+    },
+    {
+      "id": "block.86.text",
+      "text": "Il existe plusieurs méthodes pour évaluer des biens immobiliers au Portugal. L'une d'elles est la méthode par comparaison. Elle compare le bien à d'autres biens semblables vendus récemment dans le même secteur. Une autre méthode est la méthode du coût, qui calcule la valeur à partir de la reconstruction, en tenant compte de la dépréciation. La méthode du rendement est utilisée pour les biens qui génèrent des revenus, comme les locations. Cette méthode évalue la valeur en fonction du revenu que le bien peut produire."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Facteurs qui influencent le prix"
+    },
+    {
+      "id": "block.88.text",
+      "text": "De nombreux facteurs influencent le prix des biens immobiliers au Portugal. L'emplacement est l'un des plus importants. Les biens situés dans des zones urbaines et à proximité de services ont tendance à valoir davantage. L'état de conservation est également déterminant. Les biens bien entretenus affichent des prix plus élevés. La superficie et la répartition des espaces comptent aussi. Les biens offrant plus d'espace et une distribution fonctionnelle sont davantage valorisés. D'autres facteurs sont l'orientation solaire et la vue. Ils peuvent rendre le bien plus attractif et en augmenter le prix. Grâce à ces méthodes et à ces facteurs, les agents immobiliers peuvent fournir des estimations plus précises. Cela aide leurs clients à prendre de meilleures décisions sur le marché immobilier portugais."
+    },
+    {
+      "id": "block.89.text",
+      "text": "Aspects juridiques de l'activité immobilière"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Quand tu débutes dans l'immobilier, il est essentiel de comprendre les aspects juridiques de l'achat, de la vente et de la location au Portugal. Bien les connaître permet d'éviter les problèmes et de construire une bonne réputation."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Loi sur le bail (Lei de Arrendamento) et autres législations pertinentes"
+    },
+    {
+      "id": "block.92.text",
+      "text": "La Lei de Arrendamento est essentielle dans la législation immobilière portugaise. Elle définit les droits et les devoirs des propriétaires et des locataires. Parmi les autres lois importantes figure la Lei das Atividades Imobiliárias, qui régit les agents immobiliers."
+    },
+    {
+      "id": "block.93.item.0",
+      "text": "La Lei de Arrendamento (Lei n.º 6/2006, du 27 février) régit les contrats de bail."
+    },
+    {
+      "id": "block.93.item.1",
+      "text": "La Lei das Atividades Imobiliárias (Décret-loi n.º 211/2004, du 20 août) fixe les règles d'exercice de l'activité immobilière."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Devoirs et droits de l'agent immobilier"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Les devoirs et les droits de l'agent immobilier sont établis par la loi. Les agents doivent bien informer leurs clients sur les biens et les contrats. Ils ont le droit de percevoir des commissions, à condition de respecter la loi."
+    },
+    {
+      "id": "block.96.text",
+      "text": "1 Devoir d'information : Les agents doivent fournir des informations précises sur les biens."
+    },
+    {
+      "id": "block.97.text",
+      "text": "2 Devoir de confidentialité : Les agents doivent préserver la confidentialité des informations relatives à leurs clients."
+    },
+    {
+      "id": "block.98.text",
+      "text": "3 Droit à la commission : Les agents ont droit à une commission pour les services rendus."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Il est crucial que les agents immobiliers se tiennent informés des évolutions législatives. Ils peuvent ainsi bien conseiller leurs clients et éviter les problèmes juridiques."
+    },
+    {
+      "id": "block.100.text",
+      "text": "Conseils pour construire une marque personnelle"
+    },
+    {
+      "id": "block.101.text",
+      "text": "Disposer d'une marque personnelle forte est essentiel pour se démarquer sur le marché immobilier portugais. Elle permet de gagner la confiance des clients et de se différencier de la concurrence."
+    },
+    {
+      "id": "block.102.text",
+      "text": "Pour créer votre marque personnelle, il est essentiel de définir votre niche de marché et de rester authentique. Ces étapes sont fondamentales pour acquérir une reconnaissance dans le secteur."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Définir votre niche de marché"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Définir votre niche de marché est la première étape. Cela consiste à choisir un segment spécifique du marché immobilier. Il peut s'agir de biens de luxe, de la location d'appartements ou de propriétés rurales."
+    },
+    {
+      "id": "block.105.text",
+      "text": "Choisir une niche permet de se spécialiser et d'attirer des clients ciblés. Il est important d'analyser vos compétences, vos centres d'intérêt et la demande du marché. Il est également essentiel de comprendre la concurrence afin de vous démarquer."
+    },
+    {
+      "id": "block.106.text",
+      "text": "L'importance de l'authenticité"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Être authentique est essentiel pour une marque personnelle. Cela signifie être vrai avec soi-même et avec les autres. Dans l'immobilier, cela contribue à instaurer la confiance avec les clients."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Lorsque vous êtes authentique, vous renforcez votre marque personnelle. Cela crée un lien émotionnel avec vos clients. Cela peut augmenter leur fidélité et leurs recommandations, ce qui aide votre entreprise à se développer."
+    },
+    {
+      "id": "block.109.text",
+      "text": "En conclusion, bâtir une marque personnelle dans le secteur immobilier exige un créneau de marché clair et de l'authenticité. En suivant ces conseils, vous pouvez créer une présence forte et durable."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Comment faire face à la concurrence"
+    },
+    {
+      "id": "block.111.text",
+      "text": "La concurrence dans le secteur immobilier peut représenter un défi majeur. Cependant, une bonne analyse de marché peut vous donner un avantage. Il est essentiel de connaître vos concurrents et la manière dont ils opèrent."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Analyse de marché et concurrence"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Pour réaliser une analyse de marché, il est important d'identifier les principaux concurrents. Il est également crucial de comprendre leurs stratégies, ainsi que leurs forces et leurs faiblesses. Vous pouvez y parvenir grâce à des études, à l'analyse des données de vente et à la veille sur le marketing des concurrents."
+    },
+    {
+      "id": "block.114.text",
+      "text": "Le tableau ci-dessous résume les principaux aspects à prendre en compte dans l'analyse des concurrents :"
+    },
+    {
+      "id": "block.115.line.0.part.0",
+      "text": "Aspect"
+    },
+    {
+      "id": "block.115.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.115.line.0.part.4",
+      "text": "Importance"
+    },
+    {
+      "id": "block.115.line.1.part.0",
+      "text": "Stratégie de prix"
+    },
+    {
+      "id": "block.115.line.1.part.2",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.115.line.2.part.0",
+      "text": "Portefeuille immobilier"
+    },
+    {
+      "id": "block.115.line.2.part.2",
+      "text": "Analyse des prix pratiqués par les"
+    },
+    {
+      "id": "block.115.line.2.part.4",
+      "text": "Moyenne"
+    },
+    {
+      "id": "block.115.line.3.part.0",
+      "text": "Activités de marketing"
+    },
+    {
+      "id": "block.115.line.3.part.2",
+      "text": "concurrents"
+    },
+    {
+      "id": "block.115.line.3.part.4",
+      "text": "Élevée"
+    },
+    {
+      "id": "block.116.line.0.part.2",
+      "text": "Types de biens proposés par les"
+    },
+    {
+      "id": "block.116.line.1.part.2",
+      "text": "concurrents"
+    },
+    {
+      "id": "block.117.line.0.part.2",
+      "text": "Canaux de marketing utilisés par les"
+    },
+    {
+      "id": "block.117.line.1.part.2",
+      "text": "concurrents"
+    },
+    {
+      "id": "block.118.text",
+      "text": "Stratégies pour se démarquer"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Comprendre la concurrence est la première étape. Ensuite, il est temps de mettre en place des stratégies pour vous démarquer. Cela peut inclure :"
+    },
+    {
+      "id": "block.120.item.0",
+      "text": "Service personnalisé : Offrir un service client personnalisé et de haute qualité."
+    },
+    {
+      "id": "block.120.item.1",
+      "text": "Connaissance du marché : Avoir une connaissance approfondie du marché immobilier local."
+    },
+    {
+      "id": "block.120.item.2",
+      "text": "Marketing digital : Utiliser des stratégies de marketing digital efficaces pour toucher davantage de clients. Grâce à ces stratégies, vous pouvez rivaliser efficacement avec d'autres agents immobiliers. Et ainsi établir une forte présence sur le marché."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Surmonter les difficultés initiales dans la carrière"
+    },
+    {
+      "id": "block.122.text",
+      "text": "Lorsque vous débutez votre carrière dans l'immobilier, vous allez rencontrer des difficultés. Surmonter ces obstacles est essentiel pour réussir. Cela aide à construire une base solide pour l'avenir."
+    },
+    {
+      "id": "block.123.text",
+      "text": "Gestion du temps et des priorités"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Gérer son temps est une compétence essentielle dans le secteur immobilier. Cela comprend l'organisation des tâches, la gestion des rendez-vous et l'utilisation efficace du temps. Pour bien gérer votre temps, vous devez :"
+    },
+    {
+      "id": "block.125.item.0",
+      "text": "Définir des objectifs quotidiens et hebdomadaires clairs"
+    },
+    {
+      "id": "block.125.item.1",
+      "text": "Organiser les tâches selon leur urgence et leur importance"
+    },
+    {
+      "id": "block.125.item.2",
+      "text": "Utiliser des outils de gestion du temps, tels que des agendas et des applications"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Faire face au rejet et à la frustration"
+    },
+    {
+      "id": "block.127.text",
+      "text": "Le rejet et la frustration sont fréquents dans la carrière immobilière. Développer sa résilience est essentiel pour maintenir sa motivation. Cela vous aide à aller de l'avant. Pour faire face au rejet et à la frustration, envisagez de : 1 Garder une attitude positive et tournée vers l'avenir 2 Tirer des leçons de chaque expérience, en recherchant des améliorations 3 Solliciter le soutien de collègues et de mentors afin de partager expériences et conseils Grâce à ces stratégies, vous serez prêt à surmonter les difficultés initiales. Vous construirez ainsi une carrière réussie sur le marché immobilier."
+    },
+    {
+      "id": "block.128.text",
+      "text": "Réseautage et collaboration dans le secteur immobilier"
+    },
+    {
+      "id": "block.129.text",
+      "text": "Disposer d'un bon réseau de contacts est essentiel pour réussir dans le secteur immobilier. Il ne vous ouvre pas seulement de nouvelles opportunités. Il renforce également votre image de professionnel."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Nouer des partenariats avec d'autres professionnels est une stratégie judicieuse. Cela peut vous apporter de nouveaux clients et de nouvelles opportunités d'affaires. Vous pouvez travailler avec des agents immobiliers, des avocats et des experts en marketing."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Partenariats avec d'autres professionnels"
+    },
+    {
+      "id": "block.132.text",
+      "text": "Les partenariats stratégiques sont essentiels pour élargir votre réseau et améliorer vos services. En collaborant avec d'autres professionnels, vous pouvez :"
+    },
+    {
+      "id": "block.133.item.0",
+      "text": "Partager des connaissances et des pratiques efficaces"
+    },
+    {
+      "id": "block.133.item.1",
+      "text": "Accroître votre visibilité sur le marché"
+    },
+    {
+      "id": "block.133.item.2",
+      "text": "Créer des opportunités d'affaires plus solides"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Participation aux événements du secteur"
+    },
+    {
+      "id": "block.135.text",
+      "text": "Participer aux événements du secteur immobilier est une excellente façon de rencontrer d'autres professionnels et des clients potentiels. Ces événements comprennent les salons, les séminaires et les ateliers. Ils vous donnent l'occasion de vous informer sur les nouveautés du marché. Et aussi de promouvoir vos services. Pour tirer le meilleur parti de ces événements, pensez à : 1 Préparer une présentation attrayante 2 Disposer de supports marketing de haute qualité 3 Rester en contact avec les personnes que vous avez rencontrées"
+    },
+    {
+      "id": "block.136.text",
+      "text": "Conclusion : l'avenir de votre carrière immobilière"
+    },
+    {
+      "id": "block.137.text",
+      "text": "Lorsque vous commencez dans l'immobilier portugais, il est essentiel d'être prêt à relever les défis. Et aussi à saisir les opportunités qui se présentent. Avec de l'effort et des formations continues, vous pouvez connaître un succès durable."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Perspectives pour les années à venir"
+    },
+    {
+      "id": "block.139.text",
+      "text": "Le marché immobilier évolue beaucoup, avec de nouvelles tendances chaque année. Il est très important de rester informé de ces changements. Cela vous aide beaucoup dans votre carrière."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Le chemin vers un succès durable"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Pour réussir, il est important d'améliorer vos compétences. Et de vous adapter aux évolutions du marché. Cela implique d'investir dans des formations et de vous connecter avec d'autres personnes. En suivant ces étapes, vous réussirez votre carrière. Vous tirerez parti des nouveautés du marché pour progresser sur le plan professionnel."
+    },
+    {
+      "id": "block.142.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.143.text",
+      "text": "Quelles sont les conditions pour devenir agent immobilier au Portugal ?"
+    },
+    {
+      "id": "block.144.text",
+      "text": "Pour exercer comme agent immobilier au Portugal, il faut comprendre la procédure d'agrément. Il est également nécessaire de disposer des documents appropriés. En outre, il est obligatoire de travailler avec une agence de médiation immobilière agréée et de respecter la législation."
+    },
+    {
+      "id": "block.145.text",
+      "text": "Quelle est l'importance de la formation continue pour les agents immobiliers ?"
+    },
+    {
+      "id": "block.146.text",
+      "text": "La formation continue est essentielle pour rester à jour. Elle aide à développer les compétences indispensables à la réussite sur le marché."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Comment puis-je constituer un réseau de contacts solide dans le secteur immobilier ?"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Pour constituer un bon réseau de contacts, participez aux événements du secteur. Il est également important d'avoir une forte présence sur les réseaux sociaux. Entretenir des contacts réguliers avec vos relations vous aide beaucoup."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Quels sont les outils et technologies les plus utiles pour les agents immobiliers ?"
+    },
+    {
+      "id": "block.150.text",
+      "text": "Des outils tels que les plateformes de gestion immobilière et les logiciels de CRM sont très utiles. Ils permettent d'accroître la productivité et d'améliorer la communication avec les clients."
+    },
+    {
+      "id": "block.151.text",
+      "text": "Comment puis-je évaluer des biens immobiliers au Portugal ?"
+    },
+    {
+      "id": "block.152.text",
+      "text": "Pour évaluer des biens immobiliers au Portugal, il est important de connaître les méthodes d'évaluation du marché. Il est également essentiel de comprendre les facteurs qui influencent le prix des propriétés."
+    },
+    {
+      "id": "block.153.text",
+      "text": "Quels sont les aspects juridiques que je dois prendre en compte dans l'activité immobilière ?"
+    },
+    {
+      "id": "block.154.text",
+      "text": "Il est crucial de connaître la législation immobilière, notamment la loi sur le bail. Comprendre les devoirs et les droits de l'agent immobilier est fondamental."
+    },
+    {
+      "id": "block.155.text",
+      "text": "Comment puis-je construire une marque personnelle dans le secteur immobilier ?"
+    },
+    {
+      "id": "block.156.text",
+      "text": "Pour créer une marque personnelle, définissez un créneau de marché. Être authentique vous aide aussi beaucoup à vous démarquer."
+    },
+    {
+      "id": "block.157.text",
+      "text": "Comment puis-je faire face à la concurrence sur le marché immobilier ?"
+    },
+    {
+      "id": "block.158.text",
+      "text": "Pour faire face à la concurrence, il est important de bien comprendre le marché. Développer des stratégies marketing efficaces aide à se démarquer."
+    },
+    {
+      "id": "block.159.text",
+      "text": "Quelles sont les principales compétences nécessaires à un agent immobilier ?"
+    },
+    {
+      "id": "block.160.text",
+      "text": "Un agent immobilier doit avoir une bonne connaissance du marché. Il est également essentiel de posséder des compétences en communication, en négociation et en gestion du temps."
+    },
+    {
+      "id": "block.161.text",
+      "text": "Comment puis-je surmonter les difficultés initiales dans la carrière d'agent immobilier ?"
+    },
+    {
+      "id": "block.162.text",
+      "text": "Pour surmonter les difficultés initiales, il est important de développer des compétences en gestion du temps. Apprendre à gérer le rejet est également fondamental pour réussir."
+    }
+  ]
+}

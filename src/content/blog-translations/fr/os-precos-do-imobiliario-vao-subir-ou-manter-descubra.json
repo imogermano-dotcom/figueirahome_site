@@ -1,0 +1,791 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "ca29c4ce4c3aea15f351b4c3f6063b8aa9719f467cb784eadee63e98f69a86f8",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Les prix de l'immobilier vont-ils monter ou se maintenir ? Découvrez-le."
+    },
+    {
+      "id": "meta.description",
+      "text": "Vous vous demandez si les prix de l'immobilier au Portugal vont augmenter ou rester stables ? Beaucoup de personnes qui souhaitent acheter ou vendre un logement se posent cette question."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "14 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Les prix de l'immobilier vont-ils monter ou se maintenir ? Découvrez-le."
+    },
+    {
+      "id": "block.0.text",
+      "text": "Vous vous demandez si les prix de l'immobilier au Portugal vont augmenter ou rester les mêmes ? Beaucoup de personnes qui souhaitent acheter ou vendre un logement se posent cette question. Les experts estiment que les prix pourraient continuer à monter, mais plus lentement. Cela s'explique par la stabilisation progressive du marché. Comprendre les tendances du marché immobilier aide à prendre de meilleures décisions. Vous pouvez ainsi faire des choix plus éclairés concernant l'achat ou la vente d'un bien."
+    },
+    {
+      "id": "block.1.text",
+      "text": "L'état actuel du marché immobilier au Portugal"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Le marché immobilier au Portugal est influencé par des facteurs économiques et sociaux. Avec la croissance de l'économie et la baisse des taux d'intérêt, ce secteur connaît une forte activité."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Tendances des prix en 2023"
+    },
+    {
+      "id": "block.4.text",
+      "text": "En 2023, les prix sur le marché immobilier portugais ont continué à augmenter. Le faible taux de chômage et la demande de logements, en particulier dans les zones urbaines, ont contribué à faire grimper ces prix. Les villes comme Lisbonne et Porto ont continué à connaître une forte demande de logements. Cela a entraîné une hausse des prix des biens immobiliers dans ces régions."
+    },
+    {
+      "id": "block.5.text",
+      "text": "L'influence de l'inflation"
+    },
+    {
+      "id": "block.6.text",
+      "text": "L'inflation a un impact significatif sur le marché immobilier. Elle affecte les coûts de construction et le pouvoir d'achat des consommateurs. En période d'inflation élevée, les matériaux de construction coûtent plus cher, ce qui peut faire monter les prix des biens immobiliers."
+    },
+    {
+      "id": "block.7.text",
+      "text": "L'inflation peut également modifier les taux d'intérêt. Or, les taux d'intérêt influencent le coût du crédit immobilier. Cela peut à son tour modifier la demande de logements."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Comprendre ces dynamiques est essentiel lorsque l'on envisage l'achat d'un bien immobilier. Cela permet de prendre des décisions éclairées."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Facteurs qui influenceront les prix de l'immobilier"
+    },
+    {
+      "id": "block.10.text",
+      "text": "Plusieurs facteurs vont influencer les prix de l'immobilier dans les années à venir. Il est essentiel de comprendre ces facteurs pour prendre des décisions éclairées sur le marché immobilier."
+    },
+    {
+      "id": "block.11.text",
+      "text": "Taux d'intérêt et financement"
+    },
+    {
+      "id": "block.12.text",
+      "text": "Les taux d'intérêt ont un impact significatif sur les prix de l'immobilier. Lorsque les taux d'intérêt sont bas, le financement devient plus accessible. Cela peut stimuler la demande de biens immobiliers et faire monter les prix."
+    },
+    {
+      "id": "block.13.text",
+      "text": "La baisse des taux d'intérêt peut dynamiser le marché immobilier. Elle rend les emprunts moins coûteux et augmente le pouvoir d'achat des consommateurs."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Taux de chômage et pouvoir d'achat"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Le taux de chômage est un autre facteur déterminant qui affecte les prix de l'immobilier. Un marché du travail stable, avec de faibles taux de chômage, conduit généralement à une hausse du pouvoir d'achat. Cela peut faire monter les prix des biens immobiliers."
+    },
+    {
+      "id": "block.16.text",
+      "text": "Le tableau ci-dessous illustre le lien entre les taux de chômage et les prix de l'immobilier dans certaines régions du Portugal."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Région"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Taux de chômage (%)"
+    },
+    {
+      "id": "block.17.line.0.part.4",
+      "text": "Variation des prix de l'immobilier"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "(%)"
+    },
+    {
+      "id": "block.17.line.2.part.0",
+      "text": "Lisbonne"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "5,2"
+    },
+    {
+      "id": "block.17.line.2.part.4",
+      "text": "8,5"
+    },
+    {
+      "id": "block.17.line.3.part.0",
+      "text": "Porto"
+    },
+    {
+      "id": "block.17.line.3.part.2",
+      "text": "4.8"
+    },
+    {
+      "id": "block.17.line.3.part.4",
+      "text": "7.2"
+    },
+    {
+      "id": "block.17.line.4.part.0",
+      "text": "Algarve"
+    },
+    {
+      "id": "block.17.line.4.part.2",
+      "text": "6.1"
+    },
+    {
+      "id": "block.17.line.4.part.4",
+      "text": "5.5"
+    },
+    {
+      "id": "block.18.text",
+      "text": "La politique du logement du gouvernement"
+    },
+    {
+      "id": "block.19.text",
+      "text": "La politique du logement du gouvernement joue également un rôle important dans la détermination des prix de l'immobilier. Les initiatives gouvernementales visant à accroître l'offre de logements abordables peuvent contribuer à maîtriser les prix."
+    },
+    {
+      "id": "block.20.text",
+      "text": "Par ailleurs, les politiques d'incitation à la construction de nouveaux projets immobiliers peuvent accroître l'offre. Cela peut avoir une incidence sur les prix."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Analyse des régions où les prix sont en hausse"
+    },
+    {
+      "id": "block.22.text",
+      "text": "Le marché immobilier au Portugal évolue. Certaines régions connaissent une forte hausse des prix de l'immobilier. Cela s'explique par plusieurs tendances du marché immobilier qui touchent le pays."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Lisbonne : l'épicentre de la hausse des prix"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Lisbonne est la ville où les prix de l'immobilier augmentent le plus. Elle attire de nombreux investisseurs et acheteurs. Cela tient à son riche patrimoine historique, à sa culture et à son style de vie cosmopolite."
+    },
+    {
+      "id": "block.25.text",
+      "text": "La demande de logements de luxe et d'appartements touristiques est en hausse. Cela fait grimper les prix à Lisbonne."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Porto : une ville en pleine ascension"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Porto connaît elle aussi une hausse des prix de l'immobilier. La ville est réputée pour son architecture historique, son vin de Porto et sa culture dynamique. La popularité de Porto auprès des touristes et des professionnels ne cesse de croître."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Cela entraîne une demande accrue de logements, et donc des prix plus élevés."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Algarve : la destination touristique et son impact"
+    },
+    {
+      "id": "block.30.text",
+      "text": "L'Algarve est une destination touristique très recherchée, notamment par les visiteurs internationaux. La demande de résidences secondaires et de logements destinés à la location de courte durée est en hausse. Cela soutient les prix de l'immobilier dans la région."
+    },
+    {
+      "id": "block.31.text",
+      "text": "L'amélioration des infrastructures et de l'accessibilité contribue également à la croissance du marché immobilier en Algarve."
+    },
+    {
+      "id": "block.32.text",
+      "text": "En analysant ces régions, on constate que le marché immobilier au Portugal évolue fortement. La hausse des prix de l'immobilier dans ces zones reflète les tendances du marché immobilier du pays."
+    },
+    {
+      "id": "block.33.text",
+      "text": "L'avenir du marché immobilier"
+    },
+    {
+      "id": "block.34.text",
+      "text": "À l'avenir, il est essentiel de comprendre les tendances qui façonneront le marché immobilier. Les prévisions pour 2024 et 2025 indiquent que les prix continueront d'augmenter, mais à un rythme plus modéré."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Prévisions pour 2024 et 2025"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Les analyses du secteur indiquent que les prix au Portugal augmenteront en 2024 et 2025. Toutefois, cette hausse sera plus modérée que celle observée les années précédentes. Cela s'explique par la stabilité économique et la demande de logements."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Parmi les principales prévisions figurent :"
+    },
+    {
+      "id": "block.38.item.0",
+      "text": "Hausse de la demande de logements de luxe ;"
+    },
+    {
+      "id": "block.38.item.1",
+      "text": "Poursuite de la tendance à l'urbanisation ;"
+    },
+    {
+      "id": "block.38.item.2",
+      "text": "Davantage d'investissements dans la durabilité et l'efficacité énergétique."
+    },
+    {
+      "id": "block.39.text",
+      "text": "L'impact de la pandémie sur la reprise du secteur"
+    },
+    {
+      "id": "block.40.text",
+      "text": "La pandémie de COVID-19 a fortement affecté le marché immobilier. Toutefois, le secteur est aujourd'hui en voie de reprise. De nouvelles tendances émergent."
+    },
+    {
+      "id": "block.41.text",
+      "text": "Le tableau ci-dessous présente les principaux impacts de la pandémie :"
+    },
+    {
+      "id": "block.42.line.0.part.0",
+      "text": "Facteur"
+    },
+    {
+      "id": "block.42.line.0.part.2",
+      "text": "Impact"
+    },
+    {
+      "id": "block.42.line.1.part.0",
+      "text": "Demande de logements"
+    },
+    {
+      "id": "block.42.line.1.part.2",
+      "text": "Hausse de la demande de logements disposant de davantage d'espace et de zones"
+    },
+    {
+      "id": "block.42.line.2.part.2",
+      "text": "vertes"
+    },
+    {
+      "id": "block.42.line.3.part.0",
+      "text": "Prix"
+    },
+    {
+      "id": "block.42.line.3.part.2",
+      "text": "Stabilité initiale suivie d'une hausse progressive"
+    },
+    {
+      "id": "block.42.line.4.part.0",
+      "text": "Investissement"
+    },
+    {
+      "id": "block.42.line.4.part.2",
+      "text": "Évolution vers des investissements plus durables et plus efficaces"
+    },
+    {
+      "id": "block.43.text",
+      "text": "En résumé, l'avenir du marché immobilier au Portugal semble prometteur. La tendance haussière des prix devrait se poursuivre. On observera également un accent plus marqué sur la durabilité et l'efficacité énergétique."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Le rôle des investissements étrangers"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Le marché immobilier portugais ressent fortement l'impact des investissements internationaux. Ces dernières années, davantage de capitaux étrangers sont entrés dans le pays. Cela a contribué à transformer le secteur immobilier."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Attraction des investisseurs internationaux"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Le Portugal présente une stabilité économique et politique. Sa situation géographique et son climat agréable attirent également les investisseurs. Le Golden Visa encourage l'achat de biens immobiliers par des étrangers, en offrant un titre de séjour. Les investisseurs internationaux privilégient plusieurs régions du Portugal. Chacune possède ses caractéristiques propres :"
+    },
+    {
+      "id": "block.48.item.0",
+      "text": "Lisbonne : riche histoire et vie culturelle dynamique."
+    },
+    {
+      "id": "block.48.item.1",
+      "text": "Porto : architecture et vin de Porto réputés."
+    },
+    {
+      "id": "block.48.item.2",
+      "text": "Algarve : prisé par les Européens du Nord pour le tourisme."
+    },
+    {
+      "id": "block.49.text",
+      "text": "L'impact sur le marché local"
+    },
+    {
+      "id": "block.50.text",
+      "text": "L'investissement étranger affecte le marché immobilier de deux manières. Il peut augmenter la demande et les prix. Mais il apporte aussi des capitaux à l'économie locale, améliorant les infrastructures et les services."
+    },
+    {
+      "id": "block.51.text",
+      "text": "Les principaux effets comprennent : 1 Davantage de construction. 2 Rénovation des zones urbaines et rurales. 3 Emplois dans les secteurs de l'immobilier."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Avec le temps, l'investissement étranger peut rendre le marché immobilier plus solide. Cela l'aide à résister aux évolutions de l'économie."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Évaluation de la demande de logements"
+    },
+    {
+      "id": "block.54.text",
+      "text": "Comprendre la demande de logements est essentiel pour appréhender le marché immobilier au Portugal. Si vous êtes acquéreur ou investisseur, il est important de connaître les tendances actuelles et futures. Cela vous aide à prendre des décisions plus éclairées."
+    },
+    {
+      "id": "block.55.text",
+      "text": "Les variations de la demande de logements sont influencées par plusieurs facteurs. Cela comprend la démographie et les conditions économiques."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Types de logements en hausse"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Aujourd'hui, la demande de logements modernes est forte. Cela inclut les appartements et les maisons écologiques."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Les appartements situés dans les centres urbains, comme Lisbonne et Porto, sont très recherchés. Cela s'explique par leur proximité avec les services et les transports."
+    },
+    {
+      "id": "block.59.text",
+      "text": "L'effet de la démographie sur les choix de logement"
+    },
+    {
+      "id": "block.60.text",
+      "text": "La démographie joue un rôle déterminant dans les choix de logement. Les jeunes familles privilégient les maisons offrant davantage d'espace. En revanche, les jeunes professionnels recherchent des appartements compacts et abordables."
+    },
+    {
+      "id": "block.61.text",
+      "text": "La population vieillissante influence également la demande. Elle recherche des appartements adaptés à ses besoins, comme l'accessibilité pour les personnes à mobilité réduite."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Comprendre ces tendances du marché immobilier permet de prendre des décisions plus éclairées. C'est important lors de l'achat ou de l'investissement dans des biens immobiliers."
+    },
+    {
+      "id": "block.63.text",
+      "text": "L'impact des constructions neuves"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Les constructions neuves transforment le marché immobilier au Portugal. Elles affectent les prix et l'offre. Avec davantage de biens neufs, les prix peuvent évoluer de différentes manières."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Hausse de l'offre et son effet sur les prix"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Avec davantage de biens neufs, les prix peuvent baisser. C'est le cas si la demande ne progresse pas autant que l'offre. Mais si beaucoup de personnes souhaitent acquérir ces biens, les prix peuvent augmenter."
+    },
+    {
+      "id": "block.67.text",
+      "text": "L'emplacement et les caractéristiques des nouveaux biens sont très importants. Les zones urbaines dotées de bonnes infrastructures et d'un accès facile attirent davantage d'acheteurs. Cela peut faire monter les prix"
+    },
+    {
+      "id": "block.68.text",
+      "text": "dans ces zones."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Durabilité et construction écologique"
+    },
+    {
+      "id": "block.70.text",
+      "text": "La durabilité gagne du terrain sur le marché immobilier portugais. Les acheteurs souhaitent des biens écologiquement efficaces. Cela peut influencer les prix."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Les biens dotés de pratiques de construction durable ont davantage de valeur. Ils sont plus attractifs pour les acheteurs. Cela peut faire monter les prix."
+    },
+    {
+      "id": "block.72.text",
+      "text": "Lorsque vous achetez un bien, regardez le prix, les caractéristiques et l'emplacement. La tendance à la durabilité continuera d'influencer le marché."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Législation et réglementations en vigueur"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Les changements apportés aux politiques de location et à la fiscalité font considérablement évoluer le marché immobilier. Il est essentiel de comprendre comment ces changements affectent le secteur."
+    },
+    {
+      "id": "block.75.text",
+      "text": "Les nouvelles lois sur la location ont un impact important. Elles cherchent à équilibrer les droits des locataires et ceux des propriétaires. Mais elles modifient également les prix et l'offre de logements."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Évolutions des lois sur la location"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Les nouvelles lois sur la location ont apporté de grands changements. Par exemple, elles ont limité les hausses de loyer et prolongé les contrats. Ces évolutions visent à protéger les locataires, mais peuvent affecter la décision des propriétaires d'investir."
+    },
+    {
+      "id": "block.78.text",
+      "text": "Les principaux points des nouvelles lois comprennent :"
+    },
+    {
+      "id": "block.79.item.0",
+      "text": "Limitation des hausses annuelles de loyer"
+    },
+    {
+      "id": "block.79.item.1",
+      "text": "Prorogation automatique des contrats de location"
+    },
+    {
+      "id": "block.79.item.2",
+      "text": "Renforcement des droits des locataires en cas d'expulsion"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Impôts sur la propriété et leur influence"
+    },
+    {
+      "id": "block.81.text",
+      "text": "Les impôts sur la propriété sont également très importants. Les modifications des taux d'imposition peuvent rendre l'investissement immobilier plus ou moins attractif."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Le tableau ci-dessous résume les principales modifications des impôts sur la propriété :"
+    },
+    {
+      "id": "block.83.line.0.part.0",
+      "text": "Impôt"
+    },
+    {
+      "id": "block.83.line.0.part.2",
+      "text": "Taux précédent"
+    },
+    {
+      "id": "block.83.line.0.part.4",
+      "text": "Taux actuel"
+    },
+    {
+      "id": "block.83.line.1.part.2",
+      "text": "Variable"
+    },
+    {
+      "id": "block.83.line.2.part.0",
+      "text": "IMT (Impôt municipal de"
+    },
+    {
+      "id": "block.83.line.2.part.2",
+      "text": "Augmenté pour certaines tranches de"
+    },
+    {
+      "id": "block.83.line.3.part.0",
+      "text": "Mutations)"
+    },
+    {
+      "id": "block.83.line.3.part.2",
+      "text": "Variable"
+    },
+    {
+      "id": "block.83.line.3.part.4",
+      "text": "prix"
+    },
+    {
+      "id": "block.84.line.0.part.0",
+      "text": "IMI (Impôt municipal sur les immeubles)"
+    },
+    {
+      "id": "block.84.line.0.part.2",
+      "text": "Maintenu, mais avec des exonérations pour certains"
+    },
+    {
+      "id": "block.84.line.1.part.2",
+      "text": "cas"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Les investisseurs et les acheteurs doivent être attentifs à ces changements. Comprendre ces évolutions est essentiel pour prendre de bonnes décisions sur le marché immobilier."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Avis des experts du secteur"
+    },
+    {
+      "id": "block.87.text",
+      "text": "Les experts du secteur immobilier partagent leurs prévisions. La demande de logements et les conditions économiques évoluent. Comprendre ces tendances est essentiel pour les investisseurs et les acheteurs. Les conseillers immobiliers sont optimistes. Ils affirment que la reprise économique après la pandémie a contribué à stabiliser les prix."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Conseillers immobiliers et leurs prévisions"
+    },
+    {
+      "id": "block.89.text",
+      "text": "Les experts soulignent quelques facteurs importants :"
+    },
+    {
+      "id": "block.90.item.0",
+      "text": "Le taux d'intérêt et les conditions de financement ;"
+    },
+    {
+      "id": "block.90.item.1",
+      "text": "Le niveau de chômage et le pouvoir d'achat de la population ;"
+    },
+    {
+      "id": "block.90.item.2",
+      "text": "La politique du logement du gouvernement et la réglementation du secteur."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Les conseillers immobiliers estiment que les prix augmenteront, mais à un rythme plus lent. Cela s'explique par le fait que la prévision des prix immobiliers est liée à la stabilité économique."
+    },
+    {
+      "id": "block.92.text",
+      "text": "Le rôle des agences immobilières"
+    },
+    {
+      "id": "block.93.text",
+      "text": "Les agences immobilières sont essentielles sur le marché. Elles aident les acheteurs et les vendeurs à comprendre le secteur. Elles fournissent des informations sur les tendances et aident à fixer des prix compétitifs. Les agences utilisent également de nouvelles technologies. Elles proposent des services plus personnalisés et plus efficaces. Cela comprend :"
+    },
+    {
+      "id": "block.94.text",
+      "text": "1 Plateformes en ligne pour faciliter la recherche de biens immobiliers ; 2 Services de conseil pour aider à la prise de décision ; 3 Marketing ciblé pour attirer les acheteurs potentiels."
+    },
+    {
+      "id": "block.95.text",
+      "text": "Comprendre les facteurs qui influencent les prix de l'immobilier et les prévisions des experts aide à prendre des décisions éclairées. C'est important pour les investissements et les achats sur le marché immobilier."
+    },
+    {
+      "id": "block.96.text",
+      "text": "L'expérience de l'acheteur"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Acheter un bien immobilier peut être complexe. Mais, avec les bons conseils, vous trouverez de bonnes opportunités. Il est essentiel d'analyser le marché immobilier pour comprendre les tendances et prendre des décisions éclairées."
+    },
+    {
+      "id": "block.98.text",
+      "text": "Conseils pour trouver de bonnes opportunités"
+    },
+    {
+      "id": "block.99.text",
+      "text": "Lorsque vous recherchez un bien immobilier, pensez aux régions dont les prix sont en hausse. Lisbonne et Porto affichent des prix élevés en raison d'une forte demande. Il est également important de surveiller les zones émergentes. L'Algarve, par exemple, est une destination touristique populaire, ce qui peut influencer les prix des biens immobiliers."
+    },
+    {
+      "id": "block.100.item.0",
+      "text": "Étudier les tendances du marché"
+    },
+    {
+      "id": "block.100.item.1",
+      "text": "Prendre en compte l'emplacement et l'accessibilité"
+    },
+    {
+      "id": "block.100.item.2",
+      "text": "Vérifier l'état du bien"
+    },
+    {
+      "id": "block.101.text",
+      "text": "Comment négocier les prix immobiliers"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Négocier les prix immobiliers exige du savoir-faire et une bonne connaissance du marché. Les prix en hausse peuvent offrir une occasion de négociations avantageuses. Une bonne stratégie consiste à faire une offre initiale inférieure au prix demandé. Cela laisse une marge de négociation. Il est également utile de se préparer à argumenter avec des données de marché. Conseils pour une négociation efficace : 1 Réalisez une étude de marché détaillée 2 Fixez une limite de prix 3 Préparez-vous à négocier"
+    },
+    {
+      "id": "block.103.text",
+      "text": "Comparaison avec les marchés internationaux"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Les marchés immobiliers internationaux présentent des tendances et des stratégies utiles pour le Portugal. Cela aide les investisseurs et les acheteurs à prendre des décisions fondées sur des données mondiales."
+    },
+    {
+      "id": "block.105.text",
+      "text": "Que pouvons-nous apprendre des autres pays ?"
+    },
+    {
+      "id": "block.106.text",
+      "text": "Des pays comme l'Espagne sont confrontés à des défis similaires. Leurs solutions, telles que les politiques de lutte contre la spéculation, peuvent servir d'exemple au Portugal."
+    },
+    {
+      "id": "block.107.text",
+      "text": "L'Allemagne se distingue par sa durabilité et la construction de logements abordables. Ces pratiques peuvent susciter des changements sur le marché portugais."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Les tendances mondiales qui affectent le Portugal"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Les tendances mondiales, telles que l'urbanisation et la recherche de logements durables, influencent le marché immobilier portugais. La demande d'espaces verts et de bâtiments écologiques modifie la manière de construire."
+    },
+    {
+      "id": "block.110.line.0.part.0",
+      "text": "Pays"
+    },
+    {
+      "id": "block.110.line.0.part.2",
+      "text": "Tendance"
+    },
+    {
+      "id": "block.110.line.0.part.4",
+      "text": "Impact sur le marché"
+    },
+    {
+      "id": "block.110.line.1.part.0",
+      "text": "Espagne"
+    },
+    {
+      "id": "block.110.line.1.part.2",
+      "text": "Contrôle de la spéculation immobilière"
+    },
+    {
+      "id": "block.110.line.1.part.4",
+      "text": "Baisse des prix"
+    },
+    {
+      "id": "block.110.line.2.part.0",
+      "text": "Allemagne"
+    },
+    {
+      "id": "block.110.line.2.part.2",
+      "text": "Durabilité et logements abordables"
+    },
+    {
+      "id": "block.110.line.2.part.4",
+      "text": "Augmentation de l'offre de logements écologiques"
+    },
+    {
+      "id": "block.110.line.3.part.0",
+      "text": "Royaume-Uni"
+    },
+    {
+      "id": "block.110.line.3.part.2",
+      "text": "Investissement dans la technologie pour la gestion des biens immobiliers"
+    },
+    {
+      "id": "block.110.line.3.part.4",
+      "text": "Amélioration de l'efficacité de la gestion des biens immobiliers"
+    },
+    {
+      "id": "block.114.text",
+      "text": "Comprendre les tendances mondiales et tirer les enseignements des autres pays aide le marché immobilier portugais. Ainsi, les parties prenantes peuvent mieux se préparer aux défis et aux opportunités à venir."
+    },
+    {
+      "id": "block.115.text",
+      "text": "Considérations finales sur l'avenir de l'immobilier"
+    },
+    {
+      "id": "block.116.text",
+      "text": "Le marché immobilier au Portugal évolue constamment. Cela tient à de nombreux facteurs économiques et politiques. Il est très important d'examiner attentivement les prévisions de prix immobiliers. Nous devons prendre en compte les tendances actuelles et ce qui pourrait se produire dans les prochaines années."
+    },
+    {
+      "id": "block.117.text",
+      "text": "Perspectives pour le marché"
+    },
+    {
+      "id": "block.118.text",
+      "text": "Les prévisions indiquent que les prix de l'immobilier vont augmenter. Cependant, la vitesse de cette hausse peut varier fortement. Cela dépend de la localisation et du type de logement."
+    },
+    {
+      "id": "block.119.text",
+      "text": "La demande de logements dans les grandes villes, comme Lisbonne et Porto, reste élevée. Cela s'explique par une forte attractivité touristique et par la recherche de logements de la part de personnes venues d'ailleurs."
+    },
+    {
+      "id": "block.120.text",
+      "text": "Suivre les tendances du marché"
+    },
+    {
+      "id": "block.121.text",
+      "text": "Pour faire de bons choix sur le marché immobilier, il est essentiel de suivre les tendances et les avis d'experts. L'analyse du marché immobilier doit occuper une place importante pour toute personne qui investit ou achète des logements. Elle permet de repérer de bonnes opportunités et de mieux comprendre le secteur."
+    },
+    {
+      "id": "block.122.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Les prix de l'immobilier au Portugal vont-ils augmenter ou se maintenir en 2024 ?"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Les prix pourraient ne pas beaucoup changer, ou augmenter légèrement. Cela dépend de nombreux éléments, comme la conjoncture économique et les lois du gouvernement."
+    },
+    {
+      "id": "block.125.text",
+      "text": "Quels sont les principaux facteurs qui influencent les prix de l'immobilier ?"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Plusieurs facteurs sont importants. Les taux d'intérêt, le chômage, les politiques gouvernementales, l'inflation et la demande de logements en sont quelques exemples."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Comment l'inflation affecte-t-elle le marché immobilier ?"
+    },
+    {
+      "id": "block.128.text",
+      "text": "L'inflation peut faire monter les prix des biens immobiliers. Cela arrive parce que les coûts de construction augmentent. Elle peut aussi modifier les taux d'intérêt et ce que nous pouvons acheter."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Quelles sont les régions du Portugal où les prix augmentent le plus ?"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Lisbonne, Porto et l'Algarve figurent parmi les régions les plus chères. Cela s'explique par la forte demande de touristes et d'investisseurs."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Comment l'investissement étranger affecte-t-il le marché immobilier au Portugal ?"
+    },
+    {
+      "id": "block.132.text",
+      "text": "Les investissements étrangers incitent davantage de personnes à vouloir acheter des logements. Cela peut faire monter les prix, en particulier dans les lieux touristiques."
+    },
+    {
+      "id": "block.133.text",
+      "text": "Quelles sont les tendances mondiales qui affectent le marché immobilier au Portugal ?"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Plusieurs tendances importantes se dessinent. Par exemple, la recherche de logements durables et la construction de bâtiments écologiques. Il y a aussi les changements dans les lois sur la location."
+    },
+    {
+      "id": "block.135.text",
+      "text": "Comment puis-je trouver de bonnes opportunités sur le marché immobilier ?"
+    },
+    {
+      "id": "block.136.text",
+      "text": "Pour trouver de bonnes opportunités, il est important de bien suivre les tendances. Travailler avec des agences immobilières fiables est utile. Et n'oubliez pas de négocier les prix."
+    },
+    {
+      "id": "block.137.text",
+      "text": "Quel est le rôle des agences immobilières sur le marché ?"
+    },
+    {
+      "id": "block.138.text",
+      "text": "Les agences immobilières sont essentielles. Elles mettent en relation acheteurs et vendeurs. Elles offrent des conseils et facilitent l'achat et la vente de biens immobiliers."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Comment les changements dans les lois sur la location affectent-ils le marché ?"
+    },
+    {
+      "id": "block.140.text",
+      "text": "Les changements dans les lois sur la location peuvent modifier l'offre et la demande. Cela affecte les prix et les conditions de location."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Que pouvons-nous apprendre d'autres pays en matière de marché immobilier ?"
+    },
+    {
+      "id": "block.142.text",
+      "text": "Nous pouvons nous inspirer des stratégies de régulation et des politiques du logement. Nous pouvons aussi nous inspirer des innovations dans la construction qui pourraient être utilisées au Portugal."
+    }
+  ]
+}

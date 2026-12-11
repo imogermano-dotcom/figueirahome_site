@@ -1,0 +1,963 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "a4410a2d64abf0dfa6142c0997f481cd6f36cf0319b571c4941aeaafcdc69182",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Selling"
+    },
+    {
+      "id": "meta.title",
+      "text": "Taxes to Pay When Selling Your Home in Portugal"
+    },
+    {
+      "id": "meta.description",
+      "text": "Selling a home in Portugal comes with several tax obligations. It is essential to know which taxes are involved in order to avoid unpleasant surprises."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: Taxes to Pay When Selling Your Home in Portugal"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Selling a home in Portugal comes with several tax obligations. It is essential to know which taxes are involved in order to avoid unpleasant surprises. The most important taxes are capital gains tax and stamp duty. These can greatly affect the amount you receive from the sale of your home. Understanding the tax implications helps you plan better and avoid unexpected costs. This article will explain the taxes you pay when selling a home in Portugal."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Understanding Taxes on the Sale of Property"
+    },
+    {
+      "id": "block.2.text",
+      "text": "It is essential to understand the taxes on the sale of property if you are selling your home in Portugal. These taxes can significantly change the profit from the sale. When selling a property in Portugal, there are several taxes. Capital gains tax and the Municipal Tax on Onerous Property Transfers (IMT) are the main ones. Stamp Duty is also charged."
+    },
+    {
+      "id": "block.3.text",
+      "text": "What are taxes on the sale of property?"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Taxes on the sale of property are State charges on the sale of properties. Capital gains tax is the main one. It is levied on the profit from the sale. IMT, in turn, is charged on the transaction value."
+    },
+    {
+      "id": "block.5.item.0",
+      "text": "Capital Gains Tax: Charged on the profit from the sale."
+    },
+    {
+      "id": "block.5.item.1",
+      "text": "IMT: Municipal Tax on Onerous Property Transfers."
+    },
+    {
+      "id": "block.5.item.2",
+      "text": "Stamp Duty: Applicable to the public deed of sale."
+    },
+    {
+      "id": "block.6.text",
+      "text": "Why is it important to know them?"
+    },
+    {
+      "id": "block.7.text",
+      "text": "It is crucial to know the taxes on property sales to avoid surprises. Understanding these taxes helps you plan your finances better. In this way, it is possible to reduce the tax burden. When you are informed about taxes, you can make better decisions. This ensures that you comply with Portugal's tax laws."
+    },
+    {
+      "id": "block.8.text",
+      "text": "Capital Gains Tax"
+    },
+    {
+      "id": "block.9.text",
+      "text": "When we sell a home in Portugal, it is essential to understand the capital gain. This is the profit we make from selling the home for more than we paid for it. This profit affects the taxes we pay."
+    },
+    {
+      "id": "block.10.text",
+      "text": "What is a capital gain?"
+    },
+    {
+      "id": "block.11.text",
+      "text": "A capital gain is the profit from selling a property for more than it cost. This concept is key to knowing how much tax we will pay on the sale of the property."
+    },
+    {
+      "id": "block.12.text",
+      "text": "How is it calculated?"
+    },
+    {
+      "id": "block.13.text",
+      "text": "To work out the capital gain, we calculate the difference between the selling price and the purchase price. We consider:"
+    },
+    {
+      "id": "block.14.item.0",
+      "text": "The original purchase price of the property"
+    },
+    {
+      "id": "block.14.item.1",
+      "text": "The acquisition costs, such as taxes and fees"
+    },
+    {
+      "id": "block.14.item.2",
+      "text": "The investments made in the property, such as renovations and improvements"
+    },
+    {
+      "id": "block.14.item.3",
+      "text": "The selling price of the property"
+    },
+    {
+      "id": "block.14.item.4",
+      "text": "The costs associated with the sale, such as estate agent commissions"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Deduction of costs from the capital gain"
+    },
+    {
+      "id": "block.16.text",
+      "text": "We can reduce the capital gain by certain costs. This lowers the tax to be paid. Deductible costs include:"
+    },
+    {
+      "id": "block.17.item.0",
+      "text": "Acquisition costs, such as the IMT paid on purchase"
+    },
+    {
+      "id": "block.17.item.1",
+      "text": "Selling costs, including estate agent commissions"
+    },
+    {
+      "id": "block.17.item.2",
+      "text": "Expenses on property improvements, provided they are duly documented. Keeping accurate records of all costs is crucial. This way, we can deduct all eligible costs."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Municipal Tax on Onerous Property Transfers (IMT)"
+    },
+    {
+      "id": "block.19.text",
+      "text": "When you buy or sell a property in Portugal, IMT is a tax to consider. This tax is charged on the transfer of property. It is crucial in the buying and selling process."
+    },
+    {
+      "id": "block.20.text",
+      "text": "IMT is calculated on the value of the property. It varies depending on whether the buyer is a new buyer or not. Understanding IMT helps you make better decisions."
+    },
+    {
+      "id": "block.21.text",
+      "text": "What is IMT?"
+    },
+    {
+      "id": "block.22.text",
+      "text": "IMT applies to the transfer of property, such as buying and selling. It is a municipal tax, charged by the local authorities."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Rates applicable to IMT"
+    },
+    {
+      "id": "block.24.text",
+      "text": "IMT rates change with the value of the property and the buyer's situation. For example, new buyers may have reduced rates or exemptions. See the applicable rates:"
+    },
+    {
+      "id": "block.25.item.0",
+      "text": "Up to 92,407 euros: 0%"
+    },
+    {
+      "id": "block.25.item.1",
+      "text": "From 92,407 euros to 126,403 euros: 2%"
+    },
+    {
+      "id": "block.25.item.2",
+      "text": "From 126,403 euros to 172,348 euros: 5%"
+    },
+    {
+      "id": "block.25.item.3",
+      "text": "From 172,348 euros to 287,213 euros: 7%"
+    },
+    {
+      "id": "block.25.item.4",
+      "text": "From 287,213 euros to 574,323 euros: 8%"
+    },
+    {
+      "id": "block.25.item.5",
+      "text": "Above 574,323 euros: 8% on the total value"
+    },
+    {
+      "id": "block.26.text",
+      "text": "Exemptions and reductions from IMT"
+    },
+    {
+      "id": "block.27.text",
+      "text": "In some cases, the buyer may be exempt from or have a reduction in IMT. For example, new buyers may have exemptions or reductions. This depends on the laws in force. It is important to consult a professional. This way, you will know whether the IMT exemption or reduction applies to you."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Stamp Duty on the Sale of Property"
+    },
+    {
+      "id": "block.29.text",
+      "text": "When you decide to sell your home in Portugal, it is crucial to understand all the costs involved. This includes Stamp Duty (Imposto do Selo). This tax is one of the expenses you need to consider when calculating the total cost of the transaction."
+    },
+    {
+      "id": "block.30.text",
+      "text": "What is Stamp Duty?"
+    },
+    {
+      "id": "block.31.text",
+      "text": "Stamp Duty (Imposto do Selo), also known as imposto de selo or stamp duty, is a tax on legal acts. It is calculated on the basis of the transaction value. The rate applied may vary depending on the type of act and the amount involved."
+    },
+    {
+      "id": "block.32.text",
+      "text": "How does it apply to the sale of a home?"
+    },
+    {
+      "id": "block.33.text",
+      "text": "When selling a home, Stamp Duty is applied to the deed of sale. This is the document that formalises the transfer of ownership. The Stamp Duty rate for the sale of property is generally 0.8% of the sale value. For example, if you sell your home for 200,000, the Stamp Duty would be 1,600. This is because it is 0.8% of 200,000. This tax is paid by the buyer. But it is a cost that you, as the seller, should take into account when negotiating the sale price."
+    },
+    {
+      "id": "block.34.item.0",
+      "text": "Stamp Duty is calculated on the basis of the sale value of the property."
+    },
+    {
+      "id": "block.34.item.1",
+      "text": "The rate applied is 0.8% of the transaction value."
+    },
+    {
+      "id": "block.34.item.2",
+      "text": "This tax is paid by the buyer, but it influences the sale price."
+    },
+    {
+      "id": "block.35.text",
+      "text": "By understanding how Stamp Duty works, you can make more informed decisions when selling your home in Portugal. It is always advisable to consult a professional. This way, you can obtain personalised advice on the taxes involved in selling your property."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Personal Income Tax (IRS) and the Sale of Property"
+    },
+    {
+      "id": "block.37.text",
+      "text": "It is essential to know how IRS applies to the sale of property. When you sell a property, the profits generated are taxed by IRS."
+    },
+    {
+      "id": "block.38.text",
+      "text": "How does IRS apply to capital gains (mais-valia)?"
+    },
+    {
+      "id": "block.39.text",
+      "text": "IRS covers the capital gain (mais-valia) from the sale of a property. The capital gain is the difference between the sale price and the purchase price. It also includes the costs of the sale."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Example of Capital Gain Calculation:"
+    },
+    {
+      "id": "block.41.line.0.part.0",
+      "text": "Description"
+    },
+    {
+      "id": "block.41.line.0.part.2",
+      "text": "Value ()"
+    },
+    {
+      "id": "block.41.line.1.part.0",
+      "text": "Acquisition Value"
+    },
+    {
+      "id": "block.41.line.1.part.2",
+      "text": "100,000"
+    },
+    {
+      "id": "block.41.line.2.part.0",
+      "text": "Associated Costs"
+    },
+    {
+      "id": "block.41.line.2.part.2",
+      "text": "5,000"
+    },
+    {
+      "id": "block.41.line.3.part.0",
+      "text": "Sale Value"
+    },
+    {
+      "id": "block.41.line.3.part.2",
+      "text": "150,000"
+    },
+    {
+      "id": "block.41.line.4.part.0",
+      "text": "Capital Gain"
+    },
+    {
+      "id": "block.41.line.4.part.2",
+      "text": "45,000"
+    },
+    {
+      "id": "block.42.text",
+      "text": "IRS Declaration and Property Sales"
+    },
+    {
+      "id": "block.43.text",
+      "text": "It is mandatory to declare profits from the sale of property in the IRS. The declaration must be made with all the details of the transaction."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Understanding IRS on property sales helps you plan your finances better. In this way, it helps you avoid unpleasant surprises in your IRS declaration."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Tax Exemptions on the Sale of a Home"
+    },
+    {
+      "id": "block.46.text",
+      "text": "When selling your home in Portugal, it is essential to know about tax exemptions. Some exemptions may apply to capital gains tax and to IMT. This depends on the circumstances of the sale, such as whether you reinvest in another property."
+    },
+    {
+      "id": "block.47.text",
+      "text": "When can you be exempt from capital gains tax?"
+    },
+    {
+      "id": "block.48.text",
+      "text": "The capital gains exemption applies in specific situations. For example, if you sell your home and buy another in Portugal. Check whether you meet the requirements of Portuguese law."
+    },
+    {
+      "id": "block.49.text",
+      "text": "Other situations may also be exempt. This includes the sale of one's own home, provided certain requirements are met. This may depend on the seller's age or the destination of the sale proceeds."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Requirements for IMT Exemption"
+    },
+    {
+      "id": "block.51.text",
+      "text": "IMT is a municipal tax on the transfer of property. However, there are cases where you may not have to pay IMT. One of the main requirements is that the acquisition is considered a permanent primary residence."
+    },
+    {
+      "id": "block.52.text",
+      "text": "To be eligible for the IMT exemption, you must follow the requirements of the law. This includes the use of the property, the buyer's residence and other specific criteria."
+    },
+    {
+      "id": "block.53.text",
+      "text": "It is advisable to consult a tax professional to understand the tax exemptions on the sale of your home. They can help you understand the complexities of Portuguese tax legislation. In this way, you can make the most of the exemptions available."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Additional Costs to Consider When Selling a Home"
+    },
+    {
+      "id": "block.55.text",
+      "text": "In addition to taxes, there are other costs when selling a home. These costs can significantly change your budget. For this reason, it is essential to be well informed."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Lawyer's Fees"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Lawyer's fees are a significant cost when selling your home. The lawyer helps with drawing up the deed of sale and takes care of the legal aspects."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Fees vary depending on the complexity of the case and the lawyer's rates. It is good to request quotes from several lawyers to compare."
+    },
+    {
+      "id": "block.59.text",
+      "text": "Estate Agent Commissions"
+    },
+    {
+      "id": "block.60.text",
+      "text": "If you use an estate agent, you will have to pay a commission. This commission is usually 3% to 5% of the sale value."
+    },
+    {
+      "id": "block.61.text",
+      "text": "The table below shows how commissions are calculated:"
+    },
+    {
+      "id": "block.62.line.0.part.0",
+      "text": "Sale Value ()"
+    },
+    {
+      "id": "block.62.line.0.part.2",
+      "text": "Commission (%)"
+    },
+    {
+      "id": "block.62.line.0.part.4",
+      "text": "Commission Amount ()"
+    },
+    {
+      "id": "block.62.line.1.part.0",
+      "text": "100,000"
+    },
+    {
+      "id": "block.62.line.1.part.2",
+      "text": "3%"
+    },
+    {
+      "id": "block.62.line.1.part.4",
+      "text": "3,000"
+    },
+    {
+      "id": "block.62.line.2.part.0",
+      "text": "200,000"
+    },
+    {
+      "id": "block.62.line.2.part.2",
+      "text": "4%"
+    },
+    {
+      "id": "block.62.line.2.part.4",
+      "text": "8,000"
+    },
+    {
+      "id": "block.63.line.0.part.0",
+      "text": "Sale Value ()"
+    },
+    {
+      "id": "block.63.line.0.part.2",
+      "text": "Commission (%)"
+    },
+    {
+      "id": "block.63.line.0.part.4",
+      "text": "Commission Amount ()"
+    },
+    {
+      "id": "block.63.line.1.part.0",
+      "text": "300,000"
+    },
+    {
+      "id": "block.63.line.1.part.2",
+      "text": "5%"
+    },
+    {
+      "id": "block.63.line.1.part.4",
+      "text": "15,000"
+    },
+    {
+      "id": "block.64.text",
+      "text": "It is important to discuss the commission rate with the agent. It is also worth knowing which services are included in this rate."
+    },
+    {
+      "id": "block.65.text",
+      "text": "The Role of the Deed in the Sale of Property"
+    },
+    {
+      "id": "block.66.text",
+      "text": "The deed of sale is a legal document. It formalises the transfer of a property. This document is essential, as it ensures that the sale complies with the law."
+    },
+    {
+      "id": "block.67.text",
+      "text": "What is a deed of sale?"
+    },
+    {
+      "id": "block.68.text",
+      "text": "A deed of sale is a notarial act. It confirms the sale of a property and transfers ownership to the buyer. A notary prepares this document, which sets out the details of the transaction, such as the price and the parties involved."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Taxes payable on the deed"
+    },
+    {
+      "id": "block.70.text",
+      "text": "On the deed of sale, one applicable tax is Stamp Duty (Imposto do Selo). This tax is charged on the value of the transaction. It is calculated using a specific rate."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Here is a table with examples of Stamp Duty rates:"
+    },
+    {
+      "id": "block.72.line.0.part.0",
+      "text": "Transaction Value ()"
+    },
+    {
+      "id": "block.72.line.0.part.2",
+      "text": "Stamp Duty Rate (%)"
+    },
+    {
+      "id": "block.72.line.0.part.4",
+      "text": "Stamp Duty ()"
+    },
+    {
+      "id": "block.72.line.1.part.0",
+      "text": "Up to 100,000"
+    },
+    {
+      "id": "block.72.line.1.part.2",
+      "text": "0.3%"
+    },
+    {
+      "id": "block.72.line.1.part.4",
+      "text": "Up to 300"
+    },
+    {
+      "id": "block.72.line.2.part.0",
+      "text": "From 100,001 to 500,000"
+    },
+    {
+      "id": "block.72.line.2.part.2",
+      "text": "0.4%"
+    },
+    {
+      "id": "block.72.line.2.part.4",
+      "text": "400 to 2,000"
+    },
+    {
+      "id": "block.72.line.3.part.0",
+      "text": "Above 500,000"
+    },
+    {
+      "id": "block.72.line.3.part.2",
+      "text": "0.5%"
+    },
+    {
+      "id": "block.72.line.3.part.4",
+      "text": "Above 2,500"
+    },
+    {
+      "id": "block.73.text",
+      "text": "It is important to know that these rates may change. For this reason, it is best to speak with a professional to obtain the most up-to-date information."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Deadlines for Paying Taxes"
+    },
+    {
+      "id": "block.75.text",
+      "text": "It is very important to know when to pay taxes in order to avoid problems. Selling a house in Portugal entails several tax obligations. Meeting the deadlines is essential for a process without complications."
+    },
+    {
+      "id": "block.76.text",
+      "text": "When should taxes be paid?"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Taxes on the sale of a house must be paid within the deadlines set by the Tax Authority (Autoridade Tributária). IMT (Municipal Tax on Onerous Property Transfers) and Stamp Duty (Imposto do Selo) are paid at the signing of the deed. The capital gain is declared and paid in the following year's IRS (personal income tax) return."
+    },
+    {
+      "id": "block.78.item.0",
+      "text": "IMT is paid at the signing of the deed."
+    },
+    {
+      "id": "block.78.item.1",
+      "text": "Stamp Duty is also paid at the signing of the deed."
+    },
+    {
+      "id": "block.78.item.2",
+      "text": "The capital gain is declared and paid in the following year's IRS return."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Consequences of Late Payment"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Paying taxes late can cause serious problems. The Tax Authority may charge interest and fines. For this reason, it is essential to plan ahead and pay taxes on time."
+    },
+    {
+      "id": "block.81.text",
+      "text": "1 Late-payment interest on the outstanding amount. 2 Fines for non-payment or late payment. 3 Seizure of assets in extreme cases."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Knowing the deadlines and the consequences of late payment helps you manage the taxes on the sale of a house in Portugal effectively."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Tax Planning When Selling a Property"
+    },
+    {
+      "id": "block.84.text",
+      "text": "When selling a property, it is crucial to consider tax planning. This helps to reduce taxes. Good planning can significantly increase your earnings."
+    },
+    {
+      "id": "block.85.text",
+      "text": "The Importance of Tax Planning"
+    },
+    {
+      "id": "block.86.text",
+      "text": "Tax planning is essential for managing the taxes on the sale of a property. Without planning, you may lose a great deal of money to taxes."
+    },
+    {
+      "id": "block.87.text",
+      "text": "A major benefit of tax planning is finding ways to pay less tax. This can be done by using exemptions or deductions."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Strategies for Minimising Taxes"
+    },
+    {
+      "id": "block.89.text",
+      "text": "There are several strategies for paying less tax on the sale of a property. One good option is to reinvest the money in another property. This may give rise to tax exemptions or reductions."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Another strategy is to use deductions to reduce the capital gain. These may include selling costs, such as lawyers' fees."
+    },
+    {
+      "id": "block.91.line.0.part.0",
+      "text": "Strategy"
+    },
+    {
+      "id": "block.91.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.91.line.0.part.4",
+      "text": "Benefit"
+    },
+    {
+      "id": "block.91.line.1.part.0",
+      "text": "Reinvestment"
+    },
+    {
+      "id": "block.91.line.1.part.2",
+      "text": "Tax exemption or reduction"
+    },
+    {
+      "id": "block.91.line.2.part.2",
+      "text": "Reinvest the sale proceeds in another"
+    },
+    {
+      "id": "block.91.line.3.part.0",
+      "text": "Deductions"
+    },
+    {
+      "id": "block.91.line.3.part.2",
+      "text": "property"
+    },
+    {
+      "id": "block.91.line.3.part.4",
+      "text": "Reduction of the tax burden"
+    },
+    {
+      "id": "block.92.line.0.part.2",
+      "text": "Use deductions to reduce the"
+    },
+    {
+      "id": "block.92.line.1.part.2",
+      "text": "capital gain"
+    },
+    {
+      "id": "block.93.text",
+      "text": "By considering these strategies and seeking the help of a professional, you can improve your tax planning. In this way, you minimise the taxes on the sale of your property."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Sale of Inherited Properties"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Selling an inherited property has important tax implications. It is essential to understand these issues to avoid unpleasant surprises. The sale of inherited properties is subject to tax rules that may change your financial situation."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Taxes on the Sale of an Inheritance"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Selling an inherited property gives rise to tax on the capital gain. This tax is based on the profit from the sale. It is crucial to calculate this profit in order to know how much tax you will have to pay."
+    },
+    {
+      "id": "block.98.text",
+      "text": "The capital gains tax is calculated as the difference between the sale value and the acquisition value. If the property was inherited, the acquisition value is the value of the property on the date of death of the previous owner."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Differences in Applicable Rates"
+    },
+    {
+      "id": "block.100.text",
+      "text": "The tax rates for the sale of inherited properties vary according to several factors. These include your tax situation and how long the property was held."
+    },
+    {
+      "id": "block.101.line.0.part.0",
+      "text": "Holding Period"
+    },
+    {
+      "id": "block.101.line.0.part.2",
+      "text": "Tax Rate"
+    },
+    {
+      "id": "block.101.line.1.part.0",
+      "text": "Up to 1 year"
+    },
+    {
+      "id": "block.101.line.1.part.2",
+      "text": "28%"
+    },
+    {
+      "id": "block.101.line.2.part.0",
+      "text": "Between 1 and 2 years"
+    },
+    {
+      "id": "block.101.line.2.part.2",
+      "text": "23%"
+    },
+    {
+      "id": "block.101.line.3.part.0",
+      "text": "More than 2 years"
+    },
+    {
+      "id": "block.101.line.3.part.2",
+      "text": "Up to 14.4% with devaluation coefficients"
+    },
+    {
+      "id": "block.102.text",
+      "text": "There are devaluation coefficients that can reduce the value of the capital gain. This reduces the tax payable. In addition, certain exemptions or reductions may apply depending on your situation."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Understanding the tax implications of selling inherited properties helps you make more informed decisions. This can help reduce the tax burden."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Documentation Required for the Sale"
+    },
+    {
+      "id": "block.105.text",
+      "text": "When you decide to sell your home in Portugal, it is crucial to have all the necessary documentation in order. This not only facilitates the sale process but also helps avoid legal and tax problems."
+    },
+    {
+      "id": "block.106.text",
+      "text": "List of Mandatory Documents"
+    },
+    {
+      "id": "block.107.text",
+      "text": "To sell a property in Portugal, you will need to gather several important documents. Here is a list of the most common ones:"
+    },
+    {
+      "id": "block.108.item.0",
+      "text": "Deed of purchase of the property"
+    },
+    {
+      "id": "block.108.item.1",
+      "text": "Land registry certificate"
+    },
+    {
+      "id": "block.108.item.2",
+      "text": "Seller's identification document"
+    },
+    {
+      "id": "block.108.item.3",
+      "text": "Proof of payment of IMT (Imposto Municipal sobre Transmissões Onerosas de Imóveis)"
+    },
+    {
+      "id": "block.108.item.4",
+      "text": "IRS (Imposto sobre o Rendimento das Pessoas Singulares) tax return relating to the sale"
+    },
+    {
+      "id": "block.109.text",
+      "text": "How to Organise Your Documentation"
+    },
+    {
+      "id": "block.110.text",
+      "text": "Organising the necessary documentation is essential for an efficient sale. Here are some tips: 1 Check the authenticity of all documents. 2 Keep copies of all documents in a safe place. 3 Make sure all documents are up to date. The table below summarises the main documents required and their purposes:"
+    },
+    {
+      "id": "block.111.line.0.part.0",
+      "text": "Document"
+    },
+    {
+      "id": "block.111.line.0.part.2",
+      "text": "Purpose"
+    },
+    {
+      "id": "block.111.line.1.part.0",
+      "text": "Purchase deed"
+    },
+    {
+      "id": "block.111.line.1.part.2",
+      "text": "Proves ownership of the property"
+    },
+    {
+      "id": "block.111.line.2.part.0",
+      "text": "Land registry certificate"
+    },
+    {
+      "id": "block.111.line.2.part.2",
+      "text": "Provides information on the property's registration"
+    },
+    {
+      "id": "block.111.line.3.part.0",
+      "text": "Identification document"
+    },
+    {
+      "id": "block.111.line.3.part.2",
+      "text": "Identifies the seller"
+    },
+    {
+      "id": "block.112.text",
+      "text": "By having all the necessary documentation in order, you can ensure that the sale of your property is carried out efficiently and without legal complications."
+    },
+    {
+      "id": "block.113.text",
+      "text": "Property Registration and Taxes"
+    },
+    {
+      "id": "block.114.text",
+      "text": "Property registration is crucial for legalising ownership in Portugal. This process confirms ownership and influences the payment of taxes."
+    },
+    {
+      "id": "block.115.text",
+      "text": "What is land registration?"
+    },
+    {
+      "id": "block.116.text",
+      "text": "Land registration records information about properties. It includes who the owner is, where the property is located and what the property is. This registration is essential for legal certainty, avoiding disputes over ownership."
+    },
+    {
+      "id": "block.117.text",
+      "text": "When you register a property, you are ensuring that it is legally recognised. You need documents that prove your ownership and describe it in detail."
+    },
+    {
+      "id": "block.118.text",
+      "text": "The impact on tax payments"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Land registration affects the payment of taxes. It influences the value of the property for tax purposes. This can change the calculation of taxes such as the Municipal Property Transfer Tax (Imposto Municipal sobre Transmissões Onerosas de Imóveis, IMT) and other taxes related to property."
+    },
+    {
+      "id": "block.120.text",
+      "text": "An up-to-date land registration can reduce the tax burden in some situations. For example, when selling a property, the registered value helps to calculate the capital gain."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Keeping land registration up to date is essential. It avoids discrepancies between the values declared and the values paid. This helps to avoid problems with the tax authorities and ensures that you pay the correct tax."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Tax Advice When Selling Your Home"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Specialist tax advice can be essential for reducing taxes when selling your home. It helps you understand the Portuguese tax system. A consultant can provide personalised guidance to follow the laws and regulations."
+    },
+    {
+      "id": "block.124.text",
+      "text": "When should you seek a consultant?"
+    },
+    {
+      "id": "block.125.text",
+      "text": "Seek a tax consultant if you plan to sell your home and are not familiar with Portuguese tax laws. They help you find ways to reduce taxes. And they ensure that you take advantage of all deductions and exemptions."
+    },
+    {
+      "id": "block.126.text",
+      "text": "If the sale involves complex situations, such as inheritance or the winding up of a company, a consultant is crucial. They help you understand these situations. And they ensure that you comply with all your tax obligations."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Benefits of professional consultancy"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Professional tax advice brings many benefits. It helps reduce taxes and ensures that you are complying with tax laws. In addition, it reduces the stress of selling the house."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Working with a tax adviser ensures informed decisions. This can result in significant savings. And it makes the selling experience smoother."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Conclusion on Taxes on the Sale of the House"
+    },
+    {
+      "id": "block.131.text",
+      "text": "Selling a house in Portugal involves several taxes. These include capital gains tax (mais-valia), the Municipal Property Transfer Tax (IMT) and Stamp Duty."
+    },
+    {
+      "id": "block.132.text",
+      "text": "Main Taxes on the Sale of Property"
+    },
+    {
+      "id": "block.133.text",
+      "text": "These taxes significantly affect the sale of property. Capital gains tax is charged on the profit from the sale. IMT, on the other hand, is based on the value of the transaction. Stamp Duty, meanwhile, applies to deeds and other legal acts."
+    },
+    {
+      "id": "block.134.text",
+      "text": "The Importance of Being Informed"
+    },
+    {
+      "id": "block.135.text",
+      "text": "Being well informed about these taxes is essential. This helps to avoid unpleasant surprises. In addition, it allows for a more effective navigation of the sales process. For this reason, it is important to consult a professional. They can provide guidance tailored to your situation."
+    },
+    {
+      "id": "block.136.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.137.text",
+      "text": "What taxes must be paid when selling a house in Portugal?"
+    },
+    {
+      "id": "block.138.text",
+      "text": "The taxes include capital gains tax. IMT does not apply directly to the seller, but rather to the buyer. There is also Stamp Duty."
+    },
+    {
+      "id": "block.139.text",
+      "text": "What is capital gains (mais-valia) and how is it calculated?"
+    },
+    {
+      "id": "block.140.text",
+      "text": "Mais-valia is the profit from the sale of a property above the purchase price. It is calculated by subtracting the purchase price and certain costs from the sale price."
+    },
+    {
+      "id": "block.141.text",
+      "text": "How can I minimise taxes when selling my house?"
+    },
+    {
+      "id": "block.142.text",
+      "text": "To reduce taxes, you can reinvest the sale proceeds in another property. You can also make use of exemptions and reductions, such as those relating to inheritances or asset restructuring."
+    },
+    {
+      "id": "block.143.text",
+      "text": "What is the role of the deed in the sale of property?"
+    },
+    {
+      "id": "block.144.text",
+      "text": "The deed transfers ownership of the property. Stamp Duty is charged on it."
+    },
+    {
+      "id": "block.145.text",
+      "text": "What are the consequences of not paying taxes on time?"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Failing to pay taxes on time may result in penalties and fines."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Should I hire a tax adviser to help with the sale of my house?"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Yes, a tax adviser can help reduce taxes and ensure compliance with tax laws."
+    },
+    {
+      "id": "block.149.text",
+      "text": "What documents are required for the sale of a property?"
+    },
+    {
+      "id": "block.150.text",
+      "text": "The land registry certificate, the licence of use and the owner's identification documents are required."
+    },
+    {
+      "id": "block.151.text",
+      "text": "How does the land registry affect taxes?"
+    },
+    {
+      "id": "block.152.text",
+      "text": "The land registry is essential for legal ownership. It affects the value of the property for tax purposes."
+    },
+    {
+      "id": "block.153.text",
+      "text": "Can I be exempt from paying capital gains tax?"
+    },
+    {
+      "id": "block.154.text",
+      "text": "Yes, in cases of reinvestment or specific exemption situations."
+    },
+    {
+      "id": "block.155.text",
+      "text": "What is the impact of IRS on the sale of property?"
+    },
+    {
+      "id": "block.156.text",
+      "text": "IRS applies to the capital gain from the sale. It must be declared in the annual IRS return."
+    }
+  ]
+}

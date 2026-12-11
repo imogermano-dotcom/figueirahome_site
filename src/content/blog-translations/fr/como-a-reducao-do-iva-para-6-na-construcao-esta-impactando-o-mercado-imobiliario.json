@@ -1,0 +1,803 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "ef32166e4111b3fbc78d5fae7e8f6947155a71260649edab3d02d6624384aec6",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Marché immobilier"
+    },
+    {
+      "id": "meta.title",
+      "text": "Comment la baisse de la TVA à 6 % dans le secteur de la construction impacte le marché immobilier"
+    },
+    {
+      "id": "meta.description",
+      "text": "La baisse de la TVA à 6 % dans le secteur de la construction revêt une grande importance pour le marché immobilier portugais. Cette mesure vise à accroître la construction de nouveaux biens immobiliers. Ainsi, le pays compte davantage de logements."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Comment la baisse de la TVA à 6 % dans le secteur de la construction impacte le marché immobilier"
+    },
+    {
+      "id": "block.0.text",
+      "text": "La baisse de la TVA à 6 % dans le secteur de la construction revêt une grande importance pour le marché immobilier portugais. Ce changement vise à accroître la construction de nouveaux biens immobiliers. Ainsi, le pays compte davantage de logements. Vous souhaitez savoir comment ce changement affecte le marché immobilier ? Et quels en sont les avantages et les défis ? Examinons les implications et la manière dont il modifie la vente de logements au Portugal. Avec une TVA réduite, les promoteurs immobiliers lancent davantage de projets. Cela peut accroître l'offre de biens immobiliers à la vente. Cela peut rendre le logement plus accessible pour les acheteurs."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Qu'est-ce que la TVA de 6 % dans la construction ?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Comprendre la TVA de 6 % dans la construction est essentiel pour saisir le marché immobilier au Portugal. La TVA est un impôt sur la consommation de biens et de services. Au Portugal, le taux normal de TVA est de 23 %, mais il est désormais de 6 % dans le secteur de la construction."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Historique de la TVA dans la construction au Portugal"
+    },
+    {
+      "id": "block.4.text",
+      "text": "L'histoire de la TVA dans la construction au Portugal a beaucoup évolué au fil des années. À l'origine, la TVA était la même pour tous les secteurs, y compris la construction. Mais, pour soutenir le secteur immobilier, le gouvernement a commencé à envisager des taux moins élevés."
+    },
+    {
+      "id": "block.5.text",
+      "text": "En 2016, le Portugal a entrepris des réformes pour rendre le marché immobilier plus accessible. L'une d'elles a consisté à réduire la TVA applicable à la construction de logements."
+    },
+    {
+      "id": "block.6.line.0.part.0",
+      "text": "Année"
+    },
+    {
+      "id": "block.6.line.0.part.2",
+      "text": "Taux de TVA"
+    },
+    {
+      "id": "block.6.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.6.line.1.part.0",
+      "text": "2015"
+    },
+    {
+      "id": "block.6.line.1.part.2",
+      "text": "23 %"
+    },
+    {
+      "id": "block.6.line.1.part.4",
+      "text": "Taux normal appliqué à la construction"
+    },
+    {
+      "id": "block.6.line.2.part.0",
+      "text": "2016"
+    },
+    {
+      "id": "block.6.line.2.part.2",
+      "text": "10 %"
+    },
+    {
+      "id": "block.6.line.2.part.4",
+      "text": "Première réduction pour stimuler le secteur"
+    },
+    {
+      "id": "block.6.line.3.part.0",
+      "text": "2023"
+    },
+    {
+      "id": "block.6.line.3.part.2",
+      "text": "6 %"
+    },
+    {
+      "id": "block.6.line.3.part.4",
+      "text": "Réduction supplémentaire pour relancer le"
+    },
+    {
+      "id": "block.6.line.4.part.2",
+      "text": "marché"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Objectifs de la baisse de la TVA"
+    },
+    {
+      "id": "block.8.text",
+      "text": "L'objectif principal de la baisse de la TVA à 6 % est de stimuler le secteur de la construction. Cela devrait accroître l'offre de logements et rendre le marché plus accessible aux Portugais."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Cette mesure vise également à attirer davantage d'investisseurs et à dynamiser l'économie du pays."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Attentes du gouvernement"
+    },
+    {
+      "id": "block.11.text",
+      "text": "Le gouvernement espère que la baisse de la TVA à 6 % entraînera une forte hausse de la construction de logements neufs. Cela contribuerait à résoudre le problème du manque de logements sur le marché."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Par ailleurs, la mesure devrait améliorer l'économie, en créant des emplois et en favorisant la croissance."
+    },
+    {
+      "id": "block.13.text",
+      "text": "Avantages pour les acheteurs de logements"
+    },
+    {
+      "id": "block.14.text",
+      "text": "La baisse de la TVA à 6 % change la donne pour les personnes qui achètent un logement. Désormais, acheter un logement peut être plus facile et moins coûteux. Cela apporte de nombreux avantages aux acquéreurs."
+    },
+    {
+      "id": "block.15.text",
+      "text": "Réduction des coûts d'acquisition"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Avec une TVA réduite à 6 %, les coûts d'achat d'un logement diminuent. Cela rend l'achat d'un logement moins coûteux. Vous pouvez économiser beaucoup d'argent lors de l'achat de votre logement."
+    },
+    {
+      "id": "block.17.text",
+      "text": "Augmentation du pouvoir d'achat"
+    },
+    {
+      "id": "block.18.text",
+      "text": "Avec moins de coûts, vous disposez de davantage d'argent à dépenser. Cela signifie que vous pouvez acheter un logement plus grand ou doté des équipements que vous souhaitez. De plus, davantage de personnes peuvent vouloir acheter un logement, ce qui profite au marché."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Attraction de nouveaux investisseurs"
+    },
+    {
+      "id": "block.20.text",
+      "text": "Avec la TVA réduite, davantage d'investisseurs peuvent se tourner vers le marché. Les investisseurs étrangers comme nationaux peuvent y voir des avantages. Cela peut permettre au marché du logement de croître davantage."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Les avantages sont clairs : moins de coûts, davantage de pouvoir d'achat et davantage d'investisseurs. Cela rend le marché du logement plus dynamique et accessible à tous."
+    },
+    {
+      "id": "block.22.item.0",
+      "text": "Réduction des coûts d'acquisition de biens immobiliers"
+    },
+    {
+      "id": "block.22.item.1",
+      "text": "Augmentation du pouvoir d'achat des consommateurs"
+    },
+    {
+      "id": "block.22.item.2",
+      "text": "Attraction de nouveaux investisseurs sur le marché immobilier"
+    },
+    {
+      "id": "block.23.text",
+      "text": "Il est évident que la baisse de la TVA à 6 % profite au marché du logement. Êtes-vous prêt à saisir ces opportunités ?"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Impact sur la construction de nouveaux projets"
+    },
+    {
+      "id": "block.25.text",
+      "text": "La baisse de la TVA à 6 % transforme le marché immobilier portugais. Ce changement a apporté de grandes évolutions au secteur."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Stimulation de la construction de logements"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Avec la TVA à 6 %, les promoteurs immobiliers sont plus motivés. Ils développent davantage de biens résidentiels. Cela accroît l'offre de logements et dynamise le marché immobilier portugais. Des entreprises comme Alecrim RE sont à l'avant-garde de ce mouvement. Elles mettent en place plusieurs projets qui tirent profit de la baisse de la TVA."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Amélioration de la qualité des constructions"
+    },
+    {
+      "id": "block.29.text",
+      "text": "La TVA à 6 % permet d'investir davantage dans des matériaux de qualité. Cela améliore la qualité des constructions neuves. De plus, la concurrence entre les promoteurs immobiliers encourage l'innovation. Cela profite aux acheteurs, qui disposent d'options plus attrayantes et modernes."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Accélération des projets en suspens"
+    },
+    {
+      "id": "block.31.text",
+      "text": "De nombreux projets à l'arrêt progressent désormais avec la TVA à 6 %. Cela devrait accroître l'activité de la construction dans les prochains mois. Accélérer ces projets profite aux promoteurs immobiliers ainsi qu'à l'économie locale. Ils créent des emplois et stimulent d'autres secteurs."
+    },
+    {
+      "id": "block.32.text",
+      "text": "Effets sur le marché de la location"
+    },
+    {
+      "id": "block.33.text",
+      "text": "La baisse de la TVA à 6 % dans le secteur de la construction peut modifier en profondeur le marché de la location au Portugal. Avec davantage de biens construits, l'offre de logements à louer va augmenter."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Augmentation de l'offre de biens à louer"
+    },
+    {
+      "id": "block.35.text",
+      "text": "Avec la TVA réduite, davantage de biens seront construits. Cela signifie davantage de maisons et d'appartements à louer. Les locataires disposeront de plus de choix et de meilleures conditions."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Effets sur le loyer mensuel"
+    },
+    {
+      "id": "block.37.text",
+      "text": "Avec davantage de biens à louer, les loyers pourraient baisser. C'est une bonne nouvelle pour les personnes qui recherchent un logement dans les villes. Les évolutions de la législation sur le logement et de la fiscalité immobilière influent sur le prix des loyers. Propriétaires et locataires doivent rester attentifs à ces changements."
+    },
+    {
+      "id": "block.38.text",
+      "text": "Évolution du profil des locataires"
+    },
+    {
+      "id": "block.39.text",
+      "text": "Le marché de la location peut modifier le profil des locataires. Avec davantage de choix, les locataires sélectionnent mieux. Ils recherchent des logements qui répondent à leurs besoins et à leur budget. La réforme fiscale de 2026 pourrait apporter de nouveaux changements. Il est essentiel que chacun suive ces évolutions afin de s'adapter au marché."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Opportunités pour les entreprises de construction"
+    },
+    {
+      "id": "block.41.text",
+      "text": "Le nouveau taux de TVA de 6 % dans le secteur de la construction ouvre des perspectives de croissance pour les entreprises. Avec des coûts moins élevés, elles peuvent investir davantage dans le marketing. Elles peuvent également collaborer avec le gouvernement sur des projets et explorer de nouvelles activités."
+    },
+    {
+      "id": "block.42.text",
+      "text": "Stratégies de marketing pour le nouvel IVA"
+    },
+    {
+      "id": "block.43.text",
+      "text": "Les entreprises peuvent utiliser le taux réduit de l'IVA pour améliorer leurs stratégies de marketing. Cela comprend la publicité ciblée, les promotions et les événements de lancement. Alecrim RE, par exemple, promeut ses nouveaux projets grâce à cette réduction."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Collaboration avec le gouvernement"
+    },
+    {
+      "id": "block.45.text",
+      "text": "Travailler avec le gouvernement peut être bénéfique pour les deux parties. Les entreprises peuvent contribuer à des projets de logement social et d'infrastructures. Ce partenariat peut stimuler l'économie et améliorer la qualité de vie des citoyens."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Nouveaux modèles économiques"
+    },
+    {
+      "id": "block.47.text",
+      "text": "Avec le taux réduit de l'IVA, les entreprises créent de nouvelles activités. Elles proposent des services intégrés, des partenariats avec des organismes de financement et des projets durables. Ces innovations peuvent aider les entreprises à se démarquer et à attirer davantage de clients."
+    },
+    {
+      "id": "block.48.line.0.part.0",
+      "text": "Opportunités"
+    },
+    {
+      "id": "block.48.line.0.part.2",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.48.line.0.part.4",
+      "text": "Exemples"
+    },
+    {
+      "id": "block.48.line.1.part.0",
+      "text": "Stratégies de marketing"
+    },
+    {
+      "id": "block.48.line.1.part.2",
+      "text": "Hausse de la visibilité et attraction de nouveaux clients"
+    },
+    {
+      "id": "block.48.line.1.part.4",
+      "text": "Campagnes publicitaires, événements de lancement"
+    },
+    {
+      "id": "block.48.line.2.part.0",
+      "text": "Collaboration avec le gouvernement"
+    },
+    {
+      "id": "block.48.line.2.part.2",
+      "text": "Développement de projets communs, impulsion économique"
+    },
+    {
+      "id": "block.48.line.2.part.4",
+      "text": "Projets de logement social, infrastructures"
+    },
+    {
+      "id": "block.48.line.3.part.0",
+      "text": "Nouveaux modèles économiques"
+    },
+    {
+      "id": "block.48.line.3.part.2",
+      "text": "Diversification des services, renforcement de la compétitivité"
+    },
+    {
+      "id": "block.48.line.3.part.4",
+      "text": "Offres de services intégrés, financements attractifs"
+    },
+    {
+      "id": "block.52.text",
+      "text": "Qu'est-ce qui a changé dans la vente de biens immobiliers ?"
+    },
+    {
+      "id": "block.53.text",
+      "text": "La nouvelle politique de TVA modifie la vente de biens immobiliers au Portugal. Avec le taux réduit de 6 % appliqué à la construction, le marché évolue fortement."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Modifications des contrats de vente et d'achat"
+    },
+    {
+      "id": "block.55.text",
+      "text": "La réduction du taux de TVA à 6 % affecte les contrats de vente et d'achat. Les acquéreurs peuvent négocier de meilleurs prix grâce à des coûts moins élevés. Les contrats sont ainsi revus afin de refléter les nouvelles conditions du marché."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Les entreprises de construction adaptent également leur activité afin de profiter du nouvel IVA. Les biens immobiliers deviennent ainsi plus attractifs pour les acheteurs."
+    },
+    {
+      "id": "block.57.text",
+      "text": "Perspectives de valorisation immobilière"
+    },
+    {
+      "id": "block.58.text",
+      "text": "Avec le taux réduit de l'IVA, les perspectives de valorisation des biens immobiliers augmentent. Ces biens deviennent plus intéressants pour les acheteurs locaux et les investisseurs étrangers."
+    },
+    {
+      "id": "block.59.text",
+      "text": "Cette valorisation peut faire prendre de la valeur aux biens immobiliers au fil du temps. Elle profite aussi bien aux acheteurs qu'aux vendeurs."
+    },
+    {
+      "id": "block.60.text",
+      "text": "Hausse de l'intérêt des acheteurs étrangers"
+    },
+    {
+      "id": "block.61.text",
+      "text": "La réduction du taux de TVA à 6 % rend les biens immobiliers portugais plus compétitifs sur le marché international. Les acheteurs étrangers manifestent davantage d'intérêt pour l'acquisition de propriétés au Portugal."
+    },
+    {
+      "id": "block.62.text",
+      "text": "Cette hausse de l'intérêt peut faire progresser la demande de biens immobiliers. Elle peut stimuler encore davantage le marché immobilier."
+    },
+    {
+      "id": "block.63.text",
+      "text": "Le rôle des établissements de financement"
+    },
+    {
+      "id": "block.64.text",
+      "text": "La réduction de la TVA à 6 % dans la construction modifie les stratégies des établissements de financement. Ceux-ci adaptent leurs conditions de financement au marché. Cela permet de répondre aux besoins du marché immobilier."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Évolution des conditions de financement"
+    },
+    {
+      "id": "block.66.text",
+      "text": "Avec la TVA réduite, les établissements de financement proposent des conditions plus avantageuses. Ils accordent des taux d'intérêt plus bas et des délais de remboursement flexibles. Cela rend l'achat de biens immobiliers plus accessible. Ces changements visent à stimuler le marché immobilier. Ils ont pour but de faciliter l'achat de biens immobiliers dans de bonnes conditions de financement."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Produits financiers adaptés"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Les établissements de financement créent également de nouveaux produits financiers. Ils sont conçus pour répondre aux besoins de différents acheteurs et investisseurs. Cela inclut des solutions personnalisées pour chaque cas. Ces produits contribuent à dynamiser l'investissement immobilier. Ils soutiennent aussi bien les personnes qui achètent pour la première fois que les investisseurs plus expérimentés."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Suivi de l'évolution du marché"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Par ailleurs, les établissements de financement suivent de près le marché immobilier. Ils ajustent leurs stratégies de financement au fil des évolutions du marché. Cela leur permet de continuer à proposer des produits et services pertinents. En suivant le marché, les établissements de financement peuvent répondre à l'évolution des besoins des acheteurs et des investisseurs. Ils restent ainsi pertinents sur le marché immobilier."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Défis de la mise en œuvre de la TVA à 6 %"
+    },
+    {
+      "id": "block.72.text",
+      "text": "Le passage à la TVA à 6 % dans la construction présente des défis. Si l'objectif est d'aider le marché immobilier, la mise en pratique se heurte à de nombreux obstacles."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Difficultés administratives"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Une difficulté majeure consiste à adapter les systèmes de facturation et de comptabilité aux nouvelles règles de TVA. Les entreprises doivent mettre à jour leurs processus pour respecter la loi. L'Autorité fiscale et douanière (AT) doit fournir des orientations claires. Cela permet d'éviter les malentendus et de garantir que chacun respecte ses obligations."
+    },
+    {
+      "id": "block.75.text",
+      "text": "Adaptation des entreprises du secteur"
+    },
+    {
+      "id": "block.76.text",
+      "text": "Les entreprises du secteur de la construction doivent s'adapter rapidement aux nouvelles règles de la TVA à 6 %. Cela implique de revoir les contrats, d'ajuster les devis et de former le personnel. Il est également nécessaire de modifier les stratégies de marketing et de vente. La réduction de la TVA peut modifier la demande de biens immobiliers, ce qui affectera les activités."
+    },
+    {
+      "id": "block.77.text",
+      "text": "Abus potentiels et contrôle fiscal"
+    },
+    {
+      "id": "block.78.text",
+      "text": "Avec la TVA réduite, le risque d'abus existe, notamment de fausses déclarations de valeur. Il est essentiel de disposer d'un contrôle fiscal efficace pour éviter ces problèmes. L'AT doit réaliser des audits réguliers et sanctionner les fraudes. Les entreprises doivent agir avec transparence et éthique, en aidant les autorités fiscales à préserver l'intégrité du système."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Perspectives à long terme pour le marché immobilier"
+    },
+    {
+      "id": "block.80.text",
+      "text": "L'avenir du marché immobilier au Portugal est lié aux politiques publiques. La réduction de la TVA à 6 % dans la construction en est un exemple. Cette mesure affecte l'économie à court terme et produit des effets à long terme."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Pérennité de la TVA réduite"
+    },
+    {
+      "id": "block.82.text",
+      "text": "La pérennité de la TVA réduite est cruciale pour le marché immobilier. Il est important que le gouvernement concilie la réduction d'impôts avec les recettes destinées aux services publics. La stabilité fiscale attire les investissements et favorise la croissance du secteur immobilier."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Effets sur le marché du travail"
+    },
+    {
+      "id": "block.84.text",
+      "text": "La réduction de la TVA à 6 % dans la construction a un impact sur le marché du travail. La demande de main-d'œuvre qualifiée augmente, ce qui pourrait réduire le chômage."
+    },
+    {
+      "id": "block.85.text",
+      "text": "Les emplois ne concernent pas seulement la construction. Les services comme l'architecture et le design se développent également."
+    },
+    {
+      "id": "block.86.text",
+      "text": "Tendances futures du secteur immobilier"
+    },
+    {
+      "id": "block.87.text",
+      "text": "À l'avenir, plusieurs tendances pourraient apparaître dans le secteur immobilier au Portugal. La demande de logements durables et l'adoption de technologies innovantes en sont des exemples."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Voici un tableau présentant les principales tendances :"
+    },
+    {
+      "id": "block.89.line.0.part.0",
+      "text": "Tendance"
+    },
+    {
+      "id": "block.89.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.89.line.0.part.4",
+      "text": "Impact"
+    },
+    {
+      "id": "block.89.line.1.part.0",
+      "text": "Logement durable"
+    },
+    {
+      "id": "block.89.line.1.part.2",
+      "text": "Réduction de l'impact environnemental"
+    },
+    {
+      "id": "block.89.line.2.part.2",
+      "text": "Construction de maisons écologiques et"
+    },
+    {
+      "id": "block.89.line.3.part.0",
+      "text": "Technologie dans la construction"
+    },
+    {
+      "id": "block.89.line.3.part.2",
+      "text": "économes en énergie"
+    },
+    {
+      "id": "block.89.line.3.part.4",
+      "text": "Amélioration de l'efficacité et réduction des"
+    },
+    {
+      "id": "block.89.line.4.part.2",
+      "text": "coûts"
+    },
+    {
+      "id": "block.89.line.5.part.2",
+      "text": "Intégration de technologies comme le BIM et"
+    },
+    {
+      "id": "block.89.line.6.part.2",
+      "text": "la construction modulaire"
+    },
+    {
+      "id": "block.90.text",
+      "text": "En résumé, l'avenir du marché immobilier au Portugal dépend de plusieurs facteurs. La pérennité de la TVA réduite, les effets sur le marché du travail et les tendances futures sont essentiels. Il est crucial que chacun soit prêt à ces changements et saisisse les opportunités."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Conclusion : L'avenir de la construction et du logement au Portugal"
+    },
+    {
+      "id": "block.92.text",
+      "text": "La réduction de la TVA sur la construction transforme le marché immobilier. Cette mesure aide les acheteurs et encourage la construction de nouveaux projets."
+    },
+    {
+      "id": "block.93.text",
+      "text": "Synthèse des avantages et des défis"
+    },
+    {
+      "id": "block.94.text",
+      "text": "La TVA a été ramenée à 6 %, ce qui apporte des avantages. Les acheteurs paient moins et la construction augmente. Mais il existe des défis, comme l'adaptation des entreprises et le contrôle des abus fiscaux."
+    },
+    {
+      "id": "block.95.text",
+      "text": "Il est essentiel que les acheteurs et les investisseurs restent attentifs. Ils doivent saisir les nouvelles opportunités. Consultez le tableau ci-dessous pour mieux comprendre :"
+    },
+    {
+      "id": "block.96.line.0.part.0",
+      "text": "Avantages"
+    },
+    {
+      "id": "block.96.line.0.part.2",
+      "text": "Défis"
+    },
+    {
+      "id": "block.96.line.1.part.0",
+      "text": "Réduction des coûts pour les acheteurs"
+    },
+    {
+      "id": "block.96.line.1.part.2",
+      "text": "Adaptation des entreprises du secteur"
+    },
+    {
+      "id": "block.96.line.2.part.0",
+      "text": "Encouragement à la construction de nouveaux projets"
+    },
+    {
+      "id": "block.96.line.2.part.2",
+      "text": "Contrôle fiscal pour éviter les abus"
+    },
+    {
+      "id": "block.96.line.3.part.0",
+      "text": "Hausse du pouvoir d'achat"
+    },
+    {
+      "id": "block.96.line.3.part.2",
+      "text": "Hausses de prix possibles en raison de la demande"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Appel à l'action pour les acheteurs et les investisseurs"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Si vous envisagez d'acheter ou d'investir dans le logement, c'est maintenant le moment. Avec la TVA à 6 %, les prix sont plus bas. Et avec davantage de construction, le marché offre plus de choix."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Vérifiez les conditions de financement et consultez un spécialiste pour prendre de bonnes décisions."
+    },
+    {
+      "id": "block.100.text",
+      "text": "Réflexions finales sur le marché"
+    },
+    {
+      "id": "block.101.text",
+      "text": "Le marché immobilier au Portugal semble avoir un avenir prometteur avec la TVA à 6 %. On s'attend à davantage de construction et à plus de biens à vendre et à louer."
+    },
+    {
+      "id": "block.102.text",
+      "text": "Suivez les tendances du marché et adaptez vos stratégies si nécessaire afin de saisir les opportunités."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Cas de réussite : projets exemplaires avec une TVA à 6 %"
+    },
+    {
+      "id": "block.104.text",
+      "text": "Dans tout le pays, des projets exemplaires voient le jour. Ils bénéficient de la réduction de la TVA à 6 %. Cette mesure gouvernementale a un fort impact sur le marché immobilier."
+    },
+    {
+      "id": "block.105.text",
+      "text": "Il encourage la construction de nouveaux logements résidentiels. Il revitalise également le secteur."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Exemples de projets immobiliers résidentiels"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Alecrim RE mène avec succès plusieurs projets immobiliers résidentiels. Elle profite de la baisse de la TVA à 6 %."
+    },
+    {
+      "id": "block.108.text",
+      "text": "Ces projets permettent de proposer des logements abordables. Ils contribuent également à la croissance économique de la région."
+    },
+    {
+      "id": "block.109.text",
+      "text": "L'un des exemples remarquables est le développement d'ensembles résidentiels durables. Ils ne répondent pas seulement aux besoins en logement. Ils intègrent aussi des pratiques de construction écologique."
+    },
+    {
+      "id": "block.110.text",
+      "text": "Témoignages de clients"
+    },
+    {
+      "id": "block.111.text",
+      "text": "Les clients se déclarent satisfaits des nouveaux projets immobiliers résidentiels. La baisse de la TVA à 6 % a permis à un plus grand nombre de personnes d'acquérir des logements de qualité à des prix plus abordables."
+    },
+    {
+      "id": "block.112.text",
+      "text": "« La baisse de la TVA a été un facteur déterminant dans notre choix d'acheter une maison neuve. Nous pouvons désormais profiter d'un logement confortable et moderne. » ­ Client satisfait."
+    },
+    {
+      "id": "block.113.text",
+      "text": "Impact social et économique"
+    },
+    {
+      "id": "block.114.text",
+      "text": "L'impact de la baisse de la TVA à 6 % dépasse le marché immobilier. Elle crée des emplois, stimule l'économie locale et améliore la qualité de vie des habitants."
+    },
+    {
+      "id": "block.115.text",
+      "text": "À long terme, ces projets devraient contribuer de manière significative au développement durable du pays."
+    },
+    {
+      "id": "block.116.text",
+      "text": "Ressources complémentaires pour acheteurs et investisseurs"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Pour bien évoluer sur le marché immobilier portugais, il est essentiel de disposer de ressources complémentaires. Avec la TVA réduite à 6 % sur la construction, de nouvelles opportunités apparaissent. Celles-ci peuvent être exploitées grâce aux informations et aux outils adaptés."
+    },
+    {
+      "id": "block.118.text",
+      "text": "Liens utiles et guides"
+    },
+    {
+      "id": "block.119.text",
+      "text": "De nombreuses ressources en ligne aident les acheteurs et les investisseurs. Elles permettent de mieux comprendre le marché du logement à la vente et du logement à la location. Des guides pratiques expliquent comment tirer parti des avantages fiscaux immobiliers sur des sites spécialisés."
+    },
+    {
+      "id": "block.120.text",
+      "text": "Ces ressources comprennent des calculateurs de location et des guides d'achat. On y trouve aussi des informations sur les programmes de financement. De plus, de nombreux sites proposent des analyses de marché et des prévisions pour aider à la prise de décision."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Organisations de soutien au secteur immobilier"
+    },
+    {
+      "id": "block.122.text",
+      "text": "De nombreuses organisations soutiennent les professionnels et les investisseurs du secteur immobilier. Elles publient des rapports de marché, organisent des événements et proposent des formations et un accompagnement juridique. Des organisations comme l'Association portugaise des promoteurs et constructeurs (APPC) et l'Association des professionnels de l'immobilier du Portugal (AIP) sont très importantes. Elles promeuvent le secteur et défendent les intérêts de leurs membres."
+    },
+    {
+      "id": "block.123.text",
+      "text": "Événements et conférences du secteur"
+    },
+    {
+      "id": "block.124.text",
+      "text": "Participer à des événements et à des conférences du secteur immobilier est très utile. Ils vous permettent de rester informé des dernières tendances et opportunités. Ces événements offrent des opportunités de réseautage et l'accès à des experts. Les conférences sur le marché du logement à la vente et du logement à la location sont particulièrement pertinentes. Elles apportent des analyses précieuses et permettent aux participants d'entrer en contact avec d'autres professionnels et investisseurs."
+    },
+    {
+      "id": "block.125.text",
+      "text": "Comment suivre les évolutions du marché immobilier"
+    },
+    {
+      "id": "block.126.text",
+      "text": "Pour rester au fait des actualités du marché immobilier au Portugal, il est essentiel d'avoir accès à des informations récentes. Cela inclut des analyses spécialisées sur la baisse de la TVA à 6 % dans la construction."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Plateformes d'information et d'analyse"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Plusieurs plateformes fournissent des données et des analyses sur le marché immobilier. Elles aident à comprendre les tendances et les évolutions du secteur du logement à la vente."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Réseaux sociaux et communautés en ligne"
+    },
+    {
+      "id": "block.130.text",
+      "text": "Les réseaux sociaux et les communautés en ligne sont d'excellents moyens de s'informer sur le marché immobilier. Ils permettent d'échanger avec des experts et d'autres personnes intéressées par la TVA à 6 % sur la construction et par le marché immobilier portugais."
+    },
+    {
+      "id": "block.131.text",
+      "text": "Le rôle de la presse spécialisée"
+    },
+    {
+      "id": "block.132.text",
+      "text": "La presse spécialisée joue un rôle très important dans la diffusion des actualités et des analyses du marché immobilier. Elle constitue une source fiable pour comprendre les évolutions de la TVA dans la construction et d'autres facteurs importants. En utilisant ces sources d'information, vous serez en mesure de prendre des décisions éclairées sur le marché immobilier."
+    },
+    {
+      "id": "block.133.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.134.text",
+      "text": "Qu'est-ce que la TVA de 6 % dans la construction et comment affecte-t-elle le marché immobilier ?"
+    },
+    {
+      "id": "block.135.text",
+      "text": "La TVA à 6 % dans la construction vise à augmenter l'offre de nouveaux biens immobiliers. Cela pourrait faire baisser les prix. Ainsi, le marché immobilier devient plus accessible à tous."
+    },
+    {
+      "id": "block.136.text",
+      "text": "Quels sont les principaux avantages de la réduction de la TVA à 6 % dans la construction ?"
+    },
+    {
+      "id": "block.137.text",
+      "text": "Réduire la TVA à 6 % présente plusieurs avantages. Les acquéreurs dépensent moins. Cela encourage la construction de nouveaux projets. Elle améliore également la qualité des constructions et attire les investisseurs."
+    },
+    {
+      "id": "block.138.text",
+      "text": "Comment la réduction de la TVA à 6 % affecte-t-elle les acquéreurs de logements ?"
+    },
+    {
+      "id": "block.139.text",
+      "text": "Avec la TVA réduite, les acquéreurs disposent d'un pouvoir d'achat accru. Cela facilite l'achat de biens immobiliers. En outre, cela attire de nouveaux investisseurs sur le marché."
+    },
+    {
+      "id": "block.140.text",
+      "text": "Quel est l'impact de la réduction de la TVA à 6 % sur la construction de nouveaux projets ?"
+    },
+    {
+      "id": "block.141.text",
+      "text": "La TVA réduite encourage la construction de nouveaux projets. Elle améliore la qualité des constructions. Et elle accélère la réalisation des projets en attente."
+    },
+    {
+      "id": "block.142.text",
+      "text": "Comment la réduction de la TVA à 6 % affecte-t-elle le marché locatif ?"
+    },
+    {
+      "id": "block.143.text",
+      "text": "Avec la TVA réduite, il y a davantage de biens immobiliers à louer. Cela peut modifier le loyer mensuel. Et le profil des locataires aussi."
+    },
+    {
+      "id": "block.144.text",
+      "text": "Quelles sont les opportunités pour les entreprises de construction avec la réduction de la TVA à 6 % ?"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Les entreprises de construction peuvent utiliser des stratégies marketing plus efficaces. Elles peuvent aussi collaborer avec le gouvernement sur des projets. Et créer de nouveaux modèles d'affaires."
+    },
+    {
+      "id": "block.146.text",
+      "text": "Comment les organismes de financement réagissent-ils à la réduction de la TVA à 6 % ?"
+    },
+    {
+      "id": "block.147.text",
+      "text": "Les organismes de financement adaptent leurs produits financiers au marché. Cela contribue à la croissance du secteur immobilier."
+    },
+    {
+      "id": "block.148.text",
+      "text": "Quels sont les défis de la mise en œuvre de la TVA à 6 % dans la construction ?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "Les défis comprennent des ajustements administratifs et des adaptations des entreprises. Il est également nécessaire de contrôler d'éventuels abus fiscaux."
+    },
+    {
+      "id": "block.150.text",
+      "text": "Quelles sont les perspectives à long terme pour le marché immobilier avec la réduction de la TVA à 6 % ?"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Les perspectives comprennent la pérennité de la TVA réduite. Des effets sur le marché du travail et des tendances futures sont attendus."
+    },
+    {
+      "id": "block.152.text",
+      "text": "Où puis-je trouver davantage d'informations sur le marché immobilier et la réduction de la TVA à 6 % ?"
+    },
+    {
+      "id": "block.153.text",
+      "text": "Davantage d'informations sont disponibles sur les plateformes d'analyse et les réseaux sociaux. Egalement dans les communautés en ligne et la presse spécialisée."
+    }
+  ]
+}

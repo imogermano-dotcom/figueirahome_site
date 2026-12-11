@@ -1,0 +1,963 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "a4410a2d64abf0dfa6142c0997f481cd6f36cf0319b571c4941aeaafcdc69182",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Vendre"
+    },
+    {
+      "id": "meta.title",
+      "text": "Impôts à payer lors de la vente de sa maison au Portugal"
+    },
+    {
+      "id": "meta.description",
+      "text": "Vendre une maison au Portugal implique plusieurs obligations fiscales. Il est essentiel de connaître les impôts concernés afin d'éviter les mauvaises surprises."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "16 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Impôts à payer lors de la vente de sa maison au Portugal"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Vendre une maison au Portugal implique plusieurs obligations fiscales. Il est essentiel de connaître les impôts concernés afin d'éviter les mauvaises surprises. Les impôts les plus importants sont l'impôt sur les plus-values et l'impôt du timbre. Ceux-ci peuvent fortement affecter le montant que vous recevez de la vente de votre maison. Comprendre les implications fiscales aide à mieux planifier et à éviter les dépenses imprévues. Cet article vous expliquera les impôts que vous payez lors de la vente d'une maison au Portugal."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Comprendre les impôts sur la vente de biens immobiliers"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Il est essentiel de comprendre les impôts sur la vente de biens immobiliers pour quiconque vend sa maison au Portugal. Ces impôts peuvent modifier considérablement le bénéfice de la vente. Lors de la vente d'un bien immobilier au Portugal, plusieurs impôts s'appliquent. L'impôt sur les plus-values et l'impôt municipal sur les transmissions onéreuses de biens immobiliers (IMT) sont les principaux. L'impôt du timbre est également perçu."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Qu'est-ce que les impôts sur la vente de biens immobiliers ?"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Les impôts sur la vente de biens immobiliers sont des taxes perçues par l'État sur la vente de propriétés. L'impôt sur les plus-values est le principal. Il porte sur le bénéfice de la vente. L'IMT, quant à lui, est perçu sur la valeur de la transaction."
+    },
+    {
+      "id": "block.5.item.0",
+      "text": "Impôt sur les plus-values : prélevé sur le bénéfice de la vente."
+    },
+    {
+      "id": "block.5.item.1",
+      "text": "IMT : Impôt municipal sur les transmissions onéreuses de biens immobiliers."
+    },
+    {
+      "id": "block.5.item.2",
+      "text": "Impôt du timbre : applicable à l'acte authentique de vente."
+    },
+    {
+      "id": "block.6.text",
+      "text": "Pourquoi est-il important de les connaître ?"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Il est crucial de connaître les impôts sur la vente de biens immobiliers afin d'éviter les mauvaises surprises. Comprendre ces impôts aide à mieux planifier ses finances. Ainsi, il est possible de réduire la charge fiscale. Lorsque vous êtes informé des impôts, vous pouvez prendre de meilleures décisions. Cela garantit le respect de la législation fiscale portugaise."
+    },
+    {
+      "id": "block.8.text",
+      "text": "L'impôt sur la plus-value"
+    },
+    {
+      "id": "block.9.text",
+      "text": "Lorsque nous vendons une maison au Portugal, il est essentiel de comprendre la plus-value. Il s'agit du bénéfice réalisé lorsque la maison est vendue plus cher que son prix d'achat. Ce bénéfice influe sur les impôts que nous payons."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Qu'est-ce que la plus-value ?"
+    },
+    {
+      "id": "block.11.text",
+      "text": "La plus-value est le bénéfice réalisé lors de la vente d'un bien immobilier pour un montant supérieur à son coût. Cette notion est essentielle pour savoir quel montant d'impôt nous paierons lors de la vente du bien."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Comment est-elle calculée ?"
+    },
+    {
+      "id": "block.13.text",
+      "text": "Pour déterminer la plus-value, nous calculons la différence entre le prix de vente et le prix d'achat. Nous prenons en compte :"
+    },
+    {
+      "id": "block.14.item.0",
+      "text": "Le prix d'achat initial du bien"
+    },
+    {
+      "id": "block.14.item.1",
+      "text": "Les coûts d'acquisition, tels que les impôts et les taxes"
+    },
+    {
+      "id": "block.14.item.2",
+      "text": "Les investissements réalisés sur le bien, tels que les travaux de rénovation et les améliorations"
+    },
+    {
+      "id": "block.14.item.3",
+      "text": "Le prix de vente du bien"
+    },
+    {
+      "id": "block.14.item.4",
+      "text": "Les coûts liés à la vente, tels que les commissions des agents immobiliers"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Déduction des coûts sur la plus-value"
+    },
+    {
+      "id": "block.16.text",
+      "text": "Nous pouvons réduire la plus-value grâce à certains coûts. Cela diminue l'impôt à payer. Les coûts déductibles comprennent :"
+    },
+    {
+      "id": "block.17.item.0",
+      "text": "Les coûts d'acquisition, tels que l'IMT payé lors de l'achat"
+    },
+    {
+      "id": "block.17.item.1",
+      "text": "Les coûts de vente, y compris les commissions des agents immobiliers"
+    },
+    {
+      "id": "block.17.item.2",
+      "text": "Frais d'amélioration du bien, à condition d'être dûment justifiés. Tenir des registres précis de tous les coûts est essentiel. Ainsi, nous pouvons déduire tous les coûts éligibles."
+    },
+    {
+      "id": "block.18.text",
+      "text": "Impôt municipal sur les mutations onéreuses de biens immobiliers (IMT)"
+    },
+    {
+      "id": "block.19.text",
+      "text": "Lorsque vous achetez ou vendez un bien immobilier au Portugal, l'IMT est un impôt à prendre en compte. Cet impôt est perçu sur le transfert de biens immobiliers. Il est essentiel dans le processus d'achat et de vente."
+    },
+    {
+      "id": "block.20.text",
+      "text": "L'IMT est calculé en fonction de la valeur du bien. Son montant varie selon que l'acquéreur est ou non un nouvel acquéreur. Comprendre l'IMT aide à prendre de meilleures décisions."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Qu'est-ce que l'IMT ?"
+    },
+    {
+      "id": "block.22.text",
+      "text": "L'IMT porte sur la transmission de biens immobiliers, comme l'achat et la vente. C'est un impôt municipal, perçu par les collectivités locales."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Taux applicables à l'IMT"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Les taux de l'IMT varient en fonction de la valeur du bien et de la situation de l'acquéreur. Par exemple, les nouveaux acquéreurs peuvent bénéficier de taux réduits ou d'exonérations. Voici les taux applicables :"
+    },
+    {
+      "id": "block.25.item.0",
+      "text": "Jusqu'à 92 407 euros : 0 %"
+    },
+    {
+      "id": "block.25.item.1",
+      "text": "De 92 407 euros à 126 403 euros : 2 %"
+    },
+    {
+      "id": "block.25.item.2",
+      "text": "De 126 403 euros à 172 348 euros : 5 %"
+    },
+    {
+      "id": "block.25.item.3",
+      "text": "De 172 348 euros à 287 213 euros : 7 %"
+    },
+    {
+      "id": "block.25.item.4",
+      "text": "De 287 213 euros à 574 323 euros : 8 %"
+    },
+    {
+      "id": "block.25.item.5",
+      "text": "Au-delà de 574 323 euros : 8 % sur la valeur totale"
+    },
+    {
+      "id": "block.26.text",
+      "text": "Exonérations et réductions de l'IMT"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Dans certains cas, l'acquéreur peut être exonéré ou bénéficier d'une réduction de l'IMT. Par exemple, les nouveaux acquéreurs peuvent bénéficier d'exonérations ou de réductions. Cela dépend de la législation en vigueur. Il est important de consulter un professionnel. Ainsi, vous saurez si l'exonération ou la réduction de l'IMT s'applique."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Imposto do Selo (taxe de timbre) lors de la vente de biens immobiliers"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Lorsque vous décidez de vendre votre maison au Portugal, il est essentiel de comprendre l'ensemble des coûts engagés. Cela inclut l'Imposto do Selo. Cet impôt fait partie des dépenses à prendre en compte lors du calcul du coût total de la transaction."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Qu'est-ce que l'Imposto do Selo ?"
+    },
+    {
+      "id": "block.31.text",
+      "text": "L'Imposto do Selo, également connu sous le nom de imposto de selo ou stamp duty, est un impôt sur les actes juridiques. Il est calculé sur la base du montant de la transaction. Le taux appliqué peut varier selon le type d'acte et le montant en jeu."
+    },
+    {
+      "id": "block.32.text",
+      "text": "Comment s'applique-t-il à la vente d'une maison ?"
+    },
+    {
+      "id": "block.33.text",
+      "text": "Lors de la vente d'une maison, l'Imposto do Selo s'applique à l'acte de vente (escritura de venda). Il s'agit du document qui formalise le transfert de propriété. Le taux de l'Imposto do Selo pour la vente de biens immobiliers est généralement de 0,8 % de la valeur de la vente. Par exemple, si vous vendez votre maison 200 000 euros, l'Imposto do Selo serait de 1 600 euros. En effet, cela correspond à 0,8 % de 200 000. Cet impôt est payé par l'acquéreur. Mais c'est un coût que vous, en tant que vendeur, devez prendre en compte lors de la négociation du prix de vente."
+    },
+    {
+      "id": "block.34.item.0",
+      "text": "L'Imposto do Selo est calculé sur la base du montant de la vente du bien immobilier."
+    },
+    {
+      "id": "block.34.item.1",
+      "text": "Le taux appliqué est de 0,8 % de la valeur de la transaction."
+    },
+    {
+      "id": "block.34.item.2",
+      "text": "Cet impôt est payé par l'acquéreur, mais il influence le prix de vente."
+    },
+    {
+      "id": "block.35.text",
+      "text": "En comprenant le fonctionnement de l'Imposto do Selo, vous pouvez prendre des décisions plus éclairées lorsque vous vendez votre maison au Portugal. Il est toujours recommandé de consulter un professionnel. Ainsi, vous pourrez obtenir des conseils personnalisés sur les impôts liés à la vente de votre bien."
+    },
+    {
+      "id": "block.36.text",
+      "text": "IRS et la vente de biens immobiliers"
+    },
+    {
+      "id": "block.37.text",
+      "text": "Il est essentiel de savoir comment l'IRS s'applique à la vente de biens immobiliers. Lorsque vous vendez un bien, les bénéfices générés sont imposés à l'IRS."
+    },
+    {
+      "id": "block.38.text",
+      "text": "Comment l'IRS s'applique-t-il à la plus-value ?"
+    },
+    {
+      "id": "block.39.text",
+      "text": "L'IRS couvre la plus-value issue de la vente d'un bien. La plus-value correspond à la différence entre le prix de vente et le prix d'achat. Elle inclut également les frais de la vente."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Exemple de calcul de la plus-value :"
+    },
+    {
+      "id": "block.41.line.0.part.0",
+      "text": "Description"
+    },
+    {
+      "id": "block.41.line.0.part.2",
+      "text": "Valeur ()"
+    },
+    {
+      "id": "block.41.line.1.part.0",
+      "text": "Valeur d'acquisition"
+    },
+    {
+      "id": "block.41.line.1.part.2",
+      "text": "100,000"
+    },
+    {
+      "id": "block.41.line.2.part.0",
+      "text": "Frais associés"
+    },
+    {
+      "id": "block.41.line.2.part.2",
+      "text": "5,000"
+    },
+    {
+      "id": "block.41.line.3.part.0",
+      "text": "Valeur de vente"
+    },
+    {
+      "id": "block.41.line.3.part.2",
+      "text": "150,000"
+    },
+    {
+      "id": "block.41.line.4.part.0",
+      "text": "Plus-value"
+    },
+    {
+      "id": "block.41.line.4.part.2",
+      "text": "45,000"
+    },
+    {
+      "id": "block.42.text",
+      "text": "Déclaration d'IRS et ventes immobilières"
+    },
+    {
+      "id": "block.43.text",
+      "text": "Il est obligatoire de déclarer les bénéfices issus de la vente de biens immobiliers dans la déclaration d'IRS. Cette déclaration doit être établie en détaillant l'ensemble des éléments de la transaction."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Comprendre l'IRS applicable à la vente de biens immobiliers permet de mieux planifier ses finances. Cela évite ainsi de désagréables surprises lors de la déclaration d'IRS."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Exonérations fiscales lors de la vente d'une maison"
+    },
+    {
+      "id": "block.46.text",
+      "text": "Lorsque vous vendez votre maison au Portugal, il est essentiel de connaître les exonérations fiscales. Certaines exonérations peuvent s'appliquer à l'impôt sur la plus-value et à l'IMT. Cela dépend des circonstances de la vente, notamment si vous réinvestissez dans un autre bien."
+    },
+    {
+      "id": "block.47.text",
+      "text": "Dans quels cas pouvez-vous être exonéré de la plus-value ?"
+    },
+    {
+      "id": "block.48.text",
+      "text": "L'exonération de la plus-value s'applique dans des situations spécifiques. Par exemple, si vous vendez votre maison et en achetez une autre au Portugal. Vérifiez que vous remplissez les conditions prévues par la législation portugaise."
+    },
+    {
+      "id": "block.49.text",
+      "text": "D'autres situations peuvent également être exonérées. Cela inclut la vente d'une maison dont vous êtes propriétaire, à condition de respecter certaines exigences. Cela peut concerner l'âge du vendeur ou la destination des fonds issus de la vente."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Conditions d'exonération de l'IMT"
+    },
+    {
+      "id": "block.51.text",
+      "text": "L'IMT est un impôt municipal sur la transmission de biens immobiliers. Cependant, il existe des cas où vous pouvez ne pas payer l'IMT. L'une des principales conditions est que l'acquisition soit considérée comme une habitation principale et permanente."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Pour bénéficier de l'exonération d'IMT, vous devez respecter les conditions prévues par la loi. Cela comprend l'utilisation du bien, la résidence de l'acquéreur et d'autres critères spécifiques."
+    },
+    {
+      "id": "block.53.text",
+      "text": "Il est recommandé de consulter un professionnel de la fiscalité afin de comprendre les exonérations fiscales applicables à la vente de votre maison. Il pourra vous aider à appréhender la complexité de la législation fiscale portugaise. Vous pourrez ainsi tirer le meilleur parti des exonérations disponibles."
+    },
+    {
+      "id": "block.54.text",
+      "text": "Frais supplémentaires à prendre en compte lors de la vente d'une maison"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Outre les impôts, la vente d'une maison entraîne d'autres coûts. Ceux-ci peuvent modifier sensiblement votre budget. Il est donc essentiel d'être bien informé."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Honoraires d'avocat"
+    },
+    {
+      "id": "block.57.text",
+      "text": "Les honoraires d'avocat constituent un coût important lors de la vente de votre maison. L'avocat vous aide à établir l'acte de vente et s'occupe des aspects juridiques."
+    },
+    {
+      "id": "block.58.text",
+      "text": "Les honoraires varient selon la complexité du dossier et les tarifs de l'avocat. Il est judicieux de demander des devis à plusieurs avocats afin de les comparer."
+    },
+    {
+      "id": "block.59.text",
+      "text": "Commissions d'agent immobilier"
+    },
+    {
+      "id": "block.60.text",
+      "text": "Si vous faites appel à un agent immobilier, vous devrez verser une commission. Celle-ci représente généralement entre 3 % et 5 % du montant de la vente."
+    },
+    {
+      "id": "block.61.text",
+      "text": "Le tableau ci-dessous montre comment les commissions sont calculées :"
+    },
+    {
+      "id": "block.62.line.0.part.0",
+      "text": "Valeur de la vente ()"
+    },
+    {
+      "id": "block.62.line.0.part.2",
+      "text": "Commission (%)"
+    },
+    {
+      "id": "block.62.line.0.part.4",
+      "text": "Montant de la commission ()"
+    },
+    {
+      "id": "block.62.line.1.part.0",
+      "text": "100,000"
+    },
+    {
+      "id": "block.62.line.1.part.2",
+      "text": "3%"
+    },
+    {
+      "id": "block.62.line.1.part.4",
+      "text": "3,000"
+    },
+    {
+      "id": "block.62.line.2.part.0",
+      "text": "200,000"
+    },
+    {
+      "id": "block.62.line.2.part.2",
+      "text": "4%"
+    },
+    {
+      "id": "block.62.line.2.part.4",
+      "text": "8,000"
+    },
+    {
+      "id": "block.63.line.0.part.0",
+      "text": "Valeur de la vente ()"
+    },
+    {
+      "id": "block.63.line.0.part.2",
+      "text": "Commission (%)"
+    },
+    {
+      "id": "block.63.line.0.part.4",
+      "text": "Montant de la commission ()"
+    },
+    {
+      "id": "block.63.line.1.part.0",
+      "text": "300,000"
+    },
+    {
+      "id": "block.63.line.1.part.2",
+      "text": "5%"
+    },
+    {
+      "id": "block.63.line.1.part.4",
+      "text": "15,000"
+    },
+    {
+      "id": "block.64.text",
+      "text": "Il est important d'aborder le taux de commission avec l'agent. Il est également utile de savoir quels services sont inclus dans ce taux."
+    },
+    {
+      "id": "block.65.text",
+      "text": "Le rôle de l'acte authentique dans la vente de biens immobiliers"
+    },
+    {
+      "id": "block.66.text",
+      "text": "L'acte de vente est un document juridique. Il formalise le transfert d'un bien immobilier. Ce document est essentiel, car il garantit que la vente respecte la loi."
+    },
+    {
+      "id": "block.67.text",
+      "text": "Qu'est-ce qu'un acte de vente ?"
+    },
+    {
+      "id": "block.68.text",
+      "text": "Un acte de vente est un acte notarié. Il confirme la vente d'un bien immobilier et transfère la propriété à l'acquéreur. Ce document est établi par un notaire et détaille la transaction, notamment le prix et les parties concernées."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Impôts à payer lors de l'acte"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Lors de l'acte de vente, un impôt applicable est l'Imposto do Selo. Cet impôt est perçu sur le montant de la transaction. Il est calculé selon un taux spécifique."
+    },
+    {
+      "id": "block.71.text",
+      "text": "Voici un tableau présentant des exemples de taux de l'Imposto do Selo :"
+    },
+    {
+      "id": "block.72.line.0.part.0",
+      "text": "Montant de la transaction ()"
+    },
+    {
+      "id": "block.72.line.0.part.2",
+      "text": "Taux de l'Imposto do Selo (%)"
+    },
+    {
+      "id": "block.72.line.0.part.4",
+      "text": "Imposto do Selo ()"
+    },
+    {
+      "id": "block.72.line.1.part.0",
+      "text": "Jusqu'à 100.000"
+    },
+    {
+      "id": "block.72.line.1.part.2",
+      "text": "0,3%"
+    },
+    {
+      "id": "block.72.line.1.part.4",
+      "text": "Jusqu'à 300"
+    },
+    {
+      "id": "block.72.line.2.part.0",
+      "text": "De 100 001 à 500 000"
+    },
+    {
+      "id": "block.72.line.2.part.2",
+      "text": "0,4 %"
+    },
+    {
+      "id": "block.72.line.2.part.4",
+      "text": "400 à 2 000"
+    },
+    {
+      "id": "block.72.line.3.part.0",
+      "text": "Au-delà de 500 000"
+    },
+    {
+      "id": "block.72.line.3.part.2",
+      "text": "0,5 %"
+    },
+    {
+      "id": "block.72.line.3.part.4",
+      "text": "Au-delà de 2 500"
+    },
+    {
+      "id": "block.73.text",
+      "text": "Il est important de savoir que ces taux peuvent changer. Il est donc préférable de consulter un professionnel afin d'obtenir les informations les plus récentes."
+    },
+    {
+      "id": "block.74.text",
+      "text": "Délai de paiement des impôts"
+    },
+    {
+      "id": "block.75.text",
+      "text": "Il est très important de savoir quand payer les impôts afin d'éviter les problèmes. La vente d'un logement au Portugal entraîne plusieurs obligations fiscales. Respecter les délais est essentiel pour un processus sans complications."
+    },
+    {
+      "id": "block.76.text",
+      "text": "Quand faut-il payer les impôts ?"
+    },
+    {
+      "id": "block.77.text",
+      "text": "Les impôts liés à la vente d'un logement doivent être payés dans les délais fixés par l'Autorité fiscale portugaise. L'IMT (Impôt municipal sur les transmissions onéreuses de biens immobiliers) et le droit de timbre (Imposto do Selo) sont payés lors de l'acte authentique de vente (escritura). La plus-value est déclarée et payée dans le cadre de l'IRS de l'année suivante."
+    },
+    {
+      "id": "block.78.item.0",
+      "text": "L'IMT est payé lors de l'acte authentique de vente."
+    },
+    {
+      "id": "block.78.item.1",
+      "text": "Le droit de timbre est également payé lors de l'acte authentique de vente."
+    },
+    {
+      "id": "block.78.item.2",
+      "text": "La plus-value est déclarée et payée dans le cadre de l'IRS de l'année suivante."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Conséquences d'un retard de paiement"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Un retard de paiement des impôts peut entraîner de graves problèmes. L'Autorité fiscale portugaise peut appliquer des intérêts et des amendes. Il est donc essentiel de planifier à l'avance et de payer les impôts dans les délais."
+    },
+    {
+      "id": "block.81.text",
+      "text": "1 Intérêts de retard sur le montant dû. 2 Amendes pour non-paiement ou paiement tardif. 3 Saisie de biens dans les cas extrêmes."
+    },
+    {
+      "id": "block.82.text",
+      "text": "Connaître les délais et les conséquences d'un retard permet de bien gérer les impôts liés à la vente d'un logement au Portugal."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Planification fiscale lors de la vente d'un bien immobilier"
+    },
+    {
+      "id": "block.84.text",
+      "text": "Lors de la vente d'un bien immobilier, il est essentiel de prendre en compte la planification fiscale. Cela permet de réduire les impôts. Une bonne planification peut considérablement augmenter vos gains."
+    },
+    {
+      "id": "block.85.text",
+      "text": "L'importance de la planification fiscale"
+    },
+    {
+      "id": "block.86.text",
+      "text": "La planification fiscale est essentielle pour gérer les impôts liés à la vente d'un bien immobilier. Sans planification, vous pouvez perdre beaucoup d'argent en impôts."
+    },
+    {
+      "id": "block.87.text",
+      "text": "Un avantage majeur de la planification fiscale est de trouver des moyens de payer moins d'impôts. Cela peut être fait en utilisant des exonérations ou des déductions."
+    },
+    {
+      "id": "block.88.text",
+      "text": "Stratégies pour minimiser les impôts"
+    },
+    {
+      "id": "block.89.text",
+      "text": "Il existe plusieurs stratégies pour payer moins d'impôts lors de la vente d'un bien immobilier. Une stratégie efficace consiste à réinvestir l'argent dans un autre bien immobilier. Cela peut donner droit à des exonérations ou à des réductions d'impôts."
+    },
+    {
+      "id": "block.90.text",
+      "text": "Une autre stratégie consiste à utiliser des déductions pour réduire la plus-value. Celles-ci peuvent inclure les frais liés à la vente, comme les honoraires d'avocat."
+    },
+    {
+      "id": "block.91.line.0.part.0",
+      "text": "Stratégie"
+    },
+    {
+      "id": "block.91.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.91.line.0.part.4",
+      "text": "Avantage"
+    },
+    {
+      "id": "block.91.line.1.part.0",
+      "text": "Réinvestissement"
+    },
+    {
+      "id": "block.91.line.1.part.2",
+      "text": "Exonération ou réduction d'impôts"
+    },
+    {
+      "id": "block.91.line.2.part.2",
+      "text": "Réinvestir le produit de la vente dans un autre"
+    },
+    {
+      "id": "block.91.line.3.part.0",
+      "text": "Déductions"
+    },
+    {
+      "id": "block.91.line.3.part.2",
+      "text": "bien immobilier"
+    },
+    {
+      "id": "block.91.line.3.part.4",
+      "text": "Réduction de la charge fiscale"
+    },
+    {
+      "id": "block.92.line.0.part.2",
+      "text": "Profiter des déductions pour réduire la"
+    },
+    {
+      "id": "block.92.line.1.part.2",
+      "text": "plus-value"
+    },
+    {
+      "id": "block.93.text",
+      "text": "En tenant compte de ces stratégies et en sollicitant l'aide d'un professionnel, vous pouvez améliorer votre planification fiscale. Ainsi, vous minimisez les impôts liés à la vente de votre bien immobilier."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Vente de biens immobiliers hérités"
+    },
+    {
+      "id": "block.95.text",
+      "text": "Vendre un bien immobilier hérité entraîne d'importantes implications fiscales. Il est essentiel de comprendre ces questions afin d'éviter les mauvaises surprises. La vente de biens immobiliers hérités est soumise à des règles fiscales susceptibles de modifier votre situation financière."
+    },
+    {
+      "id": "block.96.text",
+      "text": "Impôts sur la vente d'un héritage"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Vendre un bien immobilier hérité génère un impôt sur la plus-value. Cet impôt est calculé sur le bénéfice de la vente. Il est crucial de calculer ce bénéfice afin de savoir quel montant d'impôt vous devrez payer."
+    },
+    {
+      "id": "block.98.text",
+      "text": "L'impôt sur la plus-value est calculé sur la différence entre le prix de vente et la valeur d'acquisition. Si le bien a été hérité, la valeur d'acquisition correspond à la valeur du bien à la date du décès de l'ancien propriétaire."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Différences de taux applicables"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Les taux d'imposition applicables à la vente de biens immobiliers hérités varient selon plusieurs facteurs. Cela inclut votre situation fiscale et la durée de détention du bien."
+    },
+    {
+      "id": "block.101.line.0.part.0",
+      "text": "Période de détention"
+    },
+    {
+      "id": "block.101.line.0.part.2",
+      "text": "Taux d'imposition"
+    },
+    {
+      "id": "block.101.line.1.part.0",
+      "text": "Jusqu'à 1 an"
+    },
+    {
+      "id": "block.101.line.1.part.2",
+      "text": "28 %"
+    },
+    {
+      "id": "block.101.line.2.part.0",
+      "text": "Entre 1 et 2 ans"
+    },
+    {
+      "id": "block.101.line.2.part.2",
+      "text": "23 %"
+    },
+    {
+      "id": "block.101.line.3.part.0",
+      "text": "Plus de 2 ans"
+    },
+    {
+      "id": "block.101.line.3.part.2",
+      "text": "Jusqu'à 14,4 % avec coefficients de dépréciation"
+    },
+    {
+      "id": "block.102.text",
+      "text": "Il existe des coefficients de dépréciation qui peuvent réduire le montant de la plus-value. Cela diminue l'impôt à payer. En outre, certaines exonérations ou réductions peuvent être appliquées selon votre situation."
+    },
+    {
+      "id": "block.103.text",
+      "text": "Comprendre les implications fiscales de la vente de biens immobiliers hérités permet de prendre des décisions plus éclairées. Cela peut contribuer à réduire la charge fiscale."
+    },
+    {
+      "id": "block.104.text",
+      "text": "Documents requis pour la vente"
+    },
+    {
+      "id": "block.105.text",
+      "text": "Lorsque vous décidez de vendre votre maison au Portugal, il est crucial de disposer de l'ensemble des documents nécessaires. Cela ne facilite pas seulement le processus de vente, mais aide également à éviter les problèmes juridiques et fiscaux."
+    },
+    {
+      "id": "block.106.text",
+      "text": "Liste des documents obligatoires"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Pour vendre un bien immobilier au Portugal, vous devrez réunir plusieurs documents importants. Voici la liste des documents les plus courants :"
+    },
+    {
+      "id": "block.108.item.0",
+      "text": "Acte d'achat du bien immobilier"
+    },
+    {
+      "id": "block.108.item.1",
+      "text": "Certificat du registre foncier"
+    },
+    {
+      "id": "block.108.item.2",
+      "text": "Document d'identité du vendeur"
+    },
+    {
+      "id": "block.108.item.3",
+      "text": "Justificatif de paiement de l'IMT (impôt municipal sur les transmissions onéreuses de biens immobiliers)"
+    },
+    {
+      "id": "block.108.item.4",
+      "text": "Déclaration d'IRS (impôt sur le revenu des personnes physiques) relative à la vente"
+    },
+    {
+      "id": "block.109.text",
+      "text": "Comment organiser votre documentation"
+    },
+    {
+      "id": "block.110.text",
+      "text": "Organiser la documentation nécessaire est essentiel pour une vente efficace. Voici quelques conseils : 1 Vérifiez l'authenticité de tous les documents. 2 Conservez des copies de tous les documents dans un lieu sûr. 3 Assurez-vous que tous les documents sont à jour. Le tableau ci-dessous résume les principaux documents nécessaires et leur finalité :"
+    },
+    {
+      "id": "block.111.line.0.part.0",
+      "text": "Document"
+    },
+    {
+      "id": "block.111.line.0.part.2",
+      "text": "Finalité"
+    },
+    {
+      "id": "block.111.line.1.part.0",
+      "text": "Acte d'achat"
+    },
+    {
+      "id": "block.111.line.1.part.2",
+      "text": "Atteste de la propriété du bien immobilier"
+    },
+    {
+      "id": "block.111.line.2.part.0",
+      "text": "Certificat du registre foncier"
+    },
+    {
+      "id": "block.111.line.2.part.2",
+      "text": "Fournit des informations sur l'inscription du bien immobilier au registre foncier"
+    },
+    {
+      "id": "block.111.line.3.part.0",
+      "text": "Document d'identité"
+    },
+    {
+      "id": "block.111.line.3.part.2",
+      "text": "Identifie le vendeur"
+    },
+    {
+      "id": "block.112.text",
+      "text": "En ayant toute la documentation nécessaire en ordre, vous pouvez garantir que la vente de votre bien immobilier se déroule de manière efficace et sans complications juridiques."
+    },
+    {
+      "id": "block.113.text",
+      "text": "Registre foncier et impôts"
+    },
+    {
+      "id": "block.114.text",
+      "text": "L'inscription des biens immobiliers au registre est essentielle pour légaliser la propriété au Portugal. Ce processus confirme la propriété et influence le paiement des impôts."
+    },
+    {
+      "id": "block.115.text",
+      "text": "Qu'est-ce que le registre foncier ?"
+    },
+    {
+      "id": "block.116.text",
+      "text": "Le registre foncier enregistre des informations sur les propriétés. Il indique qui est le propriétaire, où se situe le bien et ce qu'est la propriété. Ce registre est essentiel pour la sécurité juridique, car il évite les litiges sur la propriété."
+    },
+    {
+      "id": "block.117.text",
+      "text": "Lorsque tu enregistres une propriété, tu garantis qu'elle est reconnue légalement. Tu as besoin de documents qui prouvent ta propriété et la décrivent en détail."
+    },
+    {
+      "id": "block.118.text",
+      "text": "L'impact sur le paiement des impôts"
+    },
+    {
+      "id": "block.119.text",
+      "text": "Le registre foncier affecte le paiement des impôts. Il influence la valeur de la propriété à des fins fiscales. Cela peut modifier le calcul d'impôts tels que l'impôt municipal sur les transmissions onéreuses de biens immobiliers (IMT) et d'autres impôts liés à la propriété."
+    },
+    {
+      "id": "block.120.text",
+      "text": "Un registre foncier à jour peut réduire la charge fiscale dans certaines situations. Par exemple, lors de la vente d'une propriété, la valeur inscrite aide à calculer la plus-value."
+    },
+    {
+      "id": "block.121.text",
+      "text": "Il est essentiel de maintenir le registre foncier à jour. Cela évite les écarts entre les valeurs déclarées et les valeurs payées. Cela aide à éviter les problèmes avec les autorités fiscales et garantit que vous payez le bon montant d'impôt."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Conseil fiscal lors de la vente d'un logement"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Un conseil fiscal spécialisé peut être essentiel pour réduire les impôts lors de la vente de votre logement. Il vous aide à comprendre le système fiscal portugais. Un conseiller peut vous donner des orientations personnalisées pour respecter les lois et réglementations."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Quand faut-il faire appel à un conseiller ?"
+    },
+    {
+      "id": "block.125.text",
+      "text": "Faites appel à un conseiller fiscal si vous prévoyez de vendre votre logement et que vous ne connaissez pas les lois fiscales portugaises. Ils vous aident à trouver des moyens de réduire les impôts. Et ils veillent à ce que vous profitiez de toutes les déductions et exonérations."
+    },
+    {
+      "id": "block.126.text",
+      "text": "Si la vente implique des situations complexes, comme une succession ou la liquidation d'une entreprise, un conseiller est indispensable. Ils vous aident à comprendre ces situations. Et ils veillent à ce que vous respectiez toutes vos obligations fiscales."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Les avantages d'un conseil professionnel"
+    },
+    {
+      "id": "block.128.text",
+      "text": "Un conseil fiscal professionnel présente de nombreux avantages. Il vous aide à réduire vos impôts et à vous assurer que vous respectez la législation fiscale. De plus, il réduit le stress lié à la vente de la maison."
+    },
+    {
+      "id": "block.129.text",
+      "text": "Travailler avec un conseiller fiscal garantit des décisions éclairées. Cela peut générer de belles économies. Et rend l'expérience de vente plus sereine."
+    },
+    {
+      "id": "block.130.text",
+      "text": "Conclusion sur les impôts lors de la vente d'une maison"
+    },
+    {
+      "id": "block.131.text",
+      "text": "Vendre une maison au Portugal implique plusieurs impôts. Cela inclut l'impôt sur la plus-value, l'impôt municipal sur les transmissions onéreuses de biens immobiliers (IMT) et le droit de timbre (Imposto do Selo)."
+    },
+    {
+      "id": "block.132.text",
+      "text": "Principaux impôts lors de la vente de biens immobiliers"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Ces impôts pèsent fortement sur la vente de biens immobiliers. L'impôt sur la plus-value est prélevé sur le bénéfice de la vente. En revanche, l'IMT est calculé sur la base de la valeur de la transaction. Le droit de timbre (Imposto do Selo), quant à lui, s'applique aux actes authentiques et à d'autres actes juridiques."
+    },
+    {
+      "id": "block.134.text",
+      "text": "L'importance d'être bien informé"
+    },
+    {
+      "id": "block.135.text",
+      "text": "Bien connaître ces impôts est essentiel. Cela vous aide à éviter les mauvaises surprises. De plus, cela vous permet de naviguer plus efficacement dans le processus de vente. C'est pourquoi il est important de consulter un professionnel. Il pourra vous donner des conseils personnalisés adaptés à votre situation."
+    },
+    {
+      "id": "block.136.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.137.text",
+      "text": "Quels sont les impôts à payer lors de la vente d'une maison au Portugal ?"
+    },
+    {
+      "id": "block.138.text",
+      "text": "Les impôts comprennent l'impôt sur la plus-value. L'IMT ne porte pas directement sur le vendeur, mais sur l'acquéreur. Il existe aussi le droit de timbre (Imposto do Selo)."
+    },
+    {
+      "id": "block.139.text",
+      "text": "Qu'est-ce que la plus-value et comment est-elle calculée ?"
+    },
+    {
+      "id": "block.140.text",
+      "text": "La plus-value est le bénéfice réalisé lors de la vente d'un bien immobilier au-delà du prix d'achat. Elle se calcule en soustrayant du prix de vente le prix d'achat et certains frais."
+    },
+    {
+      "id": "block.141.text",
+      "text": "Comment puis-je minimiser les impôts lors de la vente de ma maison ?"
+    },
+    {
+      "id": "block.142.text",
+      "text": "Pour réduire les impôts, vous pouvez réinvestir le produit de la vente dans un autre bien immobilier. Vous pouvez également recourir à des exonérations et à des réductions, comme dans le cas de successions ou de restructurations patrimoniales."
+    },
+    {
+      "id": "block.143.text",
+      "text": "Quel est le rôle de l'acte authentique dans la vente de biens immobiliers ?"
+    },
+    {
+      "id": "block.144.text",
+      "text": "L'acte authentique transfère la propriété du bien immobilier. Le droit de timbre (Imposto do Selo) est prélevé sur celui-ci."
+    },
+    {
+      "id": "block.145.text",
+      "text": "Quelles sont les conséquences du non-paiement des impôts dans les délais ?"
+    },
+    {
+      "id": "block.146.text",
+      "text": "Ne pas payer les impôts à temps peut entraîner des pénalités et des amendes."
+    },
+    {
+      "id": "block.147.text",
+      "text": "Dois-je faire appel à un conseiller fiscal pour m'aider dans la vente de ma maison ?"
+    },
+    {
+      "id": "block.148.text",
+      "text": "Oui, un conseiller fiscal peut vous aider à réduire les impôts et à respecter la législation fiscale."
+    },
+    {
+      "id": "block.149.text",
+      "text": "Quels sont les documents nécessaires à la vente d'un bien immobilier ?"
+    },
+    {
+      "id": "block.150.text",
+      "text": "Il faut un certificat d'inscription au registre foncier, une autorisation d'utilisation et les documents d'identité du propriétaire."
+    },
+    {
+      "id": "block.151.text",
+      "text": "Comment l'inscription au registre foncier affecte-t-elle les impôts ?"
+    },
+    {
+      "id": "block.152.text",
+      "text": "L'inscription au registre foncier est essentielle pour la propriété légale. Elle affecte la valeur du bien immobilier à des fins fiscales."
+    },
+    {
+      "id": "block.153.text",
+      "text": "Puis-je être exonéré de l'impôt sur la plus-value ?"
+    },
+    {
+      "id": "block.154.text",
+      "text": "Oui, dans les cas de réinvestissement ou de situations spécifiques d'exonération."
+    },
+    {
+      "id": "block.155.text",
+      "text": "Quel est l'impact de l'IRS sur la vente de biens immobiliers ?"
+    },
+    {
+      "id": "block.156.text",
+      "text": "L'IRS porte sur la plus-value de la vente. Elle doit être déclarée dans la déclaration annuelle de l'IRS."
+    }
+  ]
+}

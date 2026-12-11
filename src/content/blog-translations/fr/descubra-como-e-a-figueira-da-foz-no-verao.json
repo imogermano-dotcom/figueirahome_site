@@ -1,0 +1,259 @@
+{
+  "locale": "fr",
+  "glossaryVersion": "v1",
+  "sourceHash": "d3d393dc6a83156e690306ba94b296ec09eba8be827e56bc76a8f642c40ac414",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Figueira da Foz"
+    },
+    {
+      "id": "meta.title",
+      "text": "Découvrez à quoi ressemble Figueira da Foz en été"
+    },
+    {
+      "id": "meta.description",
+      "text": "Figueira da Foz se situe au centre du Portugal et change beaucoup en été. Beaucoup de gens viennent ici de partout. Avec 34 km de plages magnifiques, c'est idéal pour les sports nautiques."
+    },
+    {
+      "id": "meta.readTime",
+      "text": "9 min de lecture"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Image de l'article : Découvrez à quoi ressemble Figueira da Foz en été"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Figueira da Foz se situe au centre du Portugal et change beaucoup en été. Beaucoup de gens viennent ici de partout. Avec 34 km de plages magnifiques, c'est idéal pour les sports nautiques. En été, Figueira da Foz est très animée. Il y a des bars, des discothèques, des festivals, la cuisine typique et des activités culturelles. Avec 62 125 habitants et un climat agréable, c'est un lieu idéal pour l'été."
+    },
+    {
+      "id": "block.1.text",
+      "text": "Aller à la plage"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Figueira da Foz possède de magnifiques plages, avec des sables dorés et des eaux claires. Visiter cette ville du littoral portugais sans aller à la plage n'a pas de sens."
+    },
+    {
+      "id": "block.3.text",
+      "text": "Plages urbaines"
+    },
+    {
+      "id": "block.4.text",
+      "text": "En ville, on compte 11 plages avec le Pavillon Bleu. Cela signifie que les eaux et les infrastructures sont de haute qualité. Se distinguent la plage de Cabedelo, la plage de Forte et la plage de Tamargueira. Elles allient beauté naturelle et commodités parfaites."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Pavillons Bleus et qualité des plages"
+    },
+    {
+      "id": "block.6.text",
+      "text": "Les plages de Figueira da Foz ont le Pavillon Bleu. Cela signifie que l'eau est propre, que la sécurité est élevée et que la durabilité est assurée. Les visiteurs peuvent profiter d'une plage calme et sûre."
+    },
+    {
+      "id": "block.7.text",
+      "text": "Nouveautés sur les plages pour 2023"
+    },
+    {
+      "id": "block.8.item.0",
+      "text": "Transport électrique gratuit vers la plage de Claridade, pour faciliter l'accès."
+    },
+    {
+      "id": "block.8.item.1",
+      "text": "Équipements adaptés aux personnes à mobilité réduite sur la plage de Buarcos."
+    },
+    {
+      "id": "block.8.item.2",
+      "text": "Nouveaux services et infrastructures améliorées sur toutes les plages urbaines de Figueira da Foz."
+    },
+    {
+      "id": "block.9.text",
+      "text": "Avec ces nouveautés, les plages de Figueira da Foz sont prêtes à accueillir les visiteurs de manière chaleureuse et inclusive pendant l'été 2023."
+    },
+    {
+      "id": "block.10.text",
+      "text": "Apprécier l'art et la culture"
+    },
+    {
+      "id": "block.11.text",
+      "text": "Si tu aimes l'art et la culture, Figueira da Foz est le lieu idéal. Cette ville possède une scène artistique dynamique. Elle compte de nombreux centres d'art, galeries et musées à découvrir. Le Centre des arts et du spectacle est un point fort. Il propose des expositions d'arts plastiques contemporains. Parmi les autres options figurent la Galerie Magenta, la Galerie Rastro et le Pôle d'art contemporain Laranjeira Santos. L'art à Figueira da Foz ne se limite pas aux espaces fermés. La ville est une galerie à ciel ouvert, riche en art public et en muralisme. La mairie propose des guides pour explorer l'art urbain de Figueira. Prépare-toi à plonger dans l'art et la culture à Figueira da Foz. Laisse-toi surprendre par les nombreuses options que la ville offre aux amateurs d'art et de créativité."
+    },
+    {
+      "id": "block.12.text",
+      "text": "Savourer des glaces artisanales"
+    },
+    {
+      "id": "block.13.text",
+      "text": "Figueira da Foz est réputée pour ses glaces artisanales. Vous pouvez les trouver dans plusieurs glaciers à travers la ville. Parmi les plus connus figurent Emanha, San Remo et Farggi. Ils offrent une vue magnifique sur la mer. Le Kali Geladaria, dans le Bairro Novo, est également un excellent choix. Ces endroits proposent de nombreux parfums, des plus classiques aux plus originaux. Tous sont préparés avec des ingrédients locaux de haute qualité. Ils sont parfaits pour se rafraîchir pendant les journées chaudes de l'été."
+    },
+    {
+      "id": "block.14.text",
+      "text": "Découvrez les glaciers et goûtez les glaces artisanales de Figueira da Foz. Il y a des parfums comme la vanille et le chocolat, ainsi que des options uniques préparées avec des fruits de saison. Chaque bouchée est une explosion de saveurs, idéale pour se rafraîchir et se régaler."
+    },
+    {
+      "id": "block.15.item.0",
+      "text": "Emanha : glacier avec vue sur la mer, proposant une grande variété de parfums traditionnels et créatifs."
+    },
+    {
+      "id": "block.15.item.1",
+      "text": "San Remo : situé sur la promenade en bord de mer, avec des options rafraîchissantes et savoureuses."
+    },
+    {
+      "id": "block.15.item.2",
+      "text": "Farggi : glacier charmant, avec des glaces artisanales d'excellente qualité."
+    },
+    {
+      "id": "block.15.item.3",
+      "text": "Kali Geladaria : dans le Bairro Novo, se distingue par ses glaces artisanales Figueira da Foz aux parfums uniques."
+    },
+    {
+      "id": "block.16.text",
+      "text": "Lors de votre visite à Figueira da Foz, ne manquez pas l'occasion de goûter les glaces artisanales. C'est une expérience douce et rafraîchissante que tout le monde adorera."
+    },
+    {
+      "id": "block.17.text",
+      "text": "À quoi ressemble Figueira da Foz en été"
+    },
+    {
+      "id": "block.18.text",
+      "text": "À Figueira da Foz, l'été apporte un climat doux et agréable. Cela attire de nombreux visiteurs vers ses belles plages et ses attractions. Les températures moyennes maximales vont de 21 °C à 24 °C. Elles dépassent rarement 31 °C. Les minimales se situent autour de 15 °C."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Températures et climat"
+    },
+    {
+      "id": "block.20.text",
+      "text": "Le temps est ensoleillé et peu nuageux en été. Au fil de l'été, la nébulosité diminue. Le ciel devient ainsi plus clair et plus agréable, surtout à partir de la mi-juillet."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Nébulosité et précipitations"
+    },
+    {
+      "id": "block.22.text",
+      "text": "Les précipitations diminuent en été. Elles commencent avec 16 % de probabilité au début et tombent à 8 % à la fin août. Cela signifie davantage de journées ensoleillées et de sécheresse pour les visiteurs."
+    },
+    {
+      "id": "block.23.text",
+      "text": "Avec ce temps favorable, Figueira da Foz est parfaite pour l'été. Elle est idéale pour les plages, les activités culturelles et la gastronomie."
+    },
+    {
+      "id": "block.24.text",
+      "text": "Profiter de l'ombre et de la fraîcheur"
+    },
+    {
+      "id": "block.25.text",
+      "text": "Les journées chaudes d'été à Figueira da Foz appellent des lieux frais et ombragés. La ville compte de nombreux espaces verts parfaits pour fuir le soleil et se rafraîchir."
+    },
+    {
+      "id": "block.26.text",
+      "text": "Jardins et parcs idylliques"
+    },
+    {
+      "id": "block.27.text",
+      "text": "Le Jardin municipal est un lieu très apprécié des visiteurs. Il possède des arbres qui offrent de l'ombre et il est idéal pour se reposer. Le Parque de Merendas de São Pedro (aire de pique-nique) est également agréable pour se détendre. Et la Serra da Boa Viagem propose des sentiers bordés de nombreux arbres, parfaits pour explorer la nature."
+    },
+    {
+      "id": "block.28.text",
+      "text": "Les paisibles lagunes de Quiaios"
+    },
+    {
+      "id": "block.29.text",
+      "text": "Les lagunes de Quiaios sont calmes et ne sont pas destinées à la baignade. Après les incendies, la nature y est en train de se régénérer. Aujourd'hui, il est agréable d'y pêcher et d'observer les oiseaux."
+    },
+    {
+      "id": "block.30.text",
+      "text": "Ces lieux de Figueira da Foz sont idéaux pour échapper à la chaleur. Ils sont parfaits pour se détendre dans les jardins et les parcs ou au bord des lagunes de Quiaios."
+    },
+    {
+      "id": "block.31.text",
+      "text": "Terrasses en bord de mer"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Les terrasses en bord de mer sont très importantes en été à Figueira da Foz. Ce sont des espaces en plein air offrant une vue magnifique sur l'océan. Ici, les gens viennent manger, prendre un apéritif ou simplement se détendre en regardant la mer. Au nord, il y a la terrasse Sand Murtinheira et au sud le Xiringuito. La ville compte de nombreux bars et restaurants disposant d'espaces extérieurs. Ils sont idéaux pour la convivialité à Figueira da Foz, que ce soit pour dîner entre amis, prendre un verre ou admirer le coucher du soleil. Parmi les endroits les plus populaires pour les terrasses en bord de mer et la convivialité à Figueira da Foz, on compte :"
+    },
+    {
+      "id": "block.33.item.0",
+      "text": "La terrasse Sand Murtinheira, au nord de la ville"
+    },
+    {
+      "id": "block.33.item.1",
+      "text": "Le Xiringuito, au sud de la ville"
+    },
+    {
+      "id": "block.33.item.2",
+      "text": "Plusieurs bars et restaurants disposant d'espaces extérieurs le long du front de mer Ces lieux sont de véritables paradis pour la convivialité à Figueira da Foz. Ici, les gens peuvent profiter de moments de détente et de partage. Et tout cela en profitant de la brise marine et de la beauté de Figueira da Foz."
+    },
+    {
+      "id": "block.34.text",
+      "text": "Pratiquer les sports nautiques"
+    },
+    {
+      "id": "block.35.text",
+      "text": "Figueira da Foz est parfaite pour ceux qui aiment les sports nautiques. Les plages offrent des conditions idéales pour le surf et le bodyboard. La plage do Cabedelo est célèbre pour le surf à Figueira da Foz. Il existe ici de nombreux clubs et entreprises qui louent du matériel. Ils proposent aussi des cours pour tous les niveaux. D'autres plages, comme celles do Forte et da Tamargueira, sont idéales pour le bodyboard à Figueira da Foz. Ici, tu peux vivre des sensations fortes et affronter les vagues. Si tu aimes les sports nautiques, Figueira da Foz est l'endroit idéal. C'est parfait pour tester tes capacités et vivre des moments incroyables en été."
+    },
+    {
+      "id": "block.36.text",
+      "text": "Participer aux fêtes et traditions locales"
+    },
+    {
+      "id": "block.37.text",
+      "text": "L'été à Figueira da Foz apporte de nombreuses fêtes et célébrations. Août est un mois riche en événements. Beaucoup reviennent alors pour rejoindre la communauté locale. La ville se remplit de joie et d'animation. Il y a des activités ludiques et une cuisine typique. Les défilés de rue et le folklore mettent en valeur la culture locale. Les visiteurs sont invités à découvrir les événements de Figueira da Foz et les pèlerinages populaires. La fête de Nossa Senhora dos Navegantes est très importante. Des milliers de personnes assistent à la procession maritime. La fête de la Saint-Jean est également particulière, avec de la musique, des feux d'artifice et des feux de joie. Participer aux activités est une excellente façon de découvrir Figueira da Foz. L'été est la meilleure période pour vivre les fêtes et traditions de Figueira da Foz. La ville prend alors un caractère unique et authentique."
+    },
+    {
+      "id": "block.38.text",
+      "text": "Découvrir la gastronomie régionale"
+    },
+    {
+      "id": "block.39.text",
+      "text": "La gastronomie régionale de Figueira da Foz est un véritable régal pour les sens. Cette ville côtière, forte d'une longue tradition de pêche, propose une variété de produits typiques. Ils reflètent la richesse de la mer et de la terre. Les fruits de mer sont à l'honneur dans la cuisine figueirense. On trouve le riz aux fruits de mer, la caldeirada de poisson et les savoureux pousses-pieds. Ces plats peuvent être dégustés dans les restaurants locaux ou dans les marchés municipaux. Là, les visiteurs peuvent acheter directement auprès des producteurs. Figueira da Foz dispose également de sa propre publication gastronomique. Elle s'intitule « A nossa mesa : receituário gastronômico da Figueira da Foz ». Cette publication est un trésor pour les amateurs de bonne cuisine. Elle présente des recettes exclusives et des histoires qui témoignent de l'identité gastronomique de la région."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Explorer la gastronomie régionale de Figueira da Foz, c'est plonger au cœur de la culture locale. Les visiteurs découvrent les produits typiques et les traditions culinaires. Cela fait de la ville une destination gastronomique mémorable."
+    },
+    {
+      "id": "block.41.text",
+      "text": "Explorer le patrimoine et les belvédères"
+    },
+    {
+      "id": "block.42.text",
+      "text": "Figueira da Foz possède un riche patrimoine historique et culturel. La ville compte de nombreux bâtiments, forts, églises et monuments à découvrir. Se distinguent notamment l'hôtel de ville (Câmara Municipal), le fort de Santa Catarina, l'église mère de São Julião (Igreja Matriz de São Julião), le monastère de Santa Maria de Seiça et le palais Sotto-Mayor. Outre ce patrimoine, la ville offre de nombreux belvédères et points de vue. Depuis ces lieux, on peut admirer la mer et la ville dans un panorama éblouissant. La Câmara Municipal propose des circuits touristiques pour explorer ces sites."
+    },
+    {
+      "id": "block.43.item.0",
+      "text": "Découvrez l'hôtel de ville (Câmara Municipal), imposant bâtiment remontant au XIXe siècle."
+    },
+    {
+      "id": "block.43.item.1",
+      "text": "Découvrez le fort de Santa Catarina, une forteresse du XVIIe siècle offrant des vues panoramiques."
+    },
+    {
+      "id": "block.43.item.2",
+      "text": "Visitez l'église mère de São Julião (Igreja Matriz de São Julião), un bel exemple d'architecture baroque."
+    },
+    {
+      "id": "block.43.item.3",
+      "text": "Faites connaissance avec le monastère de Santa Maria de Seiça, un lieu d'une grande importance historique et religieuse."
+    },
+    {
+      "id": "block.43.item.4",
+      "text": "Admirez la beauté du palais Sotto-Mayor, un palais du XIXe siècle doté de jardins éblouissants."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Les belvédères et points de vue de Figueira da Foz offrent des vues extraordinaires. La Câmara Municipal fournit des informations pour organiser un circuit touristique. Vous pouvez ainsi explorer le riche patrimoine de la ville."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Conclusion"
+    },
+    {
+      "id": "block.46.text",
+      "text": "Figueira da Foz est idéale pour un été inoubliable au Portugal. La ville offre de magnifiques plages, une vie culturelle et gastronomique animée, ainsi qu'une riche histoire. C'est le lieu idéal pour se détendre, pratiquer des sports, explorer la région ou découvrir la vie locale. Avec un climat agréable et de bonnes infrastructures, Figueira da Foz est parfaite pour l'été. Les plages sont magnifiques et la cuisine régionale est délicieuse. Tout ce dont vous avez besoin pour des vacances exceptionnelles se trouve ici. Cet été, plongez dans la nature, la culture et l'hospitalité de Figueira da Foz. Découvrez pourquoi elle figure parmi les destinations préférées du Portugal."
+    }
+  ]
+}

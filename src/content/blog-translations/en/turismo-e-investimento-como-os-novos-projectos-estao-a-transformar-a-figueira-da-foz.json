@@ -1,0 +1,935 @@
+{
+  "locale": "en",
+  "glossaryVersion": "v1",
+  "sourceHash": "0206c3e51e7aa553c1a2a0f7eb85f2e2242e78ff69f9aa89e9b3d705b89c96fd",
+  "segments": [
+    {
+      "id": "meta.category",
+      "text": "Figueira da Foz"
+    },
+    {
+      "id": "meta.title",
+      "text": "Tourism and Investment: How New Projects Are Transforming Figueira da Foz"
+    },
+    {
+      "id": "meta.description",
+      "text": "Figueira da Foz is changing considerably. This is thanks to new projects. They aim to improve the area's tourism development. Have you heard about the investments in the city?"
+    },
+    {
+      "id": "meta.readTime",
+      "text": "14 min read"
+    },
+    {
+      "id": "meta.coverImageAlt",
+      "text": "Article image: Tourism and Investment: How New Projects Are Transforming Figueira da Foz"
+    },
+    {
+      "id": "block.0.text",
+      "text": "Figueira da Foz is changing considerably. This is thanks to new projects. They aim to improve the area's tourism development. Have you heard about the investments in the city? These investments will make the region's economy grow. They will also make the visitor experience better. The region is investing heavily in tourism. You are witnessing a major change. This includes improving public spaces and creating new places for tourists. These projects aim to attract more people. They also aim to improve the lives of those who live there. They want to make Figueira da Foz a better city. See how Figueira da Foz is changing. And discover what you can expect from this city, which is always growing."
+    },
+    {
+      "id": "block.1.text",
+      "text": "What is tourism in Figueira da Foz?"
+    },
+    {
+      "id": "block.2.text",
+      "text": "Figueira da Foz lies on the Portuguese coast. It combines beach and culture in a unique way. You can relax on the beaches or explore the history of the region."
+    },
+    {
+      "id": "block.3.text",
+      "text": "A brief history of local tourism"
+    },
+    {
+      "id": "block.4.text",
+      "text": "Tourism in Figueira da Foz grew in the 19th century. The Portuguese aristocracy visited it. The construction of the Casino Figueira helped considerably."
+    },
+    {
+      "id": "block.5.text",
+      "text": "Over time, the town attracted more visitors. Its natural beauty and leisure options were appealing. The 1960s and 1970s were a period of strong growth. Its beach, one of the most extensive and safest in the country, was essential."
+    },
+    {
+      "id": "block.6.text",
+      "text": "Main attractions of the town"
+    },
+    {
+      "id": "block.7.text",
+      "text": "Figueira da Foz has many attractions. Some of the main ones are:"
+    },
+    {
+      "id": "block.8.item.0",
+      "text": "The Praia da Figueira da Foz, famous across Portugal."
+    },
+    {
+      "id": "block.8.item.1",
+      "text": "The Casino Figueira, a symbol of the town."
+    },
+    {
+      "id": "block.8.item.2",
+      "text": "The Serra da Boa Viagem, with incredible views."
+    },
+    {
+      "id": "block.8.item.3",
+      "text": "The Museu Municipal Santos Rocha, which showcases local history."
+    },
+    {
+      "id": "block.9.text",
+      "text": "These attractions, the hospitality of its residents and the rich gastronomy make Figueira da Foz a complete destination."
+    },
+    {
+      "id": "block.10.text",
+      "text": "The importance of investment in the region"
+    },
+    {
+      "id": "block.11.text",
+      "text": "Figueira da Foz is becoming a major tourist destination. This is due to the strategic investment made in the region. This investment not only improves local infrastructure. It also creates new opportunities for those who live there."
+    },
+    {
+      "id": "block.12.text",
+      "text": "The economic impact of tourism"
+    },
+    {
+      "id": "block.13.text",
+      "text": "Tourism has a significant economic impact on Figueira da Foz. With more visitors, there is greater demand for local services. This helps stimulate the region's economy. The economic impact can be seen in several areas:"
+    },
+    {
+      "id": "block.14.item.0",
+      "text": "Increase in revenue from tourism"
+    },
+    {
+      "id": "block.14.item.1",
+      "text": "Growth in the hotel and accommodation sector"
+    },
+    {
+      "id": "block.14.item.2",
+      "text": "Development of leisure and entertainment activities"
+    },
+    {
+      "id": "block.15.text",
+      "text": "Creation of new jobs"
+    },
+    {
+      "id": "block.16.text",
+      "text": "One of the greatest benefits of tourism investment is the creation of jobs. As the sector grows, there is greater demand for workers. This covers several areas."
+    },
+    {
+      "id": "block.17.line.0.part.0",
+      "text": "Sector"
+    },
+    {
+      "id": "block.17.line.0.part.2",
+      "text": "Number of Jobs Created"
+    },
+    {
+      "id": "block.17.line.1.part.0",
+      "text": "Hospitality and Accommodation"
+    },
+    {
+      "id": "block.17.line.1.part.2",
+      "text": "500"
+    },
+    {
+      "id": "block.17.line.2.part.0",
+      "text": "Food and Beverage Services"
+    },
+    {
+      "id": "block.17.line.2.part.2",
+      "text": "300"
+    },
+    {
+      "id": "block.17.line.3.part.0",
+      "text": "Leisure and Entertainment Activities"
+    },
+    {
+      "id": "block.17.line.3.part.2",
+      "text": "200"
+    },
+    {
+      "id": "block.18.text",
+      "text": "These figures show the great potential of tourism investment. They enhance the local economy and create employment opportunities."
+    },
+    {
+      "id": "block.19.text",
+      "text": "Piscina-Praia: An Innovative Project"
+    },
+    {
+      "id": "block.20.text",
+      "text": "The Piscina-Praia is changing the way people view tourism in Figueira da Foz. This innovative project has attracted the attention of many, thanks to its unique characteristics. It also benefits the local community considerably."
+    },
+    {
+      "id": "block.21.text",
+      "text": "Unique Features of the Project"
+    },
+    {
+      "id": "block.22.text",
+      "text": "The Piscina-Praia has features that make it unique. Its harmonious integration with the natural environment and its innovative architecture stand out. These features give a unique experience to those who use it."
+    },
+    {
+      "id": "block.23.item.0",
+      "text": "Integration with the natural landscape"
+    },
+    {
+      "id": "block.23.item.1",
+      "text": "Innovative architecture"
+    },
+    {
+      "id": "block.23.item.2",
+      "text": "Accessibility for all"
+    },
+    {
+      "id": "block.24.text",
+      "text": "Benefits for Residents"
+    },
+    {
+      "id": "block.25.text",
+      "text": "The residents of Figueira da Foz are the greatest beneficiaries of the Piscina-Praia. This project improves the quality of life of inhabitants. It also boosts local tourism, creating new economic opportunities."
+    },
+    {
+      "id": "block.26.line.0.part.0",
+      "text": "Benefits"
+    },
+    {
+      "id": "block.26.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.26.line.1.part.0",
+      "text": "Improved quality of life"
+    },
+    {
+      "id": "block.26.line.1.part.2",
+      "text": "The project offers high-quality leisure spaces for residents."
+    },
+    {
+      "id": "block.26.line.2.part.0",
+      "text": "Boost to tourism"
+    },
+    {
+      "id": "block.26.line.2.part.2",
+      "text": "Attracting more tourists creates economic opportunities for local businesses."
+    },
+    {
+      "id": "block.28.text",
+      "text": "By investing in the Piscina-Praia, Figueira da Foz improves its tourism offer. It also creates a space that enhances the quality of life of its residents."
+    },
+    {
+      "id": "block.29.text",
+      "text": "Enatur and Its Role in Development"
+    },
+    {
+      "id": "block.30.text",
+      "text": "Enatur is essential to tourism in Figueira da Foz. It helps to improve the experience of tourists in the region. This means that the city grows economically and socially. Enatur supports several tourism projects. These projects are designed to satisfy visitors. In this way, they ensure an unforgettable stay."
+    },
+    {
+      "id": "block.31.text",
+      "text": "Projects Supported by Enatur"
+    },
+    {
+      "id": "block.32.text",
+      "text": "Enatur supports several projects to improve tourism. For example:"
+    },
+    {
+      "id": "block.33.item.0",
+      "text": "Development of tourism marketing plans"
+    },
+    {
+      "id": "block.33.item.1",
+      "text": "Support for the creation of new tourism products"
+    },
+    {
+      "id": "block.33.item.2",
+      "text": "Improvement of tourism support infrastructure"
+    },
+    {
+      "id": "block.34.text",
+      "text": "These projects help to keep Figueira da Foz as a popular tourist destination."
+    },
+    {
+      "id": "block.35.text",
+      "text": "Strategic partnerships"
+    },
+    {
+      "id": "block.36.text",
+      "text": "Enatur also forms strategic partnerships with other bodies. These partnerships are crucial for sustainable tourism in the region."
+    },
+    {
+      "id": "block.37.text",
+      "text": "Below are some of Enatur's partnerships:"
+    },
+    {
+      "id": "block.38.line.0.part.0",
+      "text": "Partner"
+    },
+    {
+      "id": "block.38.line.0.part.2",
+      "text": "Project"
+    },
+    {
+      "id": "block.38.line.0.part.4",
+      "text": "Objective"
+    },
+    {
+      "id": "block.38.line.1.part.0",
+      "text": "Figueira da Foz Municipal Council"
+    },
+    {
+      "id": "block.38.line.1.part.2",
+      "text": "Tourism Development Plan"
+    },
+    {
+      "id": "block.38.line.1.part.4",
+      "text": "Promote sustainable tourism"
+    },
+    {
+      "id": "block.38.line.2.part.0",
+      "text": "Local entrepreneurs"
+    },
+    {
+      "id": "block.38.line.2.part.2",
+      "text": "Tourism marketing initiatives"
+    },
+    {
+      "id": "block.38.line.2.part.4",
+      "text": "Increase the region's visibility"
+    },
+    {
+      "id": "block.38.line.3.part.0",
+      "text": "Government bodies"
+    },
+    {
+      "id": "block.38.line.3.part.2",
+      "text": "Support for tourism innovation"
+    },
+    {
+      "id": "block.38.line.3.part.4",
+      "text": "Foster innovation in the sector"
+    },
+    {
+      "id": "block.39.text",
+      "text": "Through these partnerships, Enatur enhances tourism development in Figueira da Foz."
+    },
+    {
+      "id": "block.40.text",
+      "text": "Transformation of the Figueira da Foz coastline"
+    },
+    {
+      "id": "block.41.text",
+      "text": "Figueira da Foz is changing its coastline. New infrastructure is being combined with careful attention to the environment. This improves the tourist experience and protects the environment."
+    },
+    {
+      "id": "block.42.text",
+      "text": "Infrastructure and accessibility"
+    },
+    {
+      "id": "block.43.text",
+      "text": "To grow as a tourist destination, Figueira da Foz needs to improve its infrastructure. Investment in accessibility makes the region easier to reach. This attracts more tourists."
+    },
+    {
+      "id": "block.44.text",
+      "text": "Coastal areas are being improved. There are now parks and squares. These spaces make the visit more enjoyable."
+    },
+    {
+      "id": "block.45.text",
+      "text": "Accessibility is essential for attracting tourists. Figueira da Foz is working to make its beaches and attractions more accessible. In this way, everyone can enjoy the region."
+    },
+    {
+      "id": "block.46.text",
+      "text": "Sustainability of tourism projects"
+    },
+    {
+      "id": "block.47.text",
+      "text": "For a better future, sustainability is crucial. Eco-friendly initiatives such as less plastic and more renewable energy are being adopted. This helps to protect the environment. The sustainable management of natural resources is a priority. Projects are being developed to protect biodiversity and promote responsible tourism. This is being done with the help of the community and partners. Figueira da Foz is setting an example for the future of tourism. The future of tourism here depends on balancing growth with environmental and social protection."
+    },
+    {
+      "id": "block.48.text",
+      "text": "The impact on local culture"
+    },
+    {
+      "id": "block.49.text",
+      "text": "Tourism in Figueira da Foz is changing local culture. With more tourists, traditions and cultural events are being valued more."
+    },
+    {
+      "id": "block.50.text",
+      "text": "Promotion of cultural events"
+    },
+    {
+      "id": "block.51.text",
+      "text": "Tourism is making cultural events more common. Events such as music festivals, art exhibitions and theatre are attracting more people. These events help the city's culture to grow. They give visitors the chance to experience the rich cultural heritage of Figueira da Foz."
+    },
+    {
+      "id": "block.52.text",
+      "text": "Attracting tourists and cultural diversity"
+    },
+    {
+      "id": "block.53.text",
+      "text": "Tourists are bringing greater cultural diversity to Figueira da Foz. The interaction between visitors and residents is enriching the local culture. The presence of tourists from different cultures is encouraging new events. This is making the city more vibrant and appealing. Local culture is growing with tourism. Cultural diversity and cultural events are now hallmarks of the city."
+    },
+    {
+      "id": "block.54.text",
+      "text": "The future of tourism in Figueira da Foz"
+    },
+    {
+      "id": "block.55.text",
+      "text": "Figueira da Foz is on the verge of entering a new era of tourism. With the right investments, the city will stand out in Portugal. It is ready to become one of the leading tourist destinations."
+    },
+    {
+      "id": "block.56.text",
+      "text": "Tourism trends for 2024"
+    },
+    {
+      "id": "block.57.text",
+      "text": "For 2024, tourism will focus more on sustainability and personalised experiences. Figueira da Foz is well placed to take advantage of these trends, thanks to its natural resources and rich culture. Some of the main trends include:"
+    },
+    {
+      "id": "block.58.item.0",
+      "text": "Sustainable and eco-friendly tourism"
+    },
+    {
+      "id": "block.58.item.1",
+      "text": "Personalised travel experiences"
+    },
+    {
+      "id": "block.58.item.2",
+      "text": "Use of information and communication technologies to improve the visitor experience"
+    },
+    {
+      "id": "block.59.text",
+      "text": "The role of new technologies"
+    },
+    {
+      "id": "block.60.text",
+      "text": "New technologies are changing tourism. They enable better interaction between visitors and destinations. In Figueira da Foz, augmented reality and mobile applications are improving the visitor experience."
+    },
+    {
+      "id": "block.61.text",
+      "text": "The table below summarises some of the main technologies and their applications in tourism:"
+    },
+    {
+      "id": "block.62.line.0.part.0",
+      "text": "Technology"
+    },
+    {
+      "id": "block.62.line.0.part.2",
+      "text": "Application in Tourism"
+    },
+    {
+      "id": "block.62.line.1.part.0",
+      "text": "Augmented Reality"
+    },
+    {
+      "id": "block.62.line.2.part.0",
+      "text": "Mobile Applications"
+    },
+    {
+      "id": "block.62.line.2.part.2",
+      "text": "Improves the visitor experience by providing information"
+    },
+    {
+      "id": "block.62.line.3.part.0",
+      "text": "Big Data"
+    },
+    {
+      "id": "block.62.line.3.part.2",
+      "text": "interactive information about tourist attractions"
+    },
+    {
+      "id": "block.63.line.0.part.2",
+      "text": "Facilitates navigation and provides useful information about"
+    },
+    {
+      "id": "block.63.line.1.part.2",
+      "text": "local services and attractions"
+    },
+    {
+      "id": "block.64.line.0.part.2",
+      "text": "Helps personalise the visitor experience by analysing"
+    },
+    {
+      "id": "block.64.line.1.part.2",
+      "text": "preferences and behaviours"
+    },
+    {
+      "id": "block.65.text",
+      "text": "With these trends and technologies, Figueira da Foz is prepared for a bright future. It will attract more visitors and improve the lives of residents."
+    },
+    {
+      "id": "block.66.text",
+      "text": "Collaboration between local entities"
+    },
+    {
+      "id": "block.67.text",
+      "text": "Collaboration between local entities is essential for the tourism growth of Figueira da Foz. Business people, the local government and community associations work together. They seek to promote the city and improve the experience of tourists."
+    },
+    {
+      "id": "block.68.text",
+      "text": "One of the main forms of collaboration is between business people and the government. These partnerships are vital for driving innovative tourism projects. They ensure that Figueira da Foz continues to attract visitors."
+    },
+    {
+      "id": "block.69.text",
+      "text": "Partnerships between business people and the government"
+    },
+    {
+      "id": "block.70.text",
+      "text": "Partnerships between business people and the government are crucial for the development of quality tourist infrastructure. They allow efforts and resources to be united. This results in projects that benefit the local economy and the tourist experience."
+    },
+    {
+      "id": "block.71.item.0",
+      "text": "Development of sustainable tourism projects"
+    },
+    {
+      "id": "block.71.item.1",
+      "text": "Improvement of local infrastructure"
+    },
+    {
+      "id": "block.71.item.2",
+      "text": "Promotion of cultural and recreational events"
+    },
+    {
+      "id": "block.72.text",
+      "text": "In addition, these partnerships help attract investment to the region. This makes Figueira da Foz more competitive in the tourism market."
+    },
+    {
+      "id": "block.73.text",
+      "text": "Initiatives to promote the city"
+    },
+    {
+      "id": "block.74.text",
+      "text": "Figueira da Foz stands out for its initiatives to promote the city. These include targeted marketing campaigns, cultural events and recreational activities. These actions attract tourists and improve the lives of residents."
+    },
+    {
+      "id": "block.75.text",
+      "text": "1 Summer festivals that attract visitors from across Europe"
+    },
+    {
+      "id": "block.76.text",
+      "text": "2 Programmes promoting cultural and historical heritage"
+    },
+    {
+      "id": "block.77.text",
+      "text": "3 Sporting and recreational activities along the coast"
+    },
+    {
+      "id": "block.78.text",
+      "text": "These initiatives demonstrate Figueira da Foz's commitment to becoming a destination of excellence in tourism. The city combines natural beauty with a rich cultural and recreational offer."
+    },
+    {
+      "id": "block.79.text",
+      "text": "Investment prospects in tourism"
+    },
+    {
+      "id": "block.80.text",
+      "text": "Figueira da Foz is growing considerably in tourism. This opens doors for investors. The city has new projects and infrastructure that are continually improving."
+    },
+    {
+      "id": "block.81.text",
+      "text": "Attracting investors"
+    },
+    {
+      "id": "block.82.text",
+      "text": "Figueira da Foz is taking several steps to attract investors. It is promoting cultural events and improving its infrastructure. The quality of life here is very good, attracting entrepreneurs and investors."
+    },
+    {
+      "id": "block.83.text",
+      "text": "Some strategies for attracting investors are:"
+    },
+    {
+      "id": "block.84.item.0",
+      "text": "Promotion of cultural and tourism events"
+    },
+    {
+      "id": "block.84.item.1",
+      "text": "Improvement of local infrastructure"
+    },
+    {
+      "id": "block.84.item.2",
+      "text": "Provision of tax and financial incentives"
+    },
+    {
+      "id": "block.85.text",
+      "text": "Projects under way"
+    },
+    {
+      "id": "block.86.text",
+      "text": "In Figueira da Foz there are many tourism projects. New hotels are being built and public spaces are being improved. Programmes for sustainable tourism are also being launched."
+    },
+    {
+      "id": "block.87.line.0.part.0",
+      "text": "Project"
+    },
+    {
+      "id": "block.87.line.0.part.2",
+      "text": "Description"
+    },
+    {
+      "id": "block.87.line.0.part.4",
+      "text": "Investment"
+    },
+    {
+      "id": "block.87.line.1.part.0",
+      "text": "New Hotel on the Beach"
+    },
+    {
+      "id": "block.87.line.1.part.2",
+      "text": "Construction of a luxury hotel on the beach in Figueira da Foz"
+    },
+    {
+      "id": "block.87.line.1.part.4",
+      "text": "20 million"
+    },
+    {
+      "id": "block.87.line.2.part.0",
+      "text": "Redevelopment of the Historic Centre"
+    },
+    {
+      "id": "block.87.line.2.part.2",
+      "text": "Redevelopment of the city's historic centre"
+    },
+    {
+      "id": "block.87.line.2.part.4",
+      "text": "15 million"
+    },
+    {
+      "id": "block.87.line.3.part.0",
+      "text": "Sustainable Tourism Programme"
+    },
+    {
+      "id": "block.87.line.3.part.2",
+      "text": "Implementation of sustainable tourism practices in the region"
+    },
+    {
+      "id": "block.87.line.3.part.4",
+      "text": "5 million"
+    },
+    {
+      "id": "block.90.text",
+      "text": "Investing in Figueira da Foz helps the region grow. With new projects and improving infrastructure, it is an ideal place for tourism investment."
+    },
+    {
+      "id": "block.91.text",
+      "text": "Advantages of Investing in Figueira da Foz"
+    },
+    {
+      "id": "block.92.text",
+      "text": "Investing in Figueira da Foz is an excellent choice. The town offers an outstanding quality of life and remarkable business opportunities. It lies on the Portuguese coast, known for its beaches, pleasant climate and rich culture."
+    },
+    {
+      "id": "block.93.text",
+      "text": "The region enjoys an exceptional quality of life. This is due to its natural beauty and modern infrastructure. Residents and visitors can take part in many outdoor activities. For example, beach walks, cycling and water sports."
+    },
+    {
+      "id": "block.94.text",
+      "text": "Quality of Life in the Region"
+    },
+    {
+      "id": "block.95.text",
+      "text": "The quality of life in Figueira da Foz is very good. The town has clean air, high-quality healthcare services and a rich culture. In addition, the region offers:"
+    },
+    {
+      "id": "block.96.item.0",
+      "text": "Clean, well-maintained beaches"
+    },
+    {
+      "id": "block.96.item.1",
+      "text": "Access to leisure and sports activities"
+    },
+    {
+      "id": "block.96.item.2",
+      "text": "A mild climate throughout the year"
+    },
+    {
+      "id": "block.96.item.3",
+      "text": "A rich and varied gastronomy"
+    },
+    {
+      "id": "block.97.text",
+      "text": "Business Opportunities"
+    },
+    {
+      "id": "block.98.text",
+      "text": "Figueira da Foz offers many business opportunities, particularly in tourism. Investors find an ideal environment for developing innovative and profitable projects. Some opportunities are: 1 Development of sustainable tourism projects 2 Investment in hotel and leisure infrastructure 3 Promotion of cultural and sporting events. By investing in Figueira da Foz, you help the region to grow. It offers an excellent quality of life and many business opportunities."
+    },
+    {
+      "id": "block.99.text",
+      "text": "Challenges Facing Tourism in the Region"
+    },
+    {
+      "id": "block.100.text",
+      "text": "Tourism in Figueira da Foz faces competition from other towns. It also needs to innovate constantly. The region has many attractions, but competition is strong."
+    },
+    {
+      "id": "block.101.text",
+      "text": "Competition is a major challenge. Other towns have attractions and invest in marketing. This makes the competition intense."
+    },
+    {
+      "id": "block.102.text",
+      "text": "Competition with Other Towns"
+    },
+    {
+      "id": "block.103.text",
+      "text": "Figueira da Foz competes with other coastal towns for tourists. To stand out, it needs to offer unique and high-quality experiences."
+    },
+    {
+      "id": "block.104.text",
+      "text": "The table below shows some competitors of Figueira da Foz and their attractions:"
+    },
+    {
+      "id": "block.105.line.0.part.0",
+      "text": "Town"
+    },
+    {
+      "id": "block.105.line.0.part.2",
+      "text": "Main Attractions"
+    },
+    {
+      "id": "block.105.line.1.part.0",
+      "text": "Nazaré"
+    },
+    {
+      "id": "block.105.line.1.part.2",
+      "text": "Surfing, breathtaking views"
+    },
+    {
+      "id": "block.105.line.2.part.0",
+      "text": "Cascais"
+    },
+    {
+      "id": "block.105.line.2.part.2",
+      "text": "Urban beaches, nightlife"
+    },
+    {
+      "id": "block.105.line.3.part.0",
+      "text": "Portimão"
+    },
+    {
+      "id": "block.105.line.3.part.2",
+      "text": "Festivals, gastronomy"
+    },
+    {
+      "id": "block.106.text",
+      "text": "The Need for Constant Innovation"
+    },
+    {
+      "id": "block.107.text",
+      "text": "Innovation is essential to keep Figueira da Foz attractive. This includes new technologies and innovative tourism experiences."
+    },
+    {
+      "id": "block.108.text",
+      "text": "In addition, sustainability is crucial. Tourism projects must attract visitors while respecting the environment and the local culture."
+    },
+    {
+      "id": "block.109.text",
+      "text": "By meeting these challenges, Figueira da Foz can maintain its position as a leading tourist destination."
+    },
+    {
+      "id": "block.110.text",
+      "text": "The Role of the Community in Tourism Development"
+    },
+    {
+      "id": "block.111.text",
+      "text": "The local community plays a key role in sustainable tourism. If you live here or invest, you help shape tourism in Figueira da Foz."
+    },
+    {
+      "id": "block.112.text",
+      "text": "Resident involvement"
+    },
+    {
+      "id": "block.113.text",
+      "text": "Residents are essential to the success of tourism. They not only take part in local projects but also collaborate with governments and businesses. This helps promote tourism in a responsible way."
+    },
+    {
+      "id": "block.114.text",
+      "text": "There are several ways to contribute:"
+    },
+    {
+      "id": "block.115.item.0",
+      "text": "Taking part in courses on tourism"
+    },
+    {
+      "id": "block.115.item.1",
+      "text": "Supporting cultural and tourism events"
+    },
+    {
+      "id": "block.115.item.2",
+      "text": "Offering feedback on what the community wants"
+    },
+    {
+      "id": "block.116.text",
+      "text": "The social impact of projects"
+    },
+    {
+      "id": "block.117.text",
+      "text": "Tourism projects affect the community in many ways. It is important to analyse these effects in order to maximise the benefits and reduce the problems."
+    },
+    {
+      "id": "block.118.line.0.part.0",
+      "text": "Impact"
+    },
+    {
+      "id": "block.118.line.0.part.2",
+      "text": "Benefits"
+    },
+    {
+      "id": "block.118.line.0.part.4",
+      "text": "Challenges"
+    },
+    {
+      "id": "block.118.line.1.part.0",
+      "text": "Economic"
+    },
+    {
+      "id": "block.118.line.1.part.2",
+      "text": "Job creation and more local revenue"
+    },
+    {
+      "id": "block.118.line.1.part.4",
+      "text": "May increase the cost of living"
+    },
+    {
+      "id": "block.118.line.2.part.0",
+      "text": "Social"
+    },
+    {
+      "id": "block.118.line.2.part.2",
+      "text": "Improvements to infrastructure and community services"
+    },
+    {
+      "id": "block.118.line.2.part.4",
+      "text": "Risk of displacement of communities"
+    },
+    {
+      "id": "block.118.line.3.part.0",
+      "text": "Cultural"
+    },
+    {
+      "id": "block.118.line.3.part.2",
+      "text": "Appreciation of local culture and preservation of heritage"
+    },
+    {
+      "id": "block.118.line.3.part.4",
+      "text": "Risk of loss of cultural identity"
+    },
+    {
+      "id": "block.121.text",
+      "text": "Understanding and managing these impacts helps make tourism in Figueira da Foz a positive force for everyone."
+    },
+    {
+      "id": "block.122.text",
+      "text": "Conclusion: A promising future for Figueira da Foz"
+    },
+    {
+      "id": "block.123.text",
+      "text": "Figueira da Foz is becoming a leading tourist destination, thanks to new projects that are transforming the city. The region is attracting more visitors with its new infrastructure and cultural events."
+    },
+    {
+      "id": "block.124.text",
+      "text": "Key points"
+    },
+    {
+      "id": "block.125.text",
+      "text": "Tourism in Figueira da Foz is growing considerably. This is due to the investment made in the area. The Piscina-Praia is an example of how these projects improve the visitor experience."
+    },
+    {
+      "id": "block.126.text",
+      "text": "In addition, the cooperation between local entities helps promote the city. This attracts more investors to the region."
+    },
+    {
+      "id": "block.127.text",
+      "text": "Call to action"
+    },
+    {
+      "id": "block.128.text",
+      "text": "If you are looking for investment or are a tourist in search of an incredible destination, Figueira da Foz is the place. The city has a bright future and is ready to welcome you. Come and explore the wonders of Figueira da Foz and help it grow."
+    },
+    {
+      "id": "block.129.text",
+      "text": "FAQ"
+    },
+    {
+      "id": "block.130.text",
+      "text": "What is driving tourism growth in Figueira da Foz?"
+    },
+    {
+      "id": "block.131.text",
+      "text": "New projects and investments are driving tourism in Figueira da Foz. The Piscina-Praia is one example. It improves the city's tourism infrastructure and offer."
+    },
+    {
+      "id": "block.132.text",
+      "text": "What are the main tourist attractions in Figueira da Foz?"
+    },
+    {
+      "id": "block.133.text",
+      "text": "Figueira da Foz has many attractions. It has a beautiful beach, a casino, the Santos Rocha Municipal Museum and a vibrant nightlife."
+    },
+    {
+      "id": "block.134.text",
+      "text": "What is the role of Enatur in the tourism development of Figueira da Foz?"
+    },
+    {
+      "id": "block.135.text",
+      "text": "Enatur is essential to tourism in Figueira da Foz. It supports projects and forms partnerships to promote the city."
+    },
+    {
+      "id": "block.136.text",
+      "text": "How is investment in tourism affecting the local economy?"
+    },
+    {
+      "id": "block.137.text",
+      "text": "Tourism creates jobs and stimulates the local economy. This helps the region's economic growth."
+    },
+    {
+      "id": "block.138.text",
+      "text": "What are the benefits of the Piscina-Praia project for residents?"
+    },
+    {
+      "id": "block.139.text",
+      "text": "The Piscina-Praia improves residents' lives. It offers high-quality leisure infrastructure, enhancing quality of life and creating a space for social gathering."
+    },
+    {
+      "id": "block.140.text",
+      "text": "How is local culture being promoted in Figueira da Foz?"
+    },
+    {
+      "id": "block.141.text",
+      "text": "Local culture is promoted through cultural events and by attracting tourists. This diversifies the city's culture."
+    },
+    {
+      "id": "block.142.text",
+      "text": "What are the tourism trends for Figueira da Foz in the coming years?"
+    },
+    {
+      "id": "block.143.text",
+      "text": "Tourism in Figueira da Foz will grow. There will be more nature tourism and use of new technologies to improve the tourist experience."
+    },
+    {
+      "id": "block.144.text",
+      "text": "How can investors benefit from investing in Figueira da Foz?"
+    },
+    {
+      "id": "block.145.text",
+      "text": "Investing in Figueira da Foz is advantageous. The city has a strategic location, a growing economy and a high quality of life."
+    },
+    {
+      "id": "block.146.text",
+      "text": "What are the main challenges facing tourism in Figueira da Foz?"
+    },
+    {
+      "id": "block.147.text",
+      "text": "The challenges include competition with other tourist cities. It is also necessary to innovate constantly to maintain competitiveness."
+    },
+    {
+      "id": "block.148.text",
+      "text": "How is the local community involved in tourism development?"
+    },
+    {
+      "id": "block.149.text",
+      "text": "The local community is involved through initiatives. They promote resident participation and value local culture."
+    },
+    {
+      "id": "block.150.text",
+      "text": "What makes Figueira da Foz an attractive tourist destination?"
+    },
+    {
+      "id": "block.151.text",
+      "text": "Figueira da Foz is attractive for its natural beauty, rich history and culture. In addition, it has high-quality tourist infrastructure."
+    }
+  ]
+}
