@@ -31,7 +31,7 @@ const chrome: ChromeDict = {
       options: ["Buy", "Sell", "Rent", "Free valuation", "Request a viewing"],
       message: "Message",
       consentBefore: "I have read the",
-      privacy: "Privacy Policy (in Portuguese)",
+      privacy: "Privacy Policy",
       consentAfter: "and consent to my data being processed to respond to my enquiry.",
       send: "Send enquiry",
       success: "Your enquiry has been received. Our team will be in touch.",

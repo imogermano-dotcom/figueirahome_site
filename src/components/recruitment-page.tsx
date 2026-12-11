@@ -122,7 +122,7 @@ export async function RecruitmentPage({ locale }: { locale: Locale }) {
           </div>
         </section>
 
-        <RecruitmentQuiz t={t.quiz} />
+        <RecruitmentQuiz t={t.quiz} locale={locale} />
 
         {/* Academy intro */}
         <section className="bg-[var(--r-bg)] py-20 lg:py-28">

@@ -15,7 +15,7 @@ const TIME_OPTIONS = ["Manhã (9h-13h)", "Tarde (14h-18h)", "Fim de dia (após 1
 
 const TIER_MIN = [24, 18, 12, 0];
 
-export function RecruitmentQuiz({ t }: { t: RecruitmentDict["quiz"] }) {
+export function RecruitmentQuiz({ t, locale }: { t: RecruitmentDict["quiz"]; locale: Locale }) {
   const [quizState, setQuizState] = useState<QuizState>("questions");
   const [current, setCurrent] = useState(0);
   const [answers, setAnswers] = useState<number[]>(Array(recruitmentQuestions.length).fill(-1));
@@ -126,7 +126,7 @@ export function RecruitmentQuiz({ t }: { t: RecruitmentDict["quiz"] }) {
                     {t.reportLanguage && <p className="text-xs font-semibold text-[var(--r-primary)]">{t.reportLanguage}</p>}
                     <label className="grid gap-1 text-xs font-bold text-[var(--r-primary)]">{t.name}<input name="report_name" placeholder={t.namePlaceholder} className="rounded-lg border border-[var(--r-border)] bg-white px-4 py-2.5 text-sm font-normal text-[var(--r-fg)]" /></label>
                     <label className="grid gap-1 text-xs font-bold text-[var(--r-primary)]">{t.email}<input name="report_email" type="email" required placeholder={t.emailPlaceholder} className="rounded-lg border border-[var(--r-border)] bg-white px-4 py-2.5 text-sm font-normal text-[var(--r-fg)]" /></label>
-                    <label className="flex items-start gap-2 text-xs text-[var(--r-muted-fg)]"><input name="report_privacy_consent" type="checkbox" required className="mt-0.5 accent-[var(--r-accent)]" />{` ${t.reportConsent[0]}`}<Link href="/politica-privacidade" target="_blank" className="font-bold text-[var(--r-primary)] underline">{t.reportConsent[1]}</Link>{t.reportConsent[2]}</label>
+                    <label className="flex items-start gap-2 text-xs text-[var(--r-muted-fg)]"><input name="report_privacy_consent" type="checkbox" required className="mt-0.5 accent-[var(--r-accent)]" />{` ${t.reportConsent[0]}`}<Link href={localizedPath("/politica-privacidade", locale)} target="_blank" className="font-bold text-[var(--r-primary)] underline">{t.reportConsent[1]}</Link>{t.reportConsent[2]}</label>
                     {reportState === "error" && <p className="text-xs font-bold text-red-700">{t.reportError}</p>}
                     <button type="submit" disabled={reportState === "sending"} className="mt-1 inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-[var(--r-accent-fg)] shadow-[var(--r-shadow-gold)] transition hover:opacity-90 disabled:opacity-60" style={{ background: "var(--r-gradient-gold)" }}><Send size={15} /> {reportState === "sending" ? t.sending : t.sendReport}</button>
                   </form>
@@ -206,7 +206,7 @@ export function RecruitmentLeadForm({ t, locale }: { t: RecruitmentDict["form"];
               </select>
             </label>
             <label className="flex items-start gap-2.5 text-sm text-[var(--r-muted-fg)]"><input name="whatsapp_consent" type="checkbox" className="mt-1 accent-[var(--r-accent)]" />{` ${t.whatsapp}`}</label>
-            <label className="flex items-start gap-2.5 text-sm text-[var(--r-muted-fg)]"><input name="privacy_consent" type="checkbox" required className="mt-1 accent-[var(--r-accent)]" />{` ${t.consent[0]}`}<Link href="/politica-privacidade" target="_blank" className="font-bold text-[var(--r-primary)] underline">{t.consent[1]}</Link>{t.consent[2]}</label>
+            <label className="flex items-start gap-2.5 text-sm text-[var(--r-muted-fg)]"><input name="privacy_consent" type="checkbox" required className="mt-1 accent-[var(--r-accent)]" />{` ${t.consent[0]}`}<Link href={localizedPath("/politica-privacidade", locale)} target="_blank" className="font-bold text-[var(--r-primary)] underline">{t.consent[1]}</Link>{t.consent[2]}</label>
             {error && <p className="text-sm font-bold text-red-700">{error}</p>}
             <button type="submit" disabled={state === "sending"} className="mt-2 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-bold text-[var(--r-accent-fg)] shadow-[var(--r-shadow-gold)] transition hover:opacity-90 disabled:opacity-60" style={{ background: "var(--r-gradient-gold)" }}>
               <Send size={16} /> {state === "sending" ? t.sending : t.submit}

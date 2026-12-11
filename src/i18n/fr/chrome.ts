@@ -31,7 +31,7 @@ const chrome: ChromeDict = {
       options: ["Acheter", "Vendre", "Louer", "Estimation gratuite", "Demande de visite"],
       message: "Message",
       consentBefore: "J’ai lu la",
-      privacy: "politique de confidentialité (en portugais)",
+      privacy: "politique de confidentialité",
       consentAfter: "et j’autorise le traitement de mes données pour répondre à ma demande.",
       send: "Envoyer la demande",
       success: "Votre demande a bien été reçue. Notre équipe vous contactera.",

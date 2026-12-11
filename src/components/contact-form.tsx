@@ -5,9 +5,10 @@ import { Send } from "lucide-react";
 import { useState } from "react";
 import { useChrome } from "@/components/site-chrome";
 import { trackLead } from "@/lib/track";
+import { localizedPath } from "@/lib/i18n";
 
 export function ContactForm({ source = "form", propertyId }: { source?: "form" | "property_detail"; propertyId?: string }) {
-  const t = useChrome().t.contact.form;
+  const { locale, t: { contact: { form: t } } } = useChrome();
   const [state, setState] = useState<"idle" | "sending" | "success" | "error">("idle");
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -54,7 +55,7 @@ export function ContactForm({ source = "form", propertyId }: { source?: "form" |
       <label className="field"><span>{t.message}</span><textarea name="message" rows={5} required minLength={8} /></label>
       <label className="privacy-check">
         <input name="privacy_consent" type="checkbox" required />
-        <span>{t.consentBefore} <Link href="/politica-privacidade" target="_blank">{t.privacy}</Link> {t.consentAfter}</span>
+        <span>{t.consentBefore} <Link href={localizedPath("/politica-privacidade", locale)} target="_blank">{t.privacy}</Link> {t.consentAfter}</span>
       </label>
       <button className="btn btn-primary w-fit" disabled={state === "sending"} type="submit"><Send size={18} /> {t.send}</button>
       {state === "success" && <p className="text-sm font-bold text-[var(--blue)]">{t.success}</p>}
