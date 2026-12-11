@@ -2,6 +2,7 @@ import type { ChromeDict } from "@/i18n/pt/chrome";
 import type { AboutDict } from "@/i18n/pt/about";
 import type { HomeDict } from "@/i18n/pt/home";
 import type { ConsultantDict } from "@/i18n/pt/consultant";
+import type { PropertyDict } from "@/i18n/pt/property";
 import type { RecruitmentDict } from "@/i18n/pt/recruitment";
 import type { Locale } from "@/lib/i18n";
 
@@ -54,4 +55,14 @@ const consultant: Record<Locale, () => Promise<{ default: ConsultantDict }>> = {
 
 export async function loadConsultant(locale: Locale): Promise<ConsultantDict> {
   return (await consultant[locale]()).default;
+}
+
+const property: Record<Locale, () => Promise<{ default: PropertyDict }>> = {
+  pt: () => import("@/i18n/pt/property"),
+  en: () => import("@/i18n/en/property"),
+  fr: () => import("@/i18n/fr/property")
+};
+
+export async function loadProperty(locale: Locale): Promise<PropertyDict> {
+  return (await property[locale]()).default;
 }

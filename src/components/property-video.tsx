@@ -1,21 +1,23 @@
+import ptProperty, { type GalleryDict } from "@/i18n/pt/property";
 type PropertyVideoProps = {
   url: string;
   title: string;
+  t?: Pick<GalleryDict, "videoTitle" | "noVideo">;
 };
 
 export type VideoSource =
   | { kind: "embed"; src: string; thumbnailSrc?: string }
   | { kind: "file"; src: string };
 
-export function PropertyVideo({ url, title }: PropertyVideoProps) {
+export function PropertyVideo({ url, title, t = ptProperty.gallery }: PropertyVideoProps) {
   const video = videoSourceFromUrl(url);
   if (!video) return null;
 
   if (video.kind === "file") {
-    return <video className="block aspect-video w-full bg-[var(--navy)]" controls preload="metadata"><source src={video.src} />O seu navegador não suporta vídeo HTML5.</video>;
+    return <video className="block aspect-video w-full bg-[var(--navy)]" controls preload="metadata"><source src={video.src} />{t.noVideo}</video>;
   }
 
-  return <iframe title={`Vídeo: ${title}`} src={video.src} className="block aspect-video w-full border-0 bg-[var(--navy)]" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />;
+  return <iframe title={`${t.videoTitle}: ${title}`} src={video.src} className="block aspect-video w-full border-0 bg-[var(--navy)]" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" />;
 }
 
 export function videoSourceFromUrl(value: string): VideoSource | null {

@@ -3,6 +3,7 @@
 import { ChevronLeft, ChevronRight, Expand, FileText, X } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import type { PropertyImage } from "@/lib/types";
+import ptProperty, { type GalleryDict } from "@/i18n/pt/property";
 import { egoImage, egoSrcSet } from "@/lib/property-images";
 
 function isPdfUrl(url: string) {
@@ -13,9 +14,11 @@ type PropertyGalleryProps = {
   images: PropertyImage[];
   title: string;
   contentLabel?: "fotografia" | "planta";
+  t?: GalleryDict;
 };
 
-export function PropertyGallery({ images, title, contentLabel = "fotografia" }: PropertyGalleryProps) {
+export function PropertyGallery({ images, title, contentLabel = "fotografia", t = ptProperty.gallery }: PropertyGalleryProps) {
+  const label = contentLabel === "planta" ? t.plan : t.photo;
   const [activeIndex, setActiveIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const hasMultipleImages = images.length > 1;
@@ -47,12 +50,12 @@ export function PropertyGallery({ images, title, contentLabel = "fotografia" }: 
   if (!activeImage) return null;
 
   return (
-    <section aria-label={`Galeria de ${contentLabel === "planta" ? "plantas" : "imagens"}: ${title}`}>
+    <section aria-label={`${contentLabel === "planta" ? t.plans : t.photos}: ${title}`}>
       <div className="property-detail-media relative h-[420px] overflow-hidden rounded-md bg-[var(--navy)]">
         {isPdfUrl(activeImage.url) ? (
           <a href={activeImage.url} target="_blank" rel="noopener noreferrer" className="flex h-full w-full flex-col items-center justify-center gap-3 bg-white text-[var(--navy)]">
             <FileText size={48} aria-hidden="true" />
-            <span className="text-sm font-extrabold">Abrir planta em PDF</span>
+            <span className="text-sm font-extrabold">{t.openPdf}</span>
           </a>
         ) : (
           // Imagem principal com srcset (o browser escolhe 640 a 1280px) e prioridade alta (é o LCP).
@@ -64,23 +67,23 @@ export function PropertyGallery({ images, title, contentLabel = "fotografia" }: 
             type="button"
             onClick={() => setIsLightboxOpen(true)}
             className="absolute bottom-4 right-4 inline-flex items-center gap-2 rounded-sm bg-[var(--navy)] px-4 py-2 text-sm font-extrabold text-white shadow-lg transition hover:bg-[var(--blue)] focus:outline-none focus:ring-2 focus:ring-white"
-            aria-label={`Ampliar ${contentLabel}`}
+            aria-label={`${t.enlarge} ${label}`}
           >
-            <Expand size={17} /> Ver {contentLabel}
+            <Expand size={17} />{` ${t.view} `}{label}
           </button>
         )}
-        {hasMultipleImages && <GalleryNavigation onPrevious={showPrevious} onNext={showNext} />}
+        {hasMultipleImages && <GalleryNavigation t={t} onPrevious={showPrevious} onNext={showNext} />}
       </div>
 
       {hasMultipleImages && (
-        <div className="mt-3 flex gap-3 overflow-x-auto pb-1" aria-label={`Selecionar ${contentLabel}`}>
+        <div className="mt-3 flex gap-3 overflow-x-auto pb-1" aria-label={`${t.select} ${label}`}>
           {images.map((image, index) => (
             <button
               key={`${image.url}-${index}`}
               type="button"
               onClick={() => setActiveIndex(index)}
               className={`relative h-20 w-28 shrink-0 overflow-hidden rounded-sm border-2 transition focus:outline-none focus:ring-2 focus:ring-[var(--gold)] ${index === activeIndex ? "border-[var(--gold)]" : "border-transparent opacity-65 hover:opacity-100"}`}
-              aria-label={`Ver ${contentLabel} ${index + 1} de ${images.length}`}
+              aria-label={`${t.view} ${label} ${index + 1} ${t.of} ${images.length}`}
               aria-pressed={index === activeIndex}
             >
               {isPdfUrl(image.url) ? (
@@ -97,18 +100,18 @@ export function PropertyGallery({ images, title, contentLabel = "fotografia" }: 
       )}
 
       {isLightboxOpen && (
-        <div className="fixed inset-0 z-[100] grid bg-black/95 p-4" role="dialog" aria-modal="true" aria-label={`${contentLabel === "planta" ? "Planta" : "Fotografia"} ${activeIndex + 1} de ${images.length}: ${title}`}>
+        <div className="fixed inset-0 z-[100] grid bg-black/95 p-4" role="dialog" aria-modal="true" aria-label={`${contentLabel === "planta" ? t.planTitle : t.photoTitle} ${activeIndex + 1} ${t.of} ${images.length}: ${title}`}>
           <div className="relative m-auto flex h-full w-full items-center justify-center overflow-hidden">
             {isPdfUrl(activeImage.url) ? (
-              <a href={activeImage.url} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-3 text-white"><FileText size={64} aria-hidden="true" /><span className="text-sm font-extrabold">Abrir planta em PDF</span></a>
+              <a href={activeImage.url} target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-3 text-white"><FileText size={64} aria-hidden="true" /><span className="text-sm font-extrabold">{t.openPdf}</span></a>
             ) : (
               // eslint-disable-next-line @next/next/no-img-element
               <img className="h-full w-full object-contain" src={activeImage.url} alt={activeImage.alt || title} />
             )}
-            <button type="button" onClick={() => setIsLightboxOpen(false)} className="absolute right-0 top-0 grid h-11 w-11 place-items-center rounded-full bg-white/15 text-white transition hover:bg-white/30 focus:outline-none focus:ring-2 focus:ring-white" aria-label="Fechar fotografia">
+            <button type="button" onClick={() => setIsLightboxOpen(false)} className="absolute right-0 top-0 grid h-11 w-11 place-items-center rounded-full bg-white/15 text-white transition hover:bg-white/30 focus:outline-none focus:ring-2 focus:ring-white" aria-label={t.close}>
               <X size={22} />
             </button>
-            {hasMultipleImages && <GalleryNavigation onPrevious={showPrevious} onNext={showNext} lightbox />}
+            {hasMultipleImages && <GalleryNavigation t={t} onPrevious={showPrevious} onNext={showNext} lightbox />}
           </div>
         </div>
       )}
@@ -116,16 +119,16 @@ export function PropertyGallery({ images, title, contentLabel = "fotografia" }: 
   );
 }
 
-function GalleryNavigation({ onPrevious, onNext, lightbox = false }: { onPrevious: () => void; onNext: () => void; lightbox?: boolean }) {
+function GalleryNavigation({ t, onPrevious, onNext, lightbox = false }: { t: GalleryDict; onPrevious: () => void; onNext: () => void; lightbox?: boolean }) {
   const position = lightbox ? "top-1/2 -translate-y-1/2" : "top-1/2 -translate-y-1/2";
   const style = lightbox ? "bg-white/15 text-white hover:bg-white/30" : "bg-white/90 text-[var(--navy)] hover:bg-white";
 
   return (
     <>
-      <button type="button" onClick={onPrevious} className={`absolute left-4 ${position} grid h-11 w-11 place-items-center rounded-full ${style} transition focus:outline-none focus:ring-2 focus:ring-[var(--gold)]`} aria-label="Fotografia anterior">
+      <button type="button" onClick={onPrevious} className={`absolute left-4 ${position} grid h-11 w-11 place-items-center rounded-full ${style} transition focus:outline-none focus:ring-2 focus:ring-[var(--gold)]`} aria-label={t.previous}>
         <ChevronLeft size={24} />
       </button>
-      <button type="button" onClick={onNext} className={`absolute right-4 ${position} grid h-11 w-11 place-items-center rounded-full ${style} transition focus:outline-none focus:ring-2 focus:ring-[var(--gold)]`} aria-label="Fotografia seguinte">
+      <button type="button" onClick={onNext} className={`absolute right-4 ${position} grid h-11 w-11 place-items-center rounded-full ${style} transition focus:outline-none focus:ring-2 focus:ring-[var(--gold)]`} aria-label={t.next}>
         <ChevronRight size={24} />
       </button>
     </>

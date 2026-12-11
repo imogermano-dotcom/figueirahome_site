@@ -1,4 +1,5 @@
 import { Search } from "lucide-react";
+import { localizedPath, type Locale } from "@/lib/i18n";
 
 export const quickSearchPt = {
   reference: "Referência",
@@ -20,10 +21,10 @@ export const quickSearchPt = {
 const zones = ["Figueira da Foz", "Buarcos", "Quiaios", "Coimbra"];
 const pick = (values: string[], labels: string[]): [string, string][] => values.map((value, i) => [value, labels[i]]);
 
-// Os valores enviados (negocio, tipo, preco_max...) são sempre os portugueses: os resultados são o /imoveis pt.
-export function QuickSearch({ compact = false, t = quickSearchPt }: { compact?: boolean; t?: typeof quickSearchPt }) {
+// Os valores enviados (negocio, tipo, preco_max...) são sempre os portugueses, em qualquer idioma.
+export function QuickSearch({ compact = false, t = quickSearchPt, locale = "pt" }: { compact?: boolean; t?: typeof quickSearchPt; locale?: Locale }) {
   return (
-    <form action="/imoveis" className={compact ? "grid gap-4 md:grid-cols-7" : "container flex flex-wrap items-end gap-4"}>
+    <form action={localizedPath("/imoveis", locale)} className={compact ? "grid gap-4 md:grid-cols-7" : "container flex flex-wrap items-end gap-4"}>
       <label className="field min-w-[150px] flex-1">
         <span>{t.reference}</span>
         <input name="referencia" type="search" placeholder={t.example} />

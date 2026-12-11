@@ -10,7 +10,7 @@ import { ScrollEffects } from "@/components/scroll-effects";
 import { VideoFooter } from "@/components/video-footer";
 import { HeroExperience } from "@/components/hero-experience";
 import { PropertyTotal } from "@/components/property-total";
-import { loadHome } from "@/i18n/load";
+import { loadHome, loadProperty } from "@/i18n/load";
 import { localizedPath, type Locale } from "@/lib/i18n";
 
 // Página inicial nos 3 idiomas (app/(pt)/page.tsx, app/en/page.tsx, app/fr/page.tsx).
@@ -29,8 +29,9 @@ const stats = [300, 15, 500];
 const testimonialNames = ["Ana Carvalho", "Ricardo Silva", "Luísa Monteiro"];
 
 export async function HomePage({ locale }: { locale: Locale }) {
-  const [t, featured, allProperties] = await Promise.all([
+  const [t, { statuses }, featured, allProperties] = await Promise.all([
     loadHome(locale),
+    loadProperty(locale),
     getFeaturedProperties(3),
     getProperties()
   ]);
@@ -55,7 +56,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
             <p className="max-w-3xl leading-8 text-white/62">{t.featured.intro}</p>
           </div>
           <div className="grid gap-6 md:grid-cols-3">
-            {featured.map((property) => <PropertyCard key={property.id} property={property} dark viewLabel={t.featured.card} />)}
+            {featured.map((property) => <PropertyCard key={property.id} property={property} dark viewLabel={t.featured.card} locale={locale} statuses={statuses} />)}
           </div>
           <div className="mt-10 text-center">
             <Link href={href("/imoveis")} className="btn btn-outline-light">{`${t.featured.viewAll} (`}<PropertyTotal initialCount={allProperties.length} />)</Link>
@@ -64,7 +65,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
       </section>
 
       <section className="border-y border-[var(--border)] bg-[var(--offwhite)] py-10">
-        <QuickSearch t={t.quickSearch} />
+        <QuickSearch t={t.quickSearch} locale={locale} />
       </section>
 
       <section className="container py-20">

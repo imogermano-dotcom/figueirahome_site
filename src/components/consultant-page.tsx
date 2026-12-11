@@ -8,10 +8,10 @@ import { VideoFooter } from "@/components/video-footer";
 import { phoneCallCost } from "@/lib/contact-details";
 import { getProperties } from "@/lib/properties";
 import { figueiraTeam } from "@/lib/team";
-import { loadAbout, loadChrome, loadConsultant, loadHome } from "@/i18n/load";
+import { loadAbout, loadChrome, loadConsultant, loadHome, loadProperty } from "@/i18n/load";
 import { localizedPath, type Locale } from "@/lib/i18n";
 
-// /consultores/[slug] nos 3 idiomas. Dados dos imóveis ficam em pt (eGO); cartões levam à ficha pt.
+// /consultores/[slug] nos 3 idiomas. Dados dos imóveis ficam em pt (eGO).
 function getMember(slug: string) {
   return figueiraTeam.find((member) => member.id === slug) || null;
 }
@@ -33,7 +33,7 @@ export async function consultantMetadata(locale: Locale, slug: string): Promise<
 export async function ConsultantPage({ locale, slug }: { locale: Locale; slug: string }) {
   const member = getMember(slug);
   if (!member) notFound();
-  const [t, home, about, chrome] = await Promise.all([loadConsultant(locale), loadHome(locale), loadAbout(locale), loadChrome(locale)]);
+  const [t, home, about, chrome, { statuses }] = await Promise.all([loadConsultant(locale), loadHome(locale), loadAbout(locale), loadChrome(locale), loadProperty(locale)]);
   const href = (path: string) => localizedPath(path, locale);
   const callCost = (phone: string) => locale === "pt" ? phoneCallCost(phone) : phoneCallCost(phone, chrome.footer);
 
@@ -82,7 +82,7 @@ export async function ConsultantPage({ locale, slug }: { locale: Locale; slug: s
               </div>
               {properties.length > 0 && <Link href={href("/imoveis")} className="inline-flex items-center gap-2 font-extrabold text-[var(--blue)] hover:text-[var(--navy)]">{`${t.allProperties} `}<ArrowUpRight size={18} /></Link>}
             </div>
-            {properties.length > 0 ? <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{properties.map((property) => <PropertyCard key={property.id} property={property} viewLabel={home.featured.card} />)}</div> : <div className="mt-10 flex max-w-2xl items-start gap-4 rounded-md border border-[var(--border)] bg-[var(--offwhite)] p-6 text-[var(--muted)]"><Building2 className="mt-0.5 shrink-0 text-[var(--gold)]" size={22} /><p>{t.empty}</p></div>}
+            {properties.length > 0 ? <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{properties.map((property) => <PropertyCard key={property.id} property={property} viewLabel={home.featured.card} locale={locale} statuses={statuses} />)}</div> : <div className="mt-10 flex max-w-2xl items-start gap-4 rounded-md border border-[var(--border)] bg-[var(--offwhite)] p-6 text-[var(--muted)]"><Building2 className="mt-0.5 shrink-0 text-[var(--gold)]" size={22} /><p>{t.empty}</p></div>}
           </div>
         </section>
       </main>
