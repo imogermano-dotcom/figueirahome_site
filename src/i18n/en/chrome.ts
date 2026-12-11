@@ -3,8 +3,8 @@ import type { ChromeDict } from "../pt/chrome";
 
 const chrome: ChromeDict = {
   meta: {
-    title: "Figueira Home - Estate Agent in Figueira da Foz",
-    description: "Licensed estate agent (AMI 7968) in Figueira da Foz: buying, selling, renting and free valuations with a local team since 2009."
+    title: "Figueira Home - Real Estate Agency in Figueira da Foz",
+    description: "Licensed real estate agency (AMI 7968) in Figueira da Foz: buying, selling, renting and free valuations with a local team since 2009."
   },
   fallback: {
     title: "This page is not yet available in English",
@@ -69,7 +69,7 @@ const chrome: ChromeDict = {
     opportunity: ["Profile questionnaire", "How it works", "Apply", "Recruitment privacy"],
     contact: "Contact",
     license: "AMI licence 7968",
-    intro: "Your local estate agent in Figueira da Foz. Ondaveloz - Mediação Imobiliária Lda, since 2009.",
+    intro: "Your local real estate agency in Figueira da Foz. Ondaveloz - Mediação Imobiliária Lda, since 2009.",
     social: "Figueira Home on {name} (opens in a new window)",
     fixedCost: "(cost of a call to the Portuguese landline network)",
     mobileCost: "(cost of a call to the Portuguese mobile network)",
