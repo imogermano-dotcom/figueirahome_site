@@ -3,7 +3,7 @@ import type { HomeDict } from "../pt/home";
 
 const home: HomeDict = {
   hero: {
-    title: "Your trusted estate agent in",
+    title: "Your trusted real estate agency in",
     subtitle: "Buy, sell or rent your property with a specialist local team, present in the region since 2009. Transparency and results in every transaction.",
     properties: "View properties",
     valuation: "Free valuation",
