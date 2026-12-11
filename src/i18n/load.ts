@@ -1,6 +1,7 @@
 import type { ChromeDict } from "@/i18n/pt/chrome";
 import type { AboutDict } from "@/i18n/pt/about";
 import type { HomeDict } from "@/i18n/pt/home";
+import type { RecruitmentDict } from "@/i18n/pt/recruitment";
 import type { Locale } from "@/lib/i18n";
 
 // Import preguiçoso: cada idioma só carrega o seu dicionário (regra do Worker: nada de dados grandes no top-level).
@@ -32,4 +33,14 @@ const about: Record<Locale, () => Promise<{ default: AboutDict }>> = {
 
 export async function loadAbout(locale: Locale): Promise<AboutDict> {
   return (await about[locale]()).default;
+}
+
+const recruitment: Record<Locale, () => Promise<{ default: RecruitmentDict }>> = {
+  pt: () => import("@/i18n/pt/recruitment"),
+  en: () => import("@/i18n/en/recruitment"),
+  fr: () => import("@/i18n/fr/recruitment")
+};
+
+export async function loadRecruitment(locale: Locale): Promise<RecruitmentDict> {
+  return (await recruitment[locale]()).default;
 }

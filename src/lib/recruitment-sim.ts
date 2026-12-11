@@ -181,4 +181,3 @@ export const SIMULATION_BY_YEAR_MONTH = [
   [5002, 5021, 5041, 5060, 5079, 5098, 5118, 5137, 5156, 5175, 5195, 5211],
   [5250, 5412, 5574, 5736, 5898, 6060, 6222, 6384, 6546, 6708, 6870, 7034]
 ];
-export const MONTH_LABELS = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
