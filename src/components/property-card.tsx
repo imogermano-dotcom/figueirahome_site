@@ -7,7 +7,7 @@ import { egoImage, getPrimaryPropertyImage } from "@/lib/property-images";
 // O cartão só precisa de ~400px: Z640x480 pesa ~1/3 de Z1280x1024 (testado: 82KB vs 256KB).
 const cardImageUrl = (url: string) => egoImage(url, "Z640x480");
 
-export function PropertyCard({ property, dark = false, priority = false }: { property: Property; dark?: boolean; priority?: boolean }) {
+export function PropertyCard({ property, dark = false, priority = false, viewLabel = "Ver" }: { property: Property; dark?: boolean; priority?: boolean; viewLabel?: string }) {
   const primaryImage = getPrimaryPropertyImage(property);
 
   return (
@@ -40,7 +40,7 @@ export function PropertyCard({ property, dark = false, priority = false }: { pro
               </div>
             </div>
             <span className="inline-flex items-center gap-1 rounded-sm border border-[rgba(201,148,58,0.5)] px-3 py-2 text-sm font-extrabold text-[var(--gold-l)]">
-              Ver <MoveRight size={15} />
+              {`${viewLabel} `}<MoveRight size={15} />
             </span>
           </div>
         </div>

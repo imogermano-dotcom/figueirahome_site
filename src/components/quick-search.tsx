@@ -1,19 +1,40 @@
 import { Search } from "lucide-react";
 
-export function QuickSearch({ compact = false }: { compact?: boolean }) {
+export const quickSearchPt = {
+  reference: "Referência",
+  example: "Ex.: FH-123",
+  heading: "Pesquisa Rápida",
+  transaction: "Negócio",
+  transactions: ["Comprar", "Arrendar", "Trespassar"],
+  location: "Localização",
+  anyLocation: "Qualquer zona",
+  type: "Tipo",
+  types: ["Qualquer tipo", "Apartamento", "Moradia", "Terreno", "Comercial"],
+  price: "Preço máximo",
+  prices: ["Sem limite", "100.000 EUR", "200.000 EUR", "300.000 EUR", "500.000 EUR"],
+  bedrooms: "Quartos min.",
+  noMinimum: "Sem mínimo",
+  search: "Pesquisar"
+};
+
+const zones = ["Figueira da Foz", "Buarcos", "Quiaios", "Coimbra"];
+const pick = (values: string[], labels: string[]): [string, string][] => values.map((value, i) => [value, labels[i]]);
+
+// Os valores enviados (negocio, tipo, preco_max...) são sempre os portugueses: os resultados são o /imoveis pt.
+export function QuickSearch({ compact = false, t = quickSearchPt }: { compact?: boolean; t?: typeof quickSearchPt }) {
   return (
     <form action="/imoveis" className={compact ? "grid gap-4 md:grid-cols-7" : "container flex flex-wrap items-end gap-4"}>
       <label className="field min-w-[150px] flex-1">
-        <span>Referência</span>
-        <input name="referencia" type="search" placeholder="Ex.: FH-123" />
+        <span>{t.reference}</span>
+        <input name="referencia" type="search" placeholder={t.example} />
       </label>
-      {!compact && <h2 className="display-font pb-3 text-lg font-extrabold">Pesquisa Rápida</h2>}
-      <SearchField label="Negócio" name="negocio" options={[["comprar", "Comprar"], ["arrendar", "Arrendar"], ["trespassar", "Trespassar"]]} />
-      <SearchField label="Localização" name="localizacao" options={[["", "Qualquer zona"], ["Figueira da Foz", "Figueira da Foz"], ["Buarcos", "Buarcos"], ["Quiaios", "Quiaios"], ["Coimbra", "Coimbra"]]} />
-      <SearchField label="Tipo" name="tipo" options={[["", "Qualquer tipo"], ["Apartamento", "Apartamento"], ["Moradia", "Moradia"], ["Terreno", "Terreno"], ["Comercial", "Comercial"]]} />
-      <SearchField label="Preço máximo" name="preco_max" options={[["", "Sem limite"], ["100000", "100.000 EUR"], ["200000", "200.000 EUR"], ["300000", "300.000 EUR"], ["500000", "500.000 EUR"]]} />
-      {compact && <SearchField label="Quartos min." name="quartos_min" options={[["", "Sem mínimo"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"]]} />}
-      <button className="btn btn-primary min-h-[54px]" type="submit"><Search size={18} /> Pesquisar</button>
+      {!compact && <h2 className="display-font pb-3 text-lg font-extrabold">{t.heading}</h2>}
+      <SearchField label={t.transaction} name="negocio" options={pick(["comprar", "arrendar", "trespassar"], t.transactions)} />
+      <SearchField label={t.location} name="localizacao" options={[["", t.anyLocation], ...pick(zones, zones)]} />
+      <SearchField label={t.type} name="tipo" options={pick(["", "Apartamento", "Moradia", "Terreno", "Comercial"], t.types)} />
+      <SearchField label={t.price} name="preco_max" options={pick(["", "100000", "200000", "300000", "500000"], t.prices)} />
+      {compact && <SearchField label={t.bedrooms} name="quartos_min" options={[["", t.noMinimum], ...pick(["1", "2", "3", "4"], ["1", "2", "3", "4"])]} />}
+      <button className="btn btn-primary min-h-[54px]" type="submit"><Search size={18} />{` ${t.search}`}</button>
     </form>
   );
 }
