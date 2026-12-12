@@ -9,10 +9,10 @@ const recruitment: RecruitmentDict = {
     title: ["L'immobilier peut ", "changer", " ta vie."],
     intro: "Si tu as de l'ambition, l'envie de progresser et que tu es las de stagner au même point, cela peut être la bonne occasion pour commencer, même sans expérience.",
     quizCta: "Découvrir si j'ai le profil",
-    talkCta: "Nous parler",
+    talkCta: "Parler avec vous",
     timing: "Cela prend moins d'une minute. Sans engagement.",
     limited: "Places limitées",
-    deals: "transactions conclues",
+    deals: "ventes conclues",
     commissions: "de commissions facturées",
     imageAlt: "Équipe FigueiraHome en séance de formation sur le marché immobilier",
     caption: "Commence avec une méthode, pas seul."
