@@ -43,11 +43,16 @@ export type BlogPostMeta = Omit<BlogPost, "images" | "blocks">;
 // single 3MB archive was parsed by every cold Worker isolate that served any
 // blog page, and a burst of blog requests hit "Worker exceeded CPU time limit"
 // (error 1102, 2026-10-08). Both are lazy so non-blog cold starts stay fast.
+// Artigos novos criados no painel /admin (content/blog/*) são convertidos por scripts/blog-sync.mjs
+// para src/content/blog/generated/ (gitignored) antes de cada build; ficam à frente dos 68 antigos.
 let cachedIndex: BlogPostMeta[] | null = null;
+let generatedSlugs = new Set<string>();
 async function loadBlogIndex(): Promise<BlogPostMeta[]> {
   if (!cachedIndex) {
-    const index = await import("@/content/blog/index.json");
-    cachedIndex = index.default as BlogPostMeta[];
+    const [index, generated] = await Promise.all([import("@/content/blog/index.json"), import("@/content/blog/generated/index.json")]);
+    const fresh = generated.default as BlogPostMeta[];
+    generatedSlugs = new Set(fresh.map((post) => post.slug));
+    cachedIndex = [...fresh, ...(index.default as BlogPostMeta[])];
   }
   return cachedIndex;
 }
@@ -156,7 +161,9 @@ export async function getBlogPost(slug: string, locale: Locale = "pt") {
   // Checking the index first keeps the dynamic import limited to known slugs.
   const posts = await loadBlogIndex();
   if (!posts.some((post) => post.slug === slug)) return undefined;
-  const post = (await import(`@/content/blog/posts/${slug}.json`)).default as BlogPost;
+  const post = (generatedSlugs.has(slug)
+    ? await import(`@/content/blog/generated/posts/${slug}.json`)
+    : await import(`@/content/blog/posts/${slug}.json`)).default as BlogPost;
   if (locale === "pt") return post;
   const stored = (await import(`@/content/blog-translations/${locale}/${slug}.json`).catch(() => null))?.default as { segments: BlogSegment[] } | undefined;
   const translated = stored && applyBlogSegments(post, stored.segments);

@@ -1,0 +1,55 @@
+# Publica o blog: dispara quando o conteúdo de content/blog/** chega a main (merge do rascunho feito no painel /admin).
+# Alvo por omissão: Worker de produção. Em «Run workflow» pode escolher «teste».
+name: Deploy do blog
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/blog/**"]
+  workflow_dispatch:
+    inputs:
+      alvo:
+        description: "Onde publicar"
+        type: choice
+        options: [teste, producao]
+        default: teste
+
+concurrency:
+  group: deploy-blog
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # NEXT_PUBLIC_* ficam gravadas no bundle no build.
+      - name: Variáveis de build
+        run: |
+          {
+            echo "NEXT_PUBLIC_SITE_URL=${{ vars.NEXT_PUBLIC_SITE_URL }}"
+            echo "NEXT_PUBLIC_SUPABASE_URL=${{ vars.NEXT_PUBLIC_SUPABASE_URL }}"
+            echo "NEXT_PUBLIC_SUPABASE_ANON_KEY=${{ secrets.NEXT_PUBLIC_SUPABASE_ANON_KEY }}"
+            echo "NEXT_PUBLIC_GA_MEASUREMENT_ID=${{ vars.NEXT_PUBLIC_GA_MEASUREMENT_ID }}"
+            echo "NEXT_PUBLIC_META_PIXEL_ID=${{ vars.NEXT_PUBLIC_META_PIXEL_ID }}"
+          } > .env.production
+      - run: node scripts/blog-sync.mjs
+      - run: npx opennextjs-cloudflare build
+      - name: Deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          ALVO: ${{ github.event_name == 'workflow_dispatch' && inputs.alvo || 'producao' }}
+        run: |
+          if [ "$ALVO" = "teste" ]; then
+            node -e "const fs=require('fs');let s=fs.readFileSync('wrangler.jsonc','utf8').replace(/\"name\": *\"figueira-home\"/,'\"name\": \"figueira-home-teste\"').replace(/\"routes\"\s*:\s*\[[\s\S]*?\]\s*,?/,'');fs.writeFileSync('wrangler.ci-teste.jsonc',s)"
+            npx opennextjs-cloudflare deploy -c wrangler.ci-teste.jsonc
+          else
+            npx opennextjs-cloudflare deploy
+          fi

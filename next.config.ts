@@ -115,7 +115,13 @@ const nextConfig: NextConfig = {
     ]
   },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    // Painel /admin (Decap): precisa de falar com o GitHub, o Worker de login e, em localhost, com o decap-server.
+    // Em produção /admin é servido como ficheiro estático (sem CSP); esta regra cobre o dev local.
+    const adminCsp = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self' data:; worker-src 'self' blob:; connect-src 'self' https://api.github.com https://*.workers.dev https://auth.figueirahome.pt http://localhost:8081 ws://localhost:8081; frame-ancestors 'self'";
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      { source: "/admin/:path*", headers: [{ key: "Content-Security-Policy", value: adminCsp }] }
+    ];
   },
   // URLs do WordPress antigo que o Google ainda tem (Search Console, 2026-10-08:
   // 603 "404" + 214 "noindex"), e www → domínio canónico sem www.
@@ -125,6 +131,8 @@ const nextConfig: NextConfig = {
       { source: "/", has: [{ type: "host", value: "www.figueirahome.pt" }], destination: "https://figueirahome.pt/", permanent: true },
       { source: "/:path+", has: [{ type: "host", value: "www.figueirahome.pt" }], destination: "https://figueirahome.pt/:path+", permanent: true },
       // Artigos do blog viviam na raiz (/<slug>/); agora em /blog/<slug>.
+      // Painel do blog (Decap) é um ficheiro estático em public/admin/.
+      { source: "/admin", destination: "/admin/index.html", permanent: false },
       ...blogIndex.map(({ slug }) => ({ source: `/${slug}`, destination: `/blog/${slug}`, permanent: true })),
       // Imóveis antigos: /imovel/*, /imovel-cidade/*, /imóvel-características/* (com e sem acento).
       { source: "/:type(imovel|im%C3%B3vel|(?:imovel|im%C3%B3vel)-[^/]+)/:path*", destination: "/imoveis", permanent: true },
