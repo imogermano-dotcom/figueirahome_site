@@ -121,29 +121,62 @@ button, input, textarea, select { font: inherit; }
 .language-switcher {
   position: relative;
   display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 34px;
-  padding: 0 9px;
-  border: 1px solid currentColor;
-  border-radius: 3px;
   color: inherit;
   font-size: .78rem;
   font-weight: 800;
 }
 
-.language-switcher select {
-  min-width: 82px;
-  border: 0;
-  outline: 0;
+.language-switcher .lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 0 9px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
   background: transparent;
   color: inherit;
+  font: inherit;
   cursor: pointer;
 }
 
-.language-switcher select option { color: var(--text); background: white; }
+.lang-flag { width: 20px; height: 15px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.18); }
 
-.site-nav:not(.scrolled):not(.solid) .language-switcher { border-color: rgba(255,255,255,.62); }
+.lang-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 110;
+  min-width: 100%;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  border-radius: 4px;
+  background: white;
+  color: var(--text);
+  box-shadow: 0 8px 24px rgba(13,43,78,.22);
+}
+
+.lang-list button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.lang-list button:hover,
+.lang-list button:focus-visible { background: rgba(13,43,78,.08); }
+.lang-list [aria-selected="true"] button { color: var(--blue); }
+
+.site-nav:not(.scrolled):not(.solid) .language-switcher .lang-btn { border-color: rgba(255,255,255,.62); }
 .site-nav.scrolled .language-switcher,
 .site-nav.solid .language-switcher { color: var(--blue); }
 

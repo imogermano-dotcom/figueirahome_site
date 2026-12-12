@@ -3,8 +3,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Globe2, Menu, X } from "lucide-react";
-import { createContext, useContext, useEffect, useId, useState } from "react";
+import { ChevronDown, Menu, X } from "lucide-react";
+import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
 import { clsx } from "clsx";
 import { localeNames, locales, localizedPath, type Locale } from "@/lib/i18n";
 import type { ChromeDict } from "@/i18n/pt/chrome";
@@ -20,20 +20,49 @@ export function useChrome() {
   return value;
 }
 
+// en = Reino Unido (inglês britânico, decisão do projeto). Imagens e não emojis: o Windows não desenha bandeiras emoji.
+const flagFile: Record<Locale, string> = { pt: "pt", en: "gb", fr: "fr" };
+
+function Flag({ code }: { code: Locale }) {
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src={`/servicos/flags/${flagFile[code]}.webp`} alt="" aria-hidden="true" width={20} height={15} className="lang-flag" />;
+}
+
 function LanguageSwitcher({ locale, label }: { locale: Locale; label: string }) {
   const id = useId();
   const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const root = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (e: MouseEvent) => { if (!root.current?.contains(e.target as Node)) setOpen(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("mousedown", onDown); document.removeEventListener("keydown", onKey); };
+  }, [open]);
+
+  // Root layouts diferentes: navegação completa.
+  const go = (target: Locale) => {
+    setOpen(false);
+    if (target !== locale) window.location.assign(localizedPath(pathname + window.location.search, target));
+  };
+
   return (
-    <div className="language-switcher">
-      <label className="sr-only" htmlFor={id}>{label}</label>
-      <Globe2 aria-hidden="true" size={16} strokeWidth={2} />
-      <select id={id} value={locale} onChange={(event) => {
-        const target = event.target.value;
-        // Root layouts diferentes: navegação completa.
-        if ((locales as readonly string[]).includes(target)) window.location.assign(localizedPath(pathname + window.location.search, target as Locale));
-      }}>
-        {locales.map((code) => <option key={code} value={code}>{localeNames[code]}</option>)}
-      </select>
+    <div className="language-switcher" ref={root}>
+      <button type="button" className="lang-btn" aria-haspopup="listbox" aria-expanded={open} aria-controls={id} aria-label={`${label}: ${localeNames[locale]}`} onClick={() => setOpen((v) => !v)}>
+        <Flag code={locale} /><span>{localeNames[locale]}</span><ChevronDown aria-hidden="true" size={14} strokeWidth={2.5} />
+      </button>
+      {open && (
+        <ul id={id} role="listbox" aria-label={label} className="lang-list">
+          {locales.map((code) => (
+            <li key={code} role="option" aria-selected={code === locale} lang={code}>
+              <button type="button" onClick={() => go(code)}><Flag code={code} />{localeNames[code]}</button>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
