@@ -94,7 +94,7 @@ async function main() {
     const where = `content/blog/${slug}`;
     const fail = (msg) => errors.push(`${where}: ${msg}`);
     const file = join(src, slug, "index.md");
-    if (!existsSync(file)) { fail("falta index.md"); continue; }
+    if (!existsSync(file)) { warnings.push(`${where}: pasta sem index.md (artigo apagado no painel?), ignorada`); continue; }
     let parsed;
     try { parsed = frontmatter(file); } catch (e) { fail(e.message); continue; }
     const { data, body } = parsed;
