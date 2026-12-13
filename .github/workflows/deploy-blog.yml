@@ -1,5 +1,5 @@
 # Publica o blog: dispara quando o conteúdo de content/blog/** chega a main (merge do rascunho feito no painel /admin).
-# Alvo por omissão: Worker de produção. Em «Run workflow» pode escolher «teste».
+# Alvo nos pushes para main: variável do repo DEPLOY_ALVO (por omissão «teste»; pôr «producao» só quando for aprovado). Em «Run workflow» escolhe-se à mão.
 name: Deploy do blog
 
 on:
@@ -45,7 +45,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          ALVO: ${{ github.event_name == 'workflow_dispatch' && inputs.alvo || 'producao' }}
+          ALVO: ${{ github.event_name == 'workflow_dispatch' && inputs.alvo || vars.DEPLOY_ALVO || 'teste' }}
         run: |
           if [ "$ALVO" = "teste" ]; then
             node -e "const fs=require('fs');let s=fs.readFileSync('wrangler.jsonc','utf8').replace(/\"name\": *\"figueira-home\"/,'\"name\": \"figueira-home-teste\"').replace(/\"routes\"\s*:\s*\[[\s\S]*?\]\s*,?/,'');fs.writeFileSync('wrangler.ci-teste.jsonc',s)"
