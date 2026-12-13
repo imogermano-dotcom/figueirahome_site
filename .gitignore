@@ -23,3 +23,8 @@ supabase/.temp/
 /hero-*.png
 /visual-hero-*.png
 /consultant-*.png
+
+# Artigos do painel /admin convertidos por scripts/blog-sync.mjs
+/src/content/blog/generated/
+/public/blog/cms/
+/public/admin/vendor/

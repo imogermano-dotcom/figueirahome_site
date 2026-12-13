@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "figueira-home-oauth",
+  "main": "index.ts",
+  "compatibility_date": "2026-07-10",
+  "account_id": "6ca9edfaadeca85caaf2e16a50160d93",
+  "workers_dev": true,
+  // Segredos (wrangler secret put -c workers/decap-oauth/wrangler.jsonc): GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET.
+  // A OAuth App do GitHub só aceita 1 callback: esta instância serve o Worker de teste. Para produção, outra instância/OAuth App.
+  "vars": {
+    "ALLOWED_ORIGINS": "https://figueira-home-teste.miguel-germano.workers.dev",
+    "ALLOWED_USERS": "jmw-creator,imogermano-dotcom"
+  }
+}

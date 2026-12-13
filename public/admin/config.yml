@@ -1,0 +1,40 @@
+# Painel do blog (Decap CMS). Cada rascunho abre uma pull request; «Publicar» faz o merge em main e o deploy corre sozinho.
+backend:
+  name: github
+  repo: imogermano-dotcom/figueirahome_site
+  branch: main
+local_backend: true   # só vale em localhost (npx decap-server)
+publish_mode: editorial_workflow
+locale: pt
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+media_folder: ""
+collections:
+  - name: blog
+    label: Artigos do blog
+    label_singular: Artigo
+    folder: content/blog
+    path: "{{slug}}/index"
+    extension: md
+    format: frontmatter
+    create: true
+    media_folder: ""
+    public_folder: ""
+    summary: "{{title}} ({{publishedAt}})"
+    sortable_fields: ["publishedAt", "title"]
+    fields:
+      - { label: Título, name: title, widget: string }
+      - { label: "Descrição (resumo para o Google, até 160 caracteres)", name: description, widget: text }
+      - { label: Categoria, name: category, widget: string, hint: "Ex.: Mercado Imobiliário, Vender Casa, Arrendamento" }
+      - { label: Data de publicação, name: publishedAt, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Autor, name: author, widget: string, default: Figueira Home, required: false }
+      - { label: Imagem de capa, name: coverImage, widget: image, choose_url: false }
+      - { label: "Texto alternativo da capa (descreve a imagem)", name: coverImageAlt, widget: string, required: false }
+      - label: Texto do artigo
+        name: body
+        widget: markdown
+        hint: "Títulos de secção, parágrafos, listas e tabelas. Negrito e links não aparecem no site (ficam texto simples). Imagens aqui vão para a galeria no fim do artigo."
+        buttons: [heading-two, heading-three, bulleted-list, numbered-list]
+        editor_components: [image]
