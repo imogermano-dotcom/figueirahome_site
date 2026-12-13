@@ -9,6 +9,6 @@
   // A OAuth App do GitHub só aceita 1 callback: esta instância serve o Worker de teste. Para produção, outra instância/OAuth App.
   "vars": {
     "ALLOWED_ORIGINS": "https://figueira-home-teste.miguel-germano.workers.dev",
-    "ALLOWED_USERS": "CONFIRMAR-LOGIN-GITHUB-DO-MIGUEL"
+    "ALLOWED_USERS": "jmw-creator,imogermano-dotcom"
   }
 }
