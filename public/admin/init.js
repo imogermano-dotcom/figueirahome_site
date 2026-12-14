@@ -41,5 +41,6 @@ CMS.init({
     }).catch(function () {});
   }
   poll();
-  setInterval(poll, 15000);
+  setInterval(poll, 5000);
+  document.addEventListener("click", function () { setTimeout(poll, 2000); setTimeout(poll, 6000); });
 })();
