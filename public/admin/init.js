@@ -28,6 +28,7 @@ CMS.init({
     var t = token();
     if (!t) { bar.style.display = "none"; return; }
     fetch("https://api.github.com/repos/" + REPO + "/actions/workflows/deploy-blog.yml/runs?per_page=1", {
+      cache: "no-store",
       headers: { Authorization: "Bearer " + t, Accept: "application/vnd.github+json" }
     }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       var run = d && d.workflow_runs && d.workflow_runs[0];
